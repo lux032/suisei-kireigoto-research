@@ -1,0 +1,412 @@
+{
+  "audit_meta": {
+    "group": "Z3",
+    "role": "CloverWorks MV 专项升级独立事实复核与跨组裁决官",
+    "audit_date_utc": "2026-12-24",
+    "target_work": "星街すいせい《綺麗事》Official MV (CloverWorks, YouTube ID: VPhLXeU25KA, 1920x1080, 23.976fps, 7,095 frames, 295.921s)",
+    "audited_groups": ["I2", "I3", "X3"],
+    "audited_files": [
+      "reports/group_I2_mv_crt_wall_and_cinematography.md",
+      "data/group_I2_crt_wall_and_shots.json",
+      "reports/group_I3_mv_staff_geography_microscope.md",
+      "data/group_I3_staff_geo_microscope.json",
+      "reports/group_X3_grok_mv_staff_archaeology.md",
+      "data/group_X3_mv_staff_tweets.json",
+      "data/mv_assets_manifest.json"
+    ],
+    "independent_verification_methods": [
+      "直接解码 local_media/mv_VPhLXeU25KA.mp4 于 [201.0s, 202.8s] 区间 43 帧 24fps 原帧，复算 Rec.709 亮度、像素/全局冷暖指数 (WC) 与帧间 MAE，独立裁决 03:21 叠化边界",
+      "直接提取 MV 原片 48kHz 尾声 PCM 音轨，逐样本复核精确数字零静音起止时刻 (271.884s -> 295.941s = 24.057s)",
+      "调用高分辨率视觉审查亲检 11 张 web/assets/mv/*.webp 标本（MS-01/03/06/12/14/14_pair/15、EYE-02/04/06、META-03 及 CRT I-R2C1/I-R4C2/O-R2C4/O-R4C5，实检 15 帧图像资产）",
+      "Python 自动化校验 4 份 JSON 语法、0 宿主机路径泄露、155/155 资产文件实存、35/35 CRT 覆盖率、56 归一化热点边界、120 镜时间连续性、7 卡 79 人去重计数与 X3 55 条 fxtwitter 推文隐私清单"
+    ],
+    "p0_blockers_count": 0,
+    "p1_pre_publication_gates_count": 2,
+    "overall_verdict": "PASS_ZERO_P0_WITH_TWO_P1_WEB_INTEGRATION_GATES"
+  },
+  "scores": [
+    {
+      "group": "I2",
+      "title": "CloverWorks MV CRT 记忆电视墙逐格像素破译与全片 120 镜电影化视听语法考古",
+      "report_path": "reports/group_I2_mv_crt_wall_and_cinematography.md",
+      "json_path": "data/group_I2_crt_wall_and_shots.json",
+      "score_100": 95,
+      "verdict": "PASS_GOLD_STANDARD_WITH_MINOR_CALIBRATIONS",
+      "p0_count": 0,
+      "p1_count": 0,
+      "p2_count": 4,
+      "verified_strengths": [
+        "破解站台花岗岩方砖 <-> 28 格 CRT 记忆墙 3D 立方体回文机械结构（00:45.88-00:47.97 <-> 04:08.88-04:10.92），并与 X3 東可楠子 @CLW_Sakuga 1938567996248563764 形成 S 级双证闭环",
+        "完成全部 35 幅独立 CRT 画作 (U01-U35) 100% 建档与 56 个归一化热点精确测绘（0 越界，Row D 跨墙 100% 重合），科学证伪“终幕新增画格”假象，诚实标注 4 格低辨识/审慎格 (U10/U24/U26/U31)",
+        "全片 120 镜无缝连贯（0 断档），独立新捕获 11 帧潜意识吉他扫弦插镜 SH099 (03:38.72-03:39.18) 与片尾 96 帧纯黑 + 7x72 帧精确静卡",
+        "MC01 冷暖泪颜叠化边界 (03:21.41-03:22.49, ΔWC=+0.3179) 经 Z3 独立 24fps 解码证实为权威完整叠化边界（终帧 f=4855 与 ΔWC 精确至小数点后四位）",
+        "零宿主机绝对路径泄露，零普通网友账号泄露"
+      ],
+      "residual_calibrations": [
+        "P2-I2-01: U34 (O-R4C5) 核心主体“双手捧带笑眼黄色五角星手作饰物”像素 100% 确凿，但将深绿网格/格纹背景细称为“绿手工切割垫/墨绿围裙”略超 240x240px 像素判读上限；U23 (I-R4C2) 屏内发光蓝屏呈宽屏矩形比例而非严格 4:3 CRT",
+        "P2-I2-02: cinematography_stats.credits_verified_1080p 将撮影監督「伊藤誠将」猜测性拉丁转写为 Masamasa Ito，属未经证实的汉字训读猜测，建议移除未核验英文拼写",
+        "P2-I2-03: 静音职员表数字零时长记为 23.92s（整秒窗 272.00-295.921s），Z3 48kHz 逐样本实测精确值为 24.057s（271.884s-295.941s，与 Group G/I3 的 24.06s 一致）",
+        "P2-I2-04: MC01 起点 201.410s (f=4829) 较实际末个纯冷 P3 保持帧 f=4830 (201.451s) 早 1 帧同态保持帧（误差 42ms，不影响完整性）"
+      ]
+    },
+    {
+      "group": "I3",
+      "title": "CloverWorks MV 7 卡职员表全链剖析、光が丘空间圣地地理考证 & 1080p 视觉显微镜",
+      "report_path": "reports/group_I3_mv_staff_geography_microscope.md",
+      "json_path": "data/group_I3_staff_geo_microscope.json",
+      "score_100": 91,
+      "verdict": "PASS_WITH_P1_GEOGRAPHY_AND_MINOR_CALIBRATIONS",
+      "p0_count": 0,
+      "p1_count": 1,
+      "p2_count": 5,
+      "verified_strengths": [
+        "1080p 视觉显微镜取得五项极具含金量的像素真突破，全部经 Z3 亲自抽检高分辨 WebP 验真：① MS-03 破译「東京環状線 / TokyoKanjo Line」铭牌（解开 E-38->T-38 构词）与「東京警備保障」胸徽；② EYE-02/04 永久纠偏全片 5 处星瞳均为锐利「五芒金星」而非四角星；③ EYE-06 揭晓 03:49.34 P3 双瞳中完整彩色细绘现代 P1 面容；④ MS-06 证实 01:19.04 素描本预绘高瀬丸 P4 格纹红披风舞台装；⑤ MS-12 复原 82 日元红梅邮票「日本郵便」与「12-18」午后消印",
+        "7 卡职员表 100% 算数准确（51 栏 / 89 人次 / 79 去重个人 / 19 独立机构 + 3 括号所属机构，检出 2 处 YT 简介异体字），全部 31 组 crop_box 零越界，155/155 WebP 资产实存",
+        "四层作者权隔离矩阵与“MV vs 歌词 vs 游乐园访谈”三元张力剖析极具方法论严密性；零路径泄露、零非公众网友账号暴露"
+      ],
+      "residual_calibrations": [
+        "P1-I3-01 (公开展陈前必改): 地理圣地存在银杏道与电话亭错配——GEO-04 误将银杏大道指为「光が丘 ふれあいの径」（实证十点地图为「夏の雲公園 イチョウ並木道」），GEO-05 反向误将电话亭指为「夏の雲公園」并称“练马当地居民证实”却无底库溯源（实证为「光が丘公園 電話BOX」，且获 2026-03-30 巡礼双证）；GEO-03 混入无依据的「けやき広場」（应仅作「光が丘公園 ちびっこ広場の時計」）；漏记确切地名「光が丘公園 ふたご橋」「光が丘IMA 1F 光の広場」；GEO-06 应区分片区建筑匹配 A 级与团地具体拍摄点保留 B 级",
+        "P2-I3-02: MS-14 叠化时间窗 03:21.58-03:22.38 (21 帧/~0.9s) 系被预抽样图 matchcut_01 (f=4833) 至 matchcut_05 (f=4852) 两端截断的核心子窗，遗漏首 2 帧与末 3 帧过渡；且误记 matchcut_05.png 的 WC 为 +0.148（实测全局 +0.1322 / 像素均值 +0.1252）",
+        "P2-I3-03: Card 4 备注径称“林書揚等 3 名背景画师包揽 CRT 记忆墙插画”，超出 @CloverWorks 1933358741136814384 仅署名「CloverWorks 美術スタッフ」的官宣边界（特指 3 人系粉丝 anon_community_15 B 级推断）；且 P5 沿用旧口径“20 余幅”，应同步为 I2 精确普查值 35 幅 (U01-U35)",
+        "P2-I3-04: 表 1.2 将坂田陽斗担当（1928058754861531262 原文：電話ボックスのイメージ空間からもう1人のすいせいさんが踊って回るところまでと、ペンライトが映る3カット）误译为“雨夜森林玻璃电话亭、180° 回旋与荧光棒 3 卡”，混淆了电话亭之后的 P2 落叶起舞回旋 (02:19 SH057) 与电话亭之前的 180° 滚转镜 (01:56-01:59 SH043)",
+        "P2-I3-05: credits_7cards Card 3 JSON 未结构化附注 @CLW_Sakuga 1929870684936917255 揭示的「LO：田村圭 / 第二原画：浦未希子」真实分工补充",
+        "P2-I3-06: 将 2026-02-21 SuperNova: REBOOT 3D 衣装实体化标为 S/A 级略偏高，X3 证实高瀬丸与 CloverWorks 2026 年 2 月均无官方 X 认领帖，宜统一校为 Fact: A / Intent: B（舞台视觉比对与观众实录，非主创官宣）"
+      ]
+    },
+    {
+      "group": "X3",
+      "title": "原生 Grok 4.7 X 平台 CloverWorks《綺麗事》MV 主创、原画分工与光が丘圣地考古",
+      "report_path": "reports/group_X3_grok_mv_staff_archaeology.md",
+      "json_path": "data/group_X3_mv_staff_tweets.json",
+      "score_100": 96,
+      "verdict": "PASS_EXEMPLARY_WITH_PUBLIC_PRIVACY_GATE",
+      "p0_count": 0,
+      "p1_count": 1,
+      "p2_count": 1,
+      "verified_strengths": [
+        "55/55 条推文全部经 fxtwitter HTTP 200 原文复核、精确 UTC+9 转换、严格区分原帖/转发展开路径、透明列明 HTTP 404 与重复剔除项 (retrieved_not_filed) 及零命中负结果清单 (searched_not_established)，认识论纪律堪称全项目标杆",
+        "一举完成四项跨组终极证据闭环：① 补齐 9 位新卒原画 + 2 位动检逐镜分工与「LO：田村圭 / 第二原画：浦未希子」真实分工 (1929870684936917255)；② 以 @CloverWorks 1933358741136814384 与東可楠子 1938567996248563764 钉死 CRT 归属美术团队、3D 空间归属カプセル，并严防将粉丝读帖与展场布朗管混为一谈；③ 锁定实证十点光が丘圣地地图 (1925151763604365573 + 2038584237180555299) 精准纠偏 I3 地理错配；④ 严守零臆造原则对 REBOOT 3D 官宣与けやき広場给出诚实负结论",
+        "JSON 结构与 counts 字段 100% 精确自洽，零宿主机绝对路径泄露"
+      ],
+      "residual_calibrations": [
+        "P1-X3-01 (Gate B 隐私闸门 — 公开展陈必脱敏): JSON 含 15 个 community 普通社区/切片账号（20 条推文），外加 retrieved_not_filed 中 1 个 HTTP 404 普通账号（合计 16 个非公众账号，其中 11 个在 X3 MD 正文直接显名）。内部研究档案留存以供复核可接受，但公开展陈网页与对外总论必须 100% 匿名脱敏，严禁暴露这 16 个非公众账号 handle",
+        "P2-X3-02: 负结果声明（星瞳、82円封筒、T-38 无 X 检索命中）准确反映了社媒检出边界，集成展示时需注明“X 平台检索未见专项考据帖 ≠ MV 画面中不存在”，与 I2/I3 1080p 像素实证形成方法互补"
+      ]
+    }
+  ],
+  "reconciliations": [
+    {
+      "id": "Z3-REC-01",
+      "topic": "03:21 冷蓝 P3 → 暖金 P1 泪滴光学叠化时间窗差异（I2 vs I3）",
+      "groups_involved": ["I2", "I3"],
+      "conflict_summary": "I2 报告 03:21.41–03:22.49（26 帧 / 1.08s, ΔWC=+0.3179）；I3 报告 03:21.58–03:22.38（21 帧 / ~0.9s, matchcut_05 WC=+0.148）。",
+      "independent_measurement": "Z3 直接从 local_media/mv_VPhLXeU25KA.mp4 解码 201.0–202.8s 全部 43 帧 24fps 原帧实测：f=4828–4830 (201.368–201.451s) 为相同纯冷 P3 保持帧 (WC_gl=-0.1553, MAE<=0.02)；f=4831 (201.493s) 为首个光学混合帧 (WC_gl=-0.1445, MAE=6.26)；f=4841 (201.910s) 为精确零点中帧 (WC_gl=+0.0083, WC_px=-0.0007)；f=4855 (202.494s) 为精确完成帧 (WC_gl=+0.1625)，紧随 f=4856 保持帧 (MAE=0.01) 证明叠化在 f=4855 彻底归零。同时实测 local_media/mv_deep/key_moments/matchcut_01.png 对应 f=4833 (201.576s, WC_gl=-0.1212)，matchcut_05.png 对应 f=4852 (202.369s, WC_gl=+0.1322 / WC_px=+0.1252)。",
+      "ruling": "确认系【完整光学叠化边界 vs 核心视觉截断子窗】的口径差异，但 I3 存在两端截断与单值小误差。正式标准采用 Z3 复核精确边界 03:21.45–03:22.49（f=4830→4855，25 个过渡步长 / 含起止锚帧 26 帧，1.043s，ΔWC_gl=+0.3178）；采纳 I2 的 03:21.41–03:22.49（26 帧，ΔWC=+0.3179，仅早 1 保持帧 42ms）为全边界权威口径，并将 I3 的 03:21.58–03:22.38 标注为 matchcut_01..05 核心可视子窗（修正 matchcut_05 WC 实测值为 +0.1322）。",
+      "winner_or_canonical": "I2（完整边界，配 Z3 精确帧号 f=4830–4855）"
+    },
+    {
+      "id": "Z3-REC-02",
+      "topic": "光が丘圣地地理点位冲突：银杏并木道、电话亭、钟塔与团地（I3 vs X3）",
+      "groups_involved": ["I3", "X3"],
+      "conflict_summary": "I3 将银杏道 (01:38–02:01) 指为「光が丘 ふれあいの径」、将玻璃电话亭 (02:02–02:09) 指为「夏の雲公園」、将钟塔写作「ちびっこ広場/けやき広場」；X3 实证社区十点地图 (1925151763604365573) 与 2026-03-30 巡礼实拍 (2038584237180555299) 恰恰相反。",
+      "independent_measurement": "核查 X1/X2/X3 及全部解析一手源，确认“电话亭在夏の雲公園”无任何底库推文支持；而 X3 1925151763604365573（2025-05-21 修正前夜暂定版后的十点实证地图）明确列出：① 光が丘公園 ちびっこ広場の時計、② 光が丘公園 電話BOX（获 2026-03-30 2038584237180555299 赏花实证复核）、③ 光が丘公園 ふたご橋、④ 光が丘IMA 1F 光の広場、⑤ 春の風公園 つつじ園、⑥ 都営大江戸線 光が丘駅周辺、⑦ 光が丘地区区民館近くの陸橋、⑧ 夏の雲公園 イチョウ並木道、⑨ 夏の雲公園 太陽の広場、⑩ 光が丘西大通りに掛かる陸橋；且 1925152937699090552 将团地内部具体点位与观赏池列为「保留」；けやき広場在 X 检索中零 MV 取景地佐证。",
+      "ruling": "P1 级地理精校裁决：全面采纳 X3 实证十点地图纠偏 I3 错配——银杏并木道应正名为「夏の雲公園 イチョウ並木道」（撤除「ふれあいの径」误指）；玻璃电话亭原型应正名为「光が丘公園 電話BOX」（撤除 I3 无源的「夏の雲公園」电话亭误指）；钟塔正名为「光が丘公園 ちびっこ広場の時計」（剔除无证「けやき広場」）；增补「光が丘公園 ふたご橋」「光が丘IMA 1F 光の広場」「光が丘西大通りに掛かる陸橋」。同时保持认识论上限：仅大江户线车站获 PARCO 一手官访 + 1080p 像素 S 级证实，全部地面公园/街道点位无 CloverWorks 职员官宣，统标 Fact: A（社区实地考据）/ 团地精确机位 Fact: B（保留）。",
+      "winner_or_canonical": "X3 实证十点地图（公园/街道地面点位） + I3 1080p 像素铁证（T-38/東京環状線/12-618 车站地下层）"
+    },
+    {
+      "id": "Z3-REC-03",
+      "topic": "01:19.04 素描本与 CRT 记忆墙画作归属与数量统一（I2 / I3 vs X3）",
+      "groups_involved": ["I2", "I3", "X3"],
+      "conflict_summary": "I2 普查出 35 幅 CRT 画作并发现 3D 地砖翻牌结构；I3 仍写“20 余幅”且将 CRT 径归林書揚等 3 名背景画师，并发现 01:19.04 素描本预绘 P4 舞台服；X3 提供官方美术归属帖与展场布朗管区分。",
+      "independent_measurement": "交叉比对 @CloverWorks 1933358741136814384（2025-06-13 S/S：「本編内でモニターに表示されるイラストは CloverWorks 美術スタッフが制作しました」）、@CLW_Sakuga 1938567996248563764（東可楠子 S/S：「マス目上に展開される様々なシーンのすいせいさんは背景さん、電車や3D空間はカプセルさん」）与社区推文 anon_community_15 1933376669747982809（B 级推断全由 3 名背景画师所绘），并亲自核检 ms_MS-06_crop.webp 与 4 张 CRT 格 WebP。",
+      "ruling": "形成四重终极证据闭环：① CRT 画作精确数量以 I2 普查的 35 幅独立画作 (U01–U35，7x7 循环带) 为准，淘汰 I3 的“20 余幅”旧估；② CRT 画作官方归属严守「CloverWorks 美術スタッフ（背景美术团队）」集体署名 (S/S)，电车与 3D 地砖↔CRT 翻牌空间归属「カプセル（CG 导演宮原洋平）」(S/S)，将“全由林書揚/飯田葉月/井上岳士 3 人亲绘”降为 B 级社区推断；③ 01:19.04 素描本预绘 P4 舞台装与武道馆字样属 100% 像素事实 (S)，其插画制作属动画美术/道具管线，道具手写字（武道館!! / 10年後のワタシへ / U02 夢）归属星街本人继续严守 B/C 级审慎边界（仅主标题「綺麗事」为 S 级書き文字）；④ 严防混淆 MV 内 35 幅手绘 CRT 记忆画与 SUISEI ARCHIVES 会场播放过往演出的实体布朗管装置。",
+      "winner_or_canonical": "I2（35 幅清单+3D 回文） + I3（素描本预绘 P4 像素） + X3（官方集体归属与边界切割）三方闭环"
+    },
+    {
+      "id": "Z3-REC-04",
+      "topic": "片尾 7 卡职员表 vs 作画部官帖真实分工补充（I3 vs X3）",
+      "groups_involved": ["I3", "X3"],
+      "conflict_summary": "Card 3 署名「原画：田村圭」「作画サポート：浦未希子」；X3 1929870684936917255 揭示其真实生产分工为「LO：田村圭（2023）」「第二原画：浦未希子（2020）」；另 I3 表 1.2 对坂田陽斗负责段落存在转述偏差。",
+      "independent_measurement": "Z3 逐条核验 I3 7 卡 JSON（51 栏 / 89 人次 / 79 去重个人 / 19 独立机构完全无误），并逐字对照 X3 @CLW_Sakuga 全 12 条作画/动检帖原文。",
+      "ruling": "双口径并行保留并修正转述偏差：① 职员表正式落款严格按片尾原卡录入（原画 9 人含田村圭、作画サポート浦未希子），并在田村圭与浦未希子条目下加挂 X3 S 级生产注脚（手机碎屏移目镜头实际分工为 LO：田村圭 + 第二原画：浦未希子）；② 纠正 I3 表 1.2 坂田陽斗段落描述——原文为「从电话亭意象空间到另一位星街起舞回旋（02:19 SH057 秋叶旋舞），另加荧光棒 3 切」，而非电话亭之前的「180° 滚转镜」；③ 同步修正 I2 对伊藤誠将未核验英文拼写与静音时长（采用 48kHz 逐样本实测 24.06s，明确 I2 的 23.92s 系整秒窗截断口径）。",
+      "winner_or_canonical": "I3 7 卡总账 + X3 @CLW_Sakuga 生产分工原句注脚"
+    }
+  ],
+  "pixel_spot_check_log": [
+    {
+      "asset": "web/assets/mv/ms_MS-01_crop.webp",
+      "source_group": "I3",
+      "verdict": "VERIFIED_WITH_NOTE",
+      "observation": "T/38 圈标、暗洋红双腰线与「光が」清晰可见；右侧「岳」因强高光泛白几乎不可见，I3 诚实加括号记作「光が[岳]」并配 03_train_dest_t013.0.png 补证，无夸大。"
+    },
+    {
+      "asset": "web/assets/mv/ms_MS-03_crop.webp",
+      "source_group": "I3",
+      "verdict": "VERIFIED_S_BREAKTHROUGH",
+      "observation": "门楣白牌绿三叶标旁清晰印字「東京環状線をご利用くださいまして、ありがとうございました。 / Thank you for using the TokyoKanjo Line」（连 TokyoKanjo 无空格都完全吻合！）；制服胸徽清晰刻字「東京警備保障」。100% 实证成立。"
+    },
+    {
+      "asset": "web/assets/mv/ms_MS-06_crop.webp",
+      "source_group": "I3",
+      "verdict": "VERIFIED_S_BREAKTHROUGH",
+      "observation": "零遮挡清晰呈现粗黑手写「武道館!!」、82 日元信封「10年後のワタシへ」（邮票与 12-18 戳痕可见），左侧聚光灯舞台背影清晰可见格纹短上衣、交叉绑带过膝靴、高马尾与左曳宽大粉红/绯红披风，确与高瀬丸 P4 舞台装高度同款。"
+    },
+    {
+      "asset": "web/assets/mv/ms_MS-12_crop.webp",
+      "source_group": "I3",
+      "verdict": "VERIFIED_S_BREAKTHROUGH",
+      "observation": "灰信封题「10年後のワタシへ」，右上淡绿底红梅邮票清晰可见左侧竖排「日本郵便」与右下「82」，圆形黑色邮戳底弧清晰可读「12-18」。"
+    },
+    {
+      "asset": "web/assets/mv/ms_MS-14_crop.webp & ms_MS-14_pair_crop.webp",
+      "source_group": "I3",
+      "verdict": "VERIFIED_WITH_CALIBRATION",
+      "observation": "两图确证下颌尖悬垂同一滴泪珠的像素重合与右侧三颗串联圆珠耳坠渐显；但 pair_crop (matchcut_05, f=4852) 距 f=4855 彻底定型尚余 3 帧过渡，佐证 I3 截断偏差。"
+    },
+    {
+      "asset": "web/assets/mv/ms_MS-15_crop.webp",
+      "source_group": "I3",
+      "verdict": "VERIFIED",
+      "observation": "墨绿黑苏格兰格纹短夹克、金色项圈、左肩粉缎尖刺星爆金胸针与黑锯齿发箍清晰无误，与 MS-06 素描本预绘形成视觉对应。"
+    },
+    {
+      "asset": "web/assets/mv/eye_EYE-02.webp & eye_EYE-04.webp",
+      "source_group": "I3",
+      "verdict": "VERIFIED_S_CORRECTION",
+      "observation": "1:1 高清放大清晰可数 5 个尖角，彻底证实 01:19.34 P3 泣颜与 03:13.25 泪中重燃均为标准锐利「五芒金星」，永久纠偏此前“四角星”旧说。"
+    },
+    {
+      "asset": "web/assets/mv/eye_EYE-06.webp",
+      "source_group": "I3",
+      "verdict": "VERIFIED_S_BREAKTHROUGH",
+      "observation": "03:49.34 P3 左右两枚泪汪汪的紫蓝瞳孔中，均清晰彩色细绘了站在白光窗前的现代 P1 面容、侧丸子头蓝发与浅色立领，绝非过度解读。"
+    },
+    {
+      "asset": "web/assets/mv/meta_META-03_crop.webp",
+      "source_group": "I2/I3",
+      "verdict": "VERIFIED",
+      "observation": "落于橙黄秋英上的柑橘凤蝶左前翅外缘清晰撕缺一大块明显锯齿状豁口，100% 实证。"
+    },
+    {
+      "asset": "web/assets/mv/crt_intro_wall_I-R2C1.webp & crt_outro_wall_O-R2C4.webp",
+      "source_group": "I2",
+      "verdict": "VERIFIED",
+      "observation": "U08 (I-R2C1) 清晰可见执数位笔在发光液绘屏绘制站姿角色立绘（旁似带第二视图草图）；U28 (O-R2C4) 清晰可见夕阳暖光下穿白领衬衫+深格纹蝴蝶结+深色校服外套弹奏棕色木吉他，与 P2 校服 1:1 吻合。"
+    },
+    {
+      "asset": "web/assets/mv/crt_intro_wall_I-R4C2.webp & crt_outro_wall_O-R4C5.webp",
+      "source_group": "I2",
+      "verdict": "VERIFIED_WITH_MINOR_CAVEAT",
+      "observation": "U23 (I-R4C2) 暗室背影观发光蓝屏舞台剪影确凿，但屏内电视呈宽屏矩形比例而非严格 4:3 CRT；U34 (O-R4C5) 双手（白袖口）捧带一对黑眼与微笑嘴角的鹅黄五角星手作饰物 100% 确凿，惟暗绿网格/格纹底面加竖向棕条难以仅凭 240px 笃定系“绿手工切割垫”，建议表述收束为“深绿格纹/网格桌面”。"
+    }
+  ],
+  "errata_or_calibrations": [
+    {
+      "id": "Z3-CAL-01",
+      "severity": "P1",
+      "target": "Group I3 (GEO-03, GEO-04, GEO-05, GEO-06, GEO-07)",
+      "issue": "将银杏大道误作「ふれあいの径」、将玻璃电话亭误作「夏の雲公園」并无源称“练马当地居民证实”、钟塔混入无证「けやき広場」、漏记「ふたご橋」「IMA 1F 光の広場」且未区分团地精确拍摄点保留项。",
+      "correction": "公开展陈前必须按 X3 实证十点地图精校：银杏道 ->「夏の雲公園 イチョウ並木道」；电话亭 ->「光が丘公園 電話BOX」；钟塔 ->「光が丘公園 ちびっこ広場の時計」；增补「光が丘公園 ふたご橋」「光が丘IMA 1F 光の広場」「光が丘西大通りに掛かる陸橋」；团地具体拍摄机位标为 B 级保留，全体地面点位维持社区实证上限 A 级。"
+    },
+    {
+      "id": "Z3-CAL-02",
+      "severity": "P1",
+      "target": "Group X3 -> Public Web Exhibition Gate B",
+      "issue": "group_X3_mv_staff_tweets.json 含 15 个 community 非公众账号（20 推）及 1 个未收录 HTTP 404 普通账号（合计 16 个，其中 11 个在 X3 MD 显名）。",
+      "correction": "公开展陈网页与对外总论严禁暴露上述 16 个非公众账号 handle，一律按社区角色匿名脱敏；仅允许保留 8 个官方/创作者/艺人公众账号 handle。"
+    },
+    {
+      "id": "Z3-CAL-03",
+      "severity": "P2",
+      "target": "Group I3 (MS-14 叠化时间窗与 matchcut_05 WC 值)",
+      "issue": "报告 03:21.58–03:22.38 (21 帧) 仅覆盖 matchcut_01..05 截断核心窗，漏首 2 帧与末 3 帧过渡；matchcut_05 WC 记为 +0.148 与实测 +0.1322 (全局) / +0.1252 (像素均值) 存在偏差。",
+      "correction": "全边界统一采用 03:21.45–03:22.49（f=4830→4855，25 步 / 26 含端帧，1.043s，ΔWC_gl=+0.3178；与 I2 03:21.41–03:22.49 仅差 1 保持帧），I3 子窗改注为核心高可视区间并修正 matchcut_05 WC。"
+    },
+    {
+      "id": "Z3-CAL-04",
+      "severity": "P2",
+      "target": "Group I3 (Card 4 CRT 归属与 P5 格数)",
+      "issue": "将 CRT 墙画作径归林書揚等 3 名背景画师，并沿用旧估“20 余幅”。",
+      "correction": "CRT 官方归属严格收束为「CloverWorks 美術スタッフ」（@CloverWorks 1933358741136814384），3 人特指降级为社区 B 级推断；画作总数同步为 I2 精确普查值 35 幅 (U01–U35)。"
+    },
+    {
+      "id": "Z3-CAL-05",
+      "severity": "P2",
+      "target": "Group I3 (表 1.2 坂田陽斗负责段落 & Card 3 JSON 注释)",
+      "issue": "将坂田陽斗负责的「もう1人のすいせいさんが踊って回るところ」(02:19 SH057) 误转为「180° 回旋」(01:56 SH043)；Card 3 JSON 缺少田村圭 LO / 浦未希子第二原画注脚。",
+      "correction": "修正坂田陽斗段落为“电话亭意象空间至另一位星街秋叶起舞回旋 + 荧光棒 3 切”；Card 3 JSON 补挂 X3 1929870684936917255 生产分工注脚。"
+    },
+    {
+      "id": "Z3-CAL-06",
+      "severity": "P2",
+      "target": "Group I3 (2026 SuperNova: REBOOT 3D 衣装评级)",
+      "issue": "将高瀬丸 P4 舞台服逆向 3D 实体化标为 S/A 级，但 X3 证实 2026-02 高瀬丸与 CloverWorks 均无官方 X 认领。",
+      "correction": "证据等级校准为 Fact: A / Intent: B（舞台视觉比对与 2026-03/04 观众实录，明确注明尚未见设计师或工作室官方认领帖）。"
+    },
+    {
+      "id": "Z3-CAL-07",
+      "severity": "P2",
+      "target": "Group I2 (U34 底面、U23 内屏比例、伊藤誠将转写与静音时长)",
+      "issue": "U34 底面“绿手工切割垫”略超分辨率上限；U23 内屏实为宽屏；伊藤誠将猜测性转写为 Masamasa Ito；数字零静音按整秒窗记 23.92s。",
+      "correction": "U34 改为“深绿网格/格纹表面”；U23 改为“发光蓝宽屏电视/显示器”；删除 Masamasa 未核验拼写；数字零静音对齐 48kHz 逐样本实测 24.06s（注明整秒窗 23.92s 口径差异）。"
+    }
+  ],
+  "new_bedrock_facts": [
+    {
+      "id": "BF-29",
+      "domain": "MV 3DCGI 空间结构与分工双证",
+      "statement": "《綺麗事》MV 序幕（00:45.88–00:47.97）与终幕（04:08.88–04:10.92）构成精确的 3D 空间回文：T-38 光が岳站台斑点花岗岩方砖 3D 翻起显露 28 格 CRT 记忆矩阵，终幕 28 块 CRT 沿 X 轴前倾翻牌归还为同一站台地面；该发现获 @CLW_Sakuga 東可楠子帖（1938567996248563764）一手官宣双证闭环——电车与 3D 空间归属カプセル，格子内星街画作归属背景美术团队。",
+      "supporting_groups": ["I2", "X3", "Z3"],
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "quantitative_anchor": "序幕 SH008 (6.84s) <-> 终幕 SH110 (12.55s)；东可楠子 1938567996248563764 HTTP 200",
+      "competing_explanations": "无实质竞争解释；仅需注意 3D 翻牌空间构思归属 Layer 4 导演/CG 团队，与 2024 词曲本体隔离。",
+      "falsifiers": "若カプセル或加藤誠日后声明翻牌为纯 2D 变形而非 3DCGI。"
+    },
+    {
+      "id": "BF-30",
+      "domain": "MV CRT 记忆电视墙全量普查与作者归属",
+      "statement": "全片 CRT 记忆母库共有且仅有 35 幅独立 CloverWorks 美术手绘记忆画作（U01–U35），排布为 7×7（49 槽）循环记忆胶片；序幕刹停帧（00:49.466, f=1186）与终幕清晰帧（04:07.330, f=5930）合计 56 个归一化热点经锚定行 Row D 实现 35/35（100%）覆盖并证伪“终幕新增画格”假象。@CloverWorks（1933358741136814384）一手官宣本编显示器插画全由 CloverWorks 美术人员制作（与展场播放过往演出的实体布朗管装置严格区分）。",
+      "supporting_groups": ["I2", "X3", "Z3"],
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "quantitative_anchor": "35 幅独立画作 / 56 归一化热点 / 0 越界 / Row D 7 格 100% 锚定 / 4 审慎格 (U10,U24,U26,U31) / 1933358741136814384 HTTP 200",
+      "competing_explanations": "将 35 幅画全数特指归于片尾列名的 3 位背景画师（林書揚/飯田葉月/井上岳士）属社区推断（B 级），官宣仅署集体「CloverWorks 美術スタッフ」。",
+      "falsifiers": "若更高分辨率设定集公布在循环带截断区存在第 36 幅独立小画。"
+    },
+    {
+      "id": "BF-31",
+      "domain": "MV 逐镜分镜总账、11 帧扫弦插镜与 24.06s 绝对数字静音",
+      "statement": "1080p 原片（7,095 帧，295.921s）经 24fps 逐帧核定共含 120 个镜头/静卡（112 叙事镜，均长 2.42s、中位 1.79s，S11 达全片极值 67.5 次/分；外加精确 96 帧 4.004s 纯黑留白与 7 张精确 72 帧 3.003s 职员静卡）。逐帧审计新捕获 S15 舞台高潮与极光告别间藏有 11 帧（0.46s, 03:38.72–03:39.18）P2 校服袖口扫弦插镜（SH099）；48kHz 音轨复核片尾自 271.884s 至 295.941s 维持精确 24.057s（≈24.06s）的 -120.0 dB 绝对数字零静音。",
+      "supporting_groups": ["I2", "I3", "G", "Z3"],
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "quantitative_anchor": "120 镜 (112+1+7) / 96+7x72 帧零误差 / SH099 f=5244–5254 (11 帧) / 48kHz 纯零静音 24.057s",
+      "competing_explanations": "机器 scdet>=16.0 口径为 77 次严格切镜（均长 3.79s），人工 24fps 口径计入低反差切镜、叠化与 7 张静卡，双口径并行无冲突。",
+      "falsifiers": "若官方重新上传带片尾音轨或不同剪辑帧率的修订版 MV。"
+    },
+    {
+      "id": "BF-32",
+      "domain": "MV 核心同位光学叠化像素测量",
+      "statement": "03:21 段落中暗室冷蓝 P3 与暮光暖金 P1 的泪颜衔接并非单帧硬切，而是以悬于下颌尖的同一滴泪珠为像素锚点、跨越 25 个活跃过渡步长（含起止锚帧共 26 帧，f=4830–4855，03:21.451–03:22.494，1.043s）的 24fps 连续光学叠化，全帧冷暖指数由 WC_gl=-0.1553 平滑跃迁至 +0.1625（ΔWC_gl=+0.3178，零点中帧 f=4841 03:21.910），右侧渐显 P1 三连银珠耳坠，紧接 03:22.96 L23 鼓组叠进。",
+      "supporting_groups": ["I2", "I3", "Z3"],
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "quantitative_anchor": "f=4830 (201.451s, WC=-0.1553) -> f=4841 (201.910s, +0.0083) -> f=4855 (202.494s, +0.1625); ΔWC_gl=+0.3178",
+      "competing_explanations": "I3 报告的 03:21.58–03:22.38 (21 帧) 系基于预抽帧 matchcut_01..05 (f=4833..4852) 的核心视觉截断子窗，完整光学过渡边界以 f=4830–4855 为准。",
+      "falsifiers": "可随时由原片 24fps 解码脚本零误差复算验证。"
+    },
+    {
+      "id": "BF-33",
+      "domain": "MV 地下铁虚实映射密码（T-38 构词与实车铁证）",
+      "statement": "1080p 原片 00:27.5 车门上方白牌清晰印有绿三叶标及「東京環状線をご利用くださいまして、ありがとうございました。 / Thank you for using the TokyoKanjo Line」，破解现实都营大江户线 E-38（Oedo）在片中改作 T-38（TokyoKanjo）的构词源头；唤醒沉睡主角的制服女性胸徽刻字「東京警備保障」（终点清车保安）；车体侧面印有 12-618 实车编号（对应都营 12-600 形），结合 PARCO 一手访谈大江户线证言与 04:27.5「六本木方面」行先板，S 级锁定 T-38 光が岳 <-> E-38 光が丘的车站原型与“终点即始发”空间修辞。",
+      "supporting_groups": ["I3", "A", "Z3"],
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "quantitative_anchor": "ms_MS-03_crop.webp 原帧可读 TokyoKanjo Line & 東京警備保障；车号 12-618；parco_51078.txt 一手访谈",
+      "competing_explanations": "此铁证仅确立大江户线光が丘站为 MV 美术地理蓝本，绝不等于星街すいせい本人私宅或真实通勤路线。",
+      "falsifiers": "无；1080p 画面铭牌文字已由 Z3 独立目视核验确凿。"
+    },
+    {
+      "id": "BF-34",
+      "domain": "MV 眼部像素形态纠偏与“他者即星”新发现",
+      "statement": "对全片全部 5 处带星眼部（01:19.34 P3 泣颜、01:59.0 P2 翻盖机、03:13.25 拆信重燃、03:37.2 P4 舞台、04:14.84 P1 复归）的 1:1 像素放大证实，全部星芒均为 5 尖角清晰可数的锐利「五芒金星」（永久纠偏此前笼统误称之“四角星”）；且 03:49.34（curtain_16.png）P3 仰望破晓的双泪瞳中并非模糊剪影，而是完整彩色细绘了窗前白光里的现代 P1 面容、侧丸子头与白领衬衫。",
+      "supporting_groups": ["I3", "Z3"],
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "quantitative_anchor": "eye_EYE-02.webp (01:19.34), eye_EYE-04.webp (03:13.25), eye_EYE-06.webp (03:49.34) 经 Z3 高分辨抽检 100% 验真",
+      "competing_explanations": "X 检索中未出现官方关于“星瞳”一词的专项设定帖，故“星瞳”属视觉描述术语而非官方命名词，但 5 处五芒金星与彩色瞳映属铁定像素事实。",
+      "falsifiers": "无；1:1 像素五角可数、彩色倒影肉眼确凿。"
+    },
+    {
+      "id": "BF-35",
+      "domain": "MV 素描本预绘闭环与 82 日元历史邮资微距考据",
+      "statement": "01:19.04 零遮挡素描本原帧（sk_07.png）在「武道館!!」与十年信封左侧的舞台背影草图中，已提前预绘出格纹短夹克、交叉绑带过膝靴、高马尾与左曳宽大红披风，与 03:30 高瀬丸 P4 舞台服高度同款；02:55.5 灰色「10年後のワタシへ」信封右上角邮票 1:1 像素清晰可读「日本郵便」「82」与淡绿底红梅图样（2014-03-03 至 2019-09-30 消费税 8% 时期日本 82 日元普通切手「ウメ」），圆戳底弧细绘日本邮政午后集信时段码「12-18」。",
+      "supporting_groups": ["I3", "Z3"],
+      "fact_grade": "S",
+      "intent_grade": "A",
+      "quantitative_anchor": "ms_MS-06_crop.webp (79.043s) & ms_MS-12_crop.webp (175.5s) 经 Z3 独立目视验真",
+      "competing_explanations": "道具手写字（武道館!!、10年後のワタシへ）是否由星街本人亲笔书写仍无官方明证（仅主标题「綺麗事」获 Card 5 書き文字：星街すいせい 署名），故手写归属维持 B/C 级审慎。",
+      "falsifiers": "若设定集揭晓道具字由星街或特定职员所写，可相应更新意图归属级。"
+    },
+    {
+      "id": "BF-36",
+      "domain": "CloverWorks 7 卡全量职员表与 9 名新卒青年原画真实分工",
+      "statement": "片尾 7 张静帧职员表完整建档 51 条职务栏、89 人次个人署名、79 位去重独立个人（含 9 位兼职核心成员）与 19 家独立列名制作/外协机构（外加 3 家括号标注所属机构，并检出片尾原卡与 YT 简介 2 处异体字：高木/髙木悠平、牛崎/牛﨑伶菜）。@CLW_Sakuga 官方连载全 13 帖一手证实：全片原画完全由 CloverWorks 本社 9 名新卒青年原画师担当（由岡勇一任作画育成监督、安野将人任单人作监），并补充揭示片尾署名为原画/作画サポート的田村圭与浦未希子在碎屏移目段实际分工为「LO：田村圭（2023）」「第二原画：浦未希子（2020）」。",
+      "supporting_groups": ["I3", "X3", "Z3"],
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "quantitative_anchor": "7 卡 / 51 栏 / 79 去重个人 / 19 机构 / @CLW_Sakuga 1924434740809171214 & 1929870684936917255 等 13 帖 HTTP 200",
+      "competing_explanations": "高瀬丸舞台服于 2026-02-21 SuperNova: REBOOT 逆向实体化为 3D 衣装目前仅见观众记忆与二级演出报道，无高瀬丸或 CloverWorks 官方 X 认领帖，应标 Fact: A / Intent: B。",
+      "falsifiers": "若官方发布完整制作访谈修订单卡分工。"
+    },
+    {
+      "id": "BF-37",
+      "domain": "光が丘地面圣地十点精校（纠偏银杏道与电话亭错配）",
+      "statement": "经 X3 fxtwitter 核验的练马实地圣地十点地图（1925151763604365573）与 2026-03-30 实地巡礼复核（2038584237180555299）证实：MV 金黄银杏大道对应「夏の雲公園 イチョウ並木道」（而非「ふれあいの径」），玻璃公用电话亭对应「光が丘公園 電話BOX」（而非「夏の雲公園」），公园钟塔对应「光が丘公園 ちびっこ広場の時計」（无「けやき広場」佐证），并确证「光が丘公園 ふたご橋」「光が丘IMA 1F 光の広場」「春の風公園 つつじ園」「光が丘地区区民館近くの陸橋」「光が丘西大通りに掛かる陸橋」等坐标；团地具体拍摄点位与观赏池则由原考据者诚实列为保留项。",
+      "supporting_groups": ["X3", "I3", "Z3"],
+      "fact_grade": "A",
+      "intent_grade": "B",
+      "quantitative_anchor": "X3 1925151763604365573 (10 点地图) + 1925152937699090552 (2 保留项) + 2038584237180555299 (电话亭复证)",
+      "competing_explanations": "全部公园与街道对应均系粉丝实地比对，无 CloverWorks 美术团队官方外景清单背书，故客观上限严格停留在 Fact: A（团地精确点位 B）。",
+      "falsifiers": "若 CloverWorks 公开背景取景地官方列表指明其他练马周边绿道。"
+    },
+    {
+      "id": "BF-38",
+      "domain": "02:37 24fps 生物蜕变亚秒三连切精确帧档案",
+      "statement": "在全片剪辑密度极值段 S11 末端（02:37.03–02:37.78），MV 连续射出三枚每镜精准驻留 6 帧（0.25s）的亚秒自然蒙太奇：① 锈铁栏银杏叶蓑虫茧（m_04–m_09，最佳帧 m_06 157.125s）；② 银杏叶背空心蝉蜕（m_10–m_15，最佳帧 m_12 157.376s）；③ 橙黄秋英上左翼外缘撕缺一大块锯齿豁口的残翅柑橘凤蝶（m_16–m_21，最佳帧 m_19 157.626s），直契「不完全だから」核心母题。",
+      "supporting_groups": ["I2", "I3", "Z3"],
+      "fact_grade": "S",
+      "intent_grade": "A",
+      "quantitative_anchor": "3x6 = 18 帧 (0.75s)；meta_META-03_crop.webp 左翼豁口经 Z3 独立核验确凿",
+      "competing_explanations": "蓑虫茧与前作《繭と心》的互文属合乎脉络的批评解读（Intent: B），但三阶段生物学蜕变序列与残缺蝶翼本身系 S 级像素事实。",
+      "falsifiers": "无；24fps 逐帧图像已本地固化。"
+    }
+  ],
+  "privacy_gate_x3": {
+    "policy": "Gate B：公开展陈网页与对外报告严禁泄露任何普通网友/粉丝/社区切片账号 handle；仅允许保留官方机构、动画主创及艺人本人公众账号。",
+    "data_integrity_check": {
+      "x3_total_tweets": 55,
+      "x3_fxtwitter_http_200_verified": 55,
+      "host_path_leaks_across_all_7_files": 0,
+      "i2_community_handle_leaks": 0,
+      "i3_community_handle_leaks": 0
+    },
+    "public_accounts_cleared_for_display_count": 8,
+    "public_accounts_cleared_for_display": [
+      {"handle": "@suisei_hosimati", "role": "artist", "tweets_in_x3": 8},
+      {"handle": "@atasom", "role": "artist", "tweets_in_x3": 2},
+      {"handle": "@takasemaru919", "role": "artist", "tweets_in_x3": 1},
+      {"handle": "@CloverWorks", "role": "official", "tweets_in_x3": 6},
+      {"handle": "@CLW_Sakuga", "role": "official", "tweets_in_x3": 14},
+      {"handle": "@hololivetv", "role": "official", "tweets_in_x3": 1},
+      {"handle": "@2940san", "role": "cloverworks_staff", "tweets_in_x3": 1},
+      {"handle": "@skm2y_1121", "role": "cloverworks_staff", "tweets_in_x3": 2}
+    ],
+    "community_accounts_requiring_anonymization_in_web_count": 15,
+    "unfiled_404_community_accounts_also_requiring_redaction_count": 1,
+    "total_non_public_accounts_to_redact_in_web": 16,
+    "community_tweets_count_in_x3": 20,
+    "community_handles_exposed_in_x3_report_md_count": 11,
+    "community_accounts_manifest": [
+      {"handle": "anon_community_16", "tweets_count": 3, "in_x3_md": true, "category": "seichi_map / provisional / withheld", "suggested_public_alias": "练马圣地十点地图考据者（匿名社区）"},
+      {"handle": "anon_community_17", "tweets_count": 4, "in_x3_md": true, "category": "fan_sakuga_clip", "suggested_public_alias": "海外作画切片社区账号（非官方）"},
+      {"handle": "anon_community_21", "tweets_count": 1, "in_x3_md": true, "category": "seichi_visit", "suggested_public_alias": "秋季银杏圣地巡礼访客 A"},
+      {"handle": "anon_community_22", "tweets_count": 1, "in_x3_md": true, "category": "seichi_visit", "suggested_public_alias": "秋季银杏圣地巡礼访客 B"},
+      {"handle": "anon_community_19", "tweets_count": 1, "in_x3_md": true, "category": "seichi_visit", "suggested_public_alias": "光が丘初访巡礼听众"},
+      {"handle": "anon_community_23", "tweets_count": 1, "in_x3_md": true, "category": "seichi_visit", "suggested_public_alias": "2026 春季光が丘公园电话亭复核访客"},
+      {"handle": "anon_community_20", "tweets_count": 1, "in_x3_md": true, "category": "seichi_station_model", "suggested_public_alias": "光が丘站台原型巡礼访客"},
+      {"handle": "anon_community_25", "tweets_count": 1, "in_x3_md": true, "category": "seichi_visit", "suggested_public_alias": "同画角圣地摄影访客"},
+      {"handle": "anon_community_24", "tweets_count": 1, "in_x3_md": true, "category": "seichi_visit", "suggested_public_alias": "大江户线坐过站巡礼听众"},
+      {"handle": "anon_community_15", "tweets_count": 1, "in_x3_md": true, "category": "community_art_reading", "suggested_public_alias": "动画美术观察听众"},
+      {"handle": "anon_community_18", "tweets_count": 1, "in_x3_md": false, "category": "audience_credit_list", "suggested_public_alias": "首播当刻听众记录者"},
+      {"handle": "anon_community_27", "tweets_count": 1, "in_x3_md": false, "category": "exhibition_crt", "suggested_public_alias": "SUISEI ARCHIVES 展览观众 A"},
+      {"handle": "anon_community_28", "tweets_count": 1, "in_x3_md": false, "category": "exhibition_crt", "suggested_public_alias": "SUISEI ARCHIVES 展览观众 B"},
+      {"handle": "anon_community_29", "tweets_count": 1, "in_x3_md": false, "category": "reboot_audience_memory", "suggested_public_alias": "REBOOT 演出回看听众 A"},
+      {"handle": "anon_community_30", "tweets_count": 1, "in_x3_md": false, "category": "reboot_audience_memory", "suggested_public_alias": "REBOOT 演出听众 B"}
+    ],
+    "unfiled_non_public_accounts_in_x3_meta_and_md": [
+      {"handle": "anon_community_26", "status_id": "1997469351667216424", "reason": "fxtwitter HTTP 404 未收录，但仍显名于 X3 meta 与 MD 正文，公开展陈需同步脱敏"}
+    ]
+  }
+}

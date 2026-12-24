@@ -1,0 +1,3850 @@
+{
+  "generated_at_utc": "2026-12-24T13:34:32.015457+00:00",
+  "module1_group_H_dsp": {
+    "sample_rate_hz": 48000,
+    "duration_s": 226.46,
+    "range_probes": {
+      "L02_F#3_unambiguous": {
+        "time_s": 20.85,
+        "f0_hz": 183.74,
+        "note": "F#3 (-12c)",
+        "h05_sub": {
+          "freq_hz": 81.19,
+          "mid_amp": 8.29,
+          "rel_h1_db": -26.44,
+          "ms_db": 19.31
+        },
+        "h1": {
+          "freq_hz": 183.74,
+          "mid_amp": 174.03,
+          "ms_db": 45.28
+        },
+        "h15_sub": {
+          "freq_hz": 277.49,
+          "mid_amp": 51.17,
+          "rel_h1_db": -10.63,
+          "ms_db": 9.77
+        },
+        "h2": {
+          "freq_hz": 366.96,
+          "mid_amp": 70.9,
+          "rel_h1_db": -7.8,
+          "ms_db": 34.58
+        },
+        "h25_sub": {
+          "freq_hz": 464.38,
+          "mid_amp": 8.37,
+          "rel_h1_db": -26.36,
+          "ms_db": 10.25
+        },
+        "h3": {
+          "freq_hz": 558.38,
+          "mid_amp": 16.97,
+          "rel_h1_db": -20.22,
+          "ms_db": 5.45
+        },
+        "h4": {
+          "freq_hz": 734.9,
+          "mid_amp": 55.09,
+          "rel_h1_db": -9.99,
+          "ms_db": 35.18
+        },
+        "h1_minus_h2_db": 7.8
+      },
+      "L08_F#3_unambiguous": {
+        "time_s": 51.19,
+        "f0_hz": 183.99,
+        "note": "F#3 (-9c)",
+        "h05_sub": {
+          "freq_hz": 82.11,
+          "mid_amp": 42.5,
+          "rel_h1_db": -10.55,
+          "ms_db": 16.74
+        },
+        "h1": {
+          "freq_hz": 183.99,
+          "mid_amp": 143.18,
+          "ms_db": 30.03
+        },
+        "h15_sub": {
+          "freq_hz": 278.83,
+          "mid_amp": 35.63,
+          "rel_h1_db": -12.08,
+          "ms_db": 11.54
+        },
+        "h2": {
+          "freq_hz": 369.14,
+          "mid_amp": 180.63,
+          "rel_h1_db": 2.02,
+          "ms_db": 24.14
+        },
+        "h25_sub": {
+          "freq_hz": 467.26,
+          "mid_amp": 9.55,
+          "rel_h1_db": -23.51,
+          "ms_db": 0.81
+        },
+        "h3": {
+          "freq_hz": 555.37,
+          "mid_amp": 12.47,
+          "rel_h1_db": -21.2,
+          "ms_db": 3.87
+        },
+        "h4": {
+          "freq_hz": 739.49,
+          "mid_amp": 55.59,
+          "rel_h1_db": -8.22,
+          "ms_db": 14.79
+        },
+        "h1_minus_h2_db": -2.02
+      },
+      "L18_F#3_unambiguous": {
+        "time_s": 110.8,
+        "f0_hz": 185.03,
+        "note": "F#3 (+0c)",
+        "h05_sub": {
+          "freq_hz": 104.0,
+          "mid_amp": 3.47,
+          "rel_h1_db": -33.74,
+          "ms_db": 4.68
+        },
+        "h1": {
+          "freq_hz": 185.03,
+          "mid_amp": 168.93,
+          "ms_db": 31.0
+        },
+        "h15_sub": {
+          "freq_hz": 266.6,
+          "mid_amp": 9.11,
+          "rel_h1_db": -25.36,
+          "ms_db": 4.61
+        },
+        "h2": {
+          "freq_hz": 370.68,
+          "mid_amp": 49.22,
+          "rel_h1_db": -10.71,
+          "ms_db": 20.82
+        },
+        "h25_sub": {
+          "freq_hz": 467.5,
+          "mid_amp": 4.82,
+          "rel_h1_db": -30.9,
+          "ms_db": 8.01
+        },
+        "h3": {
+          "freq_hz": 554.81,
+          "mid_amp": 22.47,
+          "rel_h1_db": -17.52,
+          "ms_db": 24.1
+        },
+        "h4": {
+          "freq_hz": 739.53,
+          "mid_amp": 57.29,
+          "rel_h1_db": -9.39,
+          "ms_db": 36.47
+        },
+        "h1_minus_h2_db": 10.71
+      },
+      "L03_D#3_passing": {
+        "time_s": 21.85,
+        "f0_hz": 157.84,
+        "note": "D#3 (+25c)",
+        "h05_sub": {
+          "freq_hz": 79.35,
+          "mid_amp": 10.95,
+          "rel_h1_db": -21.14,
+          "ms_db": 15.88
+        },
+        "h1": {
+          "freq_hz": 157.84,
+          "mid_amp": 124.92,
+          "ms_db": 31.46
+        },
+        "h15_sub": {
+          "freq_hz": 247.56,
+          "mid_amp": 12.31,
+          "rel_h1_db": -20.13,
+          "ms_db": 11.12
+        },
+        "h2": {
+          "freq_hz": 310.55,
+          "mid_amp": 139.65,
+          "rel_h1_db": 0.97,
+          "ms_db": 29.61
+        },
+        "h25_sub": {
+          "freq_hz": 405.76,
+          "mid_amp": 8.55,
+          "rel_h1_db": -23.29,
+          "ms_db": 9.53
+        },
+        "h3": {
+          "freq_hz": 472.99,
+          "mid_amp": 36.61,
+          "rel_h1_db": -10.66,
+          "ms_db": 21.93
+        },
+        "h4": {
+          "freq_hz": 614.5,
+          "mid_amp": 25.84,
+          "rel_h1_db": -13.69,
+          "ms_db": 23.77
+        },
+        "h1_minus_h2_db": -0.97
+      },
+      "L18_D#3_passing": {
+        "time_s": 112.29,
+        "f0_hz": 156.85,
+        "note": "D#3 (+14c)",
+        "h05_sub": {
+          "freq_hz": 89.36,
+          "mid_amp": 7.69,
+          "rel_h1_db": -25.19,
+          "ms_db": 6.59
+        },
+        "h1": {
+          "freq_hz": 156.85,
+          "mid_amp": 139.78,
+          "ms_db": 32.62
+        },
+        "h15_sub": {
+          "freq_hz": 233.83,
+          "mid_amp": 61.86,
+          "rel_h1_db": -7.08,
+          "ms_db": 11.55
+        },
+        "h2": {
+          "freq_hz": 314.0,
+          "mid_amp": 160.23,
+          "rel_h1_db": 1.19,
+          "ms_db": 18.27
+        },
+        "h25_sub": {
+          "freq_hz": 391.83,
+          "mid_amp": 8.05,
+          "rel_h1_db": -24.79,
+          "ms_db": 4.5
+        },
+        "h3": {
+          "freq_hz": 472.11,
+          "mid_amp": 7.9,
+          "rel_h1_db": -24.95,
+          "ms_db": 13.45
+        },
+        "h4": {
+          "freq_hz": 625.86,
+          "mid_amp": 10.32,
+          "rel_h1_db": -22.64,
+          "ms_db": 12.94
+        },
+        "h1_minus_h2_db": -1.19
+      },
+      "L06_D#3_bass_overlap_check": {
+        "time_s": 37.86,
+        "f0_hz": 159.14,
+        "note": "D#3 (+39c)",
+        "h05_sub": {
+          "freq_hz": 78.83,
+          "mid_amp": 101.52,
+          "rel_h1_db": -10.47,
+          "ms_db": 26.78
+        },
+        "h1": {
+          "freq_hz": 159.14,
+          "mid_amp": 338.94,
+          "ms_db": 24.62
+        },
+        "h15_sub": {
+          "freq_hz": 235.59,
+          "mid_amp": 96.63,
+          "rel_h1_db": -10.9,
+          "ms_db": 19.36
+        },
+        "h2": {
+          "freq_hz": 311.58,
+          "mid_amp": 236.41,
+          "rel_h1_db": -3.13,
+          "ms_db": 24.98
+        },
+        "h25_sub": {
+          "freq_hz": 386.72,
+          "mid_amp": 61.09,
+          "rel_h1_db": -14.88,
+          "ms_db": 10.46
+        },
+        "h3": {
+          "freq_hz": 466.53,
+          "mid_amp": 39.35,
+          "rel_h1_db": -18.7,
+          "ms_db": 17.16
+        },
+        "h4": {
+          "freq_hz": 622.9,
+          "mid_amp": 19.63,
+          "rel_h1_db": -24.75,
+          "ms_db": 16.5
+        },
+        "h1_minus_h2_db": 3.13
+      },
+      "L01_B4_belt": {
+        "time_s": 7.26,
+        "f0_hz": 492.02,
+        "note": "B4 (-7c)",
+        "h05_sub": {
+          "freq_hz": 234.38,
+          "mid_amp": 77.38,
+          "rel_h1_db": -6.55,
+          "ms_db": 7.43
+        },
+        "h1": {
+          "freq_hz": 492.02,
+          "mid_amp": 164.58,
+          "ms_db": 25.51
+        },
+        "h15_sub": {
+          "freq_hz": 758.79,
+          "mid_amp": 9.08,
+          "rel_h1_db": -25.17,
+          "ms_db": -1.11
+        },
+        "h2": {
+          "freq_hz": 983.88,
+          "mid_amp": 80.13,
+          "rel_h1_db": -6.25,
+          "ms_db": 25.38
+        },
+        "h25_sub": {
+          "freq_hz": 1248.25,
+          "mid_amp": 14.43,
+          "rel_h1_db": -21.14,
+          "ms_db": 5.43
+        },
+        "h3": {
+          "freq_hz": 1477.64,
+          "mid_amp": 53.8,
+          "rel_h1_db": -9.71,
+          "ms_db": 26.16
+        },
+        "h4": {
+          "freq_hz": 1968.74,
+          "mid_amp": 54.97,
+          "rel_h1_db": -9.53,
+          "ms_db": 21.59
+        },
+        "h1_minus_h2_db": 6.25
+      },
+      "L09_B4_belt": {
+        "time_s": 62.99,
+        "f0_hz": 496.66,
+        "note": "B4 (+10c)",
+        "h05_sub": {
+          "freq_hz": 237.3,
+          "mid_amp": 83.06,
+          "rel_h1_db": 4.66,
+          "ms_db": 2.73
+        },
+        "h1": {
+          "freq_hz": 496.66,
+          "mid_amp": 48.58,
+          "ms_db": 14.48
+        },
+        "h15_sub": {
+          "freq_hz": 766.11,
+          "mid_amp": 18.82,
+          "rel_h1_db": -8.24,
+          "ms_db": 6.02
+        },
+        "h2": {
+          "freq_hz": 986.11,
+          "mid_amp": 164.52,
+          "rel_h1_db": 10.59,
+          "ms_db": 27.94
+        },
+        "h25_sub": {
+          "freq_hz": 1206.5,
+          "mid_amp": 17.44,
+          "rel_h1_db": -8.9,
+          "ms_db": 6.54
+        },
+        "h3": {
+          "freq_hz": 1480.21,
+          "mid_amp": 52.1,
+          "rel_h1_db": 0.61,
+          "ms_db": 25.25
+        },
+        "h4": {
+          "freq_hz": 1972.3,
+          "mid_amp": 126.24,
+          "rel_h1_db": 8.29,
+          "ms_db": 19.88
+        },
+        "h1_minus_h2_db": -10.59
+      },
+      "L11_B4_belt": {
+        "time_s": 79.22,
+        "f0_hz": 491.1,
+        "note": "B4 (-10c)",
+        "h05_sub": {
+          "freq_hz": 255.07,
+          "mid_amp": 76.97,
+          "rel_h1_db": 4.29,
+          "ms_db": 12.15
+        },
+        "h1": {
+          "freq_hz": 491.1,
+          "mid_amp": 46.99,
+          "ms_db": -2.29
+        },
+        "h15_sub": {
+          "freq_hz": 747.0,
+          "mid_amp": 12.4,
+          "rel_h1_db": -11.57,
+          "ms_db": 8.15
+        },
+        "h2": {
+          "freq_hz": 979.55,
+          "mid_amp": 65.59,
+          "rel_h1_db": 2.9,
+          "ms_db": 13.69
+        },
+        "h25_sub": {
+          "freq_hz": 1190.92,
+          "mid_amp": 8.48,
+          "rel_h1_db": -14.87,
+          "ms_db": 9.79
+        },
+        "h3": {
+          "freq_hz": 1471.74,
+          "mid_amp": 162.82,
+          "rel_h1_db": 10.79,
+          "ms_db": 21.03
+        },
+        "h4": {
+          "freq_hz": 1960.52,
+          "mid_amp": 204.5,
+          "rel_h1_db": 12.77,
+          "ms_db": 20.2
+        },
+        "h1_minus_h2_db": -2.9
+      },
+      "L21_B4_belt": {
+        "time_s": 137.17,
+        "f0_hz": 471.83,
+        "note": "A#4 (+21c)",
+        "h05_sub": {
+          "freq_hz": 233.92,
+          "mid_amp": 50.22,
+          "rel_h1_db": -1.93,
+          "ms_db": 8.53
+        },
+        "h1": {
+          "freq_hz": 471.83,
+          "mid_amp": 62.72,
+          "ms_db": 2.79
+        },
+        "h15_sub": {
+          "freq_hz": 695.7,
+          "mid_amp": 29.59,
+          "rel_h1_db": -6.53,
+          "ms_db": 0.04
+        },
+        "h2": {
+          "freq_hz": 971.19,
+          "mid_amp": 17.63,
+          "rel_h1_db": -11.02,
+          "ms_db": 12.02
+        },
+        "h25_sub": {
+          "freq_hz": 1175.56,
+          "mid_amp": 32.89,
+          "rel_h1_db": -5.61,
+          "ms_db": 5.64
+        },
+        "h3": {
+          "freq_hz": 1457.52,
+          "mid_amp": 38.65,
+          "rel_h1_db": -4.2,
+          "ms_db": 14.76
+        },
+        "h4": {
+          "freq_hz": 1943.85,
+          "mid_amp": 51.3,
+          "rel_h1_db": -1.75,
+          "ms_db": 16.76
+        },
+        "h1_minus_h2_db": 11.02
+      },
+      "L25_B4_belt": {
+        "time_s": 190.29,
+        "f0_hz": 492.67,
+        "note": "B4 (-4c)",
+        "h05_sub": {
+          "freq_hz": 251.86,
+          "mid_amp": 97.8,
+          "rel_h1_db": 3.46,
+          "ms_db": 15.32
+        },
+        "h1": {
+          "freq_hz": 492.67,
+          "mid_amp": 65.65,
+          "ms_db": 0.63
+        },
+        "h15_sub": {
+          "freq_hz": 735.44,
+          "mid_amp": 6.32,
+          "rel_h1_db": -20.33,
+          "ms_db": -6.93
+        },
+        "h2": {
+          "freq_hz": 987.5,
+          "mid_amp": 114.96,
+          "rel_h1_db": 4.87,
+          "ms_db": 14.26
+        },
+        "h25_sub": {
+          "freq_hz": 1230.5,
+          "mid_amp": 12.6,
+          "rel_h1_db": -14.34,
+          "ms_db": 4.36
+        },
+        "h3": {
+          "freq_hz": 1486.37,
+          "mid_amp": 21.6,
+          "rel_h1_db": -9.66,
+          "ms_db": 0.37
+        },
+        "h4": {
+          "freq_hz": 1976.37,
+          "mid_amp": 34.21,
+          "rel_h1_db": -5.66,
+          "ms_db": 8.18
+        },
+        "h1_minus_h2_db": -4.87
+      }
+    },
+    "l15_flick_trace": [
+      {
+        "t_s": 91.12,
+        "f1_hz": 554.6,
+        "note": "C#5 (+1c)",
+        "h1_amp": 12.7,
+        "h1_ms_db": -2.3,
+        "h05_rel_db": 10.2,
+        "h15_rel_db": -8.3,
+        "h2_hz": 1109.2,
+        "h2_rel_db": -8.1,
+        "h2_ms_db": -8.4,
+        "h3_rel_db": -3.5,
+        "h3_ms_db": 3.0,
+        "h1_minus_h2_db": 8.05
+      },
+      {
+        "t_s": 91.14,
+        "f1_hz": 552.1,
+        "note": "C#5 (-7c)",
+        "h1_amp": 13.1,
+        "h1_ms_db": 0.6,
+        "h05_rel_db": -3.4,
+        "h15_rel_db": -5.2,
+        "h2_hz": 1122.1,
+        "h2_rel_db": -13.4,
+        "h2_ms_db": -7.5,
+        "h3_rel_db": -5.8,
+        "h3_ms_db": 3.1,
+        "h1_minus_h2_db": 13.4
+      },
+      {
+        "t_s": 91.16,
+        "f1_hz": 623.5,
+        "note": "D#5 (+3c)",
+        "h1_amp": 10.0,
+        "h1_ms_db": 7.0,
+        "h05_rel_db": 9.2,
+        "h15_rel_db": 1.7,
+        "h2_hz": 1265.6,
+        "h2_rel_db": -17.9,
+        "h2_ms_db": -7.7,
+        "h3_rel_db": -3.6,
+        "h3_ms_db": 0.6,
+        "h1_minus_h2_db": 17.86
+      },
+      {
+        "t_s": 91.18,
+        "f1_hz": 630.1,
+        "note": "D#5 (+22c)",
+        "h1_amp": 9.0,
+        "h1_ms_db": 9.5,
+        "h05_rel_db": 11.5,
+        "h15_rel_db": 4.1,
+        "h2_hz": 1278.8,
+        "h2_rel_db": -9.9,
+        "h2_ms_db": 0.3,
+        "h3_rel_db": -1.6,
+        "h3_ms_db": 6.3,
+        "h1_minus_h2_db": 9.89
+      },
+      {
+        "t_s": 91.2,
+        "f1_hz": 512.0,
+        "note": "C5 (-38c)",
+        "h1_amp": 8.1,
+        "h1_ms_db": 7.9,
+        "h05_rel_db": 8.5,
+        "h15_rel_db": 2.1,
+        "h2_hz": 1004.9,
+        "h2_rel_db": -7.9,
+        "h2_ms_db": 3.3,
+        "h3_rel_db": -5.9,
+        "h3_ms_db": 10.4,
+        "h1_minus_h2_db": 7.89
+      },
+      {
+        "t_s": 91.22,
+        "f1_hz": 597.3,
+        "note": "D5 (+29c)",
+        "h1_amp": 93.7,
+        "h1_ms_db": 16.6,
+        "h05_rel_db": -14.6,
+        "h15_rel_db": -19.5,
+        "h2_hz": 1197.8,
+        "h2_rel_db": -11.8,
+        "h2_ms_db": 22.9,
+        "h3_rel_db": -10.9,
+        "h3_ms_db": 16.6,
+        "h1_minus_h2_db": 11.75
+      },
+      {
+        "t_s": 91.24,
+        "f1_hz": 612.7,
+        "note": "D#5 (-27c)",
+        "h1_amp": 134.4,
+        "h1_ms_db": 21.2,
+        "h05_rel_db": -22.5,
+        "h15_rel_db": -15.3,
+        "h2_hz": 1216.4,
+        "h2_rel_db": -8.5,
+        "h2_ms_db": 18.6,
+        "h3_rel_db": -8.7,
+        "h3_ms_db": 19.5,
+        "h1_minus_h2_db": 8.52
+      },
+      {
+        "t_s": 91.26,
+        "f1_hz": 591.2,
+        "note": "D5 (+12c)",
+        "h1_amp": 104.9,
+        "h1_ms_db": 22.5,
+        "h05_rel_db": -15.0,
+        "h15_rel_db": -31.3,
+        "h2_hz": 1163.1,
+        "h2_rel_db": -7.8,
+        "h2_ms_db": 15.5,
+        "h3_rel_db": -10.1,
+        "h3_ms_db": 24.2,
+        "h1_minus_h2_db": 7.82
+      },
+      {
+        "t_s": 91.28,
+        "f1_hz": 556.7,
+        "note": "C#5 (+7c)",
+        "h1_amp": 79.7,
+        "h1_ms_db": 6.5,
+        "h05_rel_db": -12.4,
+        "h15_rel_db": -18.1,
+        "h2_hz": 1109.6,
+        "h2_rel_db": 2.2,
+        "h2_ms_db": 17.6,
+        "h3_rel_db": -2.3,
+        "h3_ms_db": 16.8,
+        "h1_minus_h2_db": -2.22
+      },
+      {
+        "t_s": 91.3,
+        "f1_hz": 541.7,
+        "note": "C#5 (-40c)",
+        "h1_amp": 77.7,
+        "h1_ms_db": 6.3,
+        "h05_rel_db": -12.1,
+        "h15_rel_db": -21.0,
+        "h2_hz": 1087.3,
+        "h2_rel_db": 3.8,
+        "h2_ms_db": 30.1,
+        "h3_rel_db": -0.9,
+        "h3_ms_db": 21.8,
+        "h1_minus_h2_db": -3.76
+      },
+      {
+        "t_s": 91.32,
+        "f1_hz": 546.5,
+        "note": "C#5 (-25c)",
+        "h1_amp": 102.1,
+        "h1_ms_db": 9.2,
+        "h05_rel_db": -11.0,
+        "h15_rel_db": -17.8,
+        "h2_hz": 1091.5,
+        "h2_rel_db": 2.0,
+        "h2_ms_db": 29.5,
+        "h3_rel_db": -2.8,
+        "h3_ms_db": 16.0,
+        "h1_minus_h2_db": -2.01
+      },
+      {
+        "t_s": 91.34,
+        "f1_hz": 557.8,
+        "note": "C#5 (+11c)",
+        "h1_amp": 134.1,
+        "h1_ms_db": 14.1,
+        "h05_rel_db": -14.6,
+        "h15_rel_db": -18.5,
+        "h2_hz": 1113.0,
+        "h2_rel_db": 0.5,
+        "h2_ms_db": 24.7,
+        "h3_rel_db": -5.7,
+        "h3_ms_db": 9.3,
+        "h1_minus_h2_db": -0.5
+      },
+      {
+        "t_s": 91.36,
+        "f1_hz": 568.1,
+        "note": "C#5 (+43c)",
+        "h1_amp": 130.6,
+        "h1_ms_db": 15.4,
+        "h05_rel_db": -13.0,
+        "h15_rel_db": -16.3,
+        "h2_hz": 1134.5,
+        "h2_rel_db": -1.1,
+        "h2_ms_db": 30.2,
+        "h3_rel_db": -3.7,
+        "h3_ms_db": 14.9,
+        "h1_minus_h2_db": 1.1
+      },
+      {
+        "t_s": 91.38,
+        "f1_hz": 569.6,
+        "note": "C#5 (+47c)",
+        "h1_amp": 145.9,
+        "h1_ms_db": 14.2,
+        "h05_rel_db": -12.6,
+        "h15_rel_db": -19.5,
+        "h2_hz": 1140.7,
+        "h2_rel_db": -3.3,
+        "h2_ms_db": 23.5,
+        "h3_rel_db": -4.0,
+        "h3_ms_db": 20.0,
+        "h1_minus_h2_db": 3.26
+      },
+      {
+        "t_s": 91.4,
+        "f1_hz": 567.9,
+        "note": "C#5 (+42c)",
+        "h1_amp": 149.4,
+        "h1_ms_db": 17.8,
+        "h05_rel_db": -12.7,
+        "h15_rel_db": -21.3,
+        "h2_hz": 1142.4,
+        "h2_rel_db": -8.1,
+        "h2_ms_db": 17.8,
+        "h3_rel_db": -5.0,
+        "h3_ms_db": 17.5,
+        "h1_minus_h2_db": 8.05
+      },
+      {
+        "t_s": 91.42,
+        "f1_hz": 545.4,
+        "note": "C#5 (-28c)",
+        "h1_amp": 76.8,
+        "h1_ms_db": 18.9,
+        "h05_rel_db": -6.9,
+        "h15_rel_db": -15.9,
+        "h2_hz": 1110.4,
+        "h2_rel_db": -7.4,
+        "h2_ms_db": 1.6,
+        "h3_rel_db": -15.8,
+        "h3_ms_db": -5.7,
+        "h1_minus_h2_db": 7.43
+      },
+      {
+        "t_s": 91.44,
+        "f1_hz": 522.7,
+        "note": "C5 (-2c)",
+        "h1_amp": 65.6,
+        "h1_ms_db": 26.0,
+        "h05_rel_db": -5.1,
+        "h15_rel_db": -19.2,
+        "h2_hz": 1057.5,
+        "h2_rel_db": -21.7,
+        "h2_ms_db": 1.0,
+        "h3_rel_db": -16.2,
+        "h3_ms_db": 10.8,
+        "h1_minus_h2_db": 21.68
+      },
+      {
+        "t_s": 91.46,
+        "f1_hz": 501.0,
+        "note": "B4 (+25c)",
+        "h1_amp": 73.0,
+        "h1_ms_db": 16.3,
+        "h05_rel_db": -0.5,
+        "h15_rel_db": -7.7,
+        "h2_hz": 1013.3,
+        "h2_rel_db": -15.6,
+        "h2_ms_db": 13.3,
+        "h3_rel_db": -9.5,
+        "h3_ms_db": 7.5,
+        "h1_minus_h2_db": 15.63
+      },
+      {
+        "t_s": 91.48,
+        "f1_hz": 556.6,
+        "note": "C#5 (+7c)",
+        "h1_amp": 38.1,
+        "h1_ms_db": -2.2,
+        "h05_rel_db": 1.3,
+        "h15_rel_db": 4.6,
+        "h2_hz": 1120.3,
+        "h2_rel_db": -6.9,
+        "h2_ms_db": 3.1,
+        "h3_rel_db": -8.1,
+        "h3_ms_db": -3.8,
+        "h1_minus_h2_db": 6.87
+      }
+    ],
+    "l29_flick_trace": [
+      {
+        "t_s": 202.12,
+        "f1_hz": 549.5,
+        "note": "C#5 (-15c)",
+        "h1_amp": 15.5,
+        "h1_ms_db": 2.4,
+        "h05_rel_db": 7.4,
+        "h15_rel_db": -9.0,
+        "h2_hz": 1113.4,
+        "h2_rel_db": -2.8,
+        "h2_ms_db": -2.4,
+        "h3_rel_db": -4.3,
+        "h3_ms_db": 5.4,
+        "h1_minus_h2_db": 2.82
+      },
+      {
+        "t_s": 202.14,
+        "f1_hz": 627.4,
+        "note": "D#5 (+14c)",
+        "h1_amp": 13.2,
+        "h1_ms_db": 5.8,
+        "h05_rel_db": 8.3,
+        "h15_rel_db": 1.8,
+        "h2_hz": 1274.4,
+        "h2_rel_db": -21.9,
+        "h2_ms_db": -6.1,
+        "h3_rel_db": -5.2,
+        "h3_ms_db": 1.3,
+        "h1_minus_h2_db": 21.92
+      },
+      {
+        "t_s": 202.16,
+        "f1_hz": 625.6,
+        "note": "D#5 (+9c)",
+        "h1_amp": 11.1,
+        "h1_ms_db": 9.0,
+        "h05_rel_db": 8.0,
+        "h15_rel_db": 2.6,
+        "h2_hz": 1270.0,
+        "h2_rel_db": -19.9,
+        "h2_ms_db": -5.7,
+        "h3_rel_db": -2.2,
+        "h3_ms_db": 8.8,
+        "h1_minus_h2_db": 19.87
+      },
+      {
+        "t_s": 202.18,
+        "f1_hz": 623.2,
+        "note": "D#5 (+3c)",
+        "h1_amp": 8.0,
+        "h1_ms_db": 12.0,
+        "h05_rel_db": 12.2,
+        "h15_rel_db": 6.7,
+        "h2_hz": 1257.1,
+        "h2_rel_db": -8.0,
+        "h2_ms_db": 0.9,
+        "h3_rel_db": 2.0,
+        "h3_ms_db": 12.5,
+        "h1_minus_h2_db": 7.95
+      },
+      {
+        "t_s": 202.2,
+        "f1_hz": 609.0,
+        "note": "D#5 (-37c)",
+        "h1_amp": 5.8,
+        "h1_ms_db": 6.0,
+        "h05_rel_db": 16.0,
+        "h15_rel_db": 3.8,
+        "h2_hz": 1237.8,
+        "h2_rel_db": -8.8,
+        "h2_ms_db": -2.3,
+        "h3_rel_db": 1.9,
+        "h3_ms_db": -1.5,
+        "h1_minus_h2_db": 8.78
+      },
+      {
+        "t_s": 202.22,
+        "f1_hz": 587.8,
+        "note": "D5 (+1c)",
+        "h1_amp": 73.9,
+        "h1_ms_db": 23.2,
+        "h05_rel_db": -8.6,
+        "h15_rel_db": -25.5,
+        "h2_hz": 1175.0,
+        "h2_rel_db": -8.1,
+        "h2_ms_db": 21.3,
+        "h3_rel_db": -12.4,
+        "h3_ms_db": 18.0,
+        "h1_minus_h2_db": 8.09
+      },
+      {
+        "t_s": 202.24,
+        "f1_hz": 597.2,
+        "note": "D5 (+29c)",
+        "h1_amp": 147.7,
+        "h1_ms_db": 19.5,
+        "h05_rel_db": -20.6,
+        "h15_rel_db": -24.0,
+        "h2_hz": 1182.8,
+        "h2_rel_db": -5.4,
+        "h2_ms_db": 21.9,
+        "h3_rel_db": -9.4,
+        "h3_ms_db": 19.2,
+        "h1_minus_h2_db": 5.38
+      },
+      {
+        "t_s": 202.26,
+        "f1_hz": 584.0,
+        "note": "D5 (-10c)",
+        "h1_amp": 98.2,
+        "h1_ms_db": 13.7,
+        "h05_rel_db": -15.3,
+        "h15_rel_db": -27.0,
+        "h2_hz": 1160.3,
+        "h2_rel_db": 1.0,
+        "h2_ms_db": 18.6,
+        "h3_rel_db": -11.2,
+        "h3_ms_db": 22.8,
+        "h1_minus_h2_db": -0.96
+      },
+      {
+        "t_s": 202.28,
+        "f1_hz": 558.3,
+        "note": "C#5 (+12c)",
+        "h1_amp": 103.7,
+        "h1_ms_db": 10.1,
+        "h05_rel_db": -17.4,
+        "h15_rel_db": -19.5,
+        "h2_hz": 1118.2,
+        "h2_rel_db": 1.0,
+        "h2_ms_db": 19.5,
+        "h3_rel_db": -6.0,
+        "h3_ms_db": 22.2,
+        "h1_minus_h2_db": -0.98
+      },
+      {
+        "t_s": 202.3,
+        "f1_hz": 543.7,
+        "note": "C#5 (-34c)",
+        "h1_amp": 80.3,
+        "h1_ms_db": 8.4,
+        "h05_rel_db": -13.5,
+        "h15_rel_db": -15.2,
+        "h2_hz": 1084.6,
+        "h2_rel_db": 5.6,
+        "h2_ms_db": 21.6,
+        "h3_rel_db": -0.6,
+        "h3_ms_db": 29.4,
+        "h1_minus_h2_db": -5.58
+      },
+      {
+        "t_s": 202.32,
+        "f1_hz": 543.5,
+        "note": "C#5 (-34c)",
+        "h1_amp": 62.9,
+        "h1_ms_db": 6.6,
+        "h05_rel_db": -7.5,
+        "h15_rel_db": -12.7,
+        "h2_hz": 1091.7,
+        "h2_rel_db": 8.4,
+        "h2_ms_db": 18.4,
+        "h3_rel_db": 1.6,
+        "h3_ms_db": 23.1,
+        "h1_minus_h2_db": -8.41
+      },
+      {
+        "t_s": 202.34,
+        "f1_hz": 556.9,
+        "note": "C#5 (+8c)",
+        "h1_amp": 72.0,
+        "h1_ms_db": 7.0,
+        "h05_rel_db": -9.6,
+        "h15_rel_db": -19.9,
+        "h2_hz": 1112.3,
+        "h2_rel_db": 5.5,
+        "h2_ms_db": 13.8,
+        "h3_rel_db": -0.8,
+        "h3_ms_db": 9.8,
+        "h1_minus_h2_db": -5.51
+      },
+      {
+        "t_s": 202.36,
+        "f1_hz": 566.6,
+        "note": "C#5 (+38c)",
+        "h1_amp": 92.3,
+        "h1_ms_db": 15.6,
+        "h05_rel_db": -10.3,
+        "h15_rel_db": -16.5,
+        "h2_hz": 1130.2,
+        "h2_rel_db": 3.4,
+        "h2_ms_db": 26.0,
+        "h3_rel_db": -3.2,
+        "h3_ms_db": 12.0,
+        "h1_minus_h2_db": -3.4
+      },
+      {
+        "t_s": 202.38,
+        "f1_hz": 562.5,
+        "note": "C#5 (+25c)",
+        "h1_amp": 88.7,
+        "h1_ms_db": 27.5,
+        "h05_rel_db": -9.5,
+        "h15_rel_db": -13.3,
+        "h2_hz": 1125.1,
+        "h2_rel_db": 2.7,
+        "h2_ms_db": 13.9,
+        "h3_rel_db": -4.9,
+        "h3_ms_db": 7.8,
+        "h1_minus_h2_db": -2.68
+      },
+      {
+        "t_s": 202.4,
+        "f1_hz": 546.5,
+        "note": "C#5 (-25c)",
+        "h1_amp": 85.2,
+        "h1_ms_db": 21.0,
+        "h05_rel_db": -8.2,
+        "h15_rel_db": -13.2,
+        "h2_hz": 1099.8,
+        "h2_rel_db": -2.4,
+        "h2_ms_db": 12.6,
+        "h3_rel_db": -9.4,
+        "h3_ms_db": 2.2,
+        "h1_minus_h2_db": 2.36
+      },
+      {
+        "t_s": 202.42,
+        "f1_hz": 513.4,
+        "note": "C5 (-33c)",
+        "h1_amp": 58.0,
+        "h1_ms_db": 25.9,
+        "h05_rel_db": -4.9,
+        "h15_rel_db": -11.0,
+        "h2_hz": 1045.9,
+        "h2_rel_db": -6.9,
+        "h2_ms_db": 21.0,
+        "h3_rel_db": -18.1,
+        "h3_ms_db": 7.6,
+        "h1_minus_h2_db": 6.87
+      },
+      {
+        "t_s": 202.44,
+        "f1_hz": 501.0,
+        "note": "B4 (+25c)",
+        "h1_amp": 59.4,
+        "h1_ms_db": 26.9,
+        "h05_rel_db": -4.5,
+        "h15_rel_db": -5.2,
+        "h2_hz": 1021.0,
+        "h2_rel_db": -22.8,
+        "h2_ms_db": 3.4,
+        "h3_rel_db": -13.5,
+        "h3_ms_db": 4.2,
+        "h1_minus_h2_db": 22.79
+      },
+      {
+        "t_s": 202.46,
+        "f1_hz": 524.9,
+        "note": "C5 (+5c)",
+        "h1_amp": 14.9,
+        "h1_ms_db": 2.4,
+        "h05_rel_db": 5.4,
+        "h15_rel_db": 8.2,
+        "h2_hz": 1056.2,
+        "h2_rel_db": -4.1,
+        "h2_ms_db": 4.4,
+        "h3_rel_db": 4.8,
+        "h3_ms_db": 12.9,
+        "h1_minus_h2_db": 4.06
+      },
+      {
+        "t_s": 202.48,
+        "f1_hz": 617.5,
+        "note": "D#5 (-13c)",
+        "h1_amp": 19.8,
+        "h1_ms_db": 7.3,
+        "h05_rel_db": 2.2,
+        "h15_rel_db": 1.9,
+        "h2_hz": 1253.9,
+        "h2_rel_db": 6.7,
+        "h2_ms_db": 20.6,
+        "h3_rel_db": -6.0,
+        "h3_ms_db": 3.8,
+        "h1_minus_h2_db": -6.75
+      }
+    ],
+    "flick_competing_band_check": {
+      "L15_91.22": {
+        "t_s": 91.22,
+        "flick_f_hz": 601.2,
+        "flick_amp": 104.5,
+        "max_240_500_hz": 470.1,
+        "max_240_500_amp": 43.1,
+        "max_240_500_rel_db": -7.7,
+        "max_240_500_ms_db": 8.4
+      },
+      "L29_202.22": {
+        "t_s": 202.22,
+        "flick_f_hz": 592.3,
+        "flick_amp": 89.5,
+        "max_240_500_hz": 467.3,
+        "max_240_500_amp": 38.7,
+        "max_240_500_rel_db": -7.3,
+        "max_240_500_ms_db": 16.5
+      }
+    },
+    "showdown1_L30_837Hz": {
+      "sustained_window_s": [
+        206.0,
+        206.95
+      ],
+      "n_frames": 39,
+      "median_h2_minus_h1_db": 13.42,
+      "max_h2_minus_h1_db": 24.44,
+      "median_h3_minus_h1_db": -0.47,
+      "median_h4_minus_h2_db": -2.04,
+      "median_h1_ms_db": 1.56,
+      "median_h2_ms_db": 18.29,
+      "median_h3_ms_db": 16.44,
+      "median_h4_ms_db": 19.24,
+      "stereo_pad_masking_410_417Hz": {
+        "mid_peak_hz": 414.13,
+        "mid_amp": 135.1,
+        "side_peak_hz": 414.44,
+        "side_amp": 158.5,
+        "side_exceeds_mid": true
+      },
+      "clean_center_harmonic_vibrato_lock": {
+        "f2div2_vs_f3div3_odd": {
+          "r": 0.9819,
+          "p": 2.43e-28,
+          "med_abs_cents": 2.18
+        },
+        "f2div2_vs_f4div4": {
+          "r": 0.9889,
+          "p": 3.24e-32,
+          "med_abs_cents": 1.61
+        },
+        "f3div3_vs_f4div4": {
+          "r": 0.9908,
+          "p": 1.03e-33,
+          "med_abs_cents": 1.66
+        },
+        "f2div2_vs_f5div5_odd": {
+          "r": 0.9784,
+          "p": 5.97e-27,
+          "med_abs_cents": 1.85
+        }
+      },
+      "vibrato_corr_f1_vs_f2div2": {
+        "r": -0.0761,
+        "p": 0.6451,
+        "median_abs_cents_diff": 11.08,
+        "mean_signed_cents_diff": 10.34
+      },
+      "vibrato_corr_f1_vs_f3div3": {
+        "r": -0.0819,
+        "p": 0.62,
+        "median_abs_cents_diff": 10.14
+      },
+      "vibrato_corr_f2div2_vs_f4div4": {
+        "r": 0.9942,
+        "p": 2.247e-37,
+        "median_abs_cents_diff": 1.27
+      },
+      "vibrato_corr_f1_vs_f4div4": {
+        "r": -0.0798,
+        "p": 0.6293
+      },
+      "controls": {
+        "L16_G#4_95.1_96.0s": {
+          "median_h2_minus_h1_db": 4.8,
+          "max_h2_minus_h1_db": 13.31,
+          "median_h1_ms_db": 7.66,
+          "median_h2_ms_db": 17.17,
+          "median_abs_cents_err": 4.79
+        },
+        "L01_F#4_1.05_1.60s": {
+          "median_h2_minus_h1_db": 8.6,
+          "max_h2_minus_h1_db": 12.12,
+          "median_h1_ms_db": 19.56,
+          "median_h2_ms_db": 31.08,
+          "median_abs_cents_err": 1.81
+        },
+        "L31_F#4_209.0_209.6s": {
+          "median_h2_minus_h1_db": 2.22,
+          "max_h2_minus_h1_db": 15.26,
+          "median_h1_ms_db": 17.12,
+          "median_h2_ms_db": 18.24,
+          "median_abs_cents_err": 11.36
+        }
+      },
+      "sample_frames": [
+        {
+          "t_s": 206.0,
+          "f1": 413.32,
+          "h1_db": 33.41,
+          "h1_ms_db": -1.76,
+          "f2": 865.94,
+          "f2_div2": 432.97,
+          "h2_db": 45.2,
+          "h2_ms_db": 27.21,
+          "f3": 1298.56,
+          "f3_div3": 432.85,
+          "h3_db": 32.73,
+          "h3_ms_db": 18.04,
+          "f4": 1726.08,
+          "f4_div4": 431.52,
+          "h4_db": 41.02,
+          "h4_ms_db": 30.61,
+          "h2_minus_h1_db": 11.79,
+          "h3_minus_h1_db": -0.69,
+          "h4_minus_h2_db": -4.18,
+          "cents_f2div2_vs_f1": 80.4,
+          "cents_f3div3_vs_f1": 79.94,
+          "cents_f4div4_vs_f2div2": -5.81
+        },
+        {
+          "t_s": 206.1,
+          "f1": 414.76,
+          "h1_db": 35.69,
+          "h1_ms_db": 2.47,
+          "f2": 833.94,
+          "f2_div2": 416.97,
+          "h2_db": 47.68,
+          "h2_ms_db": 25.16,
+          "f3": 1250.92,
+          "f3_div3": 416.97,
+          "h3_db": 34.36,
+          "h3_ms_db": 20.2,
+          "f4": 1668.51,
+          "f4_div4": 417.13,
+          "h4_db": 44.87,
+          "h4_ms_db": 22.5,
+          "h2_minus_h1_db": 11.98,
+          "h3_minus_h1_db": -1.33,
+          "h4_minus_h2_db": -2.81,
+          "cents_f2div2_vs_f1": 9.19,
+          "cents_f3div3_vs_f1": 9.21,
+          "cents_f4div4_vs_f2div2": 0.66
+        },
+        {
+          "t_s": 206.2,
+          "f1": 414.17,
+          "h1_db": 34.35,
+          "h1_ms_db": 3.32,
+          "f2": 825.91,
+          "f2_div2": 412.96,
+          "h2_db": 43.96,
+          "h2_ms_db": 10.91,
+          "f3": 1240.44,
+          "f3_div3": 413.48,
+          "h3_db": 32.6,
+          "h3_ms_db": 11.9,
+          "f4": 1653.76,
+          "f4_div4": 413.44,
+          "h4_db": 46.24,
+          "h4_ms_db": 19.25,
+          "h2_minus_h1_db": 9.62,
+          "h3_minus_h1_db": -1.75,
+          "h4_minus_h2_db": 2.28,
+          "cents_f2div2_vs_f1": -5.07,
+          "cents_f3div3_vs_f1": -2.87,
+          "cents_f4div4_vs_f2div2": 2.03
+        },
+        {
+          "t_s": 206.3,
+          "f1": 414.64,
+          "h1_db": 33.14,
+          "h1_ms_db": 1.08,
+          "f2": 835.75,
+          "f2_div2": 417.87,
+          "h2_db": 46.35,
+          "h2_ms_db": 18.6,
+          "f3": 1251.23,
+          "f3_div3": 417.08,
+          "h3_db": 33.59,
+          "h3_ms_db": 14.41,
+          "f4": 1670.27,
+          "f4_div4": 417.57,
+          "h4_db": 44.32,
+          "h4_ms_db": 13.94,
+          "h2_minus_h1_db": 13.22,
+          "h3_minus_h1_db": 0.46,
+          "h4_minus_h2_db": -2.04,
+          "cents_f2div2_vs_f1": 13.43,
+          "cents_f3div3_vs_f1": 10.14,
+          "cents_f4div4_vs_f2div2": -1.27
+        },
+        {
+          "t_s": 206.4,
+          "f1": 415.27,
+          "h1_db": 28.54,
+          "h1_ms_db": -3.29,
+          "f2": 826.16,
+          "f2_div2": 413.08,
+          "h2_db": 46.88,
+          "h2_ms_db": 13.6,
+          "f3": 1241.22,
+          "f3_div3": 413.74,
+          "h3_db": 32.56,
+          "h3_ms_db": 12.97,
+          "f4": 1650.68,
+          "f4_div4": 412.67,
+          "h4_db": 44.49,
+          "h4_ms_db": 13.4,
+          "h2_minus_h1_db": 18.34,
+          "h3_minus_h1_db": 4.01,
+          "h4_minus_h2_db": -2.39,
+          "cents_f2div2_vs_f1": -9.15,
+          "cents_f3div3_vs_f1": -6.39,
+          "cents_f4div4_vs_f2div2": -1.72
+        },
+        {
+          "t_s": 206.5,
+          "f1": 412.09,
+          "h1_db": 29.97,
+          "h1_ms_db": -2.36,
+          "f2": 840.68,
+          "f2_div2": 420.34,
+          "h2_db": 46.98,
+          "h2_ms_db": 16.07,
+          "f3": 1259.46,
+          "f3_div3": 419.82,
+          "h3_db": 32.43,
+          "h3_ms_db": 15.27,
+          "f4": 1680.14,
+          "f4_div4": 420.04,
+          "h4_db": 42.73,
+          "h4_ms_db": 23.8,
+          "h2_minus_h1_db": 17.0,
+          "h3_minus_h1_db": 2.45,
+          "h4_minus_h2_db": -4.25,
+          "cents_f2div2_vs_f1": 34.31,
+          "cents_f3div3_vs_f1": 32.17,
+          "cents_f4div4_vs_f2div2": -1.25
+        },
+        {
+          "t_s": 206.6,
+          "f1": 413.54,
+          "h1_db": 33.87,
+          "h1_ms_db": 2.35,
+          "f2": 825.29,
+          "f2_div2": 412.65,
+          "h2_db": 45.56,
+          "h2_ms_db": 11.35,
+          "f3": 1236.79,
+          "f3_div3": 412.26,
+          "h3_db": 33.4,
+          "h3_ms_db": 16.59,
+          "f4": 1649.41,
+          "f4_div4": 412.35,
+          "h4_db": 45.19,
+          "h4_ms_db": 18.99,
+          "h2_minus_h1_db": 11.69,
+          "h3_minus_h1_db": -0.47,
+          "h4_minus_h2_db": -0.37,
+          "cents_f2div2_vs_f1": -3.73,
+          "cents_f3div3_vs_f1": -5.35,
+          "cents_f4div4_vs_f2div2": -1.23
+        },
+        {
+          "t_s": 206.7,
+          "f1": 415.49,
+          "h1_db": 31.31,
+          "h1_ms_db": 0.61,
+          "f2": 840.22,
+          "f2_div2": 420.11,
+          "h2_db": 46.18,
+          "h2_ms_db": 16.95,
+          "f3": 1259.97,
+          "f3_div3": 419.99,
+          "h3_db": 32.38,
+          "h3_ms_db": 16.89,
+          "f4": 1678.5,
+          "f4_div4": 419.63,
+          "h4_db": 43.64,
+          "h4_ms_db": 16.85,
+          "h2_minus_h1_db": 14.86,
+          "h3_minus_h1_db": 1.07,
+          "h4_minus_h2_db": -2.54,
+          "cents_f2div2_vs_f1": 19.14,
+          "cents_f3div3_vs_f1": 18.64,
+          "cents_f4div4_vs_f2div2": -2.01
+        },
+        {
+          "t_s": 206.8,
+          "f1": 413.35,
+          "h1_db": 34.19,
+          "h1_ms_db": 3.56,
+          "f2": 824.26,
+          "f2_div2": 412.13,
+          "h2_db": 46.08,
+          "h2_ms_db": 21.18,
+          "f3": 1237.69,
+          "f3_div3": 412.56,
+          "h3_db": 32.35,
+          "h3_ms_db": 11.59,
+          "f4": 1648.27,
+          "f4_div4": 412.07,
+          "h4_db": 46.13,
+          "h4_ms_db": 19.93,
+          "h2_minus_h1_db": 11.89,
+          "h3_minus_h1_db": -1.84,
+          "h4_minus_h2_db": 0.06,
+          "cents_f2div2_vs_f1": -5.14,
+          "cents_f3div3_vs_f1": -3.32,
+          "cents_f4div4_vs_f2div2": -0.26
+        },
+        {
+          "t_s": 206.9,
+          "f1": 414.02,
+          "h1_db": 29.83,
+          "h1_ms_db": -0.78,
+          "f2": 837.09,
+          "f2_div2": 418.55,
+          "h2_db": 48.89,
+          "h2_ms_db": 19.71,
+          "f3": 1258.46,
+          "f3_div3": 419.49,
+          "h3_db": 29.84,
+          "h3_ms_db": 19.25,
+          "f4": 1675.77,
+          "f4_div4": 418.94,
+          "h4_db": 44.69,
+          "h4_ms_db": 21.51,
+          "h2_minus_h1_db": 19.06,
+          "h3_minus_h1_db": 0.01,
+          "h4_minus_h2_db": -4.21,
+          "cents_f2div2_vs_f1": 18.81,
+          "cents_f3div3_vs_f1": 22.7,
+          "cents_f4div4_vs_f2div2": 1.64
+        }
+      ]
+    },
+    "showdown2_L31_onset_and_dip": {
+      "silence_floor_207_15_to_207_65": {
+        "min_full_db": -27.34,
+        "median_full_db": -25.56,
+        "min_mvox_db": -30.93
+      },
+      "onset_207_65_to_208_15": [
+        {
+          "t_s": 207.65,
+          "full_db": -27.34,
+          "mvox_db": -30.49,
+          "vox_ms_db": 0.0,
+          "low100_350_db": -50.76,
+          "mid350_1500_db": -30.66,
+          "hi1500_4000_db": -52.75,
+          "fric4k_10k_db": -69.68,
+          "peak_120_900_hz": 462.5,
+          "peak_ms_db": 0.0
+        },
+        {
+          "t_s": 207.66,
+          "full_db": -27.52,
+          "mvox_db": -30.55,
+          "vox_ms_db": 0.3,
+          "low100_350_db": -47.78,
+          "mid350_1500_db": -30.73,
+          "hi1500_4000_db": -52.19,
+          "fric4k_10k_db": -71.05,
+          "peak_120_900_hz": 467.8,
+          "peak_ms_db": 0.3
+        },
+        {
+          "t_s": 207.67,
+          "full_db": -27.11,
+          "mvox_db": -30.2,
+          "vox_ms_db": 0.3,
+          "low100_350_db": -46.0,
+          "mid350_1500_db": -30.46,
+          "hi1500_4000_db": -46.68,
+          "fric4k_10k_db": -58.66,
+          "peak_120_900_hz": 462.4,
+          "peak_ms_db": 0.1
+        },
+        {
+          "t_s": 207.68,
+          "full_db": -26.65,
+          "mvox_db": -29.39,
+          "vox_ms_db": 1.6,
+          "low100_350_db": -39.2,
+          "mid350_1500_db": -29.7,
+          "hi1500_4000_db": -44.06,
+          "fric4k_10k_db": -51.53,
+          "peak_120_900_hz": 467.4,
+          "peak_ms_db": 0.1
+        },
+        {
+          "t_s": 207.69,
+          "full_db": -26.87,
+          "mvox_db": -29.84,
+          "vox_ms_db": 1.7,
+          "low100_350_db": -37.72,
+          "mid350_1500_db": -30.19,
+          "hi1500_4000_db": -42.78,
+          "fric4k_10k_db": -47.81,
+          "peak_120_900_hz": 463.5,
+          "peak_ms_db": -0.2
+        },
+        {
+          "t_s": 207.7,
+          "full_db": -27.03,
+          "mvox_db": -29.99,
+          "vox_ms_db": 1.5,
+          "low100_350_db": -41.32,
+          "mid350_1500_db": -30.82,
+          "hi1500_4000_db": -38.87,
+          "fric4k_10k_db": -44.39,
+          "peak_120_900_hz": 466.6,
+          "peak_ms_db": -0.3
+        },
+        {
+          "t_s": 207.71,
+          "full_db": -26.52,
+          "mvox_db": -29.37,
+          "vox_ms_db": 1.7,
+          "low100_350_db": -41.28,
+          "mid350_1500_db": -30.23,
+          "hi1500_4000_db": -37.9,
+          "fric4k_10k_db": -41.27,
+          "peak_120_900_hz": 465.1,
+          "peak_ms_db": -0.5
+        },
+        {
+          "t_s": 207.72,
+          "full_db": -26.22,
+          "mvox_db": -28.82,
+          "vox_ms_db": 2.5,
+          "low100_350_db": -39.51,
+          "mid350_1500_db": -29.72,
+          "hi1500_4000_db": -37.2,
+          "fric4k_10k_db": -39.97,
+          "peak_120_900_hz": 466.9,
+          "peak_ms_db": -0.3
+        },
+        {
+          "t_s": 207.73,
+          "full_db": -23.72,
+          "mvox_db": -28.24,
+          "vox_ms_db": 2.9,
+          "low100_350_db": -28.42,
+          "mid350_1500_db": -29.52,
+          "hi1500_4000_db": -37.42,
+          "fric4k_10k_db": -36.81,
+          "peak_120_900_hz": 246.7,
+          "peak_ms_db": 36.3
+        },
+        {
+          "t_s": 207.74,
+          "full_db": -19.93,
+          "mvox_db": -28.25,
+          "vox_ms_db": 2.8,
+          "low100_350_db": -21.6,
+          "mid350_1500_db": -30.39,
+          "hi1500_4000_db": -37.81,
+          "fric4k_10k_db": -31.8,
+          "peak_120_900_hz": 261.0,
+          "peak_ms_db": 43.6
+        },
+        {
+          "t_s": 207.75,
+          "full_db": -17.93,
+          "mvox_db": -27.47,
+          "vox_ms_db": 3.9,
+          "low100_350_db": -19.06,
+          "mid350_1500_db": -30.3,
+          "hi1500_4000_db": -37.82,
+          "fric4k_10k_db": -31.01,
+          "peak_120_900_hz": 263.2,
+          "peak_ms_db": 47.8
+        },
+        {
+          "t_s": 207.76,
+          "full_db": -17.44,
+          "mvox_db": -26.86,
+          "vox_ms_db": 4.5,
+          "low100_350_db": -18.37,
+          "mid350_1500_db": -29.1,
+          "hi1500_4000_db": -39.97,
+          "fric4k_10k_db": -32.66,
+          "peak_120_900_hz": 259.9,
+          "peak_ms_db": 44.4
+        },
+        {
+          "t_s": 207.77,
+          "full_db": -17.32,
+          "mvox_db": -27.55,
+          "vox_ms_db": 2.8,
+          "low100_350_db": -18.02,
+          "mid350_1500_db": -29.59,
+          "hi1500_4000_db": -40.09,
+          "fric4k_10k_db": -33.85,
+          "peak_120_900_hz": 255.6,
+          "peak_ms_db": 41.8
+        },
+        {
+          "t_s": 207.78,
+          "full_db": -17.27,
+          "mvox_db": -28.79,
+          "vox_ms_db": 1.5,
+          "low100_350_db": -17.92,
+          "mid350_1500_db": -31.24,
+          "hi1500_4000_db": -40.76,
+          "fric4k_10k_db": -35.09,
+          "peak_120_900_hz": 250.8,
+          "peak_ms_db": 37.9
+        },
+        {
+          "t_s": 207.79,
+          "full_db": -17.42,
+          "mvox_db": -29.6,
+          "vox_ms_db": 1.3,
+          "low100_350_db": -17.94,
+          "mid350_1500_db": -31.48,
+          "hi1500_4000_db": -42.03,
+          "fric4k_10k_db": -34.82,
+          "peak_120_900_hz": 247.1,
+          "peak_ms_db": 34.0
+        },
+        {
+          "t_s": 207.8,
+          "full_db": -17.33,
+          "mvox_db": -28.31,
+          "vox_ms_db": 2.5,
+          "low100_350_db": -17.93,
+          "mid350_1500_db": -29.41,
+          "hi1500_4000_db": -41.2,
+          "fric4k_10k_db": -33.96,
+          "peak_120_900_hz": 245.1,
+          "peak_ms_db": 33.5
+        },
+        {
+          "t_s": 207.81,
+          "full_db": -17.09,
+          "mvox_db": -28.24,
+          "vox_ms_db": 2.1,
+          "low100_350_db": -17.87,
+          "mid350_1500_db": -29.64,
+          "hi1500_4000_db": -41.16,
+          "fric4k_10k_db": -33.77,
+          "peak_120_900_hz": 243.8,
+          "peak_ms_db": 34.5
+        },
+        {
+          "t_s": 207.82,
+          "full_db": -17.2,
+          "mvox_db": -29.46,
+          "vox_ms_db": 0.7,
+          "low100_350_db": -17.93,
+          "mid350_1500_db": -31.39,
+          "hi1500_4000_db": -41.47,
+          "fric4k_10k_db": -34.87,
+          "peak_120_900_hz": 243.8,
+          "peak_ms_db": 33.6
+        },
+        {
+          "t_s": 207.83,
+          "full_db": -17.67,
+          "mvox_db": -28.47,
+          "vox_ms_db": 2.2,
+          "low100_350_db": -18.21,
+          "mid350_1500_db": -29.39,
+          "hi1500_4000_db": -41.46,
+          "fric4k_10k_db": -35.62,
+          "peak_120_900_hz": 244.0,
+          "peak_ms_db": 32.3
+        },
+        {
+          "t_s": 207.84,
+          "full_db": -18.36,
+          "mvox_db": -27.35,
+          "vox_ms_db": 3.6,
+          "low100_350_db": -19.19,
+          "mid350_1500_db": -27.87,
+          "hi1500_4000_db": -42.12,
+          "fric4k_10k_db": -36.43,
+          "peak_120_900_hz": 239.6,
+          "peak_ms_db": 31.2
+        },
+        {
+          "t_s": 207.85,
+          "full_db": -19.45,
+          "mvox_db": -28.7,
+          "vox_ms_db": 2.5,
+          "low100_350_db": -21.28,
+          "mid350_1500_db": -29.44,
+          "hi1500_4000_db": -39.64,
+          "fric4k_10k_db": -32.9,
+          "peak_120_900_hz": 225.9,
+          "peak_ms_db": 29.0
+        },
+        {
+          "t_s": 207.86,
+          "full_db": -21.86,
+          "mvox_db": -30.65,
+          "vox_ms_db": 0.3,
+          "low100_350_db": -25.29,
+          "mid350_1500_db": -31.31,
+          "hi1500_4000_db": -39.39,
+          "fric4k_10k_db": -31.89,
+          "peak_120_900_hz": 209.1,
+          "peak_ms_db": 26.7
+        },
+        {
+          "t_s": 207.87,
+          "full_db": -25.07,
+          "mvox_db": -30.38,
+          "vox_ms_db": 1.0,
+          "low100_350_db": -34.54,
+          "mid350_1500_db": -30.77,
+          "hi1500_4000_db": -40.85,
+          "fric4k_10k_db": -34.0,
+          "peak_120_900_hz": 467.5,
+          "peak_ms_db": 0.1
+        },
+        {
+          "t_s": 207.88,
+          "full_db": -26.0,
+          "mvox_db": -30.96,
+          "vox_ms_db": 0.8,
+          "low100_350_db": -41.59,
+          "mid350_1500_db": -31.36,
+          "hi1500_4000_db": -40.51,
+          "fric4k_10k_db": -34.83,
+          "peak_120_900_hz": 464.3,
+          "peak_ms_db": 0.2
+        },
+        {
+          "t_s": 207.89,
+          "full_db": -26.24,
+          "mvox_db": -30.72,
+          "vox_ms_db": 1.0,
+          "low100_350_db": -40.38,
+          "mid350_1500_db": -31.05,
+          "hi1500_4000_db": -41.69,
+          "fric4k_10k_db": -35.41,
+          "peak_120_900_hz": 468.0,
+          "peak_ms_db": 0.7
+        },
+        {
+          "t_s": 207.9,
+          "full_db": -25.75,
+          "mvox_db": -30.76,
+          "vox_ms_db": 0.7,
+          "low100_350_db": -41.63,
+          "mid350_1500_db": -31.12,
+          "hi1500_4000_db": -41.8,
+          "fric4k_10k_db": -33.64,
+          "peak_120_900_hz": 463.3,
+          "peak_ms_db": 0.4
+        },
+        {
+          "t_s": 207.91,
+          "full_db": -25.73,
+          "mvox_db": -30.56,
+          "vox_ms_db": 1.4,
+          "low100_350_db": -40.58,
+          "mid350_1500_db": -30.95,
+          "hi1500_4000_db": -40.62,
+          "fric4k_10k_db": -33.35,
+          "peak_120_900_hz": 467.3,
+          "peak_ms_db": 0.4
+        },
+        {
+          "t_s": 207.92,
+          "full_db": -26.14,
+          "mvox_db": -30.73,
+          "vox_ms_db": 1.0,
+          "low100_350_db": -40.44,
+          "mid350_1500_db": -31.06,
+          "hi1500_4000_db": -41.63,
+          "fric4k_10k_db": -34.87,
+          "peak_120_900_hz": 461.6,
+          "peak_ms_db": 0.2
+        },
+        {
+          "t_s": 207.93,
+          "full_db": -26.47,
+          "mvox_db": -30.77,
+          "vox_ms_db": 1.1,
+          "low100_350_db": -44.76,
+          "mid350_1500_db": -31.06,
+          "hi1500_4000_db": -43.3,
+          "fric4k_10k_db": -35.21,
+          "peak_120_900_hz": 467.7,
+          "peak_ms_db": -0.2
+        },
+        {
+          "t_s": 207.94,
+          "full_db": -23.98,
+          "mvox_db": -26.42,
+          "vox_ms_db": 5.5,
+          "low100_350_db": -41.01,
+          "mid350_1500_db": -30.61,
+          "hi1500_4000_db": -28.9,
+          "fric4k_10k_db": -33.16,
+          "peak_120_900_hz": 458.2,
+          "peak_ms_db": 0.3
+        },
+        {
+          "t_s": 207.95,
+          "full_db": -20.68,
+          "mvox_db": -22.76,
+          "vox_ms_db": 9.4,
+          "low100_350_db": -35.97,
+          "mid350_1500_db": -28.44,
+          "hi1500_4000_db": -24.41,
+          "fric4k_10k_db": -28.06,
+          "peak_120_900_hz": 468.3,
+          "peak_ms_db": 1.1
+        },
+        {
+          "t_s": 207.96,
+          "full_db": -20.86,
+          "mvox_db": -23.73,
+          "vox_ms_db": 8.1,
+          "low100_350_db": -32.99,
+          "mid350_1500_db": -28.77,
+          "hi1500_4000_db": -25.67,
+          "fric4k_10k_db": -27.95,
+          "peak_120_900_hz": 469.3,
+          "peak_ms_db": 0.6
+        },
+        {
+          "t_s": 207.97,
+          "full_db": -19.51,
+          "mvox_db": -24.02,
+          "vox_ms_db": 7.1,
+          "low100_350_db": -23.49,
+          "mid350_1500_db": -28.72,
+          "hi1500_4000_db": -29.56,
+          "fric4k_10k_db": -32.59,
+          "peak_120_900_hz": 307.9,
+          "peak_ms_db": 27.7
+        },
+        {
+          "t_s": 207.98,
+          "full_db": -15.88,
+          "mvox_db": -19.56,
+          "vox_ms_db": 8.4,
+          "low100_350_db": -20.57,
+          "mid350_1500_db": -24.65,
+          "hi1500_4000_db": -25.63,
+          "fric4k_10k_db": -32.15,
+          "peak_120_900_hz": 330.7,
+          "peak_ms_db": 30.2
+        },
+        {
+          "t_s": 207.99,
+          "full_db": -13.85,
+          "mvox_db": -17.34,
+          "vox_ms_db": 8.7,
+          "low100_350_db": -21.11,
+          "mid350_1500_db": -21.71,
+          "hi1500_4000_db": -22.47,
+          "fric4k_10k_db": -23.81,
+          "peak_120_900_hz": 339.2,
+          "peak_ms_db": 34.4
+        },
+        {
+          "t_s": 208.0,
+          "full_db": -13.03,
+          "mvox_db": -15.82,
+          "vox_ms_db": 9.8,
+          "low100_350_db": -23.02,
+          "mid350_1500_db": -18.89,
+          "hi1500_4000_db": -20.61,
+          "fric4k_10k_db": -22.26,
+          "peak_120_900_hz": 344.7,
+          "peak_ms_db": 32.0
+        },
+        {
+          "t_s": 208.01,
+          "full_db": -12.39,
+          "mvox_db": -14.13,
+          "vox_ms_db": 10.8,
+          "low100_350_db": -25.02,
+          "mid350_1500_db": -15.92,
+          "hi1500_4000_db": -19.91,
+          "fric4k_10k_db": -24.71,
+          "peak_120_900_hz": 704.4,
+          "peak_ms_db": 27.1
+        },
+        {
+          "t_s": 208.02,
+          "full_db": -11.83,
+          "mvox_db": -13.21,
+          "vox_ms_db": 10.6,
+          "low100_350_db": -27.31,
+          "mid350_1500_db": -14.4,
+          "hi1500_4000_db": -19.8,
+          "fric4k_10k_db": -27.36,
+          "peak_120_900_hz": 707.1,
+          "peak_ms_db": 23.4
+        },
+        {
+          "t_s": 208.03,
+          "full_db": -11.78,
+          "mvox_db": -13.18,
+          "vox_ms_db": 10.5,
+          "low100_350_db": -29.41,
+          "mid350_1500_db": -14.43,
+          "hi1500_4000_db": -18.91,
+          "fric4k_10k_db": -27.22,
+          "peak_120_900_hz": 707.1,
+          "peak_ms_db": 23.2
+        },
+        {
+          "t_s": 208.04,
+          "full_db": -12.07,
+          "mvox_db": -13.45,
+          "vox_ms_db": 10.5,
+          "low100_350_db": -29.37,
+          "mid350_1500_db": -14.79,
+          "hi1500_4000_db": -18.87,
+          "fric4k_10k_db": -26.68,
+          "peak_120_900_hz": 706.9,
+          "peak_ms_db": 24.4
+        },
+        {
+          "t_s": 208.05,
+          "full_db": -12.39,
+          "mvox_db": -13.49,
+          "vox_ms_db": 11.1,
+          "low100_350_db": -29.58,
+          "mid350_1500_db": -14.52,
+          "hi1500_4000_db": -20.53,
+          "fric4k_10k_db": -27.39,
+          "peak_120_900_hz": 706.6,
+          "peak_ms_db": 25.2
+        },
+        {
+          "t_s": 208.06,
+          "full_db": -12.55,
+          "mvox_db": -13.48,
+          "vox_ms_db": 11.9,
+          "low100_350_db": -29.42,
+          "mid350_1500_db": -14.58,
+          "hi1500_4000_db": -20.94,
+          "fric4k_10k_db": -27.53,
+          "peak_120_900_hz": 704.6,
+          "peak_ms_db": 24.8
+        },
+        {
+          "t_s": 208.07,
+          "full_db": -12.39,
+          "mvox_db": -13.3,
+          "vox_ms_db": 12.0,
+          "low100_350_db": -29.8,
+          "mid350_1500_db": -14.47,
+          "hi1500_4000_db": -20.27,
+          "fric4k_10k_db": -27.76,
+          "peak_120_900_hz": 701.3,
+          "peak_ms_db": 23.2
+        },
+        {
+          "t_s": 208.08,
+          "full_db": -12.2,
+          "mvox_db": -13.22,
+          "vox_ms_db": 11.3,
+          "low100_350_db": -29.41,
+          "mid350_1500_db": -14.38,
+          "hi1500_4000_db": -20.15,
+          "fric4k_10k_db": -27.36,
+          "peak_120_900_hz": 696.9,
+          "peak_ms_db": 21.0
+        },
+        {
+          "t_s": 208.09,
+          "full_db": -12.45,
+          "mvox_db": -13.48,
+          "vox_ms_db": 11.0,
+          "low100_350_db": -28.82,
+          "mid350_1500_db": -14.65,
+          "hi1500_4000_db": -20.62,
+          "fric4k_10k_db": -28.1,
+          "peak_120_900_hz": 689.8,
+          "peak_ms_db": 19.0
+        },
+        {
+          "t_s": 208.1,
+          "full_db": -12.62,
+          "mvox_db": -13.56,
+          "vox_ms_db": 11.4,
+          "low100_350_db": -30.16,
+          "mid350_1500_db": -14.46,
+          "hi1500_4000_db": -21.15,
+          "fric4k_10k_db": -28.91,
+          "peak_120_900_hz": 680.6,
+          "peak_ms_db": 18.0
+        },
+        {
+          "t_s": 208.11,
+          "full_db": -12.63,
+          "mvox_db": -13.55,
+          "vox_ms_db": 11.2,
+          "low100_350_db": -31.11,
+          "mid350_1500_db": -14.21,
+          "hi1500_4000_db": -22.3,
+          "fric4k_10k_db": -28.36,
+          "peak_120_900_hz": 677.3,
+          "peak_ms_db": 18.3
+        },
+        {
+          "t_s": 208.12,
+          "full_db": -13.08,
+          "mvox_db": -14.01,
+          "vox_ms_db": 11.0,
+          "low100_350_db": -30.62,
+          "mid350_1500_db": -14.49,
+          "hi1500_4000_db": -24.3,
+          "fric4k_10k_db": -29.12,
+          "peak_120_900_hz": 681.9,
+          "peak_ms_db": 24.2
+        },
+        {
+          "t_s": 208.13,
+          "full_db": -13.78,
+          "mvox_db": -14.7,
+          "vox_ms_db": 11.4,
+          "low100_350_db": -31.7,
+          "mid350_1500_db": -15.21,
+          "hi1500_4000_db": -24.51,
+          "fric4k_10k_db": -29.76,
+          "peak_120_900_hz": 693.0,
+          "peak_ms_db": 28.7
+        },
+        {
+          "t_s": 208.14,
+          "full_db": -13.84,
+          "mvox_db": -14.53,
+          "vox_ms_db": 12.6,
+          "low100_350_db": -34.04,
+          "mid350_1500_db": -15.28,
+          "hi1500_4000_db": -23.79,
+          "fric4k_10k_db": -30.39,
+          "peak_120_900_hz": 706.6,
+          "peak_ms_db": 31.8
+        },
+        {
+          "t_s": 208.15,
+          "full_db": -13.27,
+          "mvox_db": -13.77,
+          "vox_ms_db": 14.3,
+          "low100_350_db": -34.26,
+          "mid350_1500_db": -14.68,
+          "hi1500_4000_db": -23.05,
+          "fric4k_10k_db": -30.48,
+          "peak_120_900_hz": 719.7,
+          "peak_ms_db": 35.9
+        }
+      ],
+      "onset_harmonics": {
+        "t_207.76": {
+          "time_s": 207.76,
+          "f0_hz": 259.82,
+          "note": "C4 (-12c)",
+          "h05_sub": {
+            "freq_hz": 123.03,
+            "mid_amp": 3.82,
+            "rel_h1_db": -28.51,
+            "ms_db": 20.73
+          },
+          "h1": {
+            "freq_hz": 259.82,
+            "mid_amp": 101.85,
+            "ms_db": 45.76
+          },
+          "h15_sub": {
+            "freq_hz": 401.37,
+            "mid_amp": 11.7,
+            "rel_h1_db": -18.79,
+            "ms_db": -1.25
+          },
+          "h2": {
+            "freq_hz": 526.16,
+            "mid_amp": 9.46,
+            "rel_h1_db": -20.64,
+            "ms_db": 20.43
+          },
+          "h25_sub": {
+            "freq_hz": 667.97,
+            "mid_amp": 0.59,
+            "rel_h1_db": -44.71,
+            "ms_db": -11.45
+          },
+          "h3": {
+            "freq_hz": 785.86,
+            "mid_amp": 2.64,
+            "rel_h1_db": -31.71,
+            "ms_db": 16.2
+          },
+          "h4": {
+            "freq_hz": 1021.07,
+            "mid_amp": 1.65,
+            "rel_h1_db": -35.79,
+            "ms_db": 8.49
+          },
+          "h1_minus_h2_db": 20.64
+        },
+        "t_207.80": {
+          "time_s": 207.8,
+          "f0_hz": 245.18,
+          "note": "B3 (-12c)",
+          "h05_sub": {
+            "freq_hz": 133.26,
+            "mid_amp": 3.38,
+            "rel_h1_db": -29.99,
+            "ms_db": 26.06
+          },
+          "h1": {
+            "freq_hz": 245.18,
+            "mid_amp": 106.61,
+            "ms_db": 33.87
+          },
+          "h15_sub": {
+            "freq_hz": 379.39,
+            "mid_amp": 1.37,
+            "rel_h1_db": -37.84,
+            "ms_db": -11.55
+          },
+          "h2": {
+            "freq_hz": 476.07,
+            "mid_amp": 20.6,
+            "rel_h1_db": -14.28,
+            "ms_db": 2.21
+          },
+          "h25_sub": {
+            "freq_hz": 594.73,
+            "mid_amp": 2.61,
+            "rel_h1_db": -32.23,
+            "ms_db": -13.3
+          },
+          "h3": {
+            "freq_hz": 714.84,
+            "mid_amp": 2.98,
+            "rel_h1_db": -31.06,
+            "ms_db": -2.44
+          },
+          "h4": {
+            "freq_hz": 981.54,
+            "mid_amp": 2.08,
+            "rel_h1_db": -34.18,
+            "ms_db": 8.18
+          },
+          "h1_minus_h2_db": 14.28
+        },
+        "t_207.84": {
+          "time_s": 207.84,
+          "f0_hz": 273.93,
+          "note": "C#4 (-20c)",
+          "h05_sub": {
+            "freq_hz": 125.98,
+            "mid_amp": 3.53,
+            "rel_h1_db": -15.53,
+            "ms_db": 17.15
+          },
+          "h1": {
+            "freq_hz": 273.93,
+            "mid_amp": 21.11,
+            "ms_db": 21.36
+          },
+          "h15_sub": {
+            "freq_hz": 416.6,
+            "mid_amp": 13.1,
+            "rel_h1_db": -4.14,
+            "ms_db": -0.17
+          },
+          "h2": {
+            "freq_hz": 531.74,
+            "mid_amp": 2.09,
+            "rel_h1_db": -20.09,
+            "ms_db": 8.05
+          },
+          "h25_sub": {
+            "freq_hz": 698.45,
+            "mid_amp": 2.76,
+            "rel_h1_db": -17.67,
+            "ms_db": -3.28
+          },
+          "h3": {
+            "freq_hz": 831.93,
+            "mid_amp": 5.25,
+            "rel_h1_db": -12.09,
+            "ms_db": -1.41
+          },
+          "h4": {
+            "freq_hz": 1120.23,
+            "mid_amp": 0.74,
+            "rel_h1_db": -29.05,
+            "ms_db": 17.32
+          },
+          "h1_minus_h2_db": 20.09
+        },
+        "t_207.90": {
+          "time_s": 207.9,
+          "f0_hz": 391.11,
+          "note": "G4 (-4c)",
+          "h05_sub": {
+            "freq_hz": 187.39,
+            "mid_amp": 1.45,
+            "rel_h1_db": -11.29,
+            "ms_db": 12.1
+          },
+          "h1": {
+            "freq_hz": 391.11,
+            "mid_amp": 5.32,
+            "ms_db": -6.38
+          },
+          "h15_sub": {
+            "freq_hz": 588.8,
+            "mid_amp": 10.5,
+            "rel_h1_db": 5.9,
+            "ms_db": 7.36
+          },
+          "h2": {
+            "freq_hz": 805.66,
+            "mid_amp": 1.39,
+            "rel_h1_db": -11.68,
+            "ms_db": -8.94
+          },
+          "h25_sub": {
+            "freq_hz": 949.22,
+            "mid_amp": 1.6,
+            "rel_h1_db": -10.45,
+            "ms_db": 5.98
+          },
+          "h3": {
+            "freq_hz": 1176.96,
+            "mid_amp": 0.49,
+            "rel_h1_db": -20.71,
+            "ms_db": 1.4
+          },
+          "h4": {
+            "freq_hz": 1531.24,
+            "mid_amp": 0.46,
+            "rel_h1_db": -21.19,
+            "ms_db": 1.06
+          },
+          "h1_minus_h2_db": 11.66
+        },
+        "t_208.00": {
+          "time_s": 208.0,
+          "f0_hz": 344.06,
+          "note": "F4 (-26c)",
+          "h05_sub": {
+            "freq_hz": 163.41,
+            "mid_amp": 5.32,
+            "rel_h1_db": -25.78,
+            "ms_db": 22.54
+          },
+          "h1": {
+            "freq_hz": 344.06,
+            "mid_amp": 103.5,
+            "ms_db": 31.95
+          },
+          "h15_sub": {
+            "freq_hz": 500.98,
+            "mid_amp": 1.45,
+            "rel_h1_db": -37.08,
+            "ms_db": -1.42
+          },
+          "h2": {
+            "freq_hz": 699.14,
+            "mid_amp": 69.92,
+            "rel_h1_db": -3.41,
+            "ms_db": 28.79
+          },
+          "h25_sub": {
+            "freq_hz": 836.24,
+            "mid_amp": 19.35,
+            "rel_h1_db": -14.56,
+            "ms_db": 0.2
+          },
+          "h3": {
+            "freq_hz": 1038.15,
+            "mid_amp": 25.05,
+            "rel_h1_db": -12.32,
+            "ms_db": 30.75
+          },
+          "h4": {
+            "freq_hz": 1387.35,
+            "mid_amp": 15.18,
+            "rel_h1_db": -16.67,
+            "ms_db": 20.31
+          },
+          "h1_minus_h2_db": 3.41
+        }
+      },
+      "dip_208_35_to_208_90": [
+        {
+          "t_s": 208.35,
+          "full_db": -12.24,
+          "mvox_db": -12.42,
+          "vox_ms_db": 18.6,
+          "low100_350_db": -38.23,
+          "mid350_1500_db": -13.06,
+          "hi1500_4000_db": -23.48,
+          "fric4k_10k_db": -33.22,
+          "peak_120_900_hz": 743.1,
+          "peak_ms_db": 29.6
+        },
+        {
+          "t_s": 208.36,
+          "full_db": -12.36,
+          "mvox_db": -12.56,
+          "vox_ms_db": 18.3,
+          "low100_350_db": -38.41,
+          "mid350_1500_db": -13.21,
+          "hi1500_4000_db": -23.43,
+          "fric4k_10k_db": -33.43,
+          "peak_120_900_hz": 744.7,
+          "peak_ms_db": 25.9
+        },
+        {
+          "t_s": 208.37,
+          "full_db": -12.28,
+          "mvox_db": -12.48,
+          "vox_ms_db": 18.2,
+          "low100_350_db": -38.44,
+          "mid350_1500_db": -13.13,
+          "hi1500_4000_db": -23.17,
+          "fric4k_10k_db": -33.66,
+          "peak_120_900_hz": 747.3,
+          "peak_ms_db": 26.4
+        },
+        {
+          "t_s": 208.38,
+          "full_db": -12.1,
+          "mvox_db": -12.3,
+          "vox_ms_db": 17.1,
+          "low100_350_db": -38.96,
+          "mid350_1500_db": -13.02,
+          "hi1500_4000_db": -23.0,
+          "fric4k_10k_db": -34.07,
+          "peak_120_900_hz": 749.6,
+          "peak_ms_db": 26.1
+        },
+        {
+          "t_s": 208.39,
+          "full_db": -12.19,
+          "mvox_db": -12.42,
+          "vox_ms_db": 16.6,
+          "low100_350_db": -38.26,
+          "mid350_1500_db": -13.23,
+          "hi1500_4000_db": -22.85,
+          "fric4k_10k_db": -33.86,
+          "peak_120_900_hz": 749.7,
+          "peak_ms_db": 26.4
+        },
+        {
+          "t_s": 208.4,
+          "full_db": -12.45,
+          "mvox_db": -12.66,
+          "vox_ms_db": 17.8,
+          "low100_350_db": -38.74,
+          "mid350_1500_db": -13.48,
+          "hi1500_4000_db": -22.69,
+          "fric4k_10k_db": -33.81,
+          "peak_120_900_hz": 749.4,
+          "peak_ms_db": 28.7
+        },
+        {
+          "t_s": 208.41,
+          "full_db": -12.39,
+          "mvox_db": -12.58,
+          "vox_ms_db": 18.6,
+          "low100_350_db": -38.32,
+          "mid350_1500_db": -13.33,
+          "hi1500_4000_db": -22.58,
+          "fric4k_10k_db": -34.12,
+          "peak_120_900_hz": 749.5,
+          "peak_ms_db": 29.0
+        },
+        {
+          "t_s": 208.42,
+          "full_db": -12.28,
+          "mvox_db": -12.48,
+          "vox_ms_db": 18.3,
+          "low100_350_db": -38.05,
+          "mid350_1500_db": -13.23,
+          "hi1500_4000_db": -22.45,
+          "fric4k_10k_db": -33.68,
+          "peak_120_900_hz": 748.9,
+          "peak_ms_db": 25.2
+        },
+        {
+          "t_s": 208.43,
+          "full_db": -12.51,
+          "mvox_db": -12.73,
+          "vox_ms_db": 18.1,
+          "low100_350_db": -38.26,
+          "mid350_1500_db": -13.53,
+          "hi1500_4000_db": -22.66,
+          "fric4k_10k_db": -32.33,
+          "peak_120_900_hz": 748.3,
+          "peak_ms_db": 22.9
+        },
+        {
+          "t_s": 208.44,
+          "full_db": -12.88,
+          "mvox_db": -13.14,
+          "vox_ms_db": 17.7,
+          "low100_350_db": -37.28,
+          "mid350_1500_db": -13.99,
+          "hi1500_4000_db": -22.92,
+          "fric4k_10k_db": -32.08,
+          "peak_120_900_hz": 746.3,
+          "peak_ms_db": 22.2
+        },
+        {
+          "t_s": 208.45,
+          "full_db": -12.89,
+          "mvox_db": -13.15,
+          "vox_ms_db": 17.8,
+          "low100_350_db": -36.41,
+          "mid350_1500_db": -13.94,
+          "hi1500_4000_db": -22.92,
+          "fric4k_10k_db": -32.31,
+          "peak_120_900_hz": 743.2,
+          "peak_ms_db": 23.8
+        },
+        {
+          "t_s": 208.46,
+          "full_db": -12.8,
+          "mvox_db": -13.05,
+          "vox_ms_db": 18.1,
+          "low100_350_db": -35.43,
+          "mid350_1500_db": -13.84,
+          "hi1500_4000_db": -22.84,
+          "fric4k_10k_db": -31.87,
+          "peak_120_900_hz": 738.9,
+          "peak_ms_db": 28.1
+        },
+        {
+          "t_s": 208.47,
+          "full_db": -12.73,
+          "mvox_db": -13.1,
+          "vox_ms_db": 17.9,
+          "low100_350_db": -35.3,
+          "mid350_1500_db": -13.9,
+          "hi1500_4000_db": -22.27,
+          "fric4k_10k_db": -29.06,
+          "peak_120_900_hz": 734.9,
+          "peak_ms_db": 34.8
+        },
+        {
+          "t_s": 208.48,
+          "full_db": -12.48,
+          "mvox_db": -13.05,
+          "vox_ms_db": 18.1,
+          "low100_350_db": -33.54,
+          "mid350_1500_db": -13.93,
+          "hi1500_4000_db": -21.31,
+          "fric4k_10k_db": -26.65,
+          "peak_120_900_hz": 732.0,
+          "peak_ms_db": 35.7
+        },
+        {
+          "t_s": 208.49,
+          "full_db": -13.24,
+          "mvox_db": -14.14,
+          "vox_ms_db": 15.9,
+          "low100_350_db": -30.85,
+          "mid350_1500_db": -15.3,
+          "hi1500_4000_db": -21.54,
+          "fric4k_10k_db": -25.6,
+          "peak_120_900_hz": 727.9,
+          "peak_ms_db": 32.7
+        },
+        {
+          "t_s": 208.5,
+          "full_db": -14.97,
+          "mvox_db": -16.99,
+          "vox_ms_db": 11.7,
+          "low100_350_db": -26.69,
+          "mid350_1500_db": -19.0,
+          "hi1500_4000_db": -24.21,
+          "fric4k_10k_db": -25.07,
+          "peak_120_900_hz": 350.2,
+          "peak_ms_db": 36.8
+        },
+        {
+          "t_s": 208.51,
+          "full_db": -15.21,
+          "mvox_db": -18.2,
+          "vox_ms_db": 10.4,
+          "low100_350_db": -24.21,
+          "mid350_1500_db": -21.65,
+          "hi1500_4000_db": -27.14,
+          "fric4k_10k_db": -24.62,
+          "peak_120_900_hz": 351.7,
+          "peak_ms_db": 35.3
+        },
+        {
+          "t_s": 208.52,
+          "full_db": -14.75,
+          "mvox_db": -17.75,
+          "vox_ms_db": 11.2,
+          "low100_350_db": -22.41,
+          "mid350_1500_db": -21.86,
+          "hi1500_4000_db": -26.53,
+          "fric4k_10k_db": -24.84,
+          "peak_120_900_hz": 348.1,
+          "peak_ms_db": 32.7
+        },
+        {
+          "t_s": 208.53,
+          "full_db": -15.5,
+          "mvox_db": -19.31,
+          "vox_ms_db": 10.3,
+          "low100_350_db": -21.34,
+          "mid350_1500_db": -24.53,
+          "hi1500_4000_db": -26.39,
+          "fric4k_10k_db": -25.45,
+          "peak_120_900_hz": 336.0,
+          "peak_ms_db": 31.4
+        },
+        {
+          "t_s": 208.54,
+          "full_db": -16.99,
+          "mvox_db": -22.29,
+          "vox_ms_db": 8.2,
+          "low100_350_db": -22.62,
+          "mid350_1500_db": -27.83,
+          "hi1500_4000_db": -25.3,
+          "fric4k_10k_db": -24.9,
+          "peak_120_900_hz": 306.2,
+          "peak_ms_db": 33.4
+        },
+        {
+          "t_s": 208.55,
+          "full_db": -18.48,
+          "mvox_db": -24.23,
+          "vox_ms_db": 5.8,
+          "low100_350_db": -27.32,
+          "mid350_1500_db": -28.87,
+          "hi1500_4000_db": -24.78,
+          "fric4k_10k_db": -24.85,
+          "peak_120_900_hz": 277.5,
+          "peak_ms_db": 31.6
+        },
+        {
+          "t_s": 208.56,
+          "full_db": -19.16,
+          "mvox_db": -24.91,
+          "vox_ms_db": 5.3,
+          "low100_350_db": -37.07,
+          "mid350_1500_db": -30.25,
+          "hi1500_4000_db": -24.82,
+          "fric4k_10k_db": -24.85,
+          "peak_120_900_hz": 469.8,
+          "peak_ms_db": 2.4
+        },
+        {
+          "t_s": 208.57,
+          "full_db": -19.1,
+          "mvox_db": -25.39,
+          "vox_ms_db": 4.9,
+          "low100_350_db": -41.38,
+          "mid350_1500_db": -31.75,
+          "hi1500_4000_db": -24.61,
+          "fric4k_10k_db": -25.06,
+          "peak_120_900_hz": 413.2,
+          "peak_ms_db": 3.0
+        },
+        {
+          "t_s": 208.58,
+          "full_db": -18.95,
+          "mvox_db": -25.8,
+          "vox_ms_db": 4.0,
+          "low100_350_db": -43.31,
+          "mid350_1500_db": -32.2,
+          "hi1500_4000_db": -24.84,
+          "fric4k_10k_db": -24.72,
+          "peak_120_900_hz": 417.2,
+          "peak_ms_db": 2.0
+        },
+        {
+          "t_s": 208.59,
+          "full_db": -19.1,
+          "mvox_db": -26.07,
+          "vox_ms_db": 3.2,
+          "low100_350_db": -43.01,
+          "mid350_1500_db": -31.88,
+          "hi1500_4000_db": -25.6,
+          "fric4k_10k_db": -24.32,
+          "peak_120_900_hz": 451.8,
+          "peak_ms_db": 4.5
+        },
+        {
+          "t_s": 208.6,
+          "full_db": -19.44,
+          "mvox_db": -25.63,
+          "vox_ms_db": 3.9,
+          "low100_350_db": -44.29,
+          "mid350_1500_db": -29.68,
+          "hi1500_4000_db": -26.31,
+          "fric4k_10k_db": -24.43,
+          "peak_120_900_hz": 469.3,
+          "peak_ms_db": 6.2
+        },
+        {
+          "t_s": 208.61,
+          "full_db": -19.66,
+          "mvox_db": -25.98,
+          "vox_ms_db": 4.3,
+          "low100_350_db": -47.33,
+          "mid350_1500_db": -29.35,
+          "hi1500_4000_db": -26.96,
+          "fric4k_10k_db": -24.8,
+          "peak_120_900_hz": 479.9,
+          "peak_ms_db": 5.9
+        },
+        {
+          "t_s": 208.62,
+          "full_db": -20.13,
+          "mvox_db": -26.53,
+          "vox_ms_db": 4.6,
+          "low100_350_db": -48.78,
+          "mid350_1500_db": -31.33,
+          "hi1500_4000_db": -26.33,
+          "fric4k_10k_db": -25.35,
+          "peak_120_900_hz": 485.9,
+          "peak_ms_db": 4.5
+        },
+        {
+          "t_s": 208.63,
+          "full_db": -20.36,
+          "mvox_db": -26.69,
+          "vox_ms_db": 5.2,
+          "low100_350_db": -47.9,
+          "mid350_1500_db": -33.04,
+          "hi1500_4000_db": -25.85,
+          "fric4k_10k_db": -25.47,
+          "peak_120_900_hz": 500.8,
+          "peak_ms_db": 3.9
+        },
+        {
+          "t_s": 208.64,
+          "full_db": -20.67,
+          "mvox_db": -26.84,
+          "vox_ms_db": 4.0,
+          "low100_350_db": -48.08,
+          "mid350_1500_db": -31.77,
+          "hi1500_4000_db": -26.79,
+          "fric4k_10k_db": -26.67,
+          "peak_120_900_hz": 462.4,
+          "peak_ms_db": -0.4
+        },
+        {
+          "t_s": 208.65,
+          "full_db": -20.66,
+          "mvox_db": -26.68,
+          "vox_ms_db": 4.5,
+          "low100_350_db": -50.5,
+          "mid350_1500_db": -30.48,
+          "hi1500_4000_db": -26.8,
+          "fric4k_10k_db": -27.02,
+          "peak_120_900_hz": 480.9,
+          "peak_ms_db": 2.8
+        },
+        {
+          "t_s": 208.66,
+          "full_db": -20.0,
+          "mvox_db": -26.42,
+          "vox_ms_db": 5.8,
+          "low100_350_db": -50.32,
+          "mid350_1500_db": -30.24,
+          "hi1500_4000_db": -26.45,
+          "fric4k_10k_db": -27.12,
+          "peak_120_900_hz": 473.7,
+          "peak_ms_db": 2.3
+        },
+        {
+          "t_s": 208.67,
+          "full_db": -19.73,
+          "mvox_db": -26.63,
+          "vox_ms_db": 5.3,
+          "low100_350_db": -49.02,
+          "mid350_1500_db": -31.17,
+          "hi1500_4000_db": -26.66,
+          "fric4k_10k_db": -26.74,
+          "peak_120_900_hz": 458.9,
+          "peak_ms_db": -0.2
+        },
+        {
+          "t_s": 208.68,
+          "full_db": -19.72,
+          "mvox_db": -27.65,
+          "vox_ms_db": 4.1,
+          "low100_350_db": -49.16,
+          "mid350_1500_db": -32.85,
+          "hi1500_4000_db": -27.57,
+          "fric4k_10k_db": -26.54,
+          "peak_120_900_hz": 460.4,
+          "peak_ms_db": -1.1
+        },
+        {
+          "t_s": 208.69,
+          "full_db": -19.57,
+          "mvox_db": -27.68,
+          "vox_ms_db": 4.2,
+          "low100_350_db": -48.76,
+          "mid350_1500_db": -33.24,
+          "hi1500_4000_db": -27.05,
+          "fric4k_10k_db": -27.32,
+          "peak_120_900_hz": 471.1,
+          "peak_ms_db": 1.0
+        },
+        {
+          "t_s": 208.7,
+          "full_db": -19.67,
+          "mvox_db": -27.7,
+          "vox_ms_db": 4.0,
+          "low100_350_db": -49.95,
+          "mid350_1500_db": -33.53,
+          "hi1500_4000_db": -26.86,
+          "fric4k_10k_db": -27.14,
+          "peak_120_900_hz": 473.5,
+          "peak_ms_db": 1.5
+        },
+        {
+          "t_s": 208.71,
+          "full_db": -19.58,
+          "mvox_db": -27.48,
+          "vox_ms_db": 4.5,
+          "low100_350_db": -49.72,
+          "mid350_1500_db": -31.35,
+          "hi1500_4000_db": -28.06,
+          "fric4k_10k_db": -25.7,
+          "peak_120_900_hz": 475.9,
+          "peak_ms_db": 3.2
+        },
+        {
+          "t_s": 208.72,
+          "full_db": -19.5,
+          "mvox_db": -27.72,
+          "vox_ms_db": 4.4,
+          "low100_350_db": -48.48,
+          "mid350_1500_db": -31.95,
+          "hi1500_4000_db": -28.08,
+          "fric4k_10k_db": -24.76,
+          "peak_120_900_hz": 476.4,
+          "peak_ms_db": 1.1
+        },
+        {
+          "t_s": 208.73,
+          "full_db": -19.6,
+          "mvox_db": -28.44,
+          "vox_ms_db": 3.8,
+          "low100_350_db": -48.72,
+          "mid350_1500_db": -33.7,
+          "hi1500_4000_db": -28.15,
+          "fric4k_10k_db": -24.49,
+          "peak_120_900_hz": 415.1,
+          "peak_ms_db": 0.3
+        },
+        {
+          "t_s": 208.74,
+          "full_db": -19.17,
+          "mvox_db": -24.57,
+          "vox_ms_db": 7.6,
+          "low100_350_db": -33.5,
+          "mid350_1500_db": -27.49,
+          "hi1500_4000_db": -28.51,
+          "fric4k_10k_db": -25.12,
+          "peak_120_900_hz": 389.3,
+          "peak_ms_db": 11.5
+        },
+        {
+          "t_s": 208.75,
+          "full_db": -16.96,
+          "mvox_db": -19.24,
+          "vox_ms_db": 13.3,
+          "low100_350_db": -29.82,
+          "mid350_1500_db": -21.39,
+          "hi1500_4000_db": -27.01,
+          "fric4k_10k_db": -25.92,
+          "peak_120_900_hz": 378.0,
+          "peak_ms_db": 26.7
+        },
+        {
+          "t_s": 208.76,
+          "full_db": -14.71,
+          "mvox_db": -15.97,
+          "vox_ms_db": 16.5,
+          "low100_350_db": -30.5,
+          "mid350_1500_db": -17.28,
+          "hi1500_4000_db": -25.43,
+          "fric4k_10k_db": -25.85,
+          "peak_120_900_hz": 387.3,
+          "peak_ms_db": 26.0
+        },
+        {
+          "t_s": 208.77,
+          "full_db": -13.46,
+          "mvox_db": -14.28,
+          "vox_ms_db": 17.9,
+          "low100_350_db": -33.39,
+          "mid350_1500_db": -15.16,
+          "hi1500_4000_db": -23.44,
+          "fric4k_10k_db": -26.53,
+          "peak_120_900_hz": 396.4,
+          "peak_ms_db": 22.1
+        },
+        {
+          "t_s": 208.78,
+          "full_db": -12.51,
+          "mvox_db": -13.03,
+          "vox_ms_db": 20.2,
+          "low100_350_db": -35.58,
+          "mid350_1500_db": -13.7,
+          "hi1500_4000_db": -22.51,
+          "fric4k_10k_db": -27.38,
+          "peak_120_900_hz": 794.9,
+          "peak_ms_db": 32.2
+        },
+        {
+          "t_s": 208.79,
+          "full_db": -11.75,
+          "mvox_db": -12.12,
+          "vox_ms_db": 21.4,
+          "low100_350_db": -37.52,
+          "mid350_1500_db": -12.66,
+          "hi1500_4000_db": -22.15,
+          "fric4k_10k_db": -27.99,
+          "peak_120_900_hz": 790.8,
+          "peak_ms_db": 29.6
+        },
+        {
+          "t_s": 208.8,
+          "full_db": -11.55,
+          "mvox_db": -11.88,
+          "vox_ms_db": 20.5,
+          "low100_350_db": -39.11,
+          "mid350_1500_db": -12.37,
+          "hi1500_4000_db": -21.47,
+          "fric4k_10k_db": -28.43,
+          "peak_120_900_hz": 783.4,
+          "peak_ms_db": 26.7
+        },
+        {
+          "t_s": 208.81,
+          "full_db": -11.55,
+          "mvox_db": -11.85,
+          "vox_ms_db": 20.8,
+          "low100_350_db": -39.63,
+          "mid350_1500_db": -12.38,
+          "hi1500_4000_db": -21.3,
+          "fric4k_10k_db": -27.97,
+          "peak_120_900_hz": 774.0,
+          "peak_ms_db": 26.2
+        },
+        {
+          "t_s": 208.82,
+          "full_db": -11.82,
+          "mvox_db": -12.11,
+          "vox_ms_db": 22.0,
+          "low100_350_db": -38.92,
+          "mid350_1500_db": -12.68,
+          "hi1500_4000_db": -21.51,
+          "fric4k_10k_db": -27.7,
+          "peak_120_900_hz": 766.5,
+          "peak_ms_db": 29.7
+        },
+        {
+          "t_s": 208.83,
+          "full_db": -12.36,
+          "mvox_db": -12.68,
+          "vox_ms_db": 22.8,
+          "low100_350_db": -38.44,
+          "mid350_1500_db": -13.3,
+          "hi1500_4000_db": -21.78,
+          "fric4k_10k_db": -27.85,
+          "peak_120_900_hz": 760.0,
+          "peak_ms_db": 39.5
+        },
+        {
+          "t_s": 208.84,
+          "full_db": -12.68,
+          "mvox_db": -13.09,
+          "vox_ms_db": 22.3,
+          "low100_350_db": -37.34,
+          "mid350_1500_db": -13.82,
+          "hi1500_4000_db": -21.89,
+          "fric4k_10k_db": -27.03,
+          "peak_120_900_hz": 751.9,
+          "peak_ms_db": 36.5
+        },
+        {
+          "t_s": 208.85,
+          "full_db": -13.12,
+          "mvox_db": -13.64,
+          "vox_ms_db": 21.2,
+          "low100_350_db": -35.36,
+          "mid350_1500_db": -14.35,
+          "hi1500_4000_db": -22.27,
+          "fric4k_10k_db": -25.91,
+          "peak_120_900_hz": 740.3,
+          "peak_ms_db": 26.5
+        },
+        {
+          "t_s": 208.86,
+          "full_db": -13.75,
+          "mvox_db": -14.32,
+          "vox_ms_db": 19.8,
+          "low100_350_db": -33.1,
+          "mid350_1500_db": -15.1,
+          "hi1500_4000_db": -22.31,
+          "fric4k_10k_db": -26.49,
+          "peak_120_900_hz": 724.0,
+          "peak_ms_db": 28.3
+        },
+        {
+          "t_s": 208.87,
+          "full_db": -13.7,
+          "mvox_db": -14.26,
+          "vox_ms_db": 20.2,
+          "low100_350_db": -31.87,
+          "mid350_1500_db": -15.12,
+          "hi1500_4000_db": -22.38,
+          "fric4k_10k_db": -27.52,
+          "peak_120_900_hz": 713.9,
+          "peak_ms_db": 34.0
+        },
+        {
+          "t_s": 208.88,
+          "full_db": -13.62,
+          "mvox_db": -14.2,
+          "vox_ms_db": 22.0,
+          "low100_350_db": -31.8,
+          "mid350_1500_db": -14.94,
+          "hi1500_4000_db": -23.0,
+          "fric4k_10k_db": -27.15,
+          "peak_120_900_hz": 711.4,
+          "peak_ms_db": 27.4
+        },
+        {
+          "t_s": 208.89,
+          "full_db": -13.2,
+          "mvox_db": -13.72,
+          "vox_ms_db": 23.7,
+          "low100_350_db": -32.43,
+          "mid350_1500_db": -14.39,
+          "hi1500_4000_db": -22.8,
+          "fric4k_10k_db": -27.33,
+          "peak_120_900_hz": 714.0,
+          "peak_ms_db": 28.9
+        },
+        {
+          "t_s": 208.9,
+          "full_db": -12.07,
+          "mvox_db": -12.45,
+          "vox_ms_db": 24.7,
+          "low100_350_db": -32.95,
+          "mid350_1500_db": -13.02,
+          "hi1500_4000_db": -22.14,
+          "fric4k_10k_db": -27.42,
+          "peak_120_900_hz": 720.6,
+          "peak_ms_db": 35.0
+        }
+      ],
+      "dip_min_full": {
+        "t_s": 208.64,
+        "full_db": -20.67,
+        "mvox_db": -26.84,
+        "vox_ms_db": 4.0,
+        "low100_350_db": -48.08,
+        "mid350_1500_db": -31.77,
+        "hi1500_4000_db": -26.79,
+        "fric4k_10k_db": -26.67,
+        "peak_120_900_hz": 462.4,
+        "peak_ms_db": -0.4
+      },
+      "dip_min_mvox": {
+        "t_s": 208.73,
+        "full_db": -19.6,
+        "mvox_db": -28.44,
+        "vox_ms_db": 3.8,
+        "low100_350_db": -48.72,
+        "mid350_1500_db": -33.7,
+        "hi1500_4000_db": -28.15,
+        "fric4k_10k_db": -24.49,
+        "peak_120_900_hz": 415.1,
+        "peak_ms_db": 0.3
+      },
+      "dip_min_low": {
+        "t_s": 208.65,
+        "full_db": -20.66,
+        "mvox_db": -26.68,
+        "vox_ms_db": 4.5,
+        "low100_350_db": -50.5,
+        "mid350_1500_db": -30.48,
+        "hi1500_4000_db": -26.8,
+        "fric4k_10k_db": -27.02,
+        "peak_120_900_hz": 480.9,
+        "peak_ms_db": 2.8
+      }
+    },
+    "fresh_take_recheck": [
+      {
+        "pair": "L10_vs_L24",
+        "indep_max_abs_r": 0.1025,
+        "indep_signed_r": -0.1025,
+        "verdict": "FRESH_TAKE"
+      },
+      {
+        "pair": "L11a_vs_L25a",
+        "indep_max_abs_r": 0.2102,
+        "indep_signed_r": 0.2102,
+        "verdict": "FRESH_TAKE"
+      },
+      {
+        "pair": "L12_vs_L26",
+        "indep_max_abs_r": 0.1153,
+        "indep_signed_r": 0.1153,
+        "verdict": "FRESH_TAKE"
+      },
+      {
+        "pair": "L13_vs_L27",
+        "indep_max_abs_r": 0.2385,
+        "indep_signed_r": 0.2385,
+        "verdict": "FRESH_TAKE"
+      },
+      {
+        "pair": "L14_vs_L28",
+        "indep_max_abs_r": 0.2206,
+        "indep_signed_r": 0.2206,
+        "verdict": "FRESH_TAKE"
+      },
+      {
+        "pair": "L15_vs_L29",
+        "indep_max_abs_r": 0.1269,
+        "indep_signed_r": -0.1269,
+        "verdict": "FRESH_TAKE"
+      },
+      {
+        "pair": "L01a_vs_L22",
+        "indep_max_abs_r": 0.1635,
+        "indep_signed_r": -0.1635,
+        "verdict": "FRESH_TAKE"
+      },
+      {
+        "pair": "L22_vs_L23",
+        "indep_max_abs_r": 0.1159,
+        "indep_signed_r": -0.1159,
+        "verdict": "FRESH_TAKE"
+      },
+      {
+        "pair": "L10a_vs_L24a",
+        "indep_max_abs_r": 0.1086,
+        "indep_signed_r": -0.1086,
+        "verdict": "FRESH_TAKE"
+      }
+    ],
+    "stat_tests_recheck": {
+      "f0_median_hz": {
+        "kruskal_H": 11.439,
+        "kruskal_p": 0.009573,
+        "verse_vs_chorus_p": 0.001822,
+        "c1_vs_c2_mean_diff": -0.263,
+        "c1_vs_c2_wilcoxon_p": 1.0
+      },
+      "f0_max_hz": {
+        "kruskal_H": 14.276,
+        "kruskal_p": 0.002552,
+        "verse_vs_chorus_p": 0.000158,
+        "c1_vs_c2_mean_diff": 4.263,
+        "c1_vs_c2_wilcoxon_p": 0.4375
+      },
+      "h1_h2_db": {
+        "kruskal_H": 8.779,
+        "kruskal_p": 0.032378,
+        "verse_vs_chorus_p": 0.004954,
+        "c1_vs_c2_mean_diff": -1.021,
+        "c1_vs_c2_wilcoxon_p": 0.109375
+      },
+      "vocal_rms_rel_db": {
+        "kruskal_H": 1.447,
+        "kruskal_p": 0.69452,
+        "verse_vs_chorus_p": 0.356702,
+        "c1_vs_c2_mean_diff": 0.015,
+        "c1_vs_c2_wilcoxon_p": 0.9375
+      },
+      "mid_side_isolation_db": {
+        "kruskal_H": 21.771,
+        "kruskal_p": 7.3e-05,
+        "verse_vs_chorus_p": 6e-06,
+        "c1_vs_c2_mean_diff": 0.32,
+        "c1_vs_c2_wilcoxon_p": 0.546875
+      }
+    },
+    "live_compliance": {
+      "verified_groups_count": 5,
+      "negative_checks_count": 7,
+      "all_audio_measured_false": true,
+      "audio_measured_flags": [
+        [
+          null,
+          false
+        ],
+        [
+          null,
+          false
+        ],
+        [
+          null,
+          false
+        ],
+        [
+          null,
+          false
+        ],
+        [
+          null,
+          false
+        ]
+      ]
+    }
+  },
+  "module1_group_X1_X2": {
+    "x1_count": 34,
+    "x1_unique": 34,
+    "x2_count": 72,
+    "x2_unique": 72,
+    "intersection_count": 12,
+    "intersection_ids": [
+      "1881718396087046439",
+      "1922957600427028815",
+      "1924374465171042356",
+      "1928396140594020814",
+      "1929870684936917255",
+      "1930957845744280032",
+      "1932407397986836759",
+      "1934581724358254766",
+      "1937118439677809024",
+      "1938567996248563764",
+      "1947627695388454933",
+      "1948352469270155636"
+    ],
+    "x1_only_count": 22,
+    "x1_only_ids": [
+      "1787393629193220235",
+      "1857042476239913102",
+      "1866473888722681876",
+      "1866479843711520800",
+      "1885316095256740226",
+      "1885690333109084595",
+      "1917414398379065377",
+      "1917429902242111513",
+      "1917452388312703102",
+      "1923209905818960143",
+      "1924118574698033483",
+      "1924123955230912737",
+      "1924652969213231141",
+      "1924736857952420182",
+      "1924801174500475042",
+      "1924825439731908668",
+      "1926246930037792955",
+      "1926609320751358286",
+      "1927176271252873705",
+      "1927333967285703092",
+      "1928058754861531262",
+      "1938198056144671155"
+    ],
+    "x2_only_count": 60,
+    "union_unique_count": 94,
+    "x1_only_notable": [
+      {
+        "status_id": "1787393629193220235",
+        "author_handle": "suisei_hosimati",
+        "date_jst": "2024-05-06 17:07:04 JST",
+        "text_preview": "本日の収録終わった‼️\nいいかんじになんとかなった✌️\nさんきゅーいのたっく。。。"
+      },
+      {
+        "status_id": "1857042476239913102",
+        "author_handle": "suisei_hosimati",
+        "date_jst": "2024-11-14 21:46:43 JST",
+        "text_preview": "◤￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n　「星街すいせい」初の日本武道館公演\n　　Hoshimachi Suisei 日本武道館 Live\n　　　　“SuperNova” 開催決"
+      },
+      {
+        "status_id": "1866473888722681876",
+        "author_handle": "suisei_hosimati",
+        "date_jst": "2024-12-10 22:23:47 JST",
+        "text_preview": "🌟 3rdアルバム『新星目録』 🌟\n\n／\n 1/22（水）発売！\n 収録楽曲情報を一挙公開💿\n 豪華コンポーザー揃いの革命的な一枚✨\n＼\n\n🔽予約はこちら🔽\nhttps://cov"
+      },
+      {
+        "status_id": "1866479843711520800",
+        "author_handle": "suisei_hosimati",
+        "date_jst": "2024-12-10 22:47:26 JST",
+        "text_preview": "そうなんです…………初の…………作曲をしました…………ド緊張🫨\n\nｲﾉﾀｯｸにたくさん助けられました！\nありがとうTAKU INOUE！😭"
+      },
+      {
+        "status_id": "1885316095256740226",
+        "author_handle": "suisei_hosimati",
+        "date_jst": "2025-01-31 22:15:59 JST",
+        "text_preview": "明日はついに日本武道館ライブだ！\n星街すいせい史に新しい歴史を刻めるように頑張ります✨\n\n#かけめぐるほしまち参戦 でライブ前夜のみんなの様子ツイートしてくれたら見ながら寝ます🛌"
+      },
+      {
+        "status_id": "1885690333109084595",
+        "author_handle": "suisei_hosimati",
+        "date_jst": "2025-02-01 23:03:04 JST",
+        "text_preview": "☄️#かけめぐるほしまち☄️\n\nここから先の道も、一緒に‼️"
+      },
+      {
+        "status_id": "1917414398379065377",
+        "author_handle": "hololivetv",
+        "date_jst": "2025-04-30 12:03:11 JST",
+        "text_preview": "⋰\n#星街すいせい と音楽の軌跡をたどる初の単独展覧会\n* `★:☄𝚂𝚄𝙸𝚂𝙴𝙸 𝙰𝚁𝙲𝙷𝙸𝚅𝙴𝚂☄°☆・°\n池袋PARCO、名古屋PARCOにて開催決定✨\n⋱\n\n初配信から約7年"
+      },
+      {
+        "status_id": "1917429902242111513",
+        "author_handle": "suisei_hosimati",
+        "date_jst": "2025-04-30 13:04:47 JST",
+        "text_preview": "⋰\n#星街すいせい と音楽の軌跡をたどる初の単独展覧会\n`★:☄️𝚂𝚄𝙸𝚂𝙴𝙸 𝙰𝚁𝙲𝙷𝙸𝚅𝙴𝚂☄️°☆・°\n池袋PARCO、名古屋PARCOにて開催決定✨\n⋱\n\n会場では「綺麗事"
+      },
+      {
+        "status_id": "1917452388312703102",
+        "author_handle": "suisei_hosimati",
+        "date_jst": "2025-04-30 14:34:08 JST",
+        "text_preview": "ということで、「綺麗事」MV出ます✨\n\n大好きなCloverWorksさんにMVを手掛けていただけるのがとても嬉しい❣️\n\nすいちゃんが休んでる間も色んな方たちが頑張ってくれてまし"
+      },
+      {
+        "status_id": "1923209905818960143",
+        "author_handle": "suisei_hosimati",
+        "date_jst": "2025-05-16 11:52:27 JST",
+        "text_preview": "⋰\n　☄️𝚂𝚄𝙸𝚂𝙴𝙸 𝙰𝚁𝙲𝙷𝙸𝚅𝙴𝚂☄️\n　池袋パルコにて今日からスタート✨\n⋱\n\nCloverWorksさん制作の「綺麗事」のMV先行公開はもちろん、たくさん楽しんでもらえる"
+      },
+      {
+        "status_id": "1924118574698033483",
+        "author_handle": "suisei_hosimati",
+        "date_jst": "2025-05-19 00:03:11 JST",
+        "text_preview": "今日で事務所加入して\n6周年になりました✅\nBIG 感謝 ！！！！！！！\n\n▼本日のスケジュール▼\n19:00新3D衣装お披露目👗\n20:00新MV「綺麗事」公開📽️\n\nよろしくお"
+      },
+      {
+        "status_id": "1924123955230912737",
+        "author_handle": "suisei_hosimati",
+        "date_jst": "2025-05-19 00:24:34 JST",
+        "text_preview": "🌟配信情報🌟\n\n5月19日 🕖 19時から！\n👗新3D衣装お披露目 in VRC👗\n\n二ヶ月の休暇から、、、\n新衣装引っ提げて舞い戻ります‼️\n告知もたくさんあるよ〜✨\n\n🔽待機所"
+      },
+      {
+        "status_id": "1924652969213231141",
+        "author_handle": "anon_community_03",
+        "date_jst": "2025-05-20 11:26:40 JST",
+        "text_preview": "綺麗事/星街すいせい　\n#ほしまちぎゃらりー"
+      },
+      {
+        "status_id": "1924736857952420182",
+        "author_handle": "anon_community_02",
+        "date_jst": "2025-05-20 17:00:01 JST",
+        "text_preview": "『綺麗事』 ワタシ\n #ほしまちぎゃらりー"
+      },
+      {
+        "status_id": "1924801174500475042",
+        "author_handle": "CLW_Sakuga",
+        "date_jst": "2025-05-20 21:15:35 JST",
+        "text_preview": "☄️#星街すいせい さん「綺麗事」MV\n作画スタッフ紹介💡\n\n原画：後久桃子（2023年入社）\n担当シーン：すいせいさんが駅階段を登るところから、もう1人のすいせいさんが振り返ると"
+      },
+      {
+        "status_id": "1924825439731908668",
+        "author_handle": "anon_community_01",
+        "date_jst": "2025-05-20 22:52:01 JST",
+        "text_preview": "綺麗事のMV改めてこの辺の表情が癖すぎる…w\nすいちゃんが普段見せる表情ではないんやけど^^;\ncloverworksさんほんといい仕事するわ。\n\nあと、初見時はアイドル衣装のビジ"
+      },
+      {
+        "status_id": "1926246930037792955",
+        "author_handle": "CLW_Sakuga",
+        "date_jst": "2025-05-24 21:00:30 JST",
+        "text_preview": "☄️#星街すいせい さん「綺麗事」MV\n作画スタッフ紹介💡\n\n原画：岡本敦紀（2022年入社）\n担当シーン：部屋で落ち込むすいせいさん一連と、銀杏並木で対面する2人のすいせいさんの"
+      },
+      {
+        "status_id": "1926609320751358286",
+        "author_handle": "CLW_Sakuga",
+        "date_jst": "2025-05-25 21:00:31 JST",
+        "text_preview": "☄️#星街すいせい さん「綺麗事」MV\n\n「綺麗事」にて原画を担当した岡本敦紀さんからの\nファンアートをご紹介します！\n\n#ほしまちぎゃらりー\n\n#SUISEIARCHIVES\n#"
+      },
+      {
+        "status_id": "1927176271252873705",
+        "author_handle": "anon_community_04",
+        "date_jst": "2025-05-27 10:33:22 JST",
+        "text_preview": "綺麗事を吐くその口が"
+      },
+      {
+        "status_id": "1927333967285703092",
+        "author_handle": "CLW_Sakuga",
+        "date_jst": "2025-05-27 21:00:00 JST",
+        "text_preview": "☄️#星街すいせい さん「綺麗事」MV\n作画スタッフ紹介💡\n\n原画：庄司瑠香（2023年入社）\n担当シーン：陸橋下からもう1人のすいせいさんを追いかけていくシーン\n\nコメント📝\n色"
+      },
+      {
+        "status_id": "1928058754861531262",
+        "author_handle": "CLW_Sakuga",
+        "date_jst": "2025-05-29 21:00:03 JST",
+        "text_preview": "☄️#星街すいせい さん「綺麗事」MV\n作画スタッフ紹介💡\n\n原画：坂田陽斗（2024年入社）\n担当シーン：電話ボックスのイメージ空間からもう1人のすいせいさんが踊って回るところま"
+      },
+      {
+        "status_id": "1938198056144671155",
+        "author_handle": "CloverWorks",
+        "date_jst": "2025-06-26 20:30:01 JST",
+        "text_preview": "／\n📢名古屋会場 明日から‼\n＼\n\nいよいよ明日6/27(金)から #SUISEIARCHIVES の名古屋会場が開催🎊\n会場物販では引き続き #CloverWorks による「綺"
+      }
+    ],
+    "x2_snowflake_audit": {
+      "total_checked": 72,
+      "utc_mismatch_gt65s_count": 0,
+      "jst_mismatch_gt65s_count": 0,
+      "max_utc_diff_s": 0.97,
+      "utc_mismatches": [],
+      "jst_mismatches": []
+    },
+    "x2_live_fxtwitter_check": {
+      "total_sampled": 19,
+      "http_200_count": 19,
+      "handle_match_count": 19,
+      "text_core_match_count": 19,
+      "details": [
+        {
+          "status_id": "1866466390460535140",
+          "in_x2": true,
+          "in_x1": false,
+          "http_status": 200,
+          "rec_handle": "ino_tac",
+          "fx_handle": "ino_tac",
+          "handle_match": true,
+          "text_core_match": true,
+          "fx_text_preview": "1/22(水)発売の星街すいせい3rd AL「新星目録」、\n\nM11【綺麗事】\n\nアレンジしました！\nすいせいさん仕事はStellar Stellarぶりですが、\n今回はすいせいさんご本人の作詞作曲、ガチです\nめっちょいい曲なのでお楽しみに",
+          "rec_text_preview": "1/22(水)発売の星街すいせい3rd AL「新星目録」、\n\nM11【綺麗事】\n\nアレンジしました！\nすいせいさん仕事はStellar Stellarぶりですが、\n今回はすいせいさんご本人の作詞作曲、ガチです\nめっちょいい曲なのでお楽しみに"
+        },
+        {
+          "status_id": "1924436301836857662",
+          "in_x2": true,
+          "in_x1": false,
+          "http_status": 200,
+          "rec_handle": "ino_tac",
+          "fx_handle": "ino_tac",
+          "handle_match": true,
+          "text_core_match": true,
+          "fx_text_preview": "「綺麗事」、編曲&演奏しました！！ \nすいせいさん初の作詞作曲、\nワンフレーズからスタートしたデモがこんな超大作MVになり感慨深し…\n何卒ッ\n\n作詞/作曲/歌🎤星街すいせい\n編曲/ギター/ベース🎸TAKU INOUE\nギターソロ🎸後藤貴徳\n",
+          "rec_text_preview": "「綺麗事」、編曲&amp;演奏しました！！ \nすいせいさん初の作詞作曲、\nワンフレーズからスタートしたデモがこんな超大作MVになり感慨深し…\n何卒ッ\n\n作詞/作曲/歌🎤星街すいせい\n編曲/ギター/ベース🎸TAKU INOUE\nギターソロ🎸後"
+        },
+        {
+          "status_id": "1882048049394127211",
+          "in_x2": true,
+          "in_x1": false,
+          "http_status": 200,
+          "rec_handle": "ino_tac",
+          "fx_handle": "ino_tac",
+          "handle_match": true,
+          "text_core_match": true,
+          "fx_text_preview": "M11「綺麗事」、編曲しました！！\nすいせいさんの新しい挑戦に立ち会えて恐悦至極！！\nぜひーーッ！！\n\n作詞/作曲/歌🎤星街すいせい\n編曲/ギター/ベース🎸TAKU INOUE\nギターソロ🎸後藤貴徳\nピアノ🎹永山ひろなお\nドラム🥁西浦謙助\n",
+          "rec_text_preview": "M11「綺麗事」、編曲しました！！\nすいせいさんの新しい挑戦に立ち会えて恐悦至極！！\nぜひーーッ！！\n\n作詞/作曲/歌🎤星街すいせい\n編曲/ギター/ベース🎸TAKU INOUE\nギターソロ🎸後藤貴徳\nピアノ🎹永山ひろなお\nドラム🥁西浦謙助\n"
+        },
+        {
+          "status_id": "1882037740440891887",
+          "in_x2": true,
+          "in_x1": false,
+          "http_status": 200,
+          "rec_handle": "team_nagayama",
+          "fx_handle": "team_nagayama",
+          "handle_match": true,
+          "text_core_match": true,
+          "fx_text_preview": "M11 綺麗事\n\nピアノ弾いております〜🎹\nかっちょいいバンドサウンド！楽しんでおくんなまし",
+          "rec_text_preview": "M11 綺麗事\n\nピアノ弾いております〜🎹\nかっちょいいバンドサウンド！楽しんでおくんなまし"
+        },
+        {
+          "status_id": "1881889829056860443",
+          "in_x2": true,
+          "in_x1": false,
+          "http_status": 200,
+          "rec_handle": "Makun441",
+          "fx_handle": "Makun441",
+          "handle_match": true,
+          "text_core_match": true,
+          "fx_text_preview": "星街すいせい\n「新星目録」\n\nM11、綺麗事\n\nRec.Mixさせて頂きました！！👏",
+          "rec_text_preview": "星街すいせい\n「新星目録」\n\nM11、綺麗事\n\nRec.Mixさせて頂きました！！👏"
+        },
+        {
+          "status_id": "1924441224834101293",
+          "in_x2": true,
+          "in_x1": false,
+          "http_status": 200,
+          "rec_handle": "pippi_pinopino",
+          "fx_handle": "pippi_pinopino",
+          "handle_match": true,
+          "text_core_match": true,
+          "fx_text_preview": "星街すいせいさん、そしてTAKU INOUEさん、、、大切な楽曲に起用して頂き、ありがとうございます…感謝しかないです😭😭😭改めまして、ギターソロにて楽曲に参加させて頂きました！！🎸⚡️",
+          "rec_text_preview": "星街すいせいさん、そしてTAKU INOUEさん、、、大切な楽曲に起用して頂き、ありがとうございます…感謝しかないです😭😭😭改めまして、ギターソロにて楽曲に参加させて頂きました！！🎸⚡️"
+        },
+        {
+          "status_id": "1154380953097129984",
+          "in_x2": true,
+          "in_x1": false,
+          "http_status": 200,
+          "rec_handle": "suisei_hosimati",
+          "fx_handle": "suisei_hosimati",
+          "handle_match": true,
+          "text_core_match": true,
+          "fx_text_preview": "㊗🎉チャンネル登録者2万人突破！！🎉㊗\n\n初詣に、今年の目標はチャンネル登録者数2万人だ！って意気込んで７ヶ月、目標を達成できたこと本当にうれしい😳",
+          "rec_text_preview": "㊗🎉チャンネル登録者2万人突破！！🎉㊗\n\n初詣に、今年の目標はチャンネル登録者数2万人だ！って意気込んで７ヶ月、目標を達成できたこと本当にうれしい😳 https://t.co/3fk1VaspCu"
+        },
+        {
+          "status_id": "1154380955739541506",
+          "in_x2": true,
+          "in_x1": false,
+          "http_status": 200,
+          "rec_handle": "suisei_hosimati",
+          "fx_handle": "suisei_hosimati",
+          "handle_match": true,
+          "text_core_match": true,
+          "fx_text_preview": "企業勢になって、個人でやってた時よりも恵まれてるなあと思うことがたくさんあります。でも企業勢になってつらいこともたくさんありました。\nデビューしてから１年と４ヶ月、しんどくってやめようかな、普通に普通な仕事をしようかなって何回も何回も思った",
+          "rec_text_preview": "企業勢になって、個人でやってた時よりも恵まれてるなあと思うことがたくさんあります。でも企業勢になってつらいこともたくさんありました。\nデビューしてから１年と４ヶ月、しんどくってやめようかな、普通に普通な仕事をしようかなって何回も何回も思った"
+        },
+        {
+          "status_id": "1154380956699992065",
+          "in_x2": true,
+          "in_x1": false,
+          "http_status": 200,
+          "rec_handle": "suisei_hosimati",
+          "fx_handle": "suisei_hosimati",
+          "handle_match": true,
+          "text_core_match": true,
+          "fx_text_preview": "に励まされて、あとちょっとだけやるかってあとちょっとを何回も続けて、そして今の私があるんだ。。。🌟\nでも一つ一つの事すべてに全力で挑んでるから、きっとみんなにもそれは伝わってると思う！！\n私はいつでも星街すいせいとして星街すいせいにとって正",
+          "rec_text_preview": "に励まされて、あとちょっとだけやるかってあとちょっとを何回も続けて、そして今の私があるんだ。。。🌟\nでも一つ一つの事すべてに全力で挑んでるから、きっとみんなにもそれは伝わってると思う！！\n私はいつでも星街すいせいとして星街すいせいにとって正"
+        },
+        {
+          "status_id": "1219958906845196288",
+          "in_x2": true,
+          "in_x1": false,
+          "http_status": 200,
+          "rec_handle": "suisei_hosimati",
+          "fx_handle": "suisei_hosimati",
+          "handle_match": true,
+          "text_core_match": true,
+          "fx_text_preview": "しーふしゅみれーたー配信ありがとうございました！！\n\nAランク一回もとれなかったや……やっぱりすいちゃん才能ないのかな……\n\nううん、努力をし続ければなんにだってなれる！！\n諦めずに私はもっともっと高みを目指すんだ……！！！✊\n\n(※泥棒の",
+          "rec_text_preview": "しーふしゅみれーたー配信ありがとうございました！！\n\nAランク一回もとれなかったや……やっぱりすいちゃん才能ないのかな……\n\nううん、努力をし続ければなんにだってなれる！！\n諦めずに私はもっともっと高みを目指すんだ……！！！✊\n\n(※泥棒の"
+        },
+        {
+          "status_id": "1358363429317214208",
+          "in_x2": true,
+          "in_x1": false,
+          "http_status": 200,
+          "rec_handle": "suisei_hosimati",
+          "fx_handle": "suisei_hosimati",
+          "handle_match": true,
+          "text_core_match": true,
+          "fx_text_preview": "マリカダイジェストありがとうございました！！🚕💨\n努力が実らないことなんかざらだけど、努力しなきゃ掴めないもんがある‼️\n#ほしまちすたじお",
+          "rec_text_preview": "マリカダイジェストありがとうございました！！🚕💨\n努力が実らないことなんかざらだけど、努力しなきゃ掴めないもんがある‼️\n#ほしまちすたじお"
+        },
+        {
+          "status_id": "1973323056614613030",
+          "in_x2": true,
+          "in_x1": false,
+          "http_status": 200,
+          "rec_handle": "suisei_hosimati",
+          "fx_handle": "suisei_hosimati",
+          "handle_match": true,
+          "text_core_match": true,
+          "fx_text_preview": "☄️TikTok投稿☄️\n\n綺麗事のライブステージで歌ってみた🎤\nサイリウムキラキラ✨\n\n🔽tiktok🔽\nhttps://vt.tiktok.com/ZSD3314yQ/",
+          "rec_text_preview": "☄️TikTok投稿☄️\n\n綺麗事のライブステージで歌ってみた🎤\nサイリウムキラキラ✨\n\n🔽tiktok🔽\nhttps://t.co/rePyQgDQE6"
+        },
+        {
+          "status_id": "1993140597264466281",
+          "in_x2": true,
+          "in_x1": false,
+          "http_status": 200,
+          "rec_handle": "DAMch_Official",
+          "fx_handle": "DAMch_Official",
+          "handle_match": true,
+          "text_core_match": true,
+          "fx_text_preview": "#DAM年間カラオケランキング2025🎤\n\n【部門別】\n今年発売 VTuber楽曲🏆✨\n\n🥇もうどうなってもいいや\n\n🥈Caramel Pain\n\n🥉綺麗事\n\n星街すいせい(@suisei_hosimati)\n\n詳細はコチラ👇\nhttps:",
+          "rec_text_preview": "#DAM年間カラオケランキング2025🎤\n\n【部門別】\n今年発売 VTuber楽曲🏆✨\n\n🥇もうどうなってもいいや\n\n🥈Caramel Pain\n\n🥉綺麗事\n\n星街すいせい(@suisei_hosimati)\n\n詳細はコチラ👇\nhttps:"
+        },
+        {
+          "status_id": "1924431478621913531",
+          "in_x2": true,
+          "in_x1": false,
+          "http_status": 200,
+          "rec_handle": "CloverWorks",
+          "fx_handle": "CloverWorks",
+          "handle_match": true,
+          "text_core_match": true,
+          "fx_text_preview": "#SUISEIARCHIVES で公開中の\n#星街すいせい さん「綺麗事」MVがYouTubeでも公開されました！\nhttps://www.youtube.com/watch?v=VPhLXeU25KA\n\n会場には、監督の加藤さんやキャラク",
+          "rec_text_preview": "#SUISEIARCHIVES で公開中の\n#星街すいせい さん「綺麗事」MVがYouTubeでも公開されました！\nhttps://t.co/ek3w33j9oQ\n\n会場には、監督の加藤さんやキャラクターデザインの安野さんなどMV制作スタッ"
+        },
+        {
+          "status_id": "1928396140594020814",
+          "in_x2": true,
+          "in_x1": true,
+          "http_status": 200,
+          "rec_handle": "takasemaru919",
+          "fx_handle": "takasemaru919",
+          "handle_match": true,
+          "text_core_match": true,
+          "fx_text_preview": "許可をいただいたので #星街すいせい さんの「綺麗事」MVのステージ衣装デザインを掲載させていただきます！\n1枚目はラフ案で、その他は安野さんのキャラデザに衣装替えという形で描かせていただきました！\n\nぜひMVもご覧ください⭐️\nhttps",
+          "rec_text_preview": "許可をいただいたので #星街すいせい さんの「綺麗事」MVのステージ衣装デザインを掲載させていただきます！\n1枚目はラフ案で、その他は安野さんのキャラデザに衣装替えという形で描かせていただきました！\n\nぜひMVもご覧ください⭐️\nhttps"
+        },
+        {
+          "status_id": "1924434503046766780",
+          "in_x2": true,
+          "in_x1": false,
+          "http_status": 200,
+          "rec_handle": "2940san",
+          "fx_handle": "2940san",
+          "handle_match": true,
+          "text_core_match": true,
+          "fx_text_preview": "星街すいせいさんの『綺麗事』ＭＶ弊社で制作させて頂きました！\n\n画像は一部スタッフの方々です！\n\n画像の枚数制限で載せれずでしたが、音響ご担当頂いたINSPIONエッジさん、八十さん、小島さん、柳川さん、編集周りご担当頂いたイマジカさん。\n",
+          "rec_text_preview": "星街すいせいさんの『綺麗事』ＭＶ弊社で制作させて頂きました！\n\n画像は一部スタッフの方々です！\n\n画像の枚数制限で載せれずでしたが、音響ご担当頂いたINSPIONエッジさん、八十さん、小島さん、柳川さん、編集周りご担当頂いたイマジカさん。\n"
+        },
+        {
+          "status_id": "1882247810625736915",
+          "in_x2": true,
+          "in_x1": false,
+          "http_status": 200,
+          "rec_handle": "KAI_YOU_ed",
+          "fx_handle": "KAI_YOU_ed",
+          "handle_match": true,
+          "text_core_match": true,
+          "fx_text_preview": "星街すいせいが初の自作曲に込めた怒り──完璧主義は「綺麗事」である\nhttps://kai-you.net/article/91524\n\nホロライブの歌姫が、初めて自ら作詞／作曲。3rdアルバム『新星目録』収録曲のテーマを紐解きます🖊",
+          "rec_text_preview": "星街すいせいが初の自作曲に込めた怒り──完璧主義は「綺麗事」である\nhttps://t.co/AEMzzUKbrv\n\nホロライブの歌姫が、初めて自ら作詞／作曲。3rdアルバム『新星目録』収録曲のテーマを紐解きます🖊 https://t.co"
+        },
+        {
+          "status_id": "1924533156444778813",
+          "in_x2": true,
+          "in_x1": false,
+          "http_status": 200,
+          "rec_handle": "anon_community_10",
+          "fx_handle": "anon_community_10",
+          "handle_match": true,
+          "text_core_match": true,
+          "fx_text_preview": "綺麗事MV　本日の考察まとめ\n〇学生街は星街すいせいの夢説 \n・学生街は電話ボックスで私服街に言ったセリフは「また逃げるの」と仮定 \n・電話ボックス、すぐ手に届きそうなのに届かない距離。これも夢を体現している。 \n・電話ボックス、学生街の方",
+          "rec_text_preview": "綺麗事MV　本日の考察まとめ\n〇学生街は星街すいせいの夢説 \n・学生街は電話ボックスで私服街に言ったセリフは「また逃げるの」と仮定 \n・電話ボックス、すぐ手に届きそうなのに届かない距離。これも夢を体現している。 \n・電話ボックス、学生街の方"
+        },
+        {
+          "status_id": "2123984223526924467",
+          "in_x2": true,
+          "in_x1": false,
+          "http_status": 200,
+          "rec_handle": "anon_community_06",
+          "fx_handle": "anon_community_06",
+          "handle_match": true,
+          "text_core_match": true,
+          "fx_text_preview": "星街すいせいのライブレポの代わりに、何とシングル発表する前の曲に思ったことを書いてみました。\nお読みください。\n#星街すいせい #きらめくほしまち\n『だって僕は』は、『綺麗事』の女の子へのアンサーでもある――星街すいせい『Once Upon",
+          "rec_text_preview": "星街すいせいのライブレポの代わりに、何とシングル発表する前の曲に思ったことを書いてみました。\nお読みください。\n#星街すいせい #きらめくほしまち\n『だって僕は』は、『綺麗事』の女の子へのアンサーでもある――星街すいせい『Once Upon"
+        }
+      ]
+    },
+    "x2_author_roles_summary": {
+      "artist": [
+        "suisei_hosimati",
+        "suisei_submati"
+      ],
+      "official": [
+        "DAMch_Official",
+        "hololivetv",
+        "ngparco_gallery",
+        "parco__official",
+        "parco_factory"
+      ],
+      "arranger": [
+        "ino_tac"
+      ],
+      "musician": [
+        "Makun441",
+        "pippi_pinopino",
+        "team_nagayama"
+      ],
+      "community_analyst": [
+        "KAI_YOU_ed",
+        "anon_community_05",
+        "anon_community_06",
+        "anon_community_07",
+        "anon_community_08",
+        "dengekionline",
+        "anon_community_09",
+        "anon_community_10",
+        "anon_community_11",
+        "anon_community_12",
+        "anon_community_13",
+        "anon_community_14"
+      ],
+      "mv_staff": [
+        "2940san",
+        "CLW_Sakuga",
+        "CloverWorks",
+        "atasom",
+        "takasemaru919"
+      ]
+    },
+    "ordinary_users_in_x1": [
+      {
+        "status_id": "1924825439731908668",
+        "author_handle": "anon_community_01",
+        "author_name": "ノクト ☄🏴‍☠️🌫️",
+        "author_role": "公开听众账号（非主创）",
+        "category": "community",
+        "handle_appears_in_md_report": true
+      },
+      {
+        "status_id": "1924652969213231141",
+        "author_handle": "anon_community_03",
+        "author_name": "綾香🎨C109_西2あ25ab（２日目）",
+        "author_role": "公开听众/绘师账号",
+        "category": "community",
+        "handle_appears_in_md_report": true
+      },
+      {
+        "status_id": "1924736857952420182",
+        "author_handle": "anon_community_02",
+        "author_name": "せいこ＠C109 2日目 西2く-04b",
+        "author_role": "公开听众/绘师账号",
+        "category": "community",
+        "handle_appears_in_md_report": true
+      },
+      {
+        "status_id": "1927176271252873705",
+        "author_handle": "anon_community_04",
+        "author_name": "brat🍃C109(水)西2け35a",
+        "author_role": "公开听众/绘师账号",
+        "category": "community",
+        "handle_appears_in_md_report": true
+      }
+    ],
+    "ordinary_users_in_x2": [
+      {
+        "status_id": "1882247810625736915",
+        "author_handle": "KAI_YOU_ed",
+        "author_name": "KAI-YOU（カイユウ）",
+        "author_role": "community_analyst",
+        "category": "community_analysis",
+        "handle_appears_in_md_report": false
+      },
+      {
+        "status_id": "1885723082926792857",
+        "author_handle": "anon_community_09",
+        "author_name": "はな森☁1日目西2あ33ab",
+        "author_role": "community_analyst",
+        "category": "community_analysis",
+        "handle_appears_in_md_report": false
+      },
+      {
+        "status_id": "1885746759252718054",
+        "author_handle": "anon_community_07",
+        "author_name": "白峰ユキ",
+        "author_role": "community_analyst",
+        "category": "community_analysis",
+        "handle_appears_in_md_report": false
+      },
+      {
+        "status_id": "1896023598072283225",
+        "author_handle": "anon_community_08",
+        "author_name": "あゆむ-あまねの元彼/☄️",
+        "author_role": "community_analyst",
+        "category": "community_analysis",
+        "handle_appears_in_md_report": false
+      },
+      {
+        "status_id": "1924437382197281140",
+        "author_handle": "anon_community_12",
+        "author_name": "ポケ【☄️/👾】",
+        "author_role": "community_analyst",
+        "category": "community_analysis",
+        "handle_appears_in_md_report": false
+      },
+      {
+        "status_id": "1924447329740063025",
+        "author_handle": "dengekionline",
+        "author_name": "電撃オンライン",
+        "author_role": "community_analyst",
+        "category": "community_analysis",
+        "handle_appears_in_md_report": false
+      },
+      {
+        "status_id": "1924533156444778813",
+        "author_handle": "anon_community_10",
+        "author_name": "オッコ",
+        "author_role": "community_analyst",
+        "category": "community_analysis",
+        "handle_appears_in_md_report": false
+      },
+      {
+        "status_id": "1924793754004939210",
+        "author_handle": "anon_community_11",
+        "author_name": "沖コエビ",
+        "author_role": "community_analyst",
+        "category": "community_analysis",
+        "handle_appears_in_md_report": false
+      },
+      {
+        "status_id": "1993140597264466281",
+        "author_handle": "DAMch_Official",
+        "author_name": "DAM公式",
+        "author_role": "official",
+        "category": "community_analysis",
+        "handle_appears_in_md_report": false
+      },
+      {
+        "status_id": "2119033930187936112",
+        "author_handle": "anon_community_05",
+        "author_name": "ろっく☄️",
+        "author_role": "community_analyst",
+        "category": "community_analysis",
+        "handle_appears_in_md_report": false
+      },
+      {
+        "status_id": "2123984223526924467",
+        "author_handle": "anon_community_06",
+        "author_name": "Rei Rain",
+        "author_role": "community_analyst",
+        "category": "community_analysis",
+        "handle_appears_in_md_report": false
+      },
+      {
+        "status_id": "2131043809840726303",
+        "author_handle": "anon_community_14",
+        "author_name": "ヴィヴィアンヌ・ローズ🌙❄🌹",
+        "author_role": "community_analyst",
+        "category": "community_analysis",
+        "handle_appears_in_md_report": false
+      },
+      {
+        "status_id": "2133356888612028416",
+        "author_handle": "anon_community_13",
+        "author_name": "TeLes☄️( ´-ω-)",
+        "author_role": "community_analyst",
+        "category": "community_analysis",
+        "handle_appears_in_md_report": false
+      }
+    ]
+  },
+  "module2_round1_regression": {
+    "json_validity": {
+      "total": 20,
+      "all_valid": true,
+      "invalid": []
+    },
+    "abs_path_leaks": {
+      "scripts/group_H_vocal_dsp.py": 2,
+      "scripts/group_I_mv_visuals.py": 1,
+      "scripts/group_Z_round1_verify.py": 1,
+      "sources/PRIMARY_SOURCES_INDEX.md": 1
+    },
+    "ERR-01_Group_J": {
+      "old_error_in_md": false,
+      "old_error_in_json": false,
+      "fixed_marker_in_md": true,
+      "fixed_marker_in_json": true
+    },
+    "ERR-02_Group_I_P3_star_eye": {
+      "old_p3_no_star_in_md": false,
+      "old_p3_no_star_in_json": false,
+      "fixed_01_19_35_in_md": true,
+      "fixed_01_19_35_in_json": true
+    },
+    "ERR-03_Group_I_sketchbook": {
+      "old_blank_in_md": false,
+      "old_blank_in_json": false,
+      "fixed_01_18_80_budokan_in_md": true,
+      "fixed_01_18_80_budokan_in_json": true
+    },
+    "ERR-04_Group_I_0237_sequence": {
+      "old_order_in_md": false,
+      "old_order_in_json": false,
+      "fixed_order_in_md": true,
+      "fixed_order_in_json": false
+    },
+    "ERR-05_Group_C_timeline": {
+      "old_172s_blast_in_md": false,
+      "old_172s_blast_in_json": false,
+      "json_L10_time": "65.0–72.5",
+      "json_L17_time": "97.0–99.2",
+      "json_L24_time": "176.0–183.5",
+      "fixed_176s_in_md": true
+    },
+    "ERR-06_Group_B_yokubaru": {
+      "old_wago_in_py": false,
+      "fixed_konshugo_in_py": true,
+      "converged_noun_claim_in_md": true,
+      "converged_in_json": true
+    },
+    "ERR-07_09_Group_G": {
+      "old_25_mora_in_md": false,
+      "fixed_27_mora_in_md": true,
+      "four_decimal_hits_remaining": 0,
+      "four_decimal_samples": [],
+      "silence_3way_reconcile_note": true
+    },
+    "ERR-11_Group_D_quotes": {
+      "old_unmarked_billboard_elision": false,
+      "old_prtimes_direct_quote": false,
+      "full_billboard_quote_present": true
+    },
+    "ERR-10_lyric_coverage_ge10": {
+      "data/group_B_japanese_linguistics.json": {
+        "unique_full_lines_matched": 10,
+        "pct_of_25": 40.0
+      },
+      "data/group_C_pronoun_addressee.json": {
+        "unique_full_lines_matched": 14,
+        "pct_of_25": 56.0
+      },
+      "data/group_F_perfectionism_imperfection.json": {
+        "unique_full_lines_matched": 15,
+        "pct_of_25": 60.0
+      },
+      "data/group_K_philosophy_ethics.json": {
+        "unique_full_lines_matched": 15,
+        "pct_of_25": 60.0
+      },
+      "reports/group_C_pronoun_addressee.md": {
+        "unique_full_lines_matched": 11,
+        "pct_of_25": 44.0
+      },
+      "reports/group_F_perfectionism_imperfection.md": {
+        "unique_full_lines_matched": 16,
+        "pct_of_25": 64.0
+      },
+      "reports/group_K_philosophy_ethics.md": {
+        "unique_full_lines_matched": 12,
+        "pct_of_25": 48.0
+      }
+    },
+    "final_verdicts_self_check": {
+      "missing_top_keys": [],
+      "groups_scored": 15,
+      "bedrock_facts_count": 28,
+      "all_bedrock_facts_complete": true,
+      "errata_count": 20,
+      "cross_group_resolutions_count": 11,
+      "prompt_assumptions_count": 10,
+      "r2_md_exists": true,
+      "r2_md_abs_path_leaks": 0,
+      "fv_json_abs_path_leaks": 0
+    }
+  }
+}

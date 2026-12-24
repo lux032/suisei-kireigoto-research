@@ -1,0 +1,635 @@
+{
+  "audit_meta": {
+    "project": "星街すいせい《綺麗事》跨学科深度研究计划",
+    "group": "Group Z (Round 1)",
+    "role": "独立反方审稿与基础事实/来源/算法/数据质量审计专家（Adversarial Fact & Methodology Audit — Round 1）",
+    "audit_date_utc": "2026-12-24",
+    "scope_groups": ["A", "B", "C", "D", "E", "F", "G", "I", "J", "K", "L", "M", "X"],
+    "excluded_for_round2": ["H", "X2"],
+    "verification_script": "scripts/group_Z_round1_verify.py",
+    "audit_methodology": [
+      "Primary truth-source cross-check against sources/parsed/{billboard_4717.txt, parco_51078.txt, pashplus_382898.txt, prtimes_budokan.txt, topic_1dNw1KeKJxU_meta.json, mv_VPhLXeU25KA_meta.json} and local_media/utanet_366918_verified.txt",
+      "Independent DSP re-measurement from scratch on 48kHz/24bit Studio & MV WAV files (BPM, 2/4 half-bar lag, kick-free chroma, FFT chord/harmonic proofs, EBU R128, sample-exact cross-correlation, 50ms/250ms vocal & spectral envelopes)",
+      "Independent Japanese orthography, mora, phoneme, lexical stratum, and vowel-skeleton recomputation from verified lyrics",
+      "Direct 1080p visual inspection of 20+ Group I HD frames plus 24fps micro-frame extraction & zoomed eye/sketchbook crops via ffmpeg",
+      "Cross-project primary verification of 《だって僕は》 MV chronology against ../_ref/suisei-datte-boku-wa-research/",
+      "Independent YouTube comment deduplication (1,056), Gini (0.8668), live-chat aggregation (4,249 msgs), 100% comment_id & 36/36 anonymized_stories verbatim/like-count validation, and PII handle/channel-ID scan",
+      "Twitter Snowflake timestamp verification on 34/34 Group X tweets plus live stratified HTTP verification of 15/34 tweets (44.1%) via api.fxtwitter.com",
+      "External web verification of key sociological/psychological/broadcast citations (MIC 2024–2025 Tokyo migration, TOKYO FM 2023-01-10 SCHOOL OF LOCK!, Wrosch 2003, Barlow et al. 2020, Carstensen 1999/2006, Hewitt & Flett 1991, Higgins 1987, Goulet-Pelletier et al. 2022, Sloterdijk 1983, Doi 1985, Hamano 2008)",
+      "Automated UTF-8 JSON validity, copyright snippet density, credential/cookie/PII/local-path leak, evidence-grading, and false-precision compliance scan"
+    ],
+    "overall_summary": {
+      "groups_audited": 13,
+      "mean_score": 87.6,
+      "median_score": 89.0,
+      "pass_count": 9,
+      "revision_required_p1_count": 2,
+      "hold_p0_count": 2,
+      "errors_by_severity": {
+        "P0_blocking_factual_or_visual_error": 4,
+        "P1_major_methodological_timeline_or_compliance_error": 5,
+        "P2_moderate_precision_quote_or_copyright_hygiene": 4,
+        "P3_minor_polish": 4
+      }
+    }
+  },
+  "group_scores": [
+    {
+      "group": "A",
+      "title": "创作考古与原始档案",
+      "report_path": "reports/group_A_creation_archaeology.md",
+      "json_path": "data/group_A_creation_archaeology.json",
+      "score_100": 93,
+      "verdict": "PASS_WITH_MINOR_POLISH",
+      "strengths": [
+        "一手真源忠实度极高（Billboard/PARCO/PASH+/PR TIMES/YouTube 元数据核心日期、场次、署名 100% 核实）",
+        "主动揪出并标注母带工程师「柴晃宏（TEMAS）」与网传错字「柴晃弘」之别，有效拦截僵尸错误",
+        "对未见公开专访的 9 位音乐/动画制作人员恪守“无证据即不臆测”边界",
+        "零本地绝对路径泄露、零版权红线问题"
+      ],
+      "issues": [
+        "P3: 引用 Billboard 访谈时将记者插话「（外堀が埋められていったと）」直接置入星街连续「…」引号内，建议拆开引号标明话轮切换"
+      ],
+      "remediation_priority": "P3"
+    },
+    {
+      "group": "B",
+      "title": "日语语言学与音韵声学",
+      "report_path": "reports/group_B_japanese_linguistics.md",
+      "json_path": "data/group_B_japanese_linguistics.json",
+      "score_100": 86,
+      "verdict": "PASS_WITH_P1_FIX",
+      "strengths": [
+        "31行/11段/431总字/421实质字/143汉字(33.97%)/520摩拉、L10=27摩拉、/p/ 3次专属「潔癖/完璧」、L17≡L31 元音骨架 u-a-N-e-N-a-a-a、が(9) vs は(1) 全部 100% 独立复现",
+        "48kHz 母带声学锚点复测全部成立：0.30–0.70s 吸气声（M/S=43.01，较 0.00–0.30s 跳升 +70 dB）、163.25–167.75s 4.50s 语法真空、208.50–208.69s 「不完全｜だから」内部凹陷",
+        "自带清晰的证伪条件（如指出 208.50–208.69s 需纯人声分轨以区分有意休止与 /d/ 闭塞）"
+      ],
+      "issues": [
+        "P1 (脚本与报告自相矛盾): scripts/group_B_phonetics_stats.py 将「欲張る」（汉音 よく + 和训 はる）误归为 wago，导致报告核心结论宣称「綺麗事/本音」为全曲唯二混種語（3.08%），直接与其自身 §3.2 第20条「欲張る（汉+和融合动词）」自相矛盾；修正后混種語至少 3/65（4.62%），唯二论断应收缩为「唯二跨层重箱读混种名词」",
+        "P1 (路径合规): 报告内残留 9 处 /home/<user>/ 本地绝对路径",
+        "P3 (时间轴微调): PreChorus→Chorus1 分界标注为 63.0s（提前于 111s 互相关实测的 65.0s 主副歌重拍 1 小节）；L31 断奏 0.50s 应附注与 Group G 620ms 全混音静默 / 850ms 纯人声静默的口径换算"
+      ],
+      "remediation_priority": "P1"
+    },
+    {
+      "group": "C",
+      "title": "人称、倾诉对象与多声道语用",
+      "report_path": "reports/group_C_pronoun_addressee.md",
+      "json_path": "data/group_C_pronoun_addressee.json",
+      "score_100": 80,
+      "verdict": "REVISION_REQUIRED_P1",
+      "strengths": [
+        "第一人称与第二人称显性缺席（私=0/君=0）、裸谓语结构及 H1–H5 倾诉对象假说体系扎实",
+        "L01/L22 极近场单声道裸声（高 M/S）与 L30 开阔立体声场（低 M/S）的物理声场反差独立复现成立"
+      ],
+      "issues": [
+        "P1 (系统性 3–4 秒时间轴错位): §1.3 及 JSON 将 L10 标为 61.0–67.5s（实测主副歌重拍 65.0s）、L17 标为 93.0–96.5s（实测约 97–99s），更将 Final Chorus L24 标为 172.0–178.0s 并称「直接推爆172s大副歌」——独立人声带包络与互相关铁证显示 171.5–176.0s 全无主唱（M/S=1.55–1.96 纯鼓组铺陈），L24 严格起于 176.0s（较 65.0s 精确滞后 111.00s，r=0.80–0.88）",
+        "P1 (路径合规): 报告内残留 9 处 /home/<user>/ 本地绝对路径",
+        "P2 (版权卫生): 报告引用 11/25（44%）、JSON 引用 14/25（56%）唯一歌词行，并出现以斜杠拼接的 L04–L07 连续 3–4 行引用，建议公开展示前压缩为短词组"
+      ],
+      "remediation_priority": "P1"
+    },
+    {
+      "group": "D",
+      "title": "童心、互联网与时间社会学",
+      "report_path": "reports/group_D_childhood_internet_time.md",
+      "json_path": "data/group_D_childhood_internet_time.json",
+      "score_100": 89,
+      "verdict": "PASS_WITH_P2_FIX",
+      "strengths": [
+        "外部统计数据精确可靠：总务省『住民基本台帳人口移動報告』东京圈净迁入 2024 年 135,843 人、2025 年 123,534 人均获独立联网核验",
+        "滨野智史（2008）『アーキテクチャの生態系』与「擬似同期」概念援引准确",
+        "零本地路径泄露、零版权红线风险"
+      ],
+      "issues": [
+        "P2 (逐字引号不严): 存在两处对一手来源的非逐字改写/无省略号删节却套用「…」直接引语符号——① 将 Billboard 原话删去「だし、相手が言ってくる綺麗事も嫌いだし」直写为「私自身の綺麗事も嫌い、だから私、とりあえず歌います」；② 将 PR TIMES 第三人称转述（音楽が楽しめなくなり活動をやめようと思うまで追い込まれたこと）改写为直接引语「音楽が楽しめなくなり、やめようと思った」"
+      ],
+      "remediation_priority": "P2"
+    },
+    {
+      "group": "E",
+      "title": "价值观考古（2018–2026）",
+      "report_path": "reports/group_E_values_archaeology.md",
+      "json_path": "data/group_E_values_archaeology.json",
+      "score_100": 92,
+      "verdict": "PASS_WITH_P1_PATH_CLEANUP",
+      "strengths": [
+        "关键外部广播一手真源（2023-01-10 TOKYO FM『SCHOOL OF LOCK!』黑板亲笔『努力は必ず実らない』）获独立联网复核确证",
+        "跨八年语料分级严谨，对“反犬儒但非盲目热血鸡汤”的复杂张力拆解极具说服力",
+        "无版权红线问题"
+      ],
+      "issues": [
+        "P1 (路径合规): 报告内残留 6 处 /home/<user>/ 本地绝对路径",
+        "P3 (引文标点): 1 处 Billboard 原文截断处（人って年齢を重ねると…）建议补全省略号或统一嵌套引号规范"
+      ],
+      "remediation_priority": "P1"
+    },
+    {
+      "group": "F",
+      "title": "完美主义与不完全心理学",
+      "report_path": "reports/group_F_perfectionism_imperfection.md",
+      "json_path": "data/group_F_perfectionism_imperfection.json",
+      "score_100": 88,
+      "verdict": "PASS_WITH_P2_COPYRIGHT_TRIM",
+      "strengths": [
+        "核心心理学文献全部独立核实：Hewitt & Flett (1991, JPSP 60(3):456–470)、Higgins (1987, Psych Review 94(3):319–340)、Goulet-Pelletier, Gaudreau & Cousineau (2022, BJP 113(1):176–207, MEP 模型, DOI 10.1111/bjop.12530)",
+        "严守“非临床诊断、仅作文本-心理结构同构分析”的学术边界",
+        "零本地路径泄露"
+      ],
+      "issues": [
+        "P2 (歌词摘录覆盖率偏高): 报告出现 16/25（64.0%）、JSON 出现 15/25（60.0%）唯一歌词行，报告中存在 5 组 40 字间距内的连续 3 行分析引用（L13–L17、L27–L31）。虽属学术拆解而非完整转载，但在日本 JASRAC 严苛版权实践下，面向公开网页发布前必须裁剪为半行以内短语加行号标注",
+        "P3 (引文标点): 少数 Billboard/PARCO 引文使用简略省略号，建议统一核校"
+      ],
+      "remediation_priority": "P2"
+    },
+    {
+      "group": "G",
+      "title": "音乐作曲与音频 DSP 测量",
+      "report_path": "reports/group_G_music_composition.md",
+      "json_path": "data/group_G_music_composition.json",
+      "score_100": 91,
+      "verdict": "PASS_WITH_P1_MORA_FIX",
+      "strengths": [
+        "全项目最硬核的可复现物理基石：独立脚本在 48kHz WAV 上 100% 复现 120.00 BPM（0.500/2.000/8.000s 踢鼓自相关）、159–160s 隐藏 2/4 半小节（Chorus1→FinalChorus 精确 111.000s = 55.5 小节，Riff→Interlude 99s / Outro 210s）、无踢鼓窗 F♯大调（r=0.911）/ D♯小调、尾奏未解决 D major (♭VI) 和弦 FFT 峰（72/91/146.5/181.5/220/292.5/371.5 Hz，另见 169.5 Hz E3 呈 Dadd9 色彩）、EBU R128（Studio -6.8 LUFS / LRA 6.0 / +0.8 dBTP；MV -14.0 LUFS / LRA 9.1 / -1.3 dBTP）",
+        "MV 与 Studio 对齐偏移 +1,676,780 采样 = +34.932917 s，全曲 5 个独立检测点 0 采样漂移（r=0.98–0.99），无可挑剔",
+        "对 206–207s L30 G♯4/G♯5/G♯6 峰保持 H1（F1:2f0 谐波共振）与 H2（高八度和声）双假说克制，拒绝伪确定性",
+        "零本地路径泄露、零版权红线问题"
+      ],
+      "issues": [
+        "P1 (跨组事实误算): 报告 §5(a) 误称「L10 达 25 摩拉」，独立拆解及 Group B 均确证 L10 实为 27 摩拉",
+        "P2 (呈现层伪精度): 报告文本出现 91 处 4 位小数测量值（如 226.4600 s、295.9335 s、0.0099），对有损 Opus 解码音频过度展示 0.1 ms 级精度制造伪权威感；建议 JSON 保留原始浮点、Markdown 表格统一圆整至 2–3 位小数",
+        "P2 (静默阈值口径说明): 207.113–207.722s 的 620 ms 系全混音静默窗口（在 207.75s 处被一记 240–260 Hz 极轻低中频乐器拾音打断），而纯人声频段（300–3500 Hz）静默持续至 207.95s（约 850 ms）；应补充此说明以与 Group B 的 500 ms 核心段（207.15–207.65s）彻底对齐"
+      ],
+      "remediation_priority": "P1"
+    },
+    {
+      "group": "I",
+      "title": "MV 视觉考古与舞台美学",
+      "report_path": "reports/group_I_visual_stage.md",
+      "json_path": "data/group_I_visual_stage.json",
+      "score_100": 71,
+      "verdict": "HOLD_P0_VISUAL_REWRITE_REQUIRED",
+      "strengths": [
+        "量化脚本指标 100% 复现：296 帧 1fps、最亮帧 sec_228（Y=232.09）、最暖 sec_115（WC=+0.3008）、最冷 sec_223（WC=-0.2995）、scdet 严格切镜 77 次、+34.94s 音频同步（20ms 网格内与 +34.933s 一致）、19 场景切分与 12 色板合理",
+        "多项关键 1080p 考据细节经肉眼像素级核实确凿无误：T-38 光が岳（00:13）、82 日元邮票、六本木方面路牌与车牌 12-618（04:27）、现代职场星街 P1 开篇无星瞳（00:37）→04:14.5 星瞳复归、学生 P2 全程星瞳（01:59/02:06）、03:11 瞳孔金星重燃、荧光棒白→洋红转换（04:19→04:24.6）、書き文字 星街すいせい"
+      ],
+      "issues": [
+        "P0 (视觉硬伤 I-1 — 误判 01:19 暗室卫衣星街无星瞳): 报告与 JSON 断言暗室卫衣星街（P3）在 01:19、03:48 双眼「完全没有金色星星」。直接提取 1080p 01:19.35 眼部放大帧铁证显示：01:19 含泪卫衣星街眼中清晰闪耀明亮的金色四角星！03:48.5 无星仅因瞳孔中完整映出了窗前亮光处的现代星街 P1 剪影。星瞳弧光实为「学生 P2 有星 + 01:19 苦挣 P3 仍有星 → 疲惫现代成人 P1 失星 → 03:11–04:14.5 重燃」，必须重写星瞳轨迹论述与 JSON eye_star_trajectory",
+        "P0 (视觉硬伤 I-2 — 误判 01:18 素描本空白并漏看完整「武道館!!」): 报告称 01:18 Maruman 素描本翻飞「皆为空白」，并将 03:15 处「[……]館!!」当作半遮挡推论。实测 01:18.80 1080p 原帧清清楚楚展示出打开的素描本并非空白，而是星街舞台插画、「10年後のワタシへ」82 日元信封，以及完全无遮挡的粗黑马克笔手写字「武道館!!」（组内因仅抽 01:18.5 翻页瞬间而漏检）",
+        "P0 (视觉硬伤 I-3 — 02:37 三连羽化镜头顺序颠倒): 报告与 JSON 写作「① 蓑虫茧 → ② 残翅凤蝶 → ③ 银杏蝉蜕」。24fps 逐帧接触表铁证真实顺序为「① 锈铁栏蓑虫茧 (157.03–157.24s) → ② 银杏枝蝉蜕 (157.28–157.49s) → ③ 波斯菊上残翅凤蝶 (157.53–157.74s)」（由 0.5s 粗步长抽帧 157.0/157.5/157.9 漏看中镜所致）",
+        "P1 (路径合规): 报告内残留 17 处 /home/<user>/ 本地绝对路径"
+      ],
+      "remediation_priority": "P0"
+    },
+    {
+      "group": "J",
+      "title": "星街思想谱系与互文演化（2018–2026）",
+      "report_path": "reports/group_J_intellectual_genealogy.md",
+      "json_path": "data/group_J_intellectual_genealogy.json",
+      "score_100": 75,
+      "verdict": "HOLD_P0_FACTUAL_REVERSAL_REQUIRED",
+      "strengths": [
+        "建立四级作者权分层（Tier 1 / Tier 2 / Tier 3-High / Tier 3-Low），有力破除流行音乐研究中的“传记谬误（Biographical Fallacy）”",
+        "《新星目録》与 MGO 署名考据精准（如川谷絵音《ビーナスバグ》「わりとお任せ」、MGO《夜を待つよ》共作词）",
+        "准确指出《だって僕は》歌词本身并未字面出现「白昼/真昼」，而以『こんな午後で』起句"
+      ],
+      "issues": [
+        "P0 (核心跨曲事实倒置 — 《だって僕は》MV 昼夜顺序完全说反): 报告 §0.2（纠偏六）、§4.1、§4.3、§5.1 及 JSON 多处将涌元トモタカ执导的《だって僕は》MV 误述为「以青空昼景开场，随后过渡至黄昏与星夜 / 从午后日光启程入夜」。对照同源一手档案 ../_ref/suisei-datte-boku-wa-research/ 逐帧考据证实，MV 视觉叙事严格反向推进：暗色星桌 (00:05) → 落日云海 (00:30) → 深夜3点卧室与星夜 (00:31–00:36) → 满月星夜与银河列车 (00:54–02:39) → 黎明破晓 → 03:20 刺眼白昼蓝天与巨星同辉。系将歌词时间线索（午後→夕暮れ→夜）未经查证 MV 原片直接错当成画面顺序",
+        "P1 (路径合规): 报告内残留 17 处 /home/<user>/ 本地绝对路径"
+      ],
+      "remediation_priority": "P0"
+    },
+    {
+      "group": "K",
+      "title": "哲学、伦理与语言行为分析",
+      "report_path": "reports/group_K_philosophy_ethics.md",
+      "json_path": "data/group_K_philosophy_ethics.json",
+      "score_100": 88,
+      "verdict": "PASS_WITH_P1_PATH_CLEANUP",
+      "strengths": [
+        "核心哲学/精神分析原典核验无误：Peter Sloterdijk (1983, Kritik der zynischen Vernunft) 启蒙虚伪意识、土居健郎 (1985,『表と裏』弘文堂) 表裏建前-本音辩证",
+        "清晰划分事实层与哲学阐释层，对“反犬儒而非反理想”的哲学定位严谨克制"
+      ],
+      "issues": [
+        "P1 (路径合规 — 全项目最高泄露量): 报告内残留 41 处 /home/<user>/ 本地绝对路径，必须全部替换为仓内相对路径",
+        "P2 (JSON 歌词密度): data/group_K_philosophy_ethics.json 含 15/25（60.0%）唯一歌词行及 2 处 3 行拼接（L05–L07、L14–L16），公开导出前建议精简为短语锚点"
+      ],
+      "remediation_priority": "P1"
+    },
+    {
+      "group": "L",
+      "title": "反命题、边界检验与强钢人批判",
+      "report_path": "reports/group_L_counter_thesis.md",
+      "json_path": "data/group_L_counter_thesis.json",
+      "score_100": 94,
+      "verdict": "PASS_GOLD_STANDARD",
+      "strengths": [
+        "心理学元分析与理论文献全部独立核实：Wrosch et al. (2003, PSPB 29(12):1494–1508)、Barlow, Wrosch & McGrath (2020, Journal of Personality 88(2):307–323, N=421 效应量/31 样本, DOI 10.1111/jopy.12492)、Carstensen et al. (1999, Am. Psych. 54(3):165–181) 与 Carstensen (2006, Science 312:1913–1915)",
+        "对全计划核心命题施加了极具杀伤力的钢人反驳（幸存者偏差、战略性放弃的适应价值、年龄成熟并非必然堕落），未滑向情绪化捧杀",
+        "零本地路径泄露、零引用造假"
+      ],
+      "issues": [
+        "P3 (版权极致卫生): 报告中出现 1 处 19 字四短行尾声连引（L28–L31，全篇覆及 9/25 唯一行），风险极低，若网站采用极致保守 JASRAC 标准可改用行号+关键词"
+      ],
+      "remediation_priority": "P3"
+    },
+    {
+      "group": "M",
+      "title": "全球接受史与评论/弹幕数据挖掘",
+      "report_path": "reports/group_M_global_reception.md",
+      "json_path": "data/group_M_global_reception.json",
+      "score_100": 94,
+      "verdict": "PASS_WITH_P1_PATH_CLEANUP",
+      "strengths": [
+        "计算指标 100% 独立复现：1,200 原始→1,056 去重评论（剔除 144 重叠）、50,377 总赞、均值 47.71、中位 6.0、基尼系数 0.8668、Top10 占比 42.66%、Top50 占比 72.42%",
+        "首播弹幕 100% 复现：4,339 JSONL 事件、4,249 条文本弹幕、2,261 独立发言人、峰值 10s 桶 220s（3:40–3:50）= 241 条、:clapping_hands: = 1,829 次",
+        "反幻觉溯源满分：报告与 JSON 引用之全部 comment_id 0 缺失；36/36 条 anonymized_stories[] 的 verifiable_comment_id、like_count 与 verbatim_excerpt 100% 与原始抓取 JSON 逐字/逐赞吻合",
+        "隐私脱敏满分：0 条普通网友 YouTube 用户名泄露、0 条 UC... 频道 ID 泄露"
+      ],
+      "issues": [
+        "P1 (路径合规): 报告内残留 6 处 /home/<user>/ 本地绝对路径",
+        "P3 (版权极致卫生): 报告与 JSON 均含 1 处 19 字 L28–L31 尾声连引（总覆及 5/25 与 7/25），风险极低，建议与全项目公开导出规范保持一致"
+      ],
+      "remediation_priority": "P1"
+    },
+    {
+      "group": "X",
+      "title": "X/Twitter 推文考古（Cursor 版）",
+      "report_path": "reports/group_X_grok_twitter_archaeology.md",
+      "json_path": "data/group_X_tweets.json",
+      "score_100": 95,
+      "verdict": "PASS_EXEMPLARY",
+      "strengths": [
+        "34 条已核验推文（27 条明确提及「綺麗事」）、0 重复 ID、34/34 Snowflake ID 解码 UTC 时间戳与记录时间 0 偏差、34/34 JST 换算 0 偏差",
+        "独立分层抽检 15/34 条（44.1%）直连 api.fxtwitter.com 实时接口：15/15 返回 HTTP 200 且作者 @handle 与日文原文逐字一致",
+        "严守零虚构红线：15 条未获 API 核实的检索线索严格隔离至 §6 unverified_leads，绝不混入正文铁证",
+        "零本地路径泄露、零版权问题"
+      ],
+      "issues": [
+        "P3 (轮次衔接): 受公网索引覆盖边界所限，部分历史粉丝讨论与潜在职员转推留待 Round 2 与原生 Grok CLI（Group X2）交叉核并"
+      ],
+      "remediation_priority": "P3"
+    }
+  ],
+  "verified_replications": [
+    {
+      "id": "REP-01",
+      "group": "G",
+      "metric": "Tempo, Meter & Hidden 2/4 Half-Bar Shift",
+      "claimed": "120.00 BPM, 4/4 meter with hidden 2/4 (+1.000s) half-bar at 159–160s",
+      "independent_measurement": "Kick-band autocorrelation peaks at 0.500s (120.00 BPM), 2.000s (120.00 BPM), 8.000s (120.00 BPM); Chorus1 (65.0s)→FinalChorus (176.0s) exact lag = 111.000s = 55.5 bars (vocal envelope r=0.7413, 65–73s vs 176–184s r=0.80–0.88); Intro Riff (9s)→Interlude (99s, 45.0 bars) vs Outro (210s, 100.5 bars)",
+      "status": "REPLICATED"
+    },
+    {
+      "id": "REP-02",
+      "group": "G",
+      "metric": "Key Center, Outro D major (♭VI) Cadence & L30 G♯4/G♯5 Peak",
+      "claimed": "F♯ major / D♯ minor; Outro resolves to unresolved D major (♭VI); L30 206–207s G♯4/G♯5 harmonic peak",
+      "independent_measurement": "Kick-free Krumhansl chroma: Intro 0.5–4.4s F♯ maj r=0.911 / D♯ min r=0.715; Bridge 160–167.4s F♯ maj r=0.898 / D♯ min r=0.769. Outro 220.2–222.2s FFT peaks: D2 72.0Hz (-8.16dB), F♯2 91.0Hz (-5.85dB), D3 146.5Hz (0.0dB), E3 169.5Hz (-4.97dB, Dadd9 color), F♯3 181.5Hz (-10.30dB), A3 220.0Hz (-8.80dB), D4 292.5Hz (-12.61dB), F♯4 371.5Hz (-11.37dB). L30 206–207s FFT: G♯4 414.0Hz (-8.40dB), G♯5 837.0Hz (0.0dB), G♯6 1671.0Hz (-3.61dB)",
+      "status": "REPLICATED"
+    },
+    {
+      "id": "REP-03",
+      "group": "G",
+      "metric": "EBU R128 Loudness & Sample-Exact MV Audio Alignment",
+      "claimed": "Studio -6.8 LUFS / LRA 6.0 / +0.8 dBTP; MV -14.0 LUFS / LRA 9.1 / -1.3 dBTP; MV offset +34.933s",
+      "independent_measurement": "Exact EBU R128 match; 48kHz waveform cross-correlation offset = +1,676,780 samples = +34.932917 s with 0-sample drift across all 5 checkpoints (10/55/115/165/200s), r=0.98–0.99",
+      "status": "REPLICATED"
+    },
+    {
+      "id": "REP-04",
+      "group": "B",
+      "metric": "Orthography, Morae, /p/ Exclusivity, Vowel Mirror & Audio Phrasing Anchors",
+      "claimed": "31 lines, 11 stanzas, 431 chars (421 lexical, 143 kanji = 33.97%), 520 morae, 3× /p/ exclusive to 潔癖/完璧, L17≡L31 u-a-N-e-N-a-a-a, 0.30–0.70s breath, 163.25–167.75s 4.50s pause, 208.50–208.69s dip",
+      "independent_measurement": "100% text counts replicated; 0.00–0.30s digital silence (-106.0 dB) jumps +70 dB to -35.73 dB (M/S=43.01) at 0.30–0.70s; Bridge L22 (160.0–163.2s, -13.37 dB) → 4.50s vocal pause (163.25–167.75s, -23.96 dB) → L23 (168.0–171.2s, -12.83 dB) reconciles cleanly with Group G 7.34s bass dropout (160.1–167.5s)",
+      "status": "REPLICATED_EXCEPT_HYBRID_WORD_CLASSIFICATION"
+    },
+    {
+      "id": "REP-05",
+      "group": "I",
+      "metric": "MV Quantitative Video Pipeline & Confirmed 1080p Props",
+      "claimed": "296 1fps frames, max luma sec_228 (Y=232.09), warmest sec_115 (WC=+0.3008), coldest sec_223 (WC=-0.2995), 77 strict scdet cuts, +34.94s sync, T-38 光が岳, 82-yen stamp, 六本木方面 / 12-618, P1 star-eye return at 04:14.5",
+      "independent_measurement": "All quantitative pipeline metrics 100% replicated; listed props and P1/P2 eye markers verified directly on 1080p HD frames (while 3 other claims failed direct 1080p check — see ERR-02/03/04)",
+      "status": "PARTIALLY_REPLICATED_WITH_3_P0_VISUAL_ERRORS"
+    },
+    {
+      "id": "REP-06",
+      "group": "M",
+      "metric": "YouTube Comment Deduplication, Gini, Live Chat, 100% ID Traceability & Privacy",
+      "claimed": "1,056 unique comments, 50,377 likes, Gini 0.8668, 4,249 live-chat text msgs, 2,261 unique chatters, peak 220s=241, 1,829 clapping emoji, 36 anonymized stories",
+      "independent_measurement": "100% exact match on every statistic; 0 missing comment_ids across report & JSON; 36/36 anonymized_stories verified with 0 like-count mismatches and 0 excerpt mismatches; 0 raw handles or UC... channel IDs leaked",
+      "status": "REPLICATED"
+    },
+    {
+      "id": "REP-07",
+      "group": "X",
+      "metric": "Verified Tweets Integrity, Snowflake Timestamps & Live API Check",
+      "claimed": "34 verified tweets (27 mentioning 綺麗事), zero fabricated IDs",
+      "independent_measurement": "34 unique IDs, 27 mentioning 綺麗事, 0/34 Snowflake-UTC mismatches, 0/34 JST mismatches; 15/15 (44.1%) live stratified queries to api.fxtwitter.com returned HTTP 200 with exact handle and verbatim Japanese text",
+      "status": "REPLICATED"
+    },
+    {
+      "id": "REP-08",
+      "group": "D,E,F,K,L",
+      "metric": "External Academic, Government & Broadcast Primary Sources",
+      "claimed": "MIC Tokyo net migration 2024=135,843 & 2025=123,534; TOKYO FM 2023-01-10 『努力は必ず実らない』; Wrosch 2003; Barlow et al. 2020 (N=421); Carstensen 1999/2006; Hewitt & Flett 1991; Higgins 1987; Goulet-Pelletier et al. 2022; Sloterdijk 1983; Doi 1985; Hamano 2008",
+      "independent_measurement": "All 12 external benchmarks independently verified via web search against primary publications, DOIs, and official Japanese records",
+      "status": "REPLICATED"
+    }
+  ],
+  "errors_caught": [
+    {
+      "error_id": "ERR-01",
+      "severity": "P0",
+      "group": "J",
+      "category": "FACTUAL_REVERSAL",
+      "summary": "将《だって僕は》MV 的昼夜视觉叙事顺序完全说反（误作“青空昼景开场→黄昏与星夜”）",
+      "locations": [
+        "reports/group_J_intellectual_genealogy.md (§0.2 纠偏六, §4.1, §4.3, §5.1)",
+        "data/group_J_intellectual_genealogy.json (纠偏6, theme/dyad summaries, hall 10 curatorial copy)"
+      ],
+      "claimed_text": "配以导演涌元トモタカ MV 青空昼景开场，继而过渡至黄昏与星夜 / 从午后日光启程入夜",
+      "verified_truth": "交叉核验 ../_ref/suisei-datte-boku-wa-research/reports/00_PHASE2_MASTER_MONOGRAPH.md、group_A_visual_archaeology.md 与 group_E_japanese_literary_reading.md 证实：虽然歌词以『こんな午後で→滲んだ夕暮れ→もう少しで夜』起承，但涌元トモタカ MV 视觉顺序严格相反——暗色星桌 (00:05) → 落日云海 (00:30) → 凌晨3点失眠卧室与深蓝星夜 (00:31–00:36) → 满月星夜与银河列车 (00:54–02:39) → 黎明破晓 → 03:20 白昼晴空与巨星朝阳同辉。形成“歌词入夜、画面破晓入白昼”的声画对位",
+      "root_cause": "未查看《だって僕は》MV 原片或既有视觉档案，直接将歌词时间线（午後→夕暮れ→夜）错误投射为 MV 画面顺序",
+      "required_fix": "重写报告 §0.2 纠偏六、§4.1、§4.3、§5.1 及 JSON 对应字段：区分“歌词文本（午后→夕暮→夜）”与“MV 视觉（深夜星夜→黎明→03:20 白昼晴空）”的声画逆向对位，并修正展厅 10 策展说明"
+    },
+    {
+      "error_id": "ERR-02",
+      "severity": "P0",
+      "group": "I",
+      "category": "VISUAL_MISREADING",
+      "summary": "误判 01:19 阴暗私室「卫衣星街（P3）」双眼完全无星瞳",
+      "locations": [
+        "reports/group_I_visual_stage.md (核心发现, P3 人格表, 01:19/03:48 眼部追踪段落)",
+        "data/group_I_visual_stage.json (eye_star_trajectory, scenes around 01:19 & 03:48)"
+      ],
+      "claimed_text": "阴暗私室中的「卫衣星街」（01:19、03:48）双眼瞳孔中完全没有星街すいせい标志性的金色星星",
+      "verified_truth": "直接用 ffmpeg 提取 1080p 01:19.35 眼部特写像素核验：含泪的卫衣星街（P3）瞳孔中清晰存在明亮的金色四角星！而 03:48.5 无星并非“失星”，而是其双瞳中完整映出了窗前亮光处的现代星街（P1）轮廓。因此 MV 真正的星瞳弧光是：学生 P2（01:59/02:06）与地下苦挣期 P3（01:19）均保有金星 → 唯有被现实磨蚀的现代职场 P1（00:37 等）彻底失星 → 经 03:11–03:14 泪中重燃，于 04:14.5 完成 P1 星瞳复归",
+      "root_cause": "依赖低分辨率缩略图或未在 01:19.35 处放大核对高光细节，将暗室低亮度环境脑补为“无星瞳”",
+      "required_fix": "全面修订报告与 JSON 中的 P3 人物设定表及三格人格星瞳轨迹模型，准确区分 01:19（苦挣但有星）与 03:48.5（瞳孔映照窗前 P1）"
+    },
+    {
+      "error_id": "ERR-03",
+      "severity": "P0",
+      "group": "I",
+      "category": "VISUAL_MISREADING",
+      "summary": "误判 01:18 素描本翻飞「皆为空白」，并漏看 01:18.80 完整无遮挡手写「武道館!!」",
+      "locations": [
+        "reports/group_I_visual_stage.md (01:18 场景描述 & 03:15 [……]館!! 推论段落)",
+        "data/group_I_visual_stage.json (01:18 & 03:15 visual_description)"
+      ],
+      "claimed_text": "圆桌 Maruman 素描本翻飞皆为空白（01:18）；03:15 处仅见半遮挡「[……]館!!」据此推断为武道馆",
+      "verified_truth": "直接提取 1080p 01:18.80 原帧核验：该素描本并非空白，翻开页清晰绘有星街舞台演出插画、附着 82 日元邮票的「10年後のワタシへ」信封，以及完全无遮挡的粗黑马克笔手写字「武道館!!」（证据等级可直接从“半遮挡语境推断”升级为“1080p 视觉直接确证”）",
+      "root_cause": "仅抽取了 01:18.5 翻页过渡帧，错过 0.3 秒后的 01:18.80 完整展开帧",
+      "required_fix": "删除“01:18 素描本皆为空白”的错误描述，增补 01:18.80 完整无遮挡「武道館!!」+ 舞台插画 + 82 日元信封的一手视觉证据"
+    },
+    {
+      "error_id": "ERR-04",
+      "severity": "P0",
+      "group": "I",
+      "category": "VISUAL_SEQUENCE_ERROR",
+      "summary": "02:37 三连羽化/蜕变蒙太奇镜头顺序颠倒",
+      "locations": [
+        "reports/group_I_visual_stage.md (02:37 蒙太奇段落)",
+        "data/group_I_visual_stage.json (02:37 visual_description)"
+      ],
+      "claimed_text": "① 锈铁栏蓑虫茧 → ② 波斯菊上残翅凤蝶 → ③ 银杏枝蝉蜕",
+      "verified_truth": "24fps 逐帧接触表（157.00–157.80s）证实真实时间顺序为：① 锈铁栏蓑虫茧（157.03–157.24s）→ ② 银杏枝蝉蜕（157.28–157.49s）→ ③ 波斯菊上残翅凤蝶（157.53–157.74s）。即严格按“茧壳→蜕壳→破茧残翅成虫”的生物学隐喻递进，而非破茧后再退回蝉蜕",
+      "root_cause": "快切段每镜仅约 0.21s（5 帧），Group I 以 0.5s 步长抽帧（157.0/157.5/157.9）导致漏帧并错排镜序",
+      "required_fix": "将报告与 JSON 中 02:37 三镜顺序更正为「蓑虫茧 → 银杏蝉蜕 → 残翅凤蝶」，并更新对应意象递进阐释"
+    },
+    {
+      "error_id": "ERR-05",
+      "severity": "P1",
+      "group": "C",
+      "category": "TIMELINE_MISALIGNMENT",
+      "summary": "副歌一（L10/L17）与终段大副歌（L24）音频时间戳系统性提前 3–4 秒",
+      "locations": [
+        "reports/group_C_pronoun_addressee.md (§1.3 时间轴与声场分析表)",
+        "data/group_C_pronoun_addressee.json (studio_approx_time_sec & acoustic_vocal_posture)"
+      ],
+      "claimed_text": "L10 61.0–67.5s；L17 93.0–96.5s；L24 172.0–178.0s（「直接推爆172s大副歌！」）",
+      "verified_truth": "独立人声带包络（300–3500 Hz）与副歌互相关铁证显示：171.50–176.00s 为纯乐器鼓组铺陈（mid_vox=-18.6 至 -25.0 dB，M/S=1.55–1.96，无主唱），L24 于 176.00s 瞬间跃升 +8 dB 切入（mid_vox=-10.97 dB）；Chorus1 [65.0–97.0s] 与 FinalChorus [176.0–208.0s] 精确滞后 111.00s（r=0.797–0.883），而 [61–65s] vs [172–176s] 相关性仅 0.13–0.21。故 L10 主重拍为 65.0s、L17 落于 97–99s、L24 严格起于 176.0s",
+      "root_cause": "未与 Group G 120 BPM 拍点网格及 159–160s 隐藏 2/4 半小节做音频对齐校验，凭粗略估秒推断歌词落点",
+      "required_fix": "将 Group C 报告 §1.3 与 JSON 全部时间戳校准至 Group G/B 联合实测主时间轴（L10=65.0s、L17=97–99s、L24=176.0s），删除「推爆172s大副歌」错误表述"
+    },
+    {
+      "error_id": "ERR-06",
+      "severity": "P1",
+      "group": "B",
+      "category": "SELF_CONTRADICTORY_CLASSIFICATION",
+      "summary": "词汇语种分类脚本将「欲張る」误判为和语，导致“唯二混種語＝綺麗事/本音”论断与本组报告自相矛盾",
+      "locations": [
+        "scripts/group_B_phonetics_stats.py (line 264: ('欲張る', 'wago', 'verb'))",
+        "reports/group_B_japanese_linguistics.md (执行摘要 #5, §1.5 vs §3.2 第20条)",
+        "data/group_B_japanese_linguistics.json"
+      ],
+      "claimed_text": "全曲仅有的两个混種語（3.08%）恰好是「綺麗事」与「本音」",
+      "verified_truth": "「欲張る」由汉语音读「欲（よく）」+ 和语训读「張る（はる）」复合而成，属典型混種語动词（且 Group B 自身报告 §3.2 第20条已明确写作「欲張る：4拍 / 汉+和融合动词」）。更正后全曲混種語至少为 3/65（4.62%，若计入「自分なり」则达 4/65）；「綺麗事/本音」仅在“重箱读混种名词”子类中具有唯一性",
+      "root_cause": "手工词表编码疏忽（将混种动词误标为 wago），写报告摘要时直接采信脚本输出而未与 §3.2 词条精解核对",
+      "required_fix": "修正 scripts/group_B_phonetics_stats.py 第264行并重跑统计，更新报告与 JSON 中混種語比例（>=4.62%），将核心论点精确收敛为「唯二跨层重箱读混种名词」"
+    },
+    {
+      "error_id": "ERR-07",
+      "severity": "P1",
+      "group": "G",
+      "category": "ARITHMETIC_MISCOUNT",
+      "summary": "§5(a) 将 L10 歌词误算为「25 摩拉」（实为 27 摩拉）",
+      "locations": [
+        "reports/group_G_music_composition.md (§5(a))"
+      ],
+      "claimed_text": "L10 达 25 摩拉",
+      "verified_truth": "L10「綺麗事を吐くその口が嫌いだから歌を歌うんだ」（き-れ-い-ご-と-を-は-く-そ-の-く-ち-が-き-ら-い-だ-か-ら-う-た-を-う-た-う-ん-だ）经 Group Z 独立脚本与 Group B 交叉复核，严格为 27 摩拉",
+      "root_cause": "声乐乐句段落分析时手工数拍漏计 2 摩拉（可能漏计长元音/拨音拍）",
+      "required_fix": "将 Group G 报告 §5(a) 中「25 摩拉」更正为「27 摩拉」并核对与 Group B 一致"
+    },
+    {
+      "error_id": "ERR-08",
+      "severity": "P1",
+      "group": "B,C,E,I,J,K,M",
+      "category": "PRIVACY_AND_PATH_HYGIENE",
+      "summary": "7 份研究报告中共残留 105 处本地绝对文件系统路径（/home/<user>/...）",
+      "locations": [
+        "reports/group_K_philosophy_ethics.md (41 hits)",
+        "reports/group_I_visual_stage.md (17 hits)",
+        "reports/group_J_intellectual_genealogy.md (17 hits)",
+        "reports/group_B_japanese_linguistics.md (9 hits)",
+        "reports/group_C_pronoun_addressee.md (9 hits)",
+        "reports/group_E_values_archaeology.md (6 hits)",
+        "reports/group_M_global_reception.md (6 hits)"
+      ],
+      "claimed_text": "file:///home/<user>/.local/share/kettu/scratch/...",
+      "verified_truth": "自动化合规扫描检出 105 处宿主机绝对路径；虽不含 Cookie/API 密钥或邮箱，但暴露本地运行环境目录结构，且在项目迁移或 Web 构建时必然产生死链",
+      "root_cause": "各组写作时将终端对话规则中的 file:/// 绝对路径直接写入仓库持久化 Markdown 报告",
+      "required_fix": "批量将上述 7 份报告中的绝对路径替换为仓内相对路径（如 ../sources/parsed/...、../data/...）"
+    },
+    {
+      "error_id": "ERR-09",
+      "severity": "P2",
+      "group": "G",
+      "category": "FALSE_PRECISION_AND_THRESHOLD_AMBIGUITY",
+      "summary": "91 处 4 位小数呈现层伪精度，及 620 ms L31 静默窗与 Group B 500 ms 的阈值口径需统一说明",
+      "locations": [
+        "reports/group_G_music_composition.md (全篇表格与 L31 断奏段落)"
+      ],
+      "claimed_text": "226.4600 s、295.9335 s、0.0099 等 91 处 4 位小数；L31 静默窗 620 ms（207.113–207.722s）",
+      "verified_truth": "① 原始音轨系有损 Opus 解码至 48kHz WAV，报告正文展示 4 位小数（0.1 ms 级）超出听觉与声学解释意义，制造伪精密感；② 50ms 独立频带扫描证实：207.10–207.95s 间纯人声带（300–3500 Hz）持续静默约 850 ms，但在 207.72–207.85s 出现一记 240–260 Hz 轻柔低中频乐器拾音（-17.6 dB），导致全混音阈值法测得 620 ms（Group G），而取最深核心段得 500 ms（Group B，207.15–207.65s）",
+      "root_cause": "直接格式化打印浮点变量，未区分全混音 RMS 窗口与纯人声带静默窗口",
+      "required_fix": "JSON 保持原始高精度浮点供脚本复现，Markdown 表格统一圆整至 2–3 位小数；在 L31 段落附注 620 ms（全混音）/ 500 ms（核心底噪）/ 850 ms（纯人声带）三口径物理对应关系"
+    },
+    {
+      "error_id": "ERR-10",
+      "severity": "P2",
+      "group": "F,K,C",
+      "category": "COPYRIGHT_SNIPPET_DENSITY",
+      "summary": "部分报告与 JSON 累积歌词摘录覆盖率达 56%–64% 且含少量 3 行连引（未完整转载，但对外发布须收紧）",
+      "locations": [
+        "reports/group_F_perfectionism_imperfection.md (16/25 unique = 64.0%, 5 组 3 行连引 L13–L17 / L27–L31)",
+        "data/group_F_perfectionism_imperfection.json (15/25 = 60.0%)",
+        "data/group_K_philosophy_ethics.json (15/25 = 60.0%, L05–L07 & L14–L16)",
+        "reports/group_C_pronoun_addressee.md (11/25 = 44.0%, L04–L07) & data/group_C (14/25 = 56.0%)"
+      ],
+      "claimed_text": "分散于分析段落与 JSON 字段中的整行歌词引用及斜杠拼接",
+      "verified_truth": "全项目没有任何文件连续转载完整 31 行受保护歌词，属于学术分析合理引用；但因日本 JASRAC 对在线全文/高比例歌词复现监管严苛，60% 以上累积覆盖率在面向公网展示前存在合规收紧必要",
+      "root_cause": "深度文本分析倾向于整句引用原文以佐证心理/伦理/语用拆解",
+      "required_fix": "内部研究档案可保留行号索引，公网版网页与导出 JSON 应将完整单行引用压缩为半行以内短语片段 + 行号（如 L13–L17）"
+    },
+    {
+      "error_id": "ERR-11",
+      "severity": "P2",
+      "group": "D",
+      "category": "QUOTE_PARAPHRASE_IN_QUOTES",
+      "summary": "2 处一手来源在未加省略号或属第三人称转述情况下套用直接引语「…」符号",
+      "locations": [
+        "reports/group_D_childhood_internet_time.md (Billboard 綺麗事引文 & PR TIMES 武道馆 MC 引文)"
+      ],
+      "claimed_text": "「私自身の綺麗事も嫌い、だから私、とりあえず歌います」；「音楽が楽しめなくなり、やめようと思った」",
+      "verified_truth": "Billboard 原文为「私自身の綺麗事も嫌いだし、相手が言ってくる綺麗事も嫌いだし、だから私、とりあえず歌いますっていう」；PR TIMES 武道馆报道该段系记者第三人称间接转述（音楽が楽しめなくなり活動をやめようと思うまで追い込まれたこと），并非星街逐字原话",
+      "root_cause": "写作时为了行文紧凑对长句做了无标示缩略，并误将记者转述当成直接引语加引号",
+      "required_fix": "补足省略号「……」（或恢复完整原句），并将 PR TIMES 武道馆转述句去掉直接引语引号、改标为记者报道转述"
+    },
+    {
+      "error_id": "ERR-12",
+      "severity": "P3",
+      "group": "A,B,E,L,M",
+      "category": "MINOR_EDITORIAL_AND_TIMELINE_POLISH",
+      "summary": "零星引号嵌套、Group B 63.0s 1 小节早移及 L28–L31 19 字短尾声连引",
+      "locations": [
+        "reports/group_A_creation_archaeology.md (Billboard 记者插话引号嵌套)",
+        "data/group_B_japanese_linguistics.json (PreChorus→Chorus1 t0=63.0 vs 65.0s)",
+        "reports/group_E_values_archaeology.md (1 处省略号微调)",
+        "reports/group_L_counter_thesis.md & group_M_global_reception.md (19 字 L28–L31 连引)"
+      ],
+      "claimed_text": "局部编辑标点与边缘秒数口径微差",
+      "verified_truth": "不影响任何主结论成立，但可在总编统稿时一并磨平以达到出版级一致性",
+      "root_cause": "多组并行写作的微小体例差异",
+      "required_fix": "在 Round 2 统稿阶段统一引号规范、对齐 Group B 65.0s 主副歌重拍标注，并统一公网歌词摘录长度红线"
+    }
+  ],
+  "unified_master_timeline_reconciliation": {
+    "tempo_bpm": 120.0,
+    "meter_structure": "4/4 throughout with 1 hidden 2/4 half-bar (+1.000s) at 159.0–160.0s",
+    "mv_offset_seconds": 34.932917,
+    "mv_offset_samples_48k": 1676780,
+    "verified_landmarks": [
+      {"studio_s": "0.30–0.70", "event": "Pre-vocal solo breath intake (M/S=43.01, -35.73 dB vs -106.0 dB silence)", "status": "VERIFIED_B"},
+      {"studio_s": "0.85–4.91", "event": "L01 unaccompanied/sparse vocal opening (F♯ maj chroma r=0.911)", "status": "VERIFIED_B_G"},
+      {"studio_s": "65.00", "event": "Chorus 1 (L10) downbeat (cross-correlates with 176.00s at lag=111.00s, r=0.80–0.88; Group B 63.0s is 1-bar pre-chorus band hit; Group C 61.0s is 4.0s early)", "status": "RECONCILED_G_OVER_C"},
+      {"studio_s": "159.00–160.00", "event": "Hidden 2/4 half-bar (+1.000s metric shift)", "status": "VERIFIED_G"},
+      {"studio_s": "160.00–163.20", "event": "Bridge L22 bare vocal (bass dropped out 160.1–167.5s)", "status": "VERIFIED_B_G"},
+      {"studio_s": "163.25–167.75", "event": "4.50s syntactic vacuum pause after truncated particle が", "status": "VERIFIED_B_G"},
+      {"studio_s": "168.00–171.20", "event": "Bridge L23 vocal build", "status": "VERIFIED_B_G"},
+      {"studio_s": "171.50–176.00", "event": "Instrumental drum buildup (NO lead vocal, M/S=1.55–1.96; falsifies Group C 172.0s)", "status": "VERIFIED_Z_G_B"},
+      {"studio_s": "176.00", "event": "Final Chorus (L24) downbeat", "status": "VERIFIED_G_B"},
+      {"studio_s": "205.90–207.05", "event": "L30 G♯4/G♯5 sustained peak (414 Hz / 837 Hz / 1671 Hz)", "status": "VERIFIED_G_B"},
+      {"studio_s": "207.10–207.95", "event": "L30→L31 break: 850 ms pure vocal silence (300–3500 Hz); 620 ms full-mix silence (207.11–207.72s) interrupted by soft 240–260 Hz pickup at 207.75s; 500 ms core silence (207.15–207.65s)", "status": "RECONCILED_G_B_C"},
+      {"studio_s": "208.50–208.69", "event": "0.19s internal vocal dip between 不完全｜だから (pending stem verification in Round 2 Group H)", "status": "VERIFIED_WITH_STEM_CAVEAT"},
+      {"studio_s": "220.20–222.20", "event": "Unresolved D major (♭VI) / Dadd9 outro sustain", "status": "VERIFIED_G"}
+    ]
+  },
+  "compliance_scan": {
+    "json_utf8_validity": {
+      "files_checked": 14,
+      "all_valid": true,
+      "invalid_files": []
+    },
+    "copyright_redline": {
+      "full_31line_lyric_dump_found": false,
+      "strict_zero_gap_3line_blocks": 0,
+      "elevated_density_watch_files": [
+        {"file": "reports/group_F_perfectionism_imperfection.md", "unique_lines": "16/25 (64.0%)", "flex_3line_runs": ["L13-L15", "L14-L16", "L15-L17", "L27-L29", "L29-L31"]},
+        {"file": "data/group_F_perfectionism_imperfection.json", "unique_lines": "15/25 (60.0%)", "flex_3line_runs": []},
+        {"file": "data/group_K_philosophy_ethics.json", "unique_lines": "15/25 (60.0%)", "flex_3line_runs": ["L05-L07", "L14-L16"]},
+        {"file": "data/group_C_pronoun_addressee.json", "unique_lines": "14/25 (56.0%)", "flex_3line_runs": ["L04-L06", "L05-L07"]},
+        {"file": "reports/group_C_pronoun_addressee.md", "unique_lines": "11/25 (44.0%)", "flex_3line_runs": ["L04-L06", "L05-L07"]}
+      ],
+      "short_coda_L28_L31_19char_files": [
+        "reports/group_J_intellectual_genealogy.md",
+        "reports/group_L_counter_thesis.md",
+        "reports/group_M_global_reception.md",
+        "data/group_M_global_reception.json"
+      ],
+      "verdict": "PASS_INTERNAL_RESEARCH_TIGHTEN_FOR_PUBLIC_WEB"
+    },
+    "privacy_and_secrets": {
+      "api_keys_or_tokens_leaked": 0,
+      "cookies_leaked": 0,
+      "emails_leaked": 0,
+      "ordinary_youtube_usernames_leaked": 0,
+      "ordinary_youtube_channel_ids_leaked": 0,
+      "absolute_home_paths_leaked_total": 105,
+      "absolute_home_paths_by_file": {
+        "reports/group_K_philosophy_ethics.md": 41,
+        "reports/group_I_visual_stage.md": 17,
+        "reports/group_J_intellectual_genealogy.md": 17,
+        "reports/group_B_japanese_linguistics.md": 9,
+        "reports/group_C_pronoun_addressee.md": 9,
+        "reports/group_E_values_archaeology.md": 6,
+        "reports/group_M_global_reception.md": 6
+      },
+      "verdict": "FAIL_PATH_HYGIENE_REQUIRES_BATCH_REPLACE"
+    },
+    "evidence_grading_and_precision": {
+      "reports_with_explicit_evidence_grading": "13/13 (100%)",
+      "genuine_false_precision_reports": [
+        {"group": "G", "four_plus_decimal_count": 91, "note": "Presentation-layer over-precision on lossy-decoded Opus audio; keep full precision in JSON, round Markdown tables to 2–3 decimals"}
+      ],
+      "false_positives_filtered_out": [
+        "PR TIMES URL IDs (000001137.000030268) in Groups A, D, X",
+        "Academic DOI prefixes (10.1007, 10.1037, 10.1111) in Group F",
+        "Standard 4-decimal Gini coefficient (0.8668) in Group M"
+      ]
+    }
+  },
+  "round2_watchlist": [
+    {
+      "target": "Group H (Vocal Acoustics)",
+      "status_at_round1_cutoff": "Artifact now detected on disk (reports/group_H_vocal_acoustics.md, data/group_H_vocal_acoustics.json, scripts/group_H_vocal_dsp.py); deferred to Round 2 per scope protocol",
+      "audit_priorities": [
+        "Cross-audit Group H F0 / formant / vibrato / vocal-stem separation against Group G (206–207s G♯4 vs G♯5 H1/H2 adjudication) and Group B (0.30–0.70s breath, 163.25–167.75s pause, 208.50–208.69s 不完全｜だから dip)",
+        "Verify whether Group H's section timeline obeys the verified 65.0s / 176.0s downbeat grid or repeats Group C's shift",
+        "Check for Demucs/Spleeter stem separation artifacts misread as genuine physiological vocal traits",
+        "Run full compliance scan (UTF-8 JSON, copyright, local paths, false precision)"
+      ]
+    },
+    {
+      "target": "Group X2 (Native Grok CLI Twitter Archaeology)",
+      "status_at_round1_cutoff": "In progress / deferred to Round 2 per scope protocol",
+      "audit_priorities": [
+        "Cross-reconcile Group X2 tweets against Group X's 34 verified Status IDs and 15 unverified leads",
+        "Run deterministic Snowflake timestamp verification and live fxtwitter HTTP 200 spot-checks on all newly discovered X2 Status IDs to enforce zero-fabrication redline",
+        "Audit privacy anonymization for any non-public/ordinary X user quotes"
+      ]
+    },
+    {
+      "target": "Round 1 P0 & P1 Remediation Regression Check",
+      "status_at_round1_cutoff": "Pending fixes from Groups I, J, C, B, G, K, E, M, D, F",
+      "audit_priorities": [
+        "Verify Group J completely reversed its erroneous 《だって僕は》 MV day→night claim across both Markdown and JSON",
+        "Verify Group I patched all 3 P0 visual errors (01:19 star-eye, 01:18 sketchbook 武道館!!, 02:37 metamorphosis shot order) in both Markdown and JSON",
+        "Verify Group C corrected Chorus 1 (65.0s) & Final Chorus (176.0s) timestamps, Group B corrected 欲張る hybrid classification, and Group G corrected L10 27 morae + 4-decimal rounding",
+        "Confirm 0 remaining /home/<user>/ path leaks across all reports and tightened public lyric excerpts in F/K/C"
+      ]
+    }
+  ]
+}

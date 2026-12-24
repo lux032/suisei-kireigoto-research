@@ -1,0 +1,923 @@
+{
+  "audit_meta": {
+    "project": "星街すいせい《綺麗事》跨学科深度研究计划",
+    "group": "Group Z (Round 2 — Final Master Verdicts)",
+    "role": "全量 16 份报告跨组对抗性终审与最终裁决专家（Final Cross-Group Adversarial Review — Round 2）",
+    "audit_date_utc": "2026-12-24",
+    "scope_groups": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "X1", "X2"],
+    "includes_self_audit_of": "Group Z Round 1",
+    "total_reports_audited": 16,
+    "verification_script": "scripts/group_Z_round2_verify.py",
+    "raw_verification_output": "data/group_Z_round2_verify_raw.json",
+    "final_report_path": "reports/group_Z_round2_final_adversarial_review.md",
+    "overall_summary": {
+      "research_groups_scored": 15,
+      "round1_mean_score_13_groups": 87.6,
+      "round2_final_mean_score_15_groups": 91.9,
+      "round2_final_median_score_15_groups": 92.0,
+      "blocking_p0_remaining": 0,
+      "major_p1_remaining": 0,
+      "public_web_release_gates": [
+        "GATE-A (P2 Copyright): Trim full-line lyric snippet coverage in public web exports of Groups F (64%/60%), K (48%/60%), C (44%/56%), and B JSON (40%) to <= half-line phrases + L01-L31 anchors.",
+        "GATE-B (P2 Privacy): Anonymize raw @author_handle and display names for 14 ordinary non-public X fan users across X2 JSON (10) and X1 MD/JSON (4) (+ 1 anon_community_15 mention in X2 MD) before any public-web dataset export, matching Group M's 0-handle benchmark."
+      ],
+      "release_verdict": "APPROVED_FOR_FINAL_INTEGRATION_WITH_TWO_PUBLIC_EXPORT_GATES"
+    }
+  },
+  "group_final_scores": [
+    {
+      "group": "X2",
+      "title": "原生 X/Twitter 深度历史考古（Grok CLI grok-4.7）",
+      "report_path": "reports/group_X2_native_grok_twitter_archaeology.md",
+      "json_path": "data/group_X2_tweets.json",
+      "round1_score": null,
+      "final_score_100": 95,
+      "final_verdict": "PASS_EXEMPLARY_WITH_PUBLIC_PRIVACY_GATE",
+      "key_verified_contributions": [
+        "72 unique verified tweets with 0 Snowflake UTC/JST errors (max delta 0.97s) and 19/19 (100%) live api.fxtwitter.com HTTP 200 verbatim handle/text match",
+        "60 unique tweets missed by X1, including TAKU INOUE (1866466390460535140 / 1882048049394127211 / 1924436301836857662), Nagayama/Yoshii/Goto musician confirmations, Anno/Fukushima/Takasemaru/CloverWorks exhibition notes, 2019-07-25 20k-sub 4-tweet thread, 2020-01-22 '※泥棒の話です' joke safeguard, 2021-02-07 Mario Kart '努力が実らない', 2025-10-01 stage post, and DAM 2025 bronze rank",
+        "Exemplary anti-extrapolation discipline distinguishing jokes, literal word hits, media headlines, and index false negatives"
+      ],
+      "residual_caveats": [
+        "P2 Public Export Gate: JSON retains raw handles/names of 10 ordinary non-public fan X users (MD avoided them except 1 prose mention of anon_community_15); anonymize before public web build",
+        "Missed 22 X1-only tweets including Suisei's 2024-12-10 original first-composition declaration (1866479843711520800), 2025-04-30 original MV announcement (1917452388312703102), KIREIGOTO THEATER official post, and 5 May @CLW_Sakuga staff posts — resolved by merging X1+X2 into 94-ID union"
+      ]
+    },
+    {
+      "group": "L",
+      "title": "反命题、边界检验与强钢人批判",
+      "report_path": "reports/group_L_counter_thesis.md",
+      "json_path": "data/group_L_counter_thesis.json",
+      "round1_score": 94,
+      "final_score_100": 95,
+      "final_verdict": "PASS_GOLD_STANDARD",
+      "key_verified_contributions": [
+        "All core psychological/economic/sociological benchmarks verified (Wrosch 2003/2007, Barlow et al. 2020 N=421, Carstensen 1999/2006, Mogilner 2012, Lucas 2015, Rosen 1981, MIC/MHLW Japanese fatigue & time-use data)",
+        "Essential steelman counter-thesis protecting the project from fan sycophancy: 'tragedy without villains' reading of the Billboard friend anecdote and surgical identification of the L11->L25 striver-centric ceiling",
+        "0 path leaks, 0 fabrication, clean dual-track evidence labeling"
+      ],
+      "residual_caveats": [
+        "P3: Contains 1 short 19-char L28-L31 coda citation (minimal risk; trim if ultra-strict public web rule applied)"
+      ]
+    },
+    {
+      "group": "M",
+      "title": "全球接受史与评论/弹幕数据挖掘",
+      "report_path": "reports/group_M_global_reception.md",
+      "json_path": "data/group_M_global_reception.json",
+      "round1_score": 94,
+      "final_score_100": 95,
+      "final_verdict": "PASS_GOLD_STANDARD",
+      "key_verified_contributions": [
+        "100% independent replication of 1,200->1,056 deduped comments, 50,377 likes, Gini 0.8668, 4,249 live-chat msgs, 2,261 unique chatters, 220s peak=241, 1,829 clapping emoji",
+        "36/36 anonymized_stories verified with 0 like/text mismatches and 0 raw YouTube handle or UC-channel ID leaks",
+        "All 6 Round-1 absolute path leaks closed (6 -> 0); surfaced vital buried negative/critical voices (0-like humming-credit critique, Russian ordinary-song critique, crisis comment UgxqgQNG...)"
+      ],
+      "residual_caveats": [
+        "P3: 1 short 19-char L28-L31 coda citation"
+      ]
+    },
+    {
+      "group": "X1",
+      "title": "X/Twitter 历史考古（Cursor Grok 4.7）",
+      "report_path": "reports/group_X_grok_twitter_archaeology.md",
+      "json_path": "data/group_X_tweets.json",
+      "round1_score": 95,
+      "final_score_100": 94,
+      "final_verdict": "PASS_EXEMPLARY_WITH_PUBLIC_PRIVACY_GATE",
+      "key_verified_contributions": [
+        "34 unique verified tweets, 0 Snowflake/JST mismatches, 15/15 live fxtwitter HTTP 200 verbatim matches, strict segregation of unverified leads",
+        "Indispensable 22 unique tweets missed by X2, crucially rescuing Suisei's 2024-12-10 original first-composition tweet (1866479843711520800), 2025-04-30 original MV post (1917452388312703102), KIREIGOTO THEATER official announcement, and 5 May @CLW_Sakuga posts"
+      ],
+      "residual_caveats": [
+        "P2 Public Export Gate: Both MD and JSON expose raw handles of 4 ordinary fan/illustrator X accounts; anonymize before public web export"
+      ]
+    },
+    {
+      "group": "G",
+      "title": "音乐作曲与音频 DSP 深度测量",
+      "report_path": "reports/group_G_music_composition.md",
+      "json_path": "data/group_G_music_composition.json",
+      "round1_score": 91,
+      "final_score_100": 94,
+      "final_verdict": "PASS_PHYSICAL_BENCHMARK",
+      "key_verified_contributions": [
+        "100% independent 48kHz replication of 120.00 BPM, 159-160s hidden 2/4 half-bar (+1.000s), F# major / D# minor key, unresolved D major (bVI) outro FFT proof, EBU R128 (-6.8 / -14.0 LUFS), and +34.933s 0-sample-drift MV lock",
+        "Falsified naive 'sharp lyric = loud music' premise via L18 (-12.25 LUFS bass strip) and modeled 'edged unfinished acceptance'",
+        "All Round-1 items closed: ERR-07 L10 fixed to 27 morae, ERR-09 91 4-decimal numbers reduced to 0 in MD, and 620/500/850ms silence reconciliation note added"
+      ],
+      "residual_caveats": [
+        "P3: Integrate Round 2 Showdown 1 resolution locking L30 837Hz primarily to F1:2f0 strong-mix resonance (r=0.98-0.99, p<1e-26) with +-2-3 dB unseparable mix-bus caveat"
+      ]
+    },
+    {
+      "group": "A",
+      "title": "创作起源与原始文献考古",
+      "report_path": "reports/group_A_creation_archaeology.md",
+      "json_path": "data/group_A_creation_archaeology.json",
+      "round1_score": 93,
+      "final_score_100": 93,
+      "final_verdict": "PASS",
+      "key_verified_contributions": [
+        "100% primary source fidelity across 17 source groups / 42 URLs; actively caught and blocked '柴晃宏 vs 柴晃弘' zombie typo",
+        "11-source empirical refutation of SUISEI ARCHIVES lyric-draft and audio-guide myths (identifying 2023 MGO exhibition as source of memory conflation)",
+        "Anti-teleological 4-dimensional analysis of the '30% completion' paradox and explicit 8-item open_gaps ledger; 0 path leaks"
+      ],
+      "residual_caveats": [
+        "P3: 1 minor nested-quote polish for Billboard interviewer interjection; note X2 subsequently recovered 3 musician/mixer short X acknowledgments (not full interviews)"
+      ]
+    },
+    {
+      "group": "E",
+      "title": "星街个人价值观考古（2018–2026）",
+      "report_path": "reports/group_E_values_archaeology.md",
+      "json_path": "data/group_E_values_archaeology.json",
+      "round1_score": 92,
+      "final_score_100": 93,
+      "final_verdict": "PASS",
+      "key_verified_contributions": [
+        "Independently verified 2023-01-10 TOKYO FM SCHOOL OF LOCK! blackboard '努力は必ず実らない' / '綺麗事がそんな好きじゃないから'",
+        "Demystifies hagiography via 8 unresolved internal contradictions (C01-C08), 4 crisis nodes, and 2026 moderation ('尖りすぎた' / '何でもない日々のよさ')",
+        "All 6 Round-1 absolute path leaks closed (6 -> 0)"
+      ],
+      "residual_caveats": [
+        "P3: Can cross-link X2's 2019-07-25 20k-sub thread and 2020-01-22 joke-safeguard tweet in final synthesis"
+      ]
+    },
+    {
+      "group": "H",
+      "title": "演唱与声音表情微声学研究",
+      "report_path": "reports/group_H_vocal_acoustics.md",
+      "json_path": "data/group_H_vocal_acoustics.json",
+      "round1_score": null,
+      "final_score_100": 92,
+      "final_verdict": "PASS_WITH_TWO_ROUND2_CALIBRATIONS",
+      "key_verified_contributions": [
+        "Independent 48kHz re-test confirmed core range F#3-C#5, D#3 passing notes (L03 21.85s, L18 112.29s), B4 belts (5 locations), and newly discovered 60-80ms L15/L29 vocal attack flicks to 612.7/597.2 Hz (D5/D#5) with zero subharmonics",
+        "100% independent replication of 9/9 fresh-take non-copy-paste proofs (|r|=0.10-0.24) and statistical tests (f0_median p=0.001822, H1-H2 p=0.004954, RMS p=0.694520)",
+        "5 verified live groups (9 shows) + 7 negative exclusions strictly comply with audio_measured=false and align with Groups A & I"
+      ],
+      "residual_caveats": [
+        "R2-ERR-01 (P2): Mischaracterized 207.75s event as an upward laryngeal scoop into L31 — 10ms forensics prove 207.74-207.86s is a downward-gliding (261->209 Hz) harmonic-free center pulse followed by 60ms silence (-41.6 dB) before true /fu/ onset at 207.94s",
+        "R2-ERR-05 (P3): L30 H1-H2 (-9.64 dB) direction is genuine, but h1 (414.4 Hz) is perturbed by a wide-stereo accompaniment pad (S=158.4 > M=134.4); scripts/group_H_vocal_dsp.py retains 2 hardcoded /home paths (non-public script hygiene)"
+      ]
+    },
+    {
+      "group": "B",
+      "title": "日语语言学与歌词音韵声学精读",
+      "report_path": "reports/group_B_japanese_linguistics.md",
+      "json_path": "data/group_B_japanese_linguistics.json",
+      "round1_score": 86,
+      "final_score_100": 92,
+      "final_verdict": "PASS_REMEDIATED",
+      "key_verified_contributions": [
+        "100% deterministic replication of 31 lines, 11 stanzas, 431/421 chars, 143 kanji (33.97%), 520 morae, 3x /p/ exclusive to 潔癖/完璧, L17===L31 vowel mirror u-a-N-e-N-a-a-a, が(9) vs は(1)",
+        "Round 2 10ms forensics confirmed Group B's 208.50-208.74s '不完全｜だから' phrasing break as a genuine 170-180ms unvoiced caesura (-50.5 dB, no voice bar) after 60ms /N/, refuting the pure /d/ occlusion null hypothesis",
+        "All Round-1 P1 fixes closed: scripts/group_B_phonetics_stats.py fixed 欲張る->konshugo, MD/JSON converged to '唯二跨层重箱读混种名词' (>=4.62%), 9 path leaks cleared (9 -> 0), 65.0s downbeat & 3-way silence reconciled"
+      ],
+      "residual_caveats": [
+        "P2 Public Export Gate: JSON matches 10/25 (40%) unique lyric lines; trim before public web JSON export"
+      ]
+    },
+    {
+      "group": "I",
+      "title": "视觉表达、官方 MV 与舞台演出考古",
+      "report_path": "reports/group_I_visual_stage.md",
+      "json_path": "data/group_I_visual_stage.json",
+      "round1_score": 71,
+      "final_score_100": 91,
+      "final_verdict": "PASS_P0_REMEDIATED_WITH_ATTRIBUTION_CAVEAT",
+      "key_verified_contributions": [
+        "All 3 Round-1 P0 visual errors fully closed in both MD & JSON: 01:19.35 P3 star-eye confirmed & 03:48.5 P1 reflection noted; 01:18.80 sketchbook unobstructed '武道館!!' + stage art + 82-yen envelope added; 02:37 24fps sequence corrected to cocoon->cicada shell->chipped-wing butterfly",
+        "All 17 Round-1 path leaks closed (17 -> 0); 296-frame luma/color/cut quantification and P1-P5 5-persona framework decisively correct the previous project's '3-persona' error"
+      ],
+      "residual_caveats": [
+        "R2-ERR-03 (P2): Downgrade personal penmanship attribution of 01:18.80 '武道館!!' & '10年後のワタシへ' to Suisei from S-grade to B/C-grade (visual presence remains S-grade; only main title '綺麗事' is S-grade Suisei penmanship); scripts/group_I_mv_visuals.py retains 1 hardcoded path"
+      ]
+    },
+    {
+      "group": "J",
+      "title": "星街思想谱系与互文演化（2018–2026）",
+      "report_path": "reports/group_J_intellectual_genealogy.md",
+      "json_path": "data/group_J_intellectual_genealogy.json",
+      "round1_score": 75,
+      "final_score_100": 91,
+      "final_verdict": "PASS_P0_REMEDIATED",
+      "key_verified_contributions": [
+        "Round-1 P0 error ERR-01 completely closed in both MD & JSON: accurately depicts 《だって僕は》 lyric (afternoon->night) vs MV visual (deep night->dawn->03:20 daylight) counter-motion",
+        "4-tier authorship sovereignty model breaks biographical fallacy; 5 decisive counterexamples dismantle naive H1 trilogy law; uncovered 2023 solo-lyric 《ザイオン》 as #1 12D nearest neighbor (distance 3.74); all 17 path leaks closed"
+      ],
+      "residual_caveats": [
+        "P3: Public exhibition visuals using the 29x12 (0-5) thematic matrix must prominently label it as a transparent C-grade analytical model rather than physical measurement"
+      ]
+    },
+    {
+      "group": "D",
+      "title": "童心、互联网与时间社会学",
+      "report_path": "reports/group_D_childhood_internet_time.md",
+      "json_path": "data/group_D_childhood_internet_time.json",
+      "round1_score": 89,
+      "final_score_100": 91,
+      "final_verdict": "PASS_REMEDIATED",
+      "key_verified_contributions": [
+        "Independently verified MIC Tokyo net-migration stats (2024=135,843; 2025=123,534) and Hamano (2008) pseudo-synchronicity",
+        "Crucial primary-text excavation of '私が子供の頃にもう大人だった友達', revealing double temporal asynchrony and harmonizing with Group L's 'tragedy without villains'",
+        "Round-1 P2 ERR-11 (2 quote/paraphrase issues) fully closed; 0 path leaks"
+      ],
+      "residual_caveats": [
+        "P3: Keep the 'Amusement Park Paradox' clearly marked as an F3/C-grade sociological synthesis"
+      ]
+    },
+    {
+      "group": "K",
+      "title": "哲学、伦理与语言行为分析",
+      "report_path": "reports/group_K_philosophy_ethics.md",
+      "json_path": "data/group_K_philosophy_ethics.json",
+      "round1_score": 88,
+      "final_score_100": 90,
+      "final_verdict": "PASS_WITH_PUBLIC_COPYRIGHT_GATE",
+      "key_verified_contributions": [
+        "Verified philosophical anchors (Marcel, McGeer, James, Williams, Nagel, Wald, Sloterdijk 1983, Austin, Searle, Langer, Bullough, Doi 1985); sharp identification of zero-imperative withdrawal ('諦めるな' appears 0 times in L01-L31)",
+        "All 41 Round-1 absolute path leaks completely closed (41 -> 0)"
+      ],
+      "residual_caveats": [
+        "P2 Public Export Gate (ERR-10): MD covers 12/25 (48%) and JSON covers 15/25 (60%) unique lyric lines; must trim before public web build; always pair with Group L's critique of L11->L25 striver ceiling"
+      ]
+    },
+    {
+      "group": "F",
+      "title": "完美主义与不完全心理学",
+      "report_path": "reports/group_F_perfectionism_imperfection.md",
+      "json_path": "data/group_F_perfectionism_imperfection.json",
+      "round1_score": 88,
+      "final_score_100": 89,
+      "final_verdict": "PASS_WITH_PUBLIC_COPYRIGHT_GATE",
+      "key_verified_contributions": [
+        "Verified Hewitt & Flett 1991, Frost 1990, Stoeber & Otto 2006, Goulet-Pelletier et al. 2022 (MEP), Higgins 1987, Bandura 1977/1997; strict non-clinical boundary",
+        "Sharp reflexive critique preventing romanticization of '30% completion' into pre-planned performance art; 0 path leaks"
+      ],
+      "residual_caveats": [
+        "P2 Public Export Gate (ERR-10): Highest lyric density in repo (MD 16/25 = 64%, JSON 15/25 = 60%); mandatory trimming to <= half-line phrases before public web deployment"
+      ]
+    },
+    {
+      "group": "C",
+      "title": "人称、倾诉对象与多声道语用",
+      "report_path": "reports/group_C_pronoun_addressee.md",
+      "json_path": "data/group_C_pronoun_addressee.json",
+      "round1_score": 80,
+      "final_score_100": 89,
+      "final_verdict": "PASS_REMEDIATED_WITH_PUBLIC_COPYRIGHT_GATE",
+      "key_verified_contributions": [
+        "Round-1 P1 ERR-05 (3-4s timeline error) fully closed in MD & JSON (L10=65.0s, L17=97.0-99.2s, L24=176.0s; '推爆172s' deleted) and all 9 path leaks closed (9 -> 0)",
+        "Original linguistic insight on ソ(7) vs コ(2) vs ア(0) organ-voice split ('その口' vs 'こんな声') and disciplined non-closure across 7 addressee models"
+      ],
+      "residual_caveats": [
+        "P2 Public Export Gate (ERR-10): MD covers 11/25 (44%) and JSON covers 14/25 (56%) unique lyric lines; trim before public web export"
+      ]
+    }
+  ],
+  "round1_remediation_regression": [
+    {"error_id": "ERR-01", "severity": "P0", "group": "J", "status": "CLOSED", "verification_note": "Both MD and JSON cleared old '青空昼景开场' error and accurately encode lyric (afternoon->night) vs MV (night->dawn->03:20 daylight) counter-motion."},
+    {"error_id": "ERR-02", "severity": "P0", "group": "I", "status": "CLOSED", "verification_note": "Both MD and JSON updated to confirm 01:19.35 Hoodie P3 bright golden 4-point star eyes and 03:48.5 P1 window reflection."},
+    {"error_id": "ERR-03", "severity": "P0", "group": "I", "status": "CLOSED", "verification_note": "Both MD and JSON deleted '翻飞皆为空白' and added 01:18.80 unobstructed '武道館!!' + stage art + 82-yen envelope (with Round 2 penmanship attribution caveat R2-ERR-03)."},
+    {"error_id": "ERR-04", "severity": "P0", "group": "I", "status": "CLOSED", "verification_note": "Both MD and JSON (lines 30, 915, 919-921, 8880, 8884, 8888) corrected to 24fps true sequence: bagworm cocoon (157.03-157.24s) -> cicada shell (157.28-157.49s) -> chipped-wing swallowtail (157.53-157.74s)."},
+    {"error_id": "ERR-05", "severity": "P1", "group": "C", "status": "CLOSED", "verification_note": "Both MD and JSON aligned to master timeline (L10=65.0-72.5s, L17=97.0-99.2s, L24=176.0-183.5s); '推爆172s大副歌' completely removed."},
+    {"error_id": "ERR-06", "severity": "P1", "group": "B", "status": "CLOSED", "verification_note": "scripts/group_B_phonetics_stats.py updated 欲張る->konshugo; MD & JSON updated hybrid ratio >=4.62% and narrowed headline to '唯二跨层重箱读混种名词'."},
+    {"error_id": "ERR-07", "severity": "P1", "group": "G", "status": "CLOSED", "verification_note": "MD §5(a) corrected L10 from 25 morae to 27 morae, matching Group B."},
+    {"error_id": "ERR-08", "severity": "P1", "group": "K,I,J,B,C,E,M", "status": "CLOSED_IN_REPORTS_AND_JSONS", "verification_note": "All 105 /home/<user>/ leaks across 16 reports reduced to 0; all 20 data/*.json have 0 leaks. Minor P3 tail: 3 scripts (H:2, I:1, Z1 regex:1) and sources/PRIMARY_SOURCES_INDEX.md (1) retain non-public local strings."},
+    {"error_id": "ERR-09", "severity": "P2", "group": "G", "status": "CLOSED", "verification_note": "All 91 4-decimal false-precision numbers in MD reduced to 0; 620ms/500ms/850ms reconciliation note added (further refined by Round 2 Showdown 2)."},
+    {"error_id": "ERR-10", "severity": "P2", "group": "F,K,C,B", "status": "PUBLIC_EXPORT_GATE_OPEN", "verification_note": "Zero full 31-line lyric dumps anywhere; elevated cumulative unique-line coverage (F 64%/60%, K 48%/60%, C 44%/56%, B JSON 40%) remains acceptable for internal research but gated before public web export."},
+    {"error_id": "ERR-11", "severity": "P2", "group": "D", "status": "CLOSED", "verification_note": "Billboard verbatim clause restored; PR TIMES Budokan journalist paraphrase removed from direct quotation marks."},
+    {"error_id": "ERR-12", "severity": "P3", "group": "A,B,E,L,M", "status": "ACCEPTED_MINOR_POLISH", "verification_note": "Group B 65.0s downbeat & 3-way silence note applied; minor quote/coda polish tracked for editorial pass."}
+  ],
+  "bedrock_facts": [
+    {
+      "id": "BF-01",
+      "domain": "Creation & Credits",
+      "statement": "《綺麗事》是星街すいせい 2018–2026 生涯迄今唯一由本人同时署名作词与作曲（Lyrics & Composed by 星街すいせい）的正式发行曲，收录为 3rd 专辑《新星目録》（2025-01-22 发行）Track 11，由 TAKU INOUE 编曲兼吉他/贝斯，後藤貴徳吉他独奏、永山ひろなお钢琴、西浦謙助鼓、吉井雅之混音（Aobadai Studio）、柴晃宏母带（TEMAS，非网传错字「柴晃弘」）。",
+      "supporting_groups": ["A", "G", "J", "X1", "X2"],
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "quantitative_anchor": "Topic 1dNw1KeKJxU (226.46s) + MV VPhLXeU25KA credits + CloverWorks official works page + 4 X musician/arranger confirmations",
+      "competing_explanations": ["法定单独作曲署名不等于独立完成全部和声/伴奏架构；实质生产流程为单句哼唱触发后的「二人三脚」编曲建轨共创。"],
+      "falsifiers": ["若官方著作权登记（JASRAC）或唱片内页修订作曲署名为共作，则需更正法定署名层级。"]
+    },
+    {
+      "id": "BF-02",
+      "domain": "Creation Archaeology",
+      "statement": "作曲意愿最早可实证追溯至 2nd 专辑《Specter》（2022 制作期）因拖延搁浅；2024 年 3rd 专辑在团队设定连续截稿期（「外堀が埋められていった」）并大幅超期后，因 DAW 打ち込み与和弦进行受阻，才抛开主题预设以鼻歌词曲同时挤出副歌首句 L10（「綺麗事を吐くその口が嫌いだから歌を歌うんだ」），自评「30% 完成度」「完成后也毫无自信」。",
+      "supporting_groups": ["A", "F", "J", "X2"],
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "quantitative_anchor": "Billboard JAPAN #4717 + Ikebukuro PARCO #51078 + TAKU INOUE X 1924436301836857662 ('ワンフレーズからスタートしたデモ')",
+      "competing_explanations": ["「30%」亦含日本艺人面对豪华供曲阵容时的谦逊预期管理；2022–2024 拖延同时受高密度商业行程挤压。"],
+      "falsifiers": ["若原始 2024 鼻歌 Demo 或更早未编目 2018–2021 直播录音显示初稿并非 L10 或早于 2022 已写完整 Demo，则须修正起点与流程。"]
+    },
+    {
+      "id": "BF-03",
+      "domain": "Creation & Values",
+      "statement": "星街对「綺麗事」与盲目鸡汤的反感早于《綺麗事》创作至少 2–4 年：2021-02-07 马车直播后推文已写「努力が実らないことなんかざらだけど、努力しなきゃ掴めないもんがある」；2023-01-10 在 TOKYO FM『SCHOOL OF LOCK!』黑板亲笔写下『努力は必ず実らない』并直言「努力しても、やっぱ運が良くないとダメだなって思うことがたくさんあった」「綺麗事がそんな好きじゃないから」。",
+      "supporting_groups": ["E", "X2", "Z1"],
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "quantitative_anchor": "X 1358363429317214208 (2021-02-07, live fxtwitter 200) + TOKYO FM SOL official transcript (2023-01-10)",
+      "competing_explanations": ["广播面向备考青少年的防崩盘语境与 2024-11 PARCO 广告「才能は努力の結果」存在媒介受众调制差异。"],
+      "falsifiers": ["若电台文字稿被证实非本人发言或推文被证伪，但两者均已获一手官方实证。"]
+    },
+    {
+      "id": "BF-04",
+      "domain": "Creation & Sociology",
+      "statement": "Billboard 访谈中触发情绪的网友拒绝事件存在被大众普遍忽略的「双层时间差」：原文明确记作「確かに私が子供の頃にもう大人だった友達なので『そうなるのか』と思いつつ」，即当事人童年期身处地方受阻、上京后才获物理自由，而互联网无年龄扁平化掩盖了双方既有的代际与生命阶段错位。",
+      "supporting_groups": ["D", "L", "A", "E"],
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "quantitative_anchor": "Billboard JAPAN #4717 verbatim text + MIC Tokyo net migration 2024=135,843 & 2025=123,534 (20-24 yrs ~87.8% of Tokyo)",
+      "competing_explanations": ["星街的强烈悲伤是真实的情感冲击，但网友「もう自分も若くないから疲れちゃうし」亦可能是对身体耗竭与时间贫困的体面委婉边界表达（无反派悲剧）。"],
+      "falsifiers": ["仅限原文自述本身不可推翻；对网友真实心态的任何单一猜测皆属不可观测区。"]
+    },
+    {
+      "id": "BF-05",
+      "domain": "Exhibition Archaeology",
+      "statement": "2025 年 5–7 月池袋/名古屋 PARCO 个展『SUISEI ARCHIVES』经 11 份独立信源确证：未展出任何《綺麗事》手写歌词草稿、乐谱或星街语音导览（悬挂耳机为不可触碰静态装置；语音导览实为 2023-12 MGO 同场馆展记忆混淆）；实证核心为 KIREIGOTO THEATER 四天独占先行上映、五展区大江户线空间同构及禁拍区 EXIT 合作者寄语。",
+      "supporting_groups": ["A", "I", "X1", "X2"],
+      "fact_grade": "S",
+      "intent_grade": "A",
+      "quantitative_anchor": "11 independent sources (PARCO Wayback + hololive + GAME Watch + Famitsu + PASH + Natalie + 3 visitor logs + X1 1917414398379065377 + X2 1924431478621913531)",
+      "competing_explanations": ["禁拍区 EXIT 的合作者寄语墙原文未公开，不排除包含制作人员关于《綺麗事》的只言片语。"],
+      "falsifiers": ["若官方展覧图录全页扫描或 EXIT 寄语高清档案披露确有星街手写歌词草稿，则修正负向清点。"]
+    },
+    {
+      "id": "BF-06",
+      "domain": "Japanese Linguistics",
+      "statement": "《綺麗事》逐字核验本（Uta-Net 366918）精确包含 31 行、11 段、25 唯一行、431 总字符（421 实质字）、143 汉字（33.97%）、270 平假名（64.13%）、8 片假名（1.90%，全部属于唯一外来词「カラーフィルター」）及 520 摩拉（L10 严格为 27 摩拉）；全曲 0 句号/叹号/问号、仅 1 逗号（「今、」L06）与 2 钩括号（「理想なんて」L18 / 「本当」L21）。",
+      "supporting_groups": ["B", "G", "Z1", "Z2"],
+      "fact_grade": "S",
+      "intent_grade": "A",
+      "quantitative_anchor": "Deterministic Python counts reproduced identically by Group B and Group Z1",
+      "competing_explanations": ["标点与汉字/假名表记可能部分受唱片歌词本平面排版规范影响，而非 100% 创作者逐字手定。"],
+      "falsifiers": ["若 CD 官方实体歌词本与 Uta-Net 366918 存在表记差异，应以实体唱片词本核校微差。"]
+    },
+    {
+      "id": "BF-07",
+      "domain": "Japanese Linguistics",
+      "statement": "全曲格助词「が」（9 次）与主题助词「は」（仅 1 次，L18「日常には」）形成 9:1 压倒性聚光；无声双唇破裂音 /p/ 全曲仅现 3 次且 100% 专属完美主义强迫词「潔癖」（L07）与「完璧」（L13/L27）；「綺麗事」与「本音」系全曲唯二跨层重箱读混种名词（总混种语含动词「欲張る」至少 3/65 = 4.62%）。",
+      "supporting_groups": ["B", "Z1", "Z2"],
+      "fact_grade": "S",
+      "intent_grade": "C",
+      "quantitative_anchor": "が:は = 9:1; /p/ = 3/520 morae (100% -peki); konshugo >= 3/65 (4.62%)",
+      "competing_explanations": ["/p/ 专属与混种名词分布极可能源自日语核心语义词的自然词汇选择，而非刻意音素工程设计。"],
+      "falsifiers": ["确定性文本统计本身不可推翻；仅其主观刻意性可由作词手稿/访谈检验。"]
+    },
+    {
+      "id": "BF-08",
+      "domain": "Japanese Linguistics & Pragmatics",
+      "statement": "全曲仅现 4 个显性人称/反身代词（君×2、僕×1、自分×1；私=0），且「君」「僕」从未作主语、仅居受事宾语（「〜の事を」）；全曲零次出现远称「あの」与祈使命令「諦めるな」；中称ソ系「その口/その顔」（7 次）与近称コ系「こんな声」（2 次）构成身体器官排斥与声音认领的语用裂解。",
+      "supporting_groups": ["B", "C", "K"],
+      "fact_grade": "S",
+      "intent_grade": "B",
+      "quantitative_anchor": "ソ=7, コ=2, ア=0; 君=2 (object only), 僕=1 (object only), 私=0; imperative 諦めるな = 0",
+      "competing_explanations": ["日语流行词天然高频省略主语，且星街既往词作一贯惯用中性「僕/君」语域；零指令亦可能顺应情感抒发而非刻意言语行为学设计。"],
+      "falsifiers": ["跨全曲库统计若显示星街所有自词曲目皆呈同等指示词偏斜，则该特征部分归于通用个人文体。"]
+    },
+    {
+      "id": "BF-09",
+      "domain": "Lyrics Structure",
+      "statement": "全曲存在精确的 11 拍最小对立变奏（L11「僕の事を曇らせる」→ L25「君の事を苦しめる」，与 L01 形成因果闭环）以及终段节律—元音同构反转（L14–L17 的 8-8-9-8 拍破调跌落 → L28–L31 的 8-8-8-8 拍方正意志破局，且 L17「不完全な朝」与 L31「不完全だから」共享 100% 一致的 8 拍元音骨架 u-a-N-e-N-a-a-a）。",
+      "supporting_groups": ["B", "C", "F", "K", "L"],
+      "fact_grade": "S",
+      "intent_grade": "B",
+      "quantitative_anchor": "L11/L25 = 11 morae (ku-…-eru); L17===L31 = u-a-N-e-N-a-a-a",
+      "competing_explanations": ["二段副歌改词属流行乐常见修辞，元音完全同构部分受限于共同词根「不完全（u-a-N-e-N）」与后续短开元音拍位。"],
+      "falsifiers": ["文本形式事实不可推翻；仅早稿披露可进一步界定修改动因。"]
+    },
+    {
+      "id": "BF-10",
+      "domain": "Music DSP",
+      "statement": "录音室母带（226.46s，48 kHz）严格锁定 120.00 BPM（±0.02 BPM）、主拍号 4/4，并于 159.00–160.00 s（吉他独奏末尾与 Bridge L22 之间）精准插入单次隐藏 2/4 半小节（+1.000 s），致 Chorus 1（65.00 s）与 Final Chorus（176.00 s）精确滞后 111.000 s（55.5 小节，包络 r=0.80–0.88）。",
+      "supporting_groups": ["G", "H", "Z1", "Z2"],
+      "fact_grade": "A",
+      "intent_grade": "B",
+      "quantitative_anchor": "16-beat autocorr 8.000s (119.998 BPM); Ch1->FinalCh lag = 111.000s = 55.5 bars; Riff->Interlude 45.0 bars vs ->Outro 100.5 bars",
+      "competing_explanations": ["乐谱排版上亦可记为 157–160 s 处单次 6/4 小节，与 4/4+2/4 物理等值（均净移 +1.000 s）。"],
+      "falsifiers": ["+1.000 s 相位偏移为波形铁证不可推翻；仅官方总谱可裁定记谱为 2/4 还是 6/4。"]
+    },
+    {
+      "id": "BF-11",
+      "domain": "Music DSP",
+      "statement": "全曲统一建立在 F♯ 大调 / 关系 D♯ 小调（等音 G♭/E♭m，A4=440 Hz +3c），无永久转调；核心和声为 Bmaj7 → A♯7 → D♯m7 王道放克轴；尾奏（220.2–222.2 s）刻意拒绝回到 F♯ 主和弦，停悬于调式借用下中音大三和弦 D major (♭VI)（含 E3 呈 Dadd9 色彩）并于 222.40 s 利落截断。",
+      "supporting_groups": ["G", "Z1"],
+      "fact_grade": "A",
+      "intent_grade": "C",
+      "quantitative_anchor": "Kick-free Krumhansl F# maj r=0.911–0.915; Outro FFT peaks D2 72.0Hz, F#2 91.0Hz, D3 146.5Hz, E3 169.5Hz, F#3 181.5Hz, A3 220.0Hz, D4 292.5Hz, F#4 371.5Hz",
+      "competing_explanations": ["♭VI 截停终止系 J-Pop/动漫摇滚编曲常见悬念收尾语法，属 TAKU INOUE 编曲决策，不宜直接等同星街歌词哲学预设。"],
+      "falsifiers": ["物理 FFT 峰值不可推翻；TAKU INOUE 访谈可界定其美学动机。"]
+    },
+    {
+      "id": "BF-12",
+      "domain": "Music DSP & Audio Sync",
+      "statement": "官方 MV 音轨（295.93 s）较录音室版（226.46 s）净长 69.47 s，但歌曲主体 0 剪辑、0 变速、0 采样漂移：48 kHz 互相关锁定精确延迟 +1,676,780 样本 = +34.933 s（全曲 5–7 锚点均 0 样本漂移，r=0.98–0.99），整体降电平 -7.14 dB（Studio -6.8 LUFS / LRA 6.0 LU → MV -14.0 LUFS / LRA 9.1 LU），由 34.93 s 序幕音效与 34.54 s 尾声（含 24.06 s -120 dB 纯数字静音职员表）包裹。",
+      "supporting_groups": ["G", "H", "I", "Z1"],
+      "fact_grade": "A",
+      "intent_grade": "A",
+      "quantitative_anchor": "Offset = +1,676,780 samples (+34.932917s); 0-sample drift; gain -7.14 dB; residual SNR 16.8–22.9 dB",
+      "competing_explanations": ["MV 压低至 -14.0 LUFS 既服务影院级先映动态余量，亦契合 YouTube 响度归一化标准。"],
+      "falsifiers": ["样本级互相关结果可随时在本地 WAV 100% 复现，无可推翻空间。"]
+    },
+    {
+      "id": "BF-13",
+      "domain": "Music DSP",
+      "statement": "音乐烈度并不线性跟随歌词字面尖锐度：全曲最尖锐的外部嘲讽 L18（「『理想なんて』と嘲け笑う声」）反而抽干低频暴跌至 -12.25 LUFS / SW 0.054（全曲第二低谷），而跨四段落人声中置 RMS 无统计学显著差异（Kruskal p=0.6945），情绪爆发主要借音区跃迁、声带闭合张力与 17 倍立体声宽度伸缩（SW 0.010↔0.174）实现。",
+      "supporting_groups": ["G", "H", "Z2"],
+      "fact_grade": "A",
+      "intent_grade": "B",
+      "quantitative_anchor": "L18 = -12.25 LUFS (Bass -21.88 dB); Bridge L22 = -15.38 LUFS (7.34s bass dropout); vocal RMS Kruskal p=0.694520",
+      "competing_explanations": ["跨段 RMS 趋平是现代 -6.8 LUFS 商业母带强压缩的必然结果，同时混音自动化与编曲增减共同塑造动态落差。"],
+      "falsifiers": ["在无损 CD 或未压缩分轨上复测可进一步拆离母带压缩与原始演唱动态。"]
+    },
+    {
+      "id": "BF-14",
+      "domain": "Vocal Micro-Acoustics",
+      "statement": "剔除後藤貴徳吉他独奏（最高 D♯5/E6）与过门器乐后，星街本曲真实人声核心音域为 F♯3 (185 Hz) – C♯5 (554 Hz)，含 D♯3 (156 Hz) 低音经过音（L03 21.85s、L18 112.29s，M-S +31.5~+32.6 dB、0.5f -21~-25 dB），胸/强混顶峰锁定 B4（L01/L09/L11/L21/L25）；另经独立窄带 STFT 确证 L15 (91.22–91.26s) 与 L29 (202.22–202.26s) 存在真实 60–80 ms 起音甩音上冲至 612.7 / 597.2 Hz (D5/D♯5) 再滑落 C♯5。",
+      "supporting_groups": ["H", "Z2"],
+      "fact_grade": "A",
+      "intent_grade": "B",
+      "quantitative_anchor": "L15 91.24s: 612.7Hz M-S +21.2dB, 0.5f -22.5dB, 1.5f -15.3dB; L29 202.24s: 597.2Hz M-S +19.5dB, 0.5f -20.6dB, 1.5f -24.0dB",
+      "competing_explanations": ["80 ms 换声甩音属高速自然起音装饰，不计入持续旋律音域；慢速修音插件亦会保留 <100 ms 起音瞬态。"],
+      "falsifiers": ["查阅未修音干声轨可精确定量原声甩音与修音介入边界。"]
+    },
+    {
+      "id": "BF-15",
+      "domain": "Vocal Micro-Acoustics",
+      "statement": "全曲 9 组重复乐句（含一番/二番副歌与五次「綺麗事を吐くその口が」）均由星街独立重唱、零 DAW 复制粘贴（300–3500 Hz 中置相位相关 |r| = 0.10–0.24）；跨段落基频（主歌 vs 副歌 p=0.00182）与声带闭合度 H1-H2（p=0.00495）高度显著。",
+      "supporting_groups": ["H", "Z2"],
+      "fact_grade": "A",
+      "intent_grade": "A",
+      "quantitative_anchor": "9/9 pairs |r| <= 0.2385; f0_median p=0.001822; h1_h2 p=0.004954",
+      "competing_explanations": ["主歌 vs 副歌 H1-H2 差异除声带闭合外，亦受音高升高与元音第一共振峰 F1:2f0 耦合的自然生理机制贡献。"],
+      "falsifiers": ["独立重唱波形相位测试具确定性，除非极端时间拉伸拷贝否则不可伪造低相关。"]
+    },
+    {
+      "id": "BF-16",
+      "domain": "Vocal Micro-Acoustics (Showdown 1)",
+      "statement": "L30（206.0–207.0 s「それでも歌おう」）的 837 Hz (G♯5) 极端强峰，经纯净中置（|M|-1.2|S|）颤音锁相鉴证，其 h2/2 与奇数谐波 h3/3、h5/5 及 h4/4 高度同步锁相（r = +0.9784 至 +0.9908，p < 10^-26，偏差仅 1.61–2.18 音分），证实主导物理机制为星街 G♯4 主唱开元音强混的 F1:2f0 共振峰放大，而非独立自由颤音的高八度 G♯5 叠录（h1 显弱系 414.4 Hz 宽立体声伴奏铺底局部遮蔽所致）。",
+      "supporting_groups": ["G", "H", "Z2"],
+      "fact_grade": "A",
+      "intent_grade": "B",
+      "quantitative_anchor": "f2/2 vs f3/3 r=+0.9819 (p=2.43e-28, 2.18c); f3/3 vs f4/4 r=+0.9908 (p=1.03e-33, 1.66c); f2/2 vs f5/5 r=+0.9784 (p=5.97e-27)",
+      "competing_explanations": ["无干声条件下保留 ±2–3 dB 混音总线偶次饱和或严格锁相合成倍频的不可剥离边界。"],
+      "falsifiers": ["官方 Vocal Stem 干声可彻底检验 837 Hz 中是否混有任何微弱相位锁定八度叠轨。"]
+    },
+    {
+      "id": "BF-17",
+      "domain": "Vocal & Phrasing Forensics (Showdown 2)",
+      "statement": "全曲开篇 0.30–0.70 s 存在真实近场人声吸气（M/S=43.0，跳升 +70 dB）；Bridge L22 后存在 4.50 s 语法真空（163.25–167.75 s）；L30→L31 断奏统一为 500 ms 核心底噪 / 620 ms 全混音（至 207.74–207.86 s 120 ms 下行 261→209 Hz 中置无高次谐波脉冲，后接 60 ms 静音）/ ~840–850 ms 纯人声旋律静音（至 207.94 s「ふ」起音）；L31 内部 208.50–208.74 s 为 60 ms 拨音 /N/ 后接 170–180 ms 完全无声带振动的清音停顿（100–350 Hz 跌至 -50.5 dB），实证驳斥纯 /d/ 辅音闭塞伪影。",
+      "supporting_groups": ["B", "G", "H", "Z1", "Z2"],
+      "fact_grade": "A",
+      "intent_grade": "B",
+      "quantitative_anchor": "0.30-0.70s M/S=43.01; 207.74-207.86s 261->209Hz M-S +44dB then 60ms -41.6dB gap; 208.56-208.73s low100-350 = -50.5dB (180ms unvoiced)",
+      "competing_explanations": ["207.74–207.86 s 下行脉冲无法在立体声混音中彻底区分“闭口预发声喉鸣”与“闷音低频拾音”；208.56–208.73 s 内难以在 -26 dB 混响底噪中拆分纯喉塞与极轻吸气比例。"],
+      "falsifiers": ["未混干声可一次性确认 207.74 s 脉冲声源归属与 208.6 s 气口细节。"]
+    },
+    {
+      "id": "BF-18",
+      "domain": "MV Visual Archaeology",
+      "statement": "CloverWorks 官方 MV（295.92 s, 1080p, 23.976 fps, 77 次严格切镜）精确包含五层星街人格（P1 现代私服、P2 学生吉他、P3 私室卫衣、P4 高瀬丸舞台服、P5 CRT 童年记忆墙），直接推翻上一项目「三重分身」误述；真实星瞳弧光为：学生 P2 与 01:19.35 苦挣私室 P3 均保有金色四角星瞳 → 唯被现实磨蚀的现代成人 P1 彻底失星（03:48.5 P3 双瞳映照窗前 P1 剪影）→ 经 03:11–03:14 重燃，于 04:14.5 复归 P1 双眼。",
+      "supporting_groups": ["I", "Z1", "Z2"],
+      "fact_grade": "S",
+      "intent_grade": "A",
+      "quantitative_anchor": "Direct 1080p frame verification at 00:37, 01:19.35, 01:59, 03:11, 03:48.50, 04:14.50; 296-frame luma peak sec_228 (Y=232.09)",
+      "competing_explanations": ["星瞳叙事系 CloverWorks 监督加藤诚与人设作监安野将人于 2025-05 的动画转译成果，不可倒推为 2024 写词期原始意图。"],
+      "falsifiers": ["1080p 像素实证不可推翻；制作设定集或访谈可进一步明晰加藤/安野的分工细节。"]
+    },
+    {
+      "id": "BF-19",
+      "domain": "MV Visual Archaeology",
+      "statement": "1080p 与 24fps 逐帧核验确证三项关键视觉细节：① 01:18.80 摊开素描本绝非空白，清晰展现舞台插画、贴有 82 日元邮票（2014.04–2019.09 历史邮资锚）的「10年後のワタシへ」信封与完全无遮挡粗黑手写「武道館!!」；② 02:37 生物蜕变三连快切真序为 蓑虫茧（157.03–157.24 s）→ 银杏蝉蜕（157.28–157.49 s）→ 波斯菊残翅凤蝶（157.53–157.74 s）；③ 站牌 T-38 光が岳、六本木方面与 12-618 车牌确凿无误。",
+      "supporting_groups": ["I", "Z1", "Z2"],
+      "fact_grade": "S",
+      "intent_grade": "B",
+      "quantitative_anchor": "1080p 01:18.80 crop + 24fps 157.00–157.80s contact sheet (~0.21s / 5 frames per shot)",
+      "competing_explanations": ["画面存在属 S 级事实，但「10年後のワタシへ」与「武道館!!」究竟由星街本人亲笔书写还是 CloverWorks 美术部绘制，目前仅属 B/C 级推断（仅主标题「綺麗事」为 S 级星街書き文字确证）。"],
+      "falsifiers": ["CloverWorks 设定资料集或原画展说明可最终确认道具手写体具体执笔人。"]
+    },
+    {
+      "id": "BF-20",
+      "domain": "Live Performance Lineage",
+      "statement": "截至 2026-12-24，《綺麗事》经核实共在 5 组 9 场公开演出中演唱（2024-12-28 福冈首披露、2025-02-01 日本武道馆 SuperNova、2026-02-21 K-Arena REBOOT 终副歌换装高瀬丸 MV 同款 3D 衣装、2026-03-22 8 周年不插电 LIVE、2026-09–11 全国 4 城 5 场 Once Upon a Stellar 巡演），并排雷确认 7 项重大舞台未演唱（埼玉/大阪巡演、CDJ 24/25、hololive 6th/7th fes.、RIJF 2026、全部 4 次 TFT）；全部现场记录严守 audio_measured: false 红线。",
+      "supporting_groups": ["A", "H", "I", "Z2"],
+      "fact_grade": "S",
+      "intent_grade": "A",
+      "quantitative_anchor": "5 live groups (9 shows) + 7 negative checks; 100% audio_measured=false; cross-verified against PASH+, PR TIMES, Natalie, ROJ",
+      "competing_explanations": ["RIJF 2026 缺席显示在非粉丝主导的户外快演音乐节上，团队仍优先选择高即时抓耳热单而非慢热自白曲。"],
+      "falsifiers": ["若未来发现未编目小型特邀舞台演唱记录则增补清单；取得合法 BD/现场音频后方可补测声学。"]
+    },
+    {
+      "id": "BF-21",
+      "domain": "X/Twitter Dual-Engine Archaeology",
+      "statement": "合并 Group X1（Cursor Grok，34 帖）与 Group X2（原生 Grok CLI，72 帖）锁定全案 94 条唯一 Status ID（交集 12、X1 独有 22、X2 独有 60；含 91 条独立原帖 + 3 条本人转推时间戳），全部通过 64 位 Snowflake 解码校验（0 误差），且总计 34 次分层实时 api.fxtwitter.com 抽检（X1 15/15 + X2 19/19）达成 100% HTTP 200 逐字命中。",
+      "supporting_groups": ["X1", "X2", "Z1", "Z2"],
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "quantitative_anchor": "Union=94 (12 inter + 22 X1-only + 60 X2-only); 72/72 X2 Snowflake max diff 0.97s; 19/19 X2 + 15/15 X1 live HTTP 200",
+      "competing_explanations": ["原生 X 检索已被 X2 实证存在多次同词索引假阴性，因此 94 条属高置信下界而非全平台穷尽。"],
+      "falsifiers": ["推文删除或账号私密化会改变后续实时 HTTP 状态，但 Snowflake ID 与抓取存档保留历史实证。"]
+    },
+    {
+      "id": "BF-22",
+      "domain": "X/Twitter Historical Safeguards",
+      "statement": "2018–2026 星街本人 X 考古确证：最早可坐实的曲名公开发声为 2024-12-10 21:53 JST TAKU INOUE 帖（「今回はすいせいさんご本人の作詞作曲、ガチです」），星街于 22:47 JST 发原创引用帖宣布首次作曲并致谢 TAKU（X1 独获）且于 22:54 转发 TAKU 帖（X2）；2019-07-25 订阅 2 万四连帖系最强早期续命自述，而 2020-01-22「才能は努力で補う」系标明「※泥棒の話です」的游戏玩笑；2025-11-25 DAM 榜位列当年 VTuber 曲铜榜第 3。",
+      "supporting_groups": ["X1", "X2", "Z2"],
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "quantitative_anchor": "1866466390460535140 / 1866479843711520800 / 1154380953097129984–956699992065 / 1219958906845196288 / 1993140597264466281",
+      "competing_explanations": ["DAM 铜榜仅反映日本卡拉 OK 点唱热度，不等同艺术价值高低，但有力制衡“《綺麗事》是 2025 唯一代表作”的过度渲染。"],
+      "falsifiers": ["若更早未索引帖文或删除帖被官方书刊披露，可更新最早公开节点。"]
+    },
+    {
+      "id": "BF-23",
+      "domain": "Intellectual Genealogy",
+      "statement": "在 29 首核心作品（2018–2026）主权分层中，纯星街执笔（Tier 1+2a，6 曲）在「对完美的追求」（3.50 vs 1.74）、「孤独」（3.67 vs 2.37）与「继续歌唱的理由」（4.00 vs 2.95）上显著高于外部词作（Tier 3，19 曲）；《綺麗事》在 12 维主题空间的第 1 近邻是被忽视的 2023 独词曲《ザイオン》（距离 3.74），而简单线性三部曲法则（H1）被五大实证反例击穿。",
+      "supporting_groups": ["J"],
+      "fact_grade": "A",
+      "intent_grade": "B",
+      "quantitative_anchor": "29 works verified credits (S-grade); 12D Euclidean nearest neighbor ザイオン (3.74); 2024-2025 7-song dissatisfaction SD=1.59, range=5",
+      "competing_explanations": ["29×12（0–5 分）矩阵系透明分析编码工具（C 级），具体分值随编码者定义微调，但主权署名分布与五大历史反例（如 GHOST 早于 Stellar Stellar 5.5 月）属不可撼动的 S 级事实。"],
+      "falsifiers": ["重新由独立双盲编码员打分可检验 12 维均值差的稳健性；S 级发行时序与署名反例不可推翻。"]
+    },
+    {
+      "id": "BF-24",
+      "domain": "Cross-Work Intertextuality",
+      "statement": "2026-12-09 主流出道单曲《だって僕は》在歌词文本与涌元トモタカ MV 视觉之间构成严格声画逆向对位：歌词字面含「綺麗な言葉じゃ足りないこと」并由「こんな午後で→滲んだ夕暮れ→もう少しで夜」入夜，而 MV 画面由 00:05 暗色星桌、00:31 凌晨 3 点卧室、满月银河列车破晓抵临 03:20 白昼晴空与巨星朝阳同辉。",
+      "supporting_groups": ["J", "Z1", "Z2"],
+      "fact_grade": "S",
+      "intent_grade": "A",
+      "quantitative_anchor": "Verified against _ref/suisei-datte-boku-wa-research/ 4K visual timeline & Uta-Net lyric text",
+      "competing_explanations": ["《だって僕は》系星街与 TAKU INOUE 共作词，逐句执笔比例属不可观测边界；「回应《綺麗事》女孩」之说属评论者 Rei Rain 观点而非星街本人原话（X2）。"],
+      "falsifiers": ["歌词与 MV 画面时序均已逐帧核验，不可推翻。"]
+    },
+    {
+      "id": "BF-25",
+      "domain": "Global Reception & Comments",
+      "statement": "本地抓取 YouTube 评论清洗去重后为 1,056 条独立评论（50,377 总赞，中位数 6.0，基尼系数 0.8668，Top 10 占 42.66%），2025-05-19 首播弹幕含 4,249 条消息与 2,261 独立观众（220 s 峰值 241 条/10 s，鼓掌表情 1,829 次）；全部 36 条匿名档案 100% 溯源零误差、零隐私泄露，且证实在 2025-05-19 MV 公开后日语听众发生了从“批判外部他者”向“跨时间自我对话”的集体诠释反转。",
+      "supporting_groups": ["M", "Z1"],
+      "fact_grade": "S",
+      "intent_grade": "N/A",
+      "quantitative_anchor": "1,200->1,056 deduped; Gini 0.8668; 64/142 long comments buried at <=10 likes; 4,249 live chat msgs; 36/36 IDs verified",
+      "competing_explanations": ["样本涵盖 Topic 57.3% 与 MV 12.2% 评论，虽具代表性但不等于全平台全部 6,700+ 条穷尽统计。"],
+      "falsifiers": ["扩大至全量历史评论抓取可检验低赞主题比例是否微幅偏移。"]
+    },
+    {
+      "id": "BF-26",
+      "domain": "Reception Counter-Evidence",
+      "statement": "在高度自选择的粉丝评论区深水层中，仍实证捕获了真实异质与反噬声音：包括 0 赞业内视角质疑「実は作曲って鼻歌レベルでよ作曲になる。。この場合は編曲が素晴らしい」、俄语听众直评「歌很普通」、英语冷评「sob bait」、对“顶流成功者唱綺麗事”的反讽意识，以及高强度坚持叙事对崩溃边缘听众的排斥反噬（UgxqgQNGevbs6expMkJ4AaABAg「无法像星街一样活下去，再见」）。",
+      "supporting_groups": ["M", "L", "Z2"],
+      "fact_grade": "S",
+      "intent_grade": "N/A",
+      "quantitative_anchor": "Verified comment IDs: Ugw1371ArXYqhvi7suR4AaABAg.ADapEDh2jDDAHJFkEnnUCy (0 likes), UgxqgQNGevbs6expMkJ4AaABAg (4 likes), Ugzik2Jtc3ZNcwtQRbB4AaABAg (0 likes), UgwT0SBjjVIYEuDELQ14AaABAg (1 like)",
+      "competing_explanations": ["此类批评/反噬在粉丝评论区样本量占比低（15/1,044），但因评论区本身存在强烈自选择偏差，真实公共舆论中的异质比例极可能高于该下界。"],
+      "falsifiers": ["原始 YouTube 评论 JSON 逐字存证，不可推翻。"]
+    },
+    {
+      "id": "BF-27",
+      "domain": "Psychology & Counter-Thesis",
+      "statement": "经独立核实的同行评审心理学元分析与实验铁证（Wrosch et al. 2003/2007；Barlow, Wrosch & McGrath 2020 N=421；Carstensen 1999/2006；Mogilner et al. 2012；Lucas et al. 2015；Goulet-Pelletier et al. 2022 MEP）证明：面对客观受阻目标，适应性目标脱离（Goal Disengagement）+ 目标再投入能显著降低皮质醇应激与负性情绪，随年龄增长由高唤醒兴奋转向低唤醒平静属健康适应；而盲目坚毅会引发高昂代价的固执。",
+      "supporting_groups": ["L", "F", "D", "K", "Z1"],
+      "fact_grade": "S",
+      "intent_grade": "N/A",
+      "quantitative_anchor": "Barlow et al. 2020: 31 samples, 421 effect sizes, disengagement neg affect r=-0.12, reengagement pos affect r=+0.24; age moderation beta=+0.003",
+      "competing_explanations": ["Barlow et al. 2020 同时证实临床抑郁高危人群的放弃与更高抑郁相关（r=+0.08），因此必须区分“适应性战略转向”与“习得性无助式退缩”。"],
+      "falsifiers": ["仅最新更大规模跨文化纵向元分析若推翻目标脱离适应效应，才会撼动此科学基石。"]
+    },
+    {
+      "id": "BF-28",
+      "domain": "Philosophy & Ethics Balance",
+      "statement": "《綺麗事》的伦理辩证呈现清晰的双面边界：一方面，歌词全篇零次使用指令性命令「諦めるな」，并在访谈与文本中公开自我揭穿（「私自身の綺麗事も嫌いだし」/ L12–L15 承认传达失败与犯错），使之免于虚伪说教（Group K）；另一方面，L11（僕/曇らせる）→ L25（君/苦しめる）仍将放弃单一诊断为自我折磨与涂抹真实，未给理性体面退场留出半行空间，且自我免责无法自动中和 294 万订阅顶流扩音器的不对等重压（Group L）。",
+      "supporting_groups": ["K", "L", "C", "M"],
+      "fact_grade": "A",
+      "intent_grade": "B",
+      "quantitative_anchor": "L01-L31 text audit (0 imperatives, L11->L25 pronoun-verb shift) + Billboard #4717 + PASH+ '上り詰めたからこそ説得力' + 2.94M subs",
+      "competing_explanations": ["艺术作品本无义务面面俱到地撰写平衡教科书；忠于自身阵营的诚实锋芒正是摇滚表达的合法美学张力。"],
+      "falsifiers": ["文本结构事实不可推翻；规范伦理权重属多元价值评判（D 级）。"]
+    }
+  ],
+  "errata_and_corrections": [
+    {"id": "ERR-01", "round": "Round 1", "severity": "P0", "target": "Group J", "issue": "将《だって僕は》MV 昼夜视觉顺序完全说反", "resolution": "CLOSED — 修正为歌词（午后→夜）与 MV 视觉（深夜星夜→黎明→03:20 白昼晴空）声画逆向对位"},
+    {"id": "ERR-02", "round": "Round 1", "severity": "P0", "target": "Group I", "issue": "误判 01:19 暗室卫衣星街 P3 完全无星瞳", "resolution": "CLOSED — 1080p 01:19.35 确证清晰金星瞳，03:48.5 系双瞳映照窗前 P1 剪影"},
+    {"id": "ERR-03", "round": "Round 1", "severity": "P0", "target": "Group I", "issue": "误判 01:18 素描本皆为空白并漏看完整「武道館!!」", "resolution": "CLOSED — 1080p 01:18.80 确证舞台插画、82 日元信封与完全无遮挡「武道館!!」"},
+    {"id": "ERR-04", "round": "Round 1", "severity": "P0", "target": "Group I", "issue": "02:37 三连羽化快切镜头顺序写反", "resolution": "CLOSED — 24fps 确证真序为 蓑虫茧(157.03-157.24s) → 银杏蝉蜕(157.28-157.49s) → 残翅凤蝶(157.53-157.74s)"},
+    {"id": "ERR-05", "round": "Round 1", "severity": "P1", "target": "Group C", "issue": "副歌一(61s)与终副歌(172s)系统性提前 3–4 秒", "resolution": "CLOSED — 全部校准至 L10=65.0s、L17=97.0–99.2s、L24=176.0s，删除「推爆172s大副歌」"},
+    {"id": "ERR-06", "round": "Round 1", "severity": "P1", "target": "Group B", "issue": "脚本将「欲張る」误标 wago 致唯二混種語自相矛盾", "resolution": "CLOSED — 修正脚本与 JSON 混種語 >=4.62%，论断收敛为「唯二跨层重箱读混种名词」"},
+    {"id": "ERR-07", "round": "Round 1", "severity": "P1", "target": "Group G", "issue": "§5(a) 误将 L10 记作 25 摩拉", "resolution": "CLOSED — 更正为 27 摩拉"},
+    {"id": "ERR-08", "round": "Round 1", "severity": "P1", "target": "Groups K/I/J/B/C/E/M", "issue": "7 份报告共泄露 105 处宿主机绝对路径", "resolution": "CLOSED IN REPORTS/JSONS (105 -> 0); 仅 3 份非公网脚本与 1 份索引头留有 P3 尾项"},
+    {"id": "ERR-09", "round": "Round 1", "severity": "P2", "target": "Group G", "issue": "91 处 4 位小数伪精度与 620ms 口径未对齐", "resolution": "CLOSED — MD 4 位小数清零 (91 -> 0)，补注三口径对齐说明"},
+    {"id": "ERR-10", "round": "Round 1", "severity": "P2", "target": "Groups F/K/C/B", "issue": "内部研究文件累积歌词行覆盖率达 40%–64%", "resolution": "PUBLIC EXPORT GATE — 零全文转载，公网构建前须强制截短至半行以内短语"},
+    {"id": "ERR-11", "round": "Round 1", "severity": "P2", "target": "Group D", "issue": "2 处一手来源无标示删节或将记者转述套直接引号", "resolution": "CLOSED — 均已恢复逐字原文或改标转述"},
+    {"id": "R2-ERR-01", "round": "Round 2", "severity": "P2", "target": "Group H (& Group Z1)", "issue": "Group H 将 207.75s 脉冲定性为“裸露喉音上滑(scoop)切入 L31”；Group Z1 径称“低中频乐器拾音”过窄", "resolution": "CALIBRATED — 10ms 频带实测证实 207.74–207.86s 系纯中置(M-S +44dB)、无高次谐波的下行滑动脉冲(261→209Hz)，随后静音 60ms(-41.6dB)才于 207.94s 切入「ふ」，裁定为闭口预发声低鸣或闷音低频拾音二选一不可剥离事件"},
+    {"id": "R2-ERR-02", "round": "Round 2", "severity": "P2", "target": "Group X2 & Group X1", "issue": "X2 JSON 保存 10 位普通粉丝原始 @handle（MD 提及 1 处 anon_community_15），X1 MD/JSON 保存 4 位普通用户/绘师句柄", "resolution": "PUBLIC EXPORT GATE — 纳入公网导出闸门 B，对外发布前须匿名化全部 14 位非公众用户句柄"},
+    {"id": "R2-ERR-03", "round": "Round 2", "severity": "P2", "target": "Group I", "issue": "将 01:18.80 素描本「武道館!!」与「10年後のワタシへ」信封的“星街亲笔归属”直接列为 S 级", "resolution": "DOWNGRADED — 画面存在维持 S 级，但亲笔作者归属仅主标题「綺麗事」为 S 级；信封/素描本字迹归属降为 B/C 级（可能由 CloverWorks 美术部绘入）"},
+    {"id": "R2-ERR-04", "round": "Round 2", "severity": "P3", "target": "Group X2", "issue": "因检索盲区误称“2025-05-15 才首次用原创帖写下作词作曲/未见 KIREIGOTO THEATER/5月作画部为空”", "resolution": "RECONCILED VIA X1 — 合并 X1 独有 22 帖后全部补齐（2024-12-10 首次作曲原创引用帖、2025-04-30 原创 MV 帖、KIREIGOTO THEATER 及 5 月 5 条作画部帖）"},
+    {"id": "R2-ERR-05", "round": "Round 2", "severity": "P3", "target": "Group H", "issue": "L30 (206–207s) H1-H2 = -9.64 dB 数值受 414.4 Hz 宽立体声铺底音（S>M）轻微扰动；脚本含 2 处硬编码路径", "resolution": "ANNOTATED — 通过纯净中置谐波锁相（h2/h3/h4/h5 r=0.98–0.99）确认 F1:2f0 方向绝对成立，注明 h1 伴奏扰动与脚本路径尾项"},
+    {"id": "PREV-01", "round": "Cross-Project", "severity": "P0_PREV", "target": "Previous Project 《だって僕は》 Group D", "issue": "将《綺麗事》MV 误述为“三重时间分身”，且错把暗室拒信归于裙装星街、虚构街头运动服分身、漏掉 P4 舞台服", "resolution": "OVERTURNED — 由 Group I 1080p 全帧核验更正为 P1–P5 五层人格，拒信属 P3 卫衣星街，慢跑仅现于 P5 CRT 单格"},
+    {"id": "PREV-02", "round": "Cross-Project", "severity": "P1_PREV", "target": "Previous Project 《だって僕は》 Monograph/Group D", "issue": "宣称《綺麗事》以「11/23 意象」位列全谱系第二高密度", "resolution": "DOWNGRADED — 识别为基于《だって僕は》反推定义 23 意象所致的后见选择偏误（retrospective selection bias）"},
+    {"id": "PREV-03", "round": "Cross-Project", "severity": "P1_PREV", "target": "Previous Project 《だって僕は》 Group D", "issue": "将《Stellar Stellar》→《綺麗事》→《だって僕は》奉为 S 级线性辩证三部曲法则", "resolution": "OVERTURNED AS GLOBAL LAW — 被 Group J 五大反例击穿，重构为“共时多声道 × 历时螺旋增厚”双轴模型"},
+    {"id": "PREV-04", "round": "Cross-Project", "severity": "P2_PREV", "target": "Previous Project 《だって僕は》 Group D", "issue": "断言星街 1st–3rd 专辑均系“先定概念主题，后选作家”", "resolution": "CORRECTED — Billboard #4717 星街本人亲口证伪：三张专辑均系一首首随心做出后才事后统一收束"}
+  ],
+  "cross_group_resolutions": [
+    {
+      "id": "RES-01",
+      "groups": ["G", "H"],
+      "topic": "206–207s L30「それでも歌おう」837 Hz G♯5 强峰归因",
+      "ruling": "以 p < 10^-26 锁定主导机制为 G♯4 主唱开元音强混的 F1:2f0 共振峰放大（奇数谐波 h3/3、h5/5 与 h2/2、h4/4 同步锁相 r=0.978–0.991，误差 1.6–2.2 音分），驳斥独立自由颤音 G♯5 叠录；保留 ±2–3 dB 混音偶次饱和/相位锁定叠轨不可剥离边界，并标注 414.4 Hz 立体声铺底对 h1 的遮蔽效应。"
+    },
+    {
+      "id": "RES-02",
+      "groups": ["B", "G", "H", "Z1"],
+      "topic": "207.10–207.95s 静默切入与 208.50–208.74s「不完全｜だから」凹陷性质",
+      "ruling": "① 统合三口径（500ms 核心 / 620ms 全混音 / ~850ms 纯人声旋律），并纠正 Group H 对 207.75s 的“上滑 scoop”误判（实为 120ms 下行 261→209 Hz 无高次谐波脉冲 + 60ms 静音）；② 证实 Group B 发现，208.50–208.74s 由 60ms 拨音 /N/ + 170–180ms 完全无声带振动（-50.5 dB）清音断句构成，实证驳斥纯 /d/ 辅音闭塞伪影。"
+    },
+    {
+      "id": "RES-03",
+      "groups": ["A", "I", "X2"],
+      "topic": "SUISEI ARCHIVES 实证展品与 MV 道具手写体作者归属",
+      "ruling": "11 源确证个展无手写歌词草稿与语音导览（仅 KIREIGOTO THEATER 先映与未公开 EXIT 寄语）；MV 中 01:18.80「武道館!!」与 82 日元信封的画面存在为 S 级，但星街本人亲笔归属仅主标题「綺麗事」为 S 级，道具手写体归属降为 B/C 级。"
+    },
+    {
+      "id": "RES-04",
+      "groups": ["B", "C", "K", "L"],
+      "topic": "「その口/その顔」与 L11→L25 反转的自我批判深度",
+      "ruling": "Group K（全词零次祈使「諦めるな」、自我揭穿转向自我承诺）与 Group L（L11 僕/曇らせる → L25 君/苦しめる 仍将放弃单一诊断为自我折磨，未给适应性目标脱离留半行空间）辩证并存：自省免于虚伪，但未消解突破者视域上限与顶流扩音器重压。"
+    },
+    {
+      "id": "RES-05",
+      "groups": ["D", "E", "L"],
+      "topic": "Billboard 网友拒绝故事的双层时间差与道德定位",
+      "ruling": "三组合流确立“无反派悲剧”：原文「子供の頃にもう大人だった友達」确证地理延迟 × 无年龄互联网遮蔽下的生命阶段错位（D），激起星街的存在主义衰老警觉（E），同时网友疲惫拒绝具备生理与时间贫困正当性（L）。"
+    },
+    {
+      "id": "RES-06",
+      "groups": ["F", "A", "M"],
+      "topic": "“30% 完成度”同构的必然/偶然与 0 赞“鼻歌作曲”业内质疑",
+      "ruling": "“30% ↔ 不完全”属截稿高压下涌现的事后同构而非事前行为艺术；正面安放 Group M 0 赞业内评议（「鼻歌レベルでも作曲になる、編曲が素晴らしい」），严格区分法定作曲署名、个人独立作曲能力 30% 自评与 TAKU 顶级编曲成品水准三层事实。"
+    },
+    {
+      "id": "RES-07",
+      "groups": ["J", "I", "Previous_Project"],
+      "topic": "与上一项目《だって僕は》研究的全面切割与纠偏",
+      "ruling": "拒绝不加验证继承上一项目：推翻 MV「三重分身」（实为 P1–P5）、降级「11/23 意象」为反推选择偏误、以五大反例击穿简单三部曲 H1、以 Billboard 原话推翻专辑先定主题决定论。"
+    },
+    {
+      "id": "RES-08",
+      "groups": ["X1", "X2"],
+      "topic": "双 Grok 引擎推文对账与盲区互补",
+      "ruling": "锁定 94 条唯一 Status ID 并集（交集 12 / X1 独有 22 / X2 独有 60），X1 救回 2024-12-10 原创宣言、4/30 MV 帖、KIREIGOTO THEATER 与 5 月作画部，X2 补齐 TAKU/乐手/2019–2021 价值观与 DAM 榜；同步施加 14 位普通用户句柄公网匿名化闸门。"
+    },
+    {
+      "id": "RES-09",
+      "groups": ["G", "H", "M"],
+      "topic": "声学烈度非对应与纯音源期→MV 期诠释反转",
+      "ruling": "48 kHz 实证打破“词尖=音爆”（L18 窒息剥离 -12.25 LUFS、跨段 RMS p=0.695）；Group M 证实 2025-05-19 MV 扭转了大量日语母语者纯音源期的外部批判初读，确证视觉二次作者权。"
+    },
+    {
+      "id": "RES-10",
+      "groups": ["E", "D", "F"],
+      "topic": "2025 反日常锋芒 vs 2026 自省调温与珍视平淡日常",
+      "ruling": "确认星街价值观具历时流动与媒介语境调制：2024–2025 处于“革命/反重复日常”锋芒顶峰，2026 转向「尖りすぎた」「戦わない戦い方」并首次公开珍视「何でもない日々のよさ」。"
+    },
+    {
+      "id": "RES-11",
+      "groups": ["H", "G", "B"],
+      "topic": "人声微表情 vs 吉井雅之混音自动化归因边界",
+      "ruling": "确立全案“无干声认识论地平线”：基频大跳、颤音延迟、9/9 独立重唱、80ms 甩音、170ms 清音断句高置信归因于演唱本体；高频锐度阶跃（L22→L23 SFR）、L30 837Hz 偶次增益与 207.74s 低鸣脉冲保留混音协同边界。"
+    }
+  ],
+  "downgraded_or_contested_claims": [
+    {
+      "claim": "207.75 s 处存在星街裸露喉音上滑（upward scoop）切入 L31（Group H）",
+      "original_grade": "Fact High (Group H)",
+      "final_grade": "REFUTED_AS_UPWARD_SCOOP / DOWNGRADED_TO_AMBIGUOUS_PULSE",
+      "reason": "10 ms 频带实测显示 207.74–207.86 s 系下行滑动（261→209 Hz）、无高次谐波的中置单音脉冲，后接 60 ms 静音（-41.6 dB）才切入「ふ」（207.94 s）。"
+    },
+    {
+      "claim": "MV 01:18.80 素描本「武道館!!」与「10年後のワタシへ」信封系星街本人亲笔（Group I）",
+      "original_grade": "S-grade (Group I)",
+      "final_grade": "VISUAL_PRESENCE_S / PENMANSHIP_ATTRIBUTION_B_OR_C",
+      "reason": "职员表「書き文字：星街すいせい」紧邻「タイトルデザイン協力：太田規介」，仅 S 级确证主标题「綺麗事」亲笔；X2 证词表明监视器等画面美术由 CloverWorks 美术部绘制，道具字迹归属缺乏一手点名。"
+    },
+    {
+      "claim": "《綺麗事》MV 内「五层分身 / 82 日元信封 / 星瞳弧光」体现 2024 年词曲原生创作初衷",
+      "original_grade": "Implicit anachronism risk across visual/reception readings",
+      "final_grade": "QUARANTINED_TO_T2_TRANSMEDIA_REAUTHORING (2025-05)",
+      "reason": "MV 公开于发行 4 个月后，系导演加藤诚与 CloverWorks 团队基于事后书面说明展开的二次跨媒介视觉化，严禁时间倒果为因。"
+    },
+    {
+      "claim": "「30% 完成度」与「不完全だから歌おう」系星街预先设计的后设行为艺术",
+      "original_grade": "Romanticized fan/media reading",
+      "final_grade": "DOWNGRADED_TO_EMERGENT_RETROSPECTIVE_ISOMORPHISM (C-grade)",
+      "reason": "Billboard 与 PARCO 一手档案确证其源于 DAW 受阻、大幅超期催稿与抛开主题哼唱的偶然发生史。"
+    },
+    {
+      "claim": "2020 年「才能は努力で補う / 諦めずに」推文系星街早期严肃人生哲学宣言",
+      "original_grade": "Potential keyword over-reading",
+      "final_grade": "REFUTED_AS_SERIOUS_MANIFESTO (Game Joke)",
+      "reason": "Group X2 实证 1219958906845196288 原文括号亲注「※泥棒の話です」，1238490673818382336 系《杀手》暗杀直播致谢。"
+    },
+    {
+      "claim": "KAI-YOU 标题「初の自作曲に込めた怒り」与 Rei Rain「《だって僕は》是对《綺麗事》女孩的回答」代表星街本人定调",
+      "original_grade": "Media/critic secondary framing",
+      "final_grade": "QUARANTINED_AS_THIRD_PARTY_INTERPRETATION (B/C-grade)",
+      "reason": "Group X2 证实星街已核验本人推文未出现「怒り」「完璧主義」或该跨曲回答定性，须严守发言主语。"
+    },
+    {
+      "claim": "上一项目关于《綺麗事》「11/23 第二高意象密度」与「线性三部曲 S 级架构」",
+      "original_grade": "S-grade in previous project",
+      "final_grade": "OVERTURNED_AS_LAW / DOWNGRADED_TO_LIMITED_TAKU_AXIS_ONLY",
+      "reason": "11/23 存在基于后作反推的选择偏误；线性三部曲被 Group J 五大反例击穿。"
+    },
+    {
+      "claim": "Group Z Round 1 将 207.75 s 脉冲单方面定性为“轻柔低中频乐器拾音”",
+      "original_grade": "Round 1 Z1 note",
+      "final_grade": "SELF_CORRECTED_IN_ROUND2",
+      "reason": "Round 2 测得该脉冲 M-S 高达 +36 至 +44 dB（纯中置单声道），因此“闭口预发声喉鸣/气冲声”与“中置闷音低频拾音”并列为不可剥离双假说。"
+    }
+  ],
+  "authorship_attribution_matrix": [
+    {
+      "layer": "Layer 1: Core Songwriting, Lyrics, Vocal Performance & Written Brief",
+      "owners": ["星街すいせい (Hoshimachi Suisei)"],
+      "verified_contributions": [
+        "All 31 lines of Japanese lyrics (L01–L31) & dual-edged '綺麗事' paradox",
+        "Initial chorus-hook vocal demo (L10) & melodic continuation in back-and-forth sessions",
+        "9/9 fresh vocal takes, 60-80ms L15/L29 attack flicks, L25b 0.45s delayed vibrato, L30 +37.5% vibrato expansion, and 208.56-208.73s 170-180ms unvoiced phrasing caesura",
+        "Post-release written background essay handed to MV Director Makoto Kato",
+        "MV main title calligraphy '綺麗事' (書き文字：星街すいせい)"
+      ],
+      "attribution_boundary": "Post-L10 melodic contours and S09 Pre-Chorus 2 Hook structure emerged over TAKU INOUE's chordal tracks (inseparable co-creation zone); prop handwriting inside MV sketchbook/envelope is NOT S-grade confirmed as Suisei's own pen."
+    },
+    {
+      "layer": "Layer 2: Arrangement, Harmonic Architecture & Live Studio Band",
+      "owners": ["TAKU INOUE (Arrangement/Guitar/Bass)", "後藤貴徳 (Guitar Solo)", "永山ひろなお (Piano)", "西浦謙助 (Drums)"],
+      "verified_contributions": [
+        "120.00 BPM urban funk-rock groove, Bmaj7->A#7->D#m7 royal-road chordal scaffolding, 159-160s hidden 2/4 half-bar (+1.000s), and unresolved Outro D major (bVI) / Dadd9 cadence (TAKU INOUE)",
+        "139-160s chromatic-climbing electric guitar solo peaking at D#6->E6 bend (Takanori Goto)",
+        "Sparse piano emotional beds in Intro/Verse 2/Bridge (Hironao Nagayama)",
+        "Verse 4-on-the-floor vs Chorus syncopated funk-rock drumming & Bridge buildup (Kensuke Nishiura)"
+      ],
+      "attribution_boundary": "Must NEVER credit the hidden 2/4 bar, funk syncopation, or unresolved D major (bVI) outro cadence to Suisei's solo compositional intent."
+    },
+    {
+      "layer": "Layer 3: Mixing, Mastering & MV Cinematic Sound Design",
+      "owners": ["吉井雅之 (Mix @ Aobadai Studio)", "柴晃宏 (Master @ TEMAS)", "八十正太 / INSPION エッジ (MV SFX)"],
+      "verified_contributions": [
+        "17x stereo width dynamics (SW 0.010 <-> 0.174), L18 bass strip, 7.34s Bridge vacuum, 620ms/850ms L30->L31 drop, close-mic vocal foregrounding & compression (Masayuki Yoshii)",
+        "-6.8 LUFS commercial master density (Akihiro Shiba — verified kanji 柴晃宏)",
+        "69.47s cinematic Oedo-line ambient bracketing, -14.0 LUFS re-leveling, and 24.06s -120 dB digital-zero credits silence (Shota Yaso et al.)"
+      ],
+      "attribution_boundary": "Dry-stem epistemic horizon: L22->L23 SFR +4.89 dB boost, +-2-3 dB of L30 837Hz H2 prominence, and 207.74s pulse origin cannot be cleanly separated from vocal delivery without unmixed stems."
+    },
+    {
+      "layer": "Layer 4: Visual Re-Authoring, Spatial Curating & Media Framing (T2–T4, May 2025 – Dec 2026)",
+      "owners": ["加藤誠 (Director/Storyboard)", "安野将人 (Char Design/CAD)", "高瀬丸 (Stage Costume)", "林書揚 (Art Dir)", "中島和子 (Color)", "PARCO (SUISEI ARCHIVES)", "Media & Critics"],
+      "verified_contributions": [
+        "T-38 光が岳 Oedo-line realism, P1-P5 5-persona structure, CRT wall, 82-yen envelope, 02:37 metamorphosis montage, and cold->warm tear graphic match cut (Kato/Hayashi/CloverWorks)",
+        "Golden star-eye visual narrative arc (Anno Masato)",
+        "Green plaid + crimson cape stage costume later materialized in 3D at 2026 REBOOT (Takasemaru)",
+        "5-phase cold/warm color script (Nakajima Kazuko) & 6-zone museum spatial isomorphism (PARCO)",
+        "Interpretive public frames: KAI-YOU '怒り', PASH+ '上り詰めた説得力', Rei Rain '《だって僕は》 response'"
+      ],
+      "attribution_boundary": "Strictly quarantined to post-release Strata T2–T4 (4 to 22 months after album release); must NEVER be retrojected as 2024 songwriting intent."
+    }
+  ],
+  "prompt_assumptions_audit": [
+    {
+      "id": "PA-01",
+      "initial_proposition": "创作动因集中于 Billboard 网友故事，“30% 不完美”与主题构成自觉后设创作宣言",
+      "verdict": "REVISED_AND_COMPLICATED",
+      "evidence_correction": "确证网友故事为核心催化剂，但须与 2023-01-10 SOL「努力は必ず実らない」、2022 作曲搁浅、2024 截稿超期倒逼及 TAKU「二人三脚」五因并列；“30% ↔ 不完全”系高压偶然涌现的事后同构，非事前行为艺术。"
+    },
+    {
+      "id": "PA-02",
+      "initial_proposition": "SUISEI ARCHIVES 个人展展出《綺麗事》手写歌词草稿、创作笔记或星街语音导览",
+      "verdict": "REFUTED_OR_OVERTURNED",
+      "evidence_correction": "11 份独立信源彻底证伪：展厅零手写歌词稿、零语音导览（系与 2023 MGO 展记忆混淆，悬挂耳机不可触碰），仅含 KIREIGOTO THEATER MV 先映与未公开 EXIT 作家寄语。"
+    },
+    {
+      "id": "PA-03",
+      "initial_proposition": "Billboard 网友是长大后变无聊、向现实妥协的同龄发小",
+      "verdict": "REVISED_AND_COMPLICATED",
+      "evidence_correction": "一手原文写明「私が子供の頃にもう大人だった友達」——实为地理延迟 × 无年龄互联网遮蔽下的双层生命阶段错位，是双方皆无道德过错的「无反派悲剧」（Groups D + L）。"
+    },
+    {
+      "id": "PA-04",
+      "initial_proposition": "「僕」「君」「その口」指向某个唯一正确的隐藏倾诉对象",
+      "verdict": "REFUTED_OR_OVERTURNED",
+      "evidence_correction": "全词 0 次「私」、0 次「あの」、7 次「ソ」对抗 2 次「コ」，配合本人自他双刃证词，证明任何单一对象模型（A–E）均无法无摩擦通吃 31 行；且 MV 上线才将听众主流初读从外部批判逆转为自我对话。"
+    },
+    {
+      "id": "PA-05",
+      "initial_proposition": "歌词最尖锐处伴随最激烈音乐，终段走向温柔抚平的大调和解",
+      "verdict": "REFUTED_OR_OVERTURNED",
+      "evidence_correction": "48 kHz DSP 证伪：最尖锐外部嘲讽 L18 反而抽干低频暴跌至 -12.25 LUFS，跨段 RMS 被压缩抹平（p=0.695），Outro 拒绝解决回 F♯ 大调而悬停切断于 D major (♭VI)——实为「带锋芒的未竟接纳」。"
+    },
+    {
+      "id": "PA-06",
+      "initial_proposition": "“不完美的声音”指生涩失准，且全部声学表情皆由人声单方决定",
+      "verdict": "REVISED_AND_COMPLICATED",
+      "evidence_correction": "实为高可控专业级“去抛光化”（核心 F♯3–C♯5 + 80ms D5/D♯5 甩音 + 9/9 独立重唱 + L30 F1:2f0 + 170ms 清音断句）与吉井雅之混音协同产物；同步纠偏 207.75s 并非上滑 scoop。"
+    },
+    {
+      "id": "PA-07",
+      "initial_proposition": "MV 仅三重分身、暗室卫衣无星瞳、01:18 素描本空白、02:37 为茧→蝶→蝉蜕",
+      "verdict": "REFUTED_OR_OVERTURNED",
+      "evidence_correction": "1080p 与 24fps 逐帧核验全部推翻：实为 P1–P5 五层人格；01:19.35 P3 清晰保有金星瞳；01:18.80 素描本无遮挡呈现「武道館!!」与 82 日元信封；02:37 真序为 茧→蝉蜕→残翅凤蝶；道具亲笔归属降为 B/C 级。"
+    },
+    {
+      "id": "PA-08",
+      "initial_proposition": "《Stellar Stellar》→《綺麗事》→《だって僕は》构成线性辩证三部曲",
+      "verdict": "REFUTED_OR_OVERTURNED",
+      "evidence_correction": "被 Group J 五大反例击穿（GHOST 时间倒置、2022–2023 四首质疑前史且《ザイオン》为 #1 近邻、偶然截稿史、29 抽 3 偏误、TAKU 混淆变量），改由「共时多声道 × 历时螺旋增厚」取代；《だって僕は》为歌词入夜 × MV 破晓至 03:20 白昼逆向对位。"
+    },
+    {
+      "id": "PA-09",
+      "initial_proposition": "自我承认也在说漂亮话即可彻底消解「不要放弃」的伦理压迫与权力不对等",
+      "verdict": "REVISED_AND_COMPLICATED",
+      "evidence_correction": "零指令撤回与自我揭穿使作品免于虚伪（Group K），但 L11→L25 仍未给适应性目标脱离留半行空间（Group L），且评论区实测存在顶流扩音下的崩溃反噬（Group M）。"
+    },
+    {
+      "id": "PA-10",
+      "initial_proposition": "《綺麗事》是公认无争议的头号巅峰，且本研究由 15 支独立团队交叉印证",
+      "verdict": "REVISED_AND_COMPLICATED",
+      "evidence_correction": "2025 DAM 铜榜第 3、2026 RIJF 缺席、俄/英/日低赞批评均显示其并非无争议万能神作，而是高摩擦个人创作拐点；且 13/15 组共享 Gemini Neon 先验，非 13 次独立科学投票。"
+    }
+  ],
+  "x1_x2_reconciliation": {
+    "x1_model": "grok-4.7 (Cursor via Kettu)",
+    "x2_model": "grok-4.7 (Native Grok CLI)",
+    "x1_unique_ids": 34,
+    "x2_unique_ids": 72,
+    "intersection_count": 12,
+    "intersection_ids": [
+      "1881718396087046439",
+      "1922957600427028815",
+      "1922960682170941944",
+      "1924374465171042356",
+      "1924433519474094101",
+      "1929870684936917255",
+      "1930957845744280032",
+      "1932407397986836759",
+      "1934581724358254766",
+      "1937118439677809024",
+      "1938567996248563764",
+      "1947627695388454933"
+    ],
+    "x1_only_count": 22,
+    "x2_only_count": 60,
+    "union_unique_status_ids": 94,
+    "union_underlying_unique_content_posts": 91,
+    "suisei_rt_wrapper_timestamp_records_in_x2": 3,
+    "x2_snowflake_audit": {
+      "checked": 72,
+      "utc_mismatches": 0,
+      "jst_mismatches": 0,
+      "max_diff_seconds": 0.97
+    },
+    "x2_live_fxtwitter_audit": {
+      "sampled": 19,
+      "http_200": 19,
+      "handle_matches": 19,
+      "verbatim_text_matches": 19,
+      "note": "1924436301836857662 had only HTML entity '&amp;' vs '&' formatting difference; 100% verbatim match after HTML unescape."
+    },
+    "mutual_blind_spots_closed": {
+      "rescued_by_x1": [
+        "1866479843711520800 (2024-12-10 22:47 JST Suisei original first-composition declaration)",
+        "1917452388312703102 (2025-04-30 14:34 JST Suisei original '綺麗事' MV announcement — 15 days earlier than X2's 05-15)",
+        "1917414398379065377 & 1917429902242111513 (official SUISEI ARCHIVES / KIREIGOTO THEATER announcements)",
+        "5 May 2025 @CLW_Sakuga staff spotlight posts (1924801174500475042, 1926246930037792955, 1926609320751358286, 1927333967285703092, 1928058754861531262)"
+      ],
+      "rescued_by_x2": [
+        "TAKU INOUE 3 direct posts (1866466390460535140, 1882048049394127211, 1924436301836857662)",
+        "Musician & engineer confirmations: Nagayama (1882037740440891887), Yoshii (1881889829056860443), Goto (1924441224834101293)",
+        "MV/Exhibition leads: Anno (1922982467763397108 / 1924430469019636014), Fukushima (1924434503046766780), Takasemaru (1928396140594020814), CloverWorks exhibition messages (1924431478621913531)",
+        "2019–2021 values archaeology: 2019-07-25 20k-sub 4-tweet thread (1154380953097129984–1154380972554506240), 2020-01-22 joke safeguard (1219958906845196288), 2021-02-07 Mario Kart anti-platitude tweet (1358363429317214208)",
+        "2025-10-01 live stage post (1973323056614613030) & 2025-11-25 DAM bronze rank (1993140597264466281)"
+      ]
+    },
+    "ordinary_user_privacy_gate": {
+      "x2_json_ordinary_fan_handles": 10,
+      "x2_md_ordinary_fan_handles_named": 1,
+      "x1_md_and_json_ordinary_handles": 4,
+      "required_action_before_public_web": "Replace all 14 non-public ordinary fan/illustrator @handles and display names with anonymized IDs (listener_x_01..14), retaining real handles strictly for Suisei, official corporate accounts, credited creators/staff, and established media outlets."
+    }
+  },
+  "independence_honesty_statement": {
+    "procedural_isolation_achieved": true,
+    "true_epistemic_independence_achieved": false,
+    "model_architecture_breakdown": {
+      "gemini-4-neon-xhigh": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "Z1", "FIX1", "Z2"],
+      "grok-4.7 (Cursor via Kettu)": ["X1"],
+      "grok-4.7 (Native Grok CLI)": ["X2"]
+    },
+    "honest_epistemic_disclaimer": "虽然 A–M、X1、X2 在初稿阶段严格做到了零交叉读取的流程隔离，但 A–M 全部 13 个核心组以及审稿与修复链路（Z1/FIX1/Z2）均由同一底层大模型家族（gemini-4-neon-xhigh）在同一主控架构与任务书设问框架下生成，仅 X1/X2 引入了异构模型（grok-4.7）。因此，人文、心理、哲学组之间的定性观点趋同共享高度相关的预训练语言文化先验与任务引导，绝不可被渲染为“15 个完全独立学术团队的重复验证”。全案真正具备跨主体客观独立性的硬核基石，严格依托于：可复现的 48 kHz DSP 波形频谱测量、1080p/24fps 像素帧核验、确定性语料与评论统计、逐字核验的一手日文文献/政府/学术原典，以及经异构引擎抓取并获实时 fxtwitter API 验真的 94 条一手推文。"
+  }
+}

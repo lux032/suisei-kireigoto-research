@@ -1,0 +1,19 @@
+# Local media, scraped raw HTML/full third-party article dumps, and runtime artifacts (never committed or published)
+local_media/
+sources/raw/
+sources/parsed/*.txt
+sources/parsed/*.err
+.venv/
+__pycache__/
+*.pyc
+*.mp4
+*.mkv
+*.webm
+*.m4a
+*.mp3
+*.wav
+*.flac
+*cookie*
+.env
+*.key
+.DS_Store

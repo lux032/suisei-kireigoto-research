@@ -1,0 +1,989 @@
+{
+  "meta": {
+    "group_id": "Group_K",
+    "group_name": "哲学与伦理学研究（Philosophy & Ethics of Kireigoto and Singing）",
+    "subject_work": {
+      "title": "綺麗事",
+      "artist": "星街すいせい (Hoshimachi Suisei)",
+      "lyrics_and_composition": "星街すいせい",
+      "arrangement": "TAKU INOUE",
+      "album": "新星目録 (3rd Full Album, 2025-01-22)",
+      "first_live_performance": "2024-12-28 (Hoshimachi Suisei Live Tour 2024 'Spectra of Nova', Fukuoka Sunpalace)",
+      "budokan_performance": "2025-02-01 (Hoshimachi Suisei 日本武道館 Live 'SuperNova', M4)",
+      "mv_release": "2025-05-19 (CloverWorks, dir. 加藤誠; 10,102,272 views, 2,940,000 channel subscribers at retrieval)"
+    },
+    "primary_sources": [
+      "local_media/utanet_366918_verified.txt",
+      "sources/parsed/billboard_4717.txt",
+      "sources/parsed/parco_51078.txt",
+      "sources/parsed/pashplus_382898.txt",
+      "sources/parsed/prtimes_budokan.txt",
+      "sources/parsed/mv_VPhLXeU25KA_meta.json"
+    ],
+    "epistemic_isolation_verified": true,
+    "methodological_redline": "严格区分文本与访谈原生命题（S/A）与研究者外源哲学阐发（C/D）；绝不将任何西方或日本学者的理论强安为星街すいせい本人的自觉创作意图或阅读来源；绝不全文转载歌词，仅使用L01–L31行号与短句引证。"
+  },
+  "evidence_and_confidence_schema": {
+    "evidence_tiers": {
+      "S": "一手直证：经核验歌词文本（L01–L31短句/行号）与星街すいせい本人一手访谈、演出MC原话。",
+      "A": "文本内生推论：由歌词内部对称结构、人称转换、因果反转及多篇一手访谈交叉推导的结构命题。",
+      "B": "语境与接受佐证：同步期媒体乐评、演唱会官方/媒体报道及平台客观数据。",
+      "C": "外源哲学阐发：研究者引入的经核验学术框架与文本结构同构剖析（非艺人意图归因）。",
+      "D": "规范伦理批判：研究者对道德资格、幸存者偏差、残酷乐观与文化工业收编风险的独立规范性评估。"
+    },
+    "confidence_levels": {
+      "High": "一手文本证据与核验学术出处均确凿无误，论证链直接。",
+      "Medium-High": "文本锚点与哲学框架存在高度结构同构，但包含必要的阐释桥梁。",
+      "Medium": "涉及价值权衡或多种合理伦理立场的开放性规范判断。"
+    }
+  },
+  "textual_structural_pivots": [
+    {
+      "pivot_id": "P1_origin_nucleus",
+      "lines": ["L10", "L24"],
+      "short_phrase": "綺麗事を吐くその口が嫌いだから歌を歌うんだ",
+      "analysis": "据Billboard与PARCO双访谈核实，此句为连同旋律最先诞生的全曲原生核心，奠定“厌恶漂亮话→转向歌唱”的伦理主轴。",
+      "evidence_tier": "S",
+      "confidence": "High"
+    },
+    {
+      "pivot_id": "P2_symmetric_double_bind",
+      "lines": ["L01", "L25"],
+      "short_phrase": "綺麗事を吐くその口が 君の事を苦しめるから / 諦めているその顔が君の事を苦しめる",
+      "analysis": "首句与第二副歌结尾共享同一谓语「君の事を苦しめる」，确立双重伦理死结：廉价漂亮话折磨听者，犬儒放弃同样折磨听者。",
+      "evidence_tier": "A",
+      "confidence": "High"
+    },
+    {
+      "pivot_id": "P3_pronoun_perspective_shift",
+      "lines": ["L11", "L25"],
+      "short_phrase": "僕の事を曇らせる → 君の事を苦しめる",
+      "analysis": "第一副歌写放弃的脸令观察者「僕」感到阴霾（呼应Billboard旧友轶事），第二副歌深化为放弃本身正在折磨「君」。",
+      "evidence_tier": "A",
+      "confidence": "High"
+    },
+    {
+      "pivot_id": "P4_absence_of_imperative",
+      "lines": ["L01-L31"],
+      "short_phrase": "（全曲零次出现「諦めるな」）",
+      "analysis": "星街在访谈与MC中坦言平时常说「諦めるな」且自知那是綺麗事，但在31行歌词中彻底撤回了任何祈使命令句，是语用去强制化的关键实证。",
+      "evidence_tier": "S",
+      "confidence": "High"
+    },
+    {
+      "pivot_id": "P5_enlightened_cynicism_bind",
+      "lines": ["L05", "L06", "L07"],
+      "short_phrase": "散々恨んだ狡猾さが / 今、自分なりの生き方なのに / 潔癖な思考に縛られたままで",
+      "analysis": "写尽成年后内化昔日厌恶的世故狡猾、却仍受良知洁癖撕扯的内在张力。",
+      "evidence_tier": "S",
+      "confidence": "High"
+    },
+    {
+      "pivot_id": "P6_etymological_inversion_of_akirame",
+      "lines": ["L20", "L21"],
+      "short_phrase": "綺麗なままで生きてたいのか / 諦めを塗り重ねて『本当』が見えなくなってしまうんだ",
+      "analysis": "将「綺麗」从“漂亮话”拓展为“不愿沾染失败灰尘的防御洁癖”，并指出反复涂抹「諦め」反而遮蔽了「本当」（与古语「明らめ」本义“看清实相”构成剧烈反讽）。",
+      "evidence_tier": "A",
+      "confidence": "High"
+    },
+    {
+      "pivot_id": "P7_ontological_reversal_of_imperfection",
+      "lines": ["L16", "L17", "L30", "L31"],
+      "short_phrase": "今日も転げ落ちる / 不完全な朝 → それでも歌おう / 不完全だから",
+      "analysis": "两段尾声形成精准对照：不完全性从导致语言失效与跌落的缺陷（L17），翻转为必须持续歌唱的本体论根据（L31）。",
+      "evidence_tier": "A",
+      "confidence": "High"
+    }
+  ],
+  "nine_questions": [
+    {
+      "id": "Q1",
+      "question": "明知一句鼓励（「諦めるな」）无法保证结果，说出来是否依然具有伦理价值？",
+      "core_thesis": "无结果保证的鼓励并不天然善或恶；若伪装为概率承诺（乐观主义）或将赌注风险单向转嫁给听者，则沦为伤人的「綺麗事」；唯有剥离结果担保、转化为现实知情且不强制的“回应性希望脚手架”，才具备伦理价值。",
+      "textual_and_interview_anchors": [
+        {
+          "source": "billboard_4717.txt",
+          "line_or_ref": "L271",
+          "short_quote": "いつも配信でも『諦めるな』みたいなことを言っているんですけど、その言葉も綺麗事ではあるなと思っていて。",
+          "evidence_tier": "S",
+          "confidence": "High"
+        },
+        {
+          "source": "pashplus_382898.txt",
+          "line_or_ref": "L141",
+          "short_quote": "諦めるな、といっても綺麗事かな。綺麗事言いたくないけど、でも諦めてほしくない。",
+          "evidence_tier": "S",
+          "confidence": "High"
+        },
+        {
+          "source": "utanet_366918_verified.txt",
+          "line_or_ref": "L12, L14-L17",
+          "short_quote": "こんな声だって伝わらなくて / ずっと欲張って / きっと間違えて / 今日も転げ落ちる",
+          "evidence_tier": "S",
+          "confidence": "High"
+        },
+        {
+          "source": "parco_51078.txt",
+          "line_or_ref": "L118",
+          "short_quote": "同じホロライブの事務所の仲間に色んなタイプのメンバーがいて、それぞれに支え合えたことも大きかった",
+          "evidence_tier": "S",
+          "confidence": "High"
+        }
+      ],
+      "philosophical_analysis": "结合马塞尔（Marcel, 1944/1951）对旁观者“乐观主义”与身处试炼者“积极希望”的区分，把「諦めるな」当作“努力必有回报”的预测属于虚假的乐观主义（即L01批判的綺麗事）；唯有不作结果许诺、仅表达身处共同不确定性中拒绝向绝望屈服的在场忠实，才具希望的伦理品格。维多利亚·麦吉尔（McGeer, 2004）进一步将健康的希望界定为“回应性希望（responsive hope）”，区别于被动幻想的空想性希望（wishful hope）与强迫世界的固执性希望（willful hope），强调通过他者的社会脚手架（social scaffolding）托举自主能动性。威廉·詹姆斯（James, 1896/1897）在《信仰的意志》中论证了“真实选项”下信念有助于创造事实的实用主义正当性，但克利福德（Clifford, 1877）的船主寓言提示了重大伦理边界：个体为自己下注正当，但劝说他人在信息不足时下注会制造严重的下行成本不对称。",
+      "applied_lenses": ["marcel_hope", "mcgeer_responsive_hope", "james_will_to_believe", "clifford_ethics_of_belief"],
+      "counterarguments_and_risks": [
+        {
+          "point": "成本-风险不对称（Asymmetric Downside Risk）：发声者口头鼓励成本近乎为零，听者若盲目下注失败却须独自承担青春、健康与财务沉没成本。",
+          "evidence_tier": "D",
+          "confidence": "High"
+        },
+        {
+          "point": "固执性希望异化：未经现实检验的鼓励可能滑向麦吉尔警示的 willful hope，将结构性绝境简化为听者意志薄弱。",
+          "evidence_tier": "D",
+          "confidence": "High"
+        }
+      ],
+      "ethical_verdict": "有条件具有伦理价值，前提是同时满足去保证化、去指令化与脚手架式同行三项条件；《綺麗事》正是因洞察直接说「諦めるな」难以满足这些条件，而在歌词中彻底撤回了该命令。",
+      "dual_track_summary": {
+        "internal_text_propositions_SA": "星街明确意识到「諦めるな」属于无法保证结果的綺麗事，并承认自身声音也可能传达不到与犯错。",
+        "exogenous_exegesis_CD": "以马塞尔、麦吉尔、詹姆斯与克利福德框架界定鼓励的伦理合法性边界与赌注风险不对称。",
+        "overall_confidence": "High"
+      }
+    },
+    {
+      "id": "Q2",
+      "question": "一个成功者（坐拥数百万订阅、登上武道馆的明星）是否有资格对普通人或失败者说“不要放弃”？",
+      "core_thesis": "以“胜利导师”身份俯视普通人下达「不要放弃」的指令不具充分道德资格；成功者唯有从自身未完成性、脆弱性与道德运气意识出发放弃道德高地，才拥有作为平等见证者的有限发声资格。",
+      "textual_and_interview_anchors": [
+        {
+          "source": "mv_VPhLXeU25KA_meta.json",
+          "line_or_ref": "channel_follower_count & view_count",
+          "short_quote": "2,940,000 subscribers; 10,102,272 MV views",
+          "evidence_tier": "B",
+          "confidence": "High"
+        },
+        {
+          "source": "pashplus_382898.txt",
+          "line_or_ref": "L141",
+          "short_quote": "これだけ大きなライブツアーをできるレベルまで上り詰めたからこそ、この歌には説得力がある。",
+          "evidence_tier": "B",
+          "confidence": "High"
+        },
+        {
+          "source": "prtimes_budokan.txt",
+          "line_or_ref": "L81, L91",
+          "short_quote": "喉の不調や手術 / 活動をやめようと思うまで追い込まれたこと",
+          "evidence_tier": "S",
+          "confidence": "High"
+        },
+        {
+          "source": "billboard_4717.txt",
+          "line_or_ref": "L283, L321",
+          "short_quote": "今回は30%くらいの出来 / まだ39%です",
+          "evidence_tier": "S",
+          "confidence": "High"
+        }
+      ],
+      "philosophical_analysis": "伯纳德·威廉姆斯（Williams, 1976/1981）的“高更难题”揭示了成功如何事后篡改道德辩护：PASH! PLUS乐评认为星街因爬上大舞台才使《綺麗事》有说服力，恰是典型的结果倒推正当性。托马斯·内格尔（Nagel, 1976/1979）的四类道德运气（构成性：嗓音禀赋与要强气性；境遇性：互联网与VTuber时代红利、加入hololive及遇上TAKU INOUE；结果性：声带手术康复而非永久失声、单曲爆火；因果性：先在社会技术条件）证明巨大成功绝非纯意志产物。桑德拉·哈丁（Harding, 1993）的立场认识论提示成功者存在对普通人生存底线与照护负担的结构盲区；迈克尔·桑德尔（Sandel, 2020）则警示“优绩主义傲慢”会把失败羞辱为个人不够努力。星街通过将武道馆定义为“通过点”、自评理想进度仅39%、首支自作曲仅30%并公开承认自己也在说漂亮话，部分拆解了胜利者姿态，但294万订阅的扩音器权力不对称无法仅凭主观谦卑消除。",
+      "applied_lenses": ["williams_moral_luck", "nagel_moral_luck", "harding_standpoint", "sandel_meritocracy"],
+      "counterarguments_and_risks": [
+        {
+          "point": "媒体接受层的“高更化”重塑：即使歌者自称未完成，外部报道仍频繁用“灰姑娘故事”“登顶才有说服力”强化胜利者权威。",
+          "evidence_tier": "D",
+          "confidence": "High"
+        },
+        {
+          "point": "结构性权力落差不可自动抵消：顶级偶像的发声天然携带资本与媒介放大效应，听众仍可能感受到隐性优绩压力。",
+          "evidence_tier": "D",
+          "confidence": "High"
+        }
+      ],
+      "ethical_verdict": "没有资格以胜利权威发号施令，但拥有以“仍处于39%未完成态、曾因伤病险些退场的脆弱同行者”身份通过音乐分享个人立场的有限资格。",
+      "dual_track_summary": {
+        "internal_text_propositions_SA": "星街自陈喉疾手术曾逼近退圈、自评目标完成度39%与作曲30%，并拒斥自身漂亮话豁免权。",
+        "exogenous_exegesis_CD": "以威廉姆斯、内格尔道德运气四分法、哈丁立场认识论与桑德尔优绩批判解剖成功者发声资格困境。",
+        "overall_confidence": "High"
+      }
+    },
+    {
+      "id": "Q3",
+      "question": "成功者的坚持经验中是否存在结构性的幸存者偏差（Survivorship Bias）？星街的坚持叙事如何面对统计沉默的大多数？",
+      "core_thesis": "幂律创作者生态中必然存在严重的结构性幸存者偏差；《綺麗事》的内部歌词通过彻底剥离胜利主义并转向“忠于本当”实现了对沉默大多数的伦理克制，但其外部商业与舞台叙事仍难逃幸存者偏差回潮。",
+      "textual_and_interview_anchors": [
+        {
+          "source": "billboard_4717.txt",
+          "line_or_ref": "L263",
+          "short_quote": "結果的にテーマとしては、諦める人間たちに対して、そこで諦めたら試合終了だよっていうような曲になりました。",
+          "evidence_tier": "S",
+          "confidence": "High"
+        },
+        {
+          "source": "parco_51078.txt",
+          "line_or_ref": "L111, L168",
+          "short_quote": "インターネットを開けばたくさんの人が見てくれる舞台があって / 新時代のシンデレラストーリー",
+          "evidence_tier": "S",
+          "confidence": "High"
+        },
+        {
+          "source": "utanet_366918_verified.txt",
+          "line_or_ref": "L14-L16, L21",
+          "short_quote": "ずっと欲張って / きっと間違えて / 今日も転げ落ちる / 『本当』が見えなくなってしまうんだ",
+          "evidence_tier": "S",
+          "confidence": "High"
+        }
+      ],
+      "philosophical_analysis": "参照亚伯拉罕·沃尔德（Wald, 1943/1980）对返航轰炸机样本截断的经典数学分析，在高度赢家通吃的VTuber与音乐产业中，大量同样坚持多年的个人势创作者因缺乏算法契机、资金枯竭或健康耗损而退出，构成了没有访谈和舞台的“统计沉默大多数”。逻辑上，“諦めたら試合終了”仅作为必要条件成立（放弃使原赛道成功概率归零），一旦被误读为充分条件（不放弃就能赢）即构成严重谬误。文本细读揭示出关键撕裂：L01–L31歌词内部没有任何炫耀登顶或“我行你也行”的胜利者叙事，而是把价值尺标从外在胜负转为内在“不让本当消失”（L21），使未成名者亦不被羞辱；但外部商业包装（如“新时代灰姑娘故事”）与单线“比赛结束”隐喻仍可能挤压沉默失败者的尊严。",
+      "applied_lenses": ["wald_survivorship_bias", "sandel_meritocracy"],
+      "counterarguments_and_risks": [
+        {
+          "point": "“試合終了”的单线人生隐喻风险：将退出某一目标等同于整场人生比赛结束，忽视了转换赛道与多元价值生活的正当性。",
+          "evidence_tier": "D",
+          "confidence": "High"
+        },
+        {
+          "point": "歌词内谦卑与宣发外神话的割裂：商业传播天然偏爱成功归因叙事，削弱歌词原本的反胜利主义克制。",
+          "evidence_tier": "D",
+          "confidence": "High"
+        }
+      ],
+      "ethical_verdict": "必须严格拆开评价：歌词文本内部成功规避了胜利主义傲慢，面向的是所有仍在与虚伪和失真搏斗的人；但围绕作品运转的偶像成名史叙事确实携带结构性幸存者偏差，需要批判性自觉加以剥离。",
+      "dual_track_summary": {
+        "internal_text_propositions_SA": "访谈引用“諦めたら試合終了”概括主题，但歌词全篇零炫耀成功，聚焦失语、犯错、跌落与守护「本当」。",
+        "exogenous_exegesis_CD": "以沃尔德样本截断逻辑区分必要/充分条件，诊断歌词内部与外部宣发场域的偏差张力。",
+        "overall_confidence": "High"
+      }
+    },
+    {
+      "id": "Q4",
+      "question": "放弃（諦め）是否可能是一种成熟、理性、审慎甚至勇敢的选择？",
+      "core_thesis": "完全可能。依据日语「諦め」的佛学词源「明らめ（明察实相）」与现代心理学目标脱离研究，必须区分“明察的理性止损”与“自我欺骗的防御麻木”；《綺麗事》精准痛击后者，但在未区分前者处存在误伤风险。",
+      "textual_and_interview_anchors": [
+        {
+          "source": "billboard_4717.txt",
+          "line_or_ref": "L267",
+          "short_quote": "当時の仲が良かった友達に声をかけたら、『もう自分も若くないから疲れちゃうし』みたいなことを言われてしまって。",
+          "evidence_tier": "S",
+          "confidence": "High"
+        },
+        {
+          "source": "utanet_366918_verified.txt",
+          "line_or_ref": "L11, L21, L25",
+          "short_quote": "諦めているその顔が僕の事を曇らせる / 諦めを塗り重ねて『本当』が見えなくなってしまうんだ / 諦めているその顔が君の事を苦しめる",
+          "evidence_tier": "S",
+          "confidence": "High"
+        }
+      ],
+      "philosophical_analysis": "据小学馆『日本国語大辞典』与佛典语义史，日语「あきらめる」源于古语「明らむ（使之明晰、详查道理）」，结合译自梵语 satya（真理，如四諦、諦観）的汉字「諦」，原义是彻底看清客观实相后清醒放下虚妄执着；近代才窄化为消极断念。L21「諦めを塗り重ねて『本当』が見えなくなってしまうんだ」构成惊人的词源反讽：它攻击的不是让真相澄明的「明らめ」，而是用麻木借口把真实愿望一层层涂黑掩埋的防御性认命。实证心理学（Wrosch et al., 2003）亦证明，对不可达成目标执行适应性目标脱离（goal disengagement）并转向新目标（goal reengagement）可显著提升心理福祉；斯多葛学派（Epictetus, Enchiridion ch. 1）同样把辨明可控与不可控视作实践智慧。反观Billboard中星街年长旧友说「もう自分も若くないから疲れちゃうし」，既可能是防御性犬儒，也完全可能是基于身体有限性与精力重分配的诚实明察。",
+      "applied_lenses": ["akirame_etymology", "wrosch_goal_disengagement", "epictetus_control"],
+      "counterarguments_and_risks": [
+        {
+          "point": "过度病理化合理止损的风险：若听众将歌曲对“塗り重ね型諦め”的批判泛化为“一切放弃皆软弱”，可能迫使身陷身心损耗或结构死胡同者陷入沉没成本自毁。",
+          "evidence_tier": "D",
+          "confidence": "High"
+        },
+        {
+          "point": "对旧友体能有限性的移情张力：年轻或高精力主体的“保持童心”理想不应忽视他者因年龄、疾病或劳动疲惫产生的正当边界。",
+          "evidence_tier": "D",
+          "confidence": "Medium-High"
+        }
+      ],
+      "ethical_verdict": "建立在看清实相、承认有限并开启新生活之上的「明らめ型放弃」是成熟、审慎且勇敢的德性；《綺麗事》真正戳破的是用放弃作盔甲来掩埋「本当」的「塗り重ね型放弃」。",
+      "dual_track_summary": {
+        "internal_text_propositions_SA": "歌词L21将批判精确指向“反复涂抹放弃直至看不见本当”，访谈记录了因旧友称老去疲惫而触发的悲伤。",
+        "exogenous_exegesis_CD": "通过古语「明らむ」/佛学「諦」词源对照、Wrosch目标脱离理论与斯多葛伦理建立两类放弃的规范分野。",
+        "overall_confidence": "High"
+      }
+    },
+    {
+      "id": "Q5",
+      "question": "一个人能否在逻辑与存在层面，同时厌恶理想主义的空洞（犬儒批判）又坚持自己的理想主义（反犬儒）？",
+      "core_thesis": "完全可以且高度自洽。逻辑上这是对“空洞伪善漂亮话”与“防御性犬儒嘲讽”的双重否定；存在上则是穿越了启蒙幻灭、携带清醒痛感继续行动的后犬儒理想主义。",
+      "textual_and_interview_anchors": [
+        {
+          "source": "utanet_366918_verified.txt",
+          "line_or_ref": "L05-L07",
+          "short_quote": "散々恨んだ狡猾さが / 今、自分なりの生き方なのに / 潔癖な思考に縛られたままで",
+          "evidence_tier": "S",
+          "confidence": "High"
+        },
+        {
+          "source": "utanet_366918_verified.txt",
+          "line_or_ref": "L18, L20",
+          "short_quote": "ただ「理想なんて」と嘲け笑う声 / 虚勢を張る衝動で隠して 綺麗なままで生きてたいのか",
+          "evidence_tier": "S",
+          "confidence": "High"
+        },
+        {
+          "source": "billboard_4717.txt",
+          "line_or_ref": "L271",
+          "short_quote": "私自身の綺麗事も嫌いだし、相手が言ってくる綺麗事も嫌いだし、だから私、とりあえず歌いますっていう。",
+          "evidence_tier": "S",
+          "confidence": "High"
+        }
+      ],
+      "philosophical_analysis": "在逻辑层面，这并非自相矛盾（P ∧ ¬P），而是精确的双重否定（¬I_hollow ∧ ¬C_defensive）：厌恶的是无须付代价、用作体面装饰的空洞漂亮话（L01/L20），反抗的是以“看透一切”嘲笑渴望以保自身安全的防御性犬儒（L18）。在存在层面，彼得·斯洛特戴克（Sloterdijk, 1983）将现代犬儒主义（Zynismus）定义为“启蒙后的虚假意识”——明知规则世故虚伪却仍照章顺从。L05–L06「散々恨んだ狡猾さが / 今、自分なりの生き方なのに」几乎精准白描了这种成年世故，而L07「潔癖な思考に縛られたままで」说明主体良心并未被麻痹。相对于死气沉沉的现代Zynismus，斯洛特戴克推崇第欧根尼式的古代犬儒（Kynismus）——不顾体面的肉身化粗粝反抗；《綺麗事》拒绝“保持干净”（L20），宁可承认贪心、犯错、跌落而发声（L14–L16, L30），正呈现出这种肉身诚实。同时，元现代主义（Vermeulen & van den Akker, 2010）的“知情天真（informed naivety）”精确刻画了在充分知晓后现代反讽后依然选择真诚投入的摆荡姿态。",
+      "applied_lenses": ["sloterdijk_cynical_reason", "metamodernism_informed_naivety"],
+      "counterarguments_and_risks": [
+        {
+          "point": "心理耗竭风险：长期处于世故现实（狡猾さ）与内在高标（潔癖な思考）的持续摩擦中，主体极易陷入内耗与自我厌恶。",
+          "evidence_tier": "D",
+          "confidence": "Medium-High"
+        },
+        {
+          "point": "“反犬儒”演变为道德优越感的风险：若对嘲讽者（L18）缺乏理解其创伤来源的同情，可能把反犬儒变成新一轮洁癖审判。",
+          "evidence_tier": "D",
+          "confidence": "Medium"
+        }
+      ],
+      "ethical_verdict": "不仅在逻辑与存在上完全可行，而且在高度祛魅的当代社会中，唯有历经对空洞漂亮话的彻底厌恶却仍未熄灭热爱的“后犬儒理想主义”，才具备真实的伦理免疫力。",
+      "dual_track_summary": {
+        "internal_text_propositions_SA": "歌词同时批判漂亮话（L01/L10）与嘲笑理想的声音（L18），并自剖世故狡猾与思想洁癖并存的撕裂（L05–L07）。",
+        "exogenous_exegesis_CD": "借助斯洛特戴克Zynismus/Kynismus辨析与元现代主义“知情天真”阐明双重否定的存在结构。",
+        "overall_confidence": "High"
+      }
+    },
+    {
+      "id": "Q6",
+      "question": "核心伦理转折：当说话者公开承认“我自己说的也是漂亮话”（「私自身の綺麗事も嫌いだし」），这种自我揭穿（Self-implication / Epistemic Humility）是否从根本上改变了该言语的伦理性质？",
+      "core_thesis": "是的——但前提是自我揭穿必须与“撤回指令、承担沟通失败脆弱性、转向非强制歌唱”协同发生，从而完成从垂直指令型说教向水平表情/承诺型同行声明的言语行为质变，同时警惕滑向狡猾的“二阶漂亮话”。",
+      "textual_and_interview_anchors": [
+        {
+          "source": "billboard_4717.txt",
+          "line_or_ref": "L271",
+          "short_quote": "私自身の綺麗事も嫌いだし、相手が言ってくる綺麗事も嫌いだし、だから私、とりあえず歌いますっていう。",
+          "evidence_tier": "S",
+          "confidence": "High"
+        },
+        {
+          "source": "utanet_366918_verified.txt",
+          "line_or_ref": "L01, L10, L12-L17, L24, L30-L31",
+          "short_quote": "綺麗事を吐くその口が嫌いだから歌を歌うんだ / こんな声だって伝わらなくて / それでも歌おう / 不完全だから",
+          "evidence_tier": "S",
+          "confidence": "High"
+        },
+        {
+          "source": "parco_51078.txt",
+          "line_or_ref": "L93, L116",
+          "short_quote": "完成してからも全然自信がなくて / 活動を自分のためにやる…『私はこうだから』",
+          "evidence_tier": "S",
+          "confidence": "High"
+        }
+      ],
+      "philosophical_analysis": "在J. L. 奥斯汀（Austin, 1962）的言语行为框架中，未经自我反思的「諦めるな」虽以言表意为鼓励，却因欠缺共担风险的适切条件（felicity conditions）而触发以言取效的伦理反噬——折磨听者（L01）。引入约翰·塞尔（Searle, 1969, 1975/1979）的以言行事五分法可见根本转折：传统劝说是指令型（Directives），要求听者顺从说者规范；而《綺麗事》通过将「その口」的批判剑锋转向自身，并全曲零次使用命令句「諦めるな」，把主导行为转化为表情型（Expressives：坦露厌恶、黯然与失语挫折）和自我承诺型/邀约型（Commissives：L30「それでも歌おう」首先约束说者自己继续歌唱）。叠加PARCO访谈“为自己而做、不以救世主恩主姿态自居”（L116），话语由垂直规训转为水平同行。然而哲学批判必须指出风险：自曝“我也说漂亮话”也可能被异化为预先缴械批评者的修辞免疫术（二阶漂亮话）。检验其真诚性的标准在于是否真正撤回命令、承认表达可能失败（L12）并保留听众拒绝的自由。",
+      "applied_lenses": ["austin_speech_acts", "searle_illocutionary_taxonomy"],
+      "counterarguments_and_risks": [
+        {
+          "point": "二阶漂亮话 / 修辞免疫（Rhetorical Inoculation）风险：抢先自嘲“我知道这是鸡汤”可能成为更高级的防御话术，用以规避实质性批判同时继续收割道德共鸣。",
+          "evidence_tier": "D",
+          "confidence": "High"
+        },
+        {
+          "point": "文本内外张力：星街在Billboard另一处谈及VTuber偏见时仍表现出强硬推进姿态（L325「無理やりにでも口に詰め込んでいったら」），表明自我谦逊并非她在所有议题中的唯一姿态，而是《綺麗事》面对“人生放弃”议题时的特定伦理自觉。",
+          "evidence_tier": "A",
+          "confidence": "High"
+        }
+      ],
+      "ethical_verdict": "当自我揭穿伴随指令撤回、脆弱暴露与听众阐释自由的归还时，它从根本上改写了言语的伦理结构——从道德居高临下的说教转为共处不完全境遇的诚实同行。",
+      "dual_track_summary": {
+        "internal_text_propositions_SA": "访谈明确自认所言亦属綺麗事且讨厌自身漂亮话，歌词删除「諦めるな」并以承认传达失败、不完全性作为全曲支点。",
+        "exogenous_exegesis_CD": "用奥斯汀适切条件与塞尔指令型→表情/承诺型转换精确刻画伦理质变，并提出“二阶漂亮话”三项检验标尺。",
+        "overall_confidence": "High"
+      }
+    },
+    {
+      "id": "Q7",
+      "question": "为什么歌唱（歌う）比直接劝说（説教/吐く）更容易在伦理上被接纳？",
+      "core_thesis": "命题劝说属于线性封闭的推论性符号，零距离强迫听者在服从与反驳间选边；歌唱则是整体呈现情感形态的表现性符号，借助恰当的审美心理距离构建非强制共鸣容器，把意义提取主权完整交还听众。",
+      "textual_and_interview_anchors": [
+        {
+          "source": "utanet_366918_verified.txt",
+          "line_or_ref": "L01, L10, L13, L19, L24, L30",
+          "short_quote": "吐く / 言い返す言葉も選べずに / 完璧な言葉を紡ぎたくて / 歌を歌うんだ / それでも歌おう",
+          "evidence_tier": "S",
+          "confidence": "High"
+        },
+        {
+          "source": "billboard_4717.txt",
+          "line_or_ref": "L271",
+          "short_quote": "だから私、とりあえず歌いますっていう。",
+          "evidence_tier": "S",
+          "confidence": "High"
+        },
+        {
+          "source": "parco_51078.txt",
+          "line_or_ref": "L116",
+          "short_quote": "『誰かのために』つくっているわけではなくて、まずは『自分が楽しいから』『自分がこれを表現したいから』",
+          "evidence_tier": "S",
+          "confidence": "High"
+        }
+      ],
+      "philosophical_analysis": "歌词内置了一套清晰的动词伦理谱系：「吐く」（排异污秽的漂亮话）伤人，「言い返す」（日常辩论）失语，「言葉を紡ぐ」（编织完美命题）失败，唯独「歌う」成为伦理出口。苏珊·朗格（Langer, 1942, 1953）区分推论性符号（日常命题语言，线性、要求逻辑赞同或否决）与表现性符号（音乐与歌唱，同步呈现情感的张力弧线与生命形态而不颁布命令）。爱德华·布洛（Bullough, 1912）的“心理距离（Psychical Distance）”进一步解释了接纳机制：直接劝说是零距离侵入，将听者钉在道德审讯席；歌唱创造适度的审美缓冲距离，让听者按自身处境自由接近、提取所需意味（继续坚持、哀悼放手或单纯感到被理解）甚至随时抽身，无社交违约或愧疚成本。此外，歌唱天然暴露气息、颗粒与用力等肉身不完全性，与光滑无痕的散文漂亮话形成鲜明伦理反差。",
+      "applied_lenses": ["langer_presentational_symbolism", "bullough_psychical_distance", "searle_illocutionary_taxonomy"],
+      "counterarguments_and_risks": [
+        {
+          "point": "审美距离过远风险（Over-distancing）：音乐缓冲虽减轻道德压迫，但也可能使听众将其作为纯背景音消费，消解了文本原本对自我麻木的刺痛反思。",
+          "evidence_tier": "D",
+          "confidence": "Medium-High"
+        },
+        {
+          "point": "旋律感染力绕过理性审视风险：动人的编曲与声线可能绕过听者的审慎判断，在感性层面放大冲动。",
+          "evidence_tier": "D",
+          "confidence": "High"
+        }
+      ],
+      "ethical_verdict": "歌唱之所以在伦理上更易被接纳，核心在于它以表现性共鸣取代推论性逼迫，以适度审美距离保护了听者的阐释主权与情感尊严。",
+      "dual_track_summary": {
+        "internal_text_propositions_SA": "歌词通过吐く/言い返す/紡ぐ/歌う的动词对比与“正因不完全而歌”确立歌唱相对于直接言说的优先性。",
+        "exogenous_exegesis_CD": "整合朗格符号二分、布洛心理距离与言语行为分类构建命题说教vs歌唱的完整伦理对比模型。",
+        "overall_confidence": "High"
+      }
+    },
+    {
+      "id": "Q8",
+      "question": "艺术究竟能否承担普通日常语言无法承担的安慰与鼓励？它的边界与危险在哪里（例如审美化苦难、把现实结构性困境转化为热血情绪消费）？",
+      "core_thesis": "艺术能在容纳矛盾、私密疗愈与替失语者塑形方面超越日常语言，但其硬边界清晰可见：它无法替代物质照护与结构正义，且时刻面临肯定性文化麻醉、文化工业收编、残酷乐观主义与苦难审美化四重危险。",
+      "textual_and_interview_anchors": [
+        {
+          "source": "utanet_366918_verified.txt",
+          "line_or_ref": "L12, L26",
+          "short_quote": "こんな声だって伝わらなくて",
+          "evidence_tier": "S",
+          "confidence": "High"
+        },
+        {
+          "source": "parco_51078.txt",
+          "line_or_ref": "L92-L93",
+          "short_quote": "CloverWorksが手掛けた「綺麗事」のMVの先行展示「KIREIGOTO THEATER」",
+          "evidence_tier": "B",
+          "confidence": "High"
+        },
+        {
+          "source": "prtimes_budokan.txt",
+          "line_or_ref": "L65",
+          "short_quote": "ギターリフと連動してレーザーが客席に降り注ぎ、その様子は都会のネオンを思わせる光のスペクタクル",
+          "evidence_tier": "B",
+          "confidence": "High"
+        }
+      ],
+      "philosophical_analysis": "艺术能够承载日常语言难以承受之重：它无需在“劝你硬撑”与“劝你认命”之间强行裁决，而能将厌恶、愧怍、失语痛感与脆弱坚持同炉熔铸，并在私密重复聆听中为无法说出「本音」的个体提供共鸣语法。但批判理论精准划出了艺术的四大危险边界：（1）赫伯特·马尔库塞（Marcuse, 1937）的“肯定性文化”：通过提供高贵的内心精神避难所安抚痛苦，反使制造剥削、内卷与过劳的现实结构完好无损；（2）霍克海默与阿多诺（Horkheimer & Adorno, 1944/1947）的“文化工业”：将反抗漂亮话的真挚愤怒包装为千万级动画MV、商业特展与热血情绪消费品；（3）劳伦·伯兰特（Berlant, 2011）的“残酷的乐观主义”：艺术强化人们对某个实则消耗自身生命繁荣的梦想叙事的情感依附；（4）苦难审美化：把真实伤痛谱成动人旋律，却无法支付房租、治疗抑郁或改变结构排斥。值得高度评价的是，《綺麗事》本身通过两度重复L12/L26「こんな声だって伝わらなくて」，主动承认了歌唱的非万能边界。",
+      "applied_lenses": ["marcuse_affirmative_culture", "horkheimer_adorno_culture_industry", "berlant_cruel_optimism"],
+      "counterarguments_and_risks": [
+        {
+          "point": "将结构性社会疲惫个体化/情绪化：听众若在歌曲的热血宣泄中暂时麻痹，可能削弱对不合理劳动与社会制度的现实反思。",
+          "evidence_tier": "D",
+          "confidence": "High"
+        },
+        {
+          "point": "反商业收编的两难：不借助工业媒介则难以触达大众，借助顶配MV与商业展则不可避免卷入商品化循环。",
+          "evidence_tier": "D",
+          "confidence": "High"
+        }
+      ],
+      "ethical_verdict": "艺术可以做日常语言做不到的“不完美的微光与陪伴”，但绝不能越界冒充现实救赎或社会正义的替代品；L12/L26对声音失效的清醒自省正是防止艺术滑向自大救世主主义的最后防线。",
+      "dual_track_summary": {
+        "internal_text_propositions_SA": "歌词自身两度声明「こんな声だって伝わらなくて」，承认歌声存在明确的传达与疗愈边界。",
+        "exogenous_exegesis_CD": "以马尔库塞肯定性文化、阿多诺文化工业与伯兰特残酷乐观主义剖析艺术安慰的结构危险与商业化悖论。",
+        "overall_confidence": "High"
+      }
+    },
+    {
+      "id": "Q9",
+      "question": "如果世界无法保证努力得到回报，人为什么还要继续努力？（对照存在主义真实性、荒诞主义与日本社会「本音/建前」结构）",
+      "core_thesis": "当外部回报保证失效，继续努力的理由内移至“拒绝自欺的存在主义真实性”、“清醒直面跌落后的荒诞反抗”，以及在日本「本音/建前」结构高度异化的当下，不让厚重滤镜与认命建前彻底吞噬内在「本当」。",
+      "textual_and_interview_anchors": [
+        {
+          "source": "utanet_366918_verified.txt",
+          "line_or_ref": "L04, L16, L18, L20-L21, L30-L31",
+          "short_quote": "カラーフィルターの奥で笑ってる / 今日も転げ落ちる / 本音も言えない日常には / 諦めを塗り重ねて『本当』が見えなくなってしまうんだ / それでも歌おう / 不完全だから",
+          "evidence_tier": "S",
+          "confidence": "High"
+        },
+        {
+          "source": "parco_51078.txt",
+          "line_or_ref": "L116",
+          "short_quote": "活動を自分のためにやる…『私はこうだから』というものは、ずっと大切に持つようにしています。",
+          "evidence_tier": "S",
+          "confidence": "High"
+        },
+        {
+          "source": "billboard_4717.txt",
+          "line_or_ref": "L271, L313-L321",
+          "short_quote": "いつまでも童心を持っていたい / 通過点にできた / まだ39%です",
+          "evidence_tier": "S",
+          "confidence": "High"
+        }
+      ],
+      "philosophical_analysis": "三大哲学与文化透镜共同回答“无回报保证为何仍努力”：（1）存在主义真实性：萨特（Sartre, 1943, 1946）批判以“年龄/社会使然”推卸选择责任的自欺（mauvaise foi），波伏娃（Beauvoir, 1947）在《模糊性伦理》中同时拒斥墨守社会角色的“严肃者”与嘲笑价值的“虚无主义者”（对应L18），主张在不完全与模糊性中借自我筹划创造意义——呼应星街「活動を自分のためにやる」「私はこうだから」的行动根基。（2）荒诞反抗：加缪（Camus, 1942）拒绝用虚幻担保逃避无意义的“哲学自杀”（即廉价綺麗事），而是在看清巨石终将滚落（与L16「今日も転げ落ちる」形成惊人意象共振，纯属C级结构对照）后仍以「それでも歌おう」（L30）践行反抗，尊严内在于清醒的持续抗争而非外部兑现。（3）日本「本音／建前」文化病理：土居健郎（Doi, 1985/1988）揭示日本社会原本借「表／建前」与「裏／本音」的张力维持社会和谐与个人内在自由空间；但当代SNS与同调压力把“提前认命”包装为成熟建前、把本音藏进「カラーフィルター」（L04），最终演变为表层建前彻底反噬里层真实（L21「『本当』が見えなくなってしまうんだ」）。继续努力与歌唱，成为抢救尚未麻木的「本音」不被体制化建前窒息的最后实践。",
+      "applied_lenses": ["sartre_authenticity", "beauvoir_ambiguity", "camus_absurd_revolt", "doi_honne_tatemae"],
+      "counterarguments_and_risks": [
+        {
+          "point": "存在主义“过程即意义”的道德化风险：若片面强调无回报也要推石，在现实职场中容易被滥用为要求员工“用爱发电”、忽视合理报酬的剥削借口。",
+          "evidence_tier": "D",
+          "confidence": "High"
+        },
+        {
+          "point": "建前并非纯粹恶：土居健郎提醒适度的「表／建前」具有保护弱者隐私与维持社交缓冲的功能，不能走向否定一切社交礼仪的粗暴“本音绝对主义”。",
+          "evidence_tier": "C/D",
+          "confidence": "High"
+        }
+      ],
+      "ethical_verdict": "当世界不保证回报，努力的正当性不再源于功利兑现，而源于拒绝自欺、在滚落中维系清醒生命力，并防止「本音」与「本当」在体面滤镜与认命建前下彻底失明。",
+      "dual_track_summary": {
+        "internal_text_propositions_SA": "歌词直指「カラーフィルター」「本音も言えない日常」「諦めを塗り重ねて『本当』が見えなくなる」与跌落后仍唱的抉择；访谈强调为自己而行与永葆童心。",
+        "exogenous_exegesis_CD": "以萨特自欺批判、波伏娃模糊性伦理、加缪荒诞反抗与土居健郎『表と裏』解剖无保证努力的哲学根据与日本文化痛点（绝非归因艺人意图）。",
+        "overall_confidence": "High"
+      }
+    }
+  ],
+  "philosophical_lenses": [
+    {
+      "lens_id": "marcel_hope",
+      "author": "Gabriel Marcel",
+      "work": "Homo Viator: Prolégomènes à une métaphysique de l'espérance (English trans. Homo Viator: Introduction to a Metaphysic of Hope)",
+      "year": "1944 (French) / 1951 (English)",
+      "publication_details": "Paris: Aubier (1944); London: Victor Gollancz (1951)",
+      "core_concept": "区分旁观者概率计算式的“乐观主义（optimism）”与身处试炼中不作结果保证却拒绝向绝望投降的“积极希望（espérance）”。",
+      "kireigoto_anchor": "剖析 Billboard L271 / PASH! PLUS L141 中对无结果保证的「諦めるな」的怀疑，及 L16–L17 跌落中仍拒绝绝望的姿态。",
+      "questions_mapped": ["Q1"],
+      "evidence_tier": "C",
+      "confidence": "High",
+      "attributed_to_artist_intent": false
+    },
+    {
+      "lens_id": "mcgeer_responsive_hope",
+      "author": "Victoria McGeer",
+      "work": "The Art of Good Hope",
+      "year": "2004",
+      "publication_details": "The Annals of the American Academy of Political and Social Science, 592(1), 100–127",
+      "core_concept": "区分空想性希望（wishful hope）、固执性希望（willful hope）与植根现实、借社会脚手架（social scaffolding）相互托举能动性的回应性希望（responsive hope）。",
+      "kireigoto_anchor": "剖析为何未经反思的「諦めるな」易滑向 willful hope，以及 PARCO L118 同伴支撑与歌唱作为非强制社会脚手架的伦理意义。",
+      "questions_mapped": ["Q1"],
+      "evidence_tier": "C",
+      "confidence": "High",
+      "attributed_to_artist_intent": false
+    },
+    {
+      "lens_id": "james_will_to_believe",
+      "author": "William James",
+      "work": "The Will to Believe",
+      "year": "1896 (lecture) / 1897 (published)",
+      "publication_details": "In The Will to Believe and Other Essays in Popular Philosophy, New York: Longmans, Green, and Co., 1897",
+      "core_concept": "在鲜活、被迫、重大的“真实选项（genuine option）”且信念有助创造事实的情境中，先于充分证据采取相信态度具实用主义正当性。",
+      "kireigoto_anchor": "解释 Billboard L263「諦めたら試合終了」维持非零可能性的实用逻辑，并划定劝他人下注时的伦理风险。",
+      "questions_mapped": ["Q1"],
+      "evidence_tier": "C/D",
+      "confidence": "High",
+      "attributed_to_artist_intent": false
+    },
+    {
+      "lens_id": "clifford_ethics_of_belief",
+      "author": "William Kingdon Clifford (W. K. Clifford)",
+      "work": "The Ethics of Belief",
+      "year": "1877",
+      "publication_details": "The Contemporary Review, Vol. 29, pp. 289–309",
+      "core_concept": "证据主义伦理与船主寓言：在证据不足时盲目相信并令他人承担灾难性后果是不道德的。",
+      "kireigoto_anchor": "制衡詹姆斯式实用赌注，揭示成功者鼓励普通人坚持时潜藏的下行风险不对称。",
+      "questions_mapped": ["Q1"],
+      "evidence_tier": "C/D",
+      "confidence": "High",
+      "attributed_to_artist_intent": false
+    },
+    {
+      "lens_id": "williams_moral_luck",
+      "author": "Bernard Williams",
+      "work": "Moral Luck",
+      "year": "1976 / 1981",
+      "publication_details": "Proceedings of the Aristotelian Society, Suppl. Vol. 50 (1976); revised in Moral Luck, Cambridge University Press, 1981",
+      "core_concept": "高更难题（Gauguin problem）：冒险人生选择往往被事后成功与否的运气逆向赋予或剥夺正当性。",
+      "kireigoto_anchor": "直接解构 PASH! PLUS L141 乐评“正因爬上大舞台，这首歌才有说服力”的事后胜利正当化逻辑。",
+      "questions_mapped": ["Q2"],
+      "evidence_tier": "C/D",
+      "confidence": "High",
+      "attributed_to_artist_intent": false
+    },
+    {
+      "lens_id": "nagel_moral_luck",
+      "author": "Thomas Nagel",
+      "work": "Moral Luck",
+      "year": "1976 / 1979",
+      "publication_details": "Proceedings of the Aristotelian Society, Suppl. Vol. 50 (1976); revised in Mortal Questions, Cambridge University Press, 1979",
+      "core_concept": "四种道德运气：构成性运气、境遇性运气、结果性运气与因果性运气。",
+      "kireigoto_anchor": "结合 PARCO L111 时代互联网舞台、PR TIMES L81/L91 声带手术康复与 Billboard 爆红历程，拆解成功中超出个人意志的因素。",
+      "questions_mapped": ["Q2"],
+      "evidence_tier": "C",
+      "confidence": "High",
+      "attributed_to_artist_intent": false
+    },
+    {
+      "lens_id": "harding_standpoint",
+      "author": "Sandra Harding",
+      "work": "Rethinking Standpoint Epistemology: What Is 'Strong Objectivity'?",
+      "year": "1993",
+      "publication_details": "In L. Alcoff & E. Potter (Eds.), Feminist Epistemologies, pp. 49–82, New York: Routledge",
+      "core_concept": "立场认识论与强客观性：知识受社会位置制约，处于成功或优势位置者对边缘群体承受的结构代价存在认知盲区。",
+      "kireigoto_anchor": "审视 294 万订阅与武道馆位置在面对普通失意听众时的认识论局限。",
+      "questions_mapped": ["Q2"],
+      "evidence_tier": "C/D",
+      "confidence": "High",
+      "attributed_to_artist_intent": false
+    },
+    {
+      "lens_id": "sandel_meritocracy",
+      "author": "Michael J. Sandel",
+      "work": "The Tyranny of Merit: What's Become of the Common Good?",
+      "year": "2020",
+      "publication_details": "New York: Farrar, Straus and Giroux",
+      "core_concept": "优绩主义傲慢（meritocratic hubris）：将掺杂巨大运气的成功完全归功个人努力，隐性羞辱失败者。",
+      "kireigoto_anchor": "对照“新时代灰姑娘故事”（PARCO L168）与《綺麗事》内部拒绝居高临下胜利叙事的张力。",
+      "questions_mapped": ["Q2", "Q3"],
+      "evidence_tier": "C/D",
+      "confidence": "High",
+      "attributed_to_artist_intent": false
+    },
+    {
+      "lens_id": "wald_survivorship_bias",
+      "author": "Abraham Wald",
+      "work": "A Method of Estimating Plane Vulnerability Based on Damage of Survivors",
+      "year": "1943 (memoranda) / 1980 (reprint)",
+      "publication_details": "Statistical Research Group, Columbia University (1943); reprinted as Center for Naval Analyses CRC 432 (1980)",
+      "core_concept": "幸存者偏差与样本截断：仅观测幸存样本会遗漏坠毁/淘汰群体，导致因果误判。",
+      "kireigoto_anchor": "区分 Billboard L263「諦めたら試合終了」的必要条件效力与将其夸大为充分条件的统计谬误。",
+      "questions_mapped": ["Q3"],
+      "evidence_tier": "C/D",
+      "confidence": "High",
+      "attributed_to_artist_intent": false
+    },
+    {
+      "lens_id": "akirame_etymology",
+      "author": "小学館『日本国語大辞典』第二版 / 佛教语义史",
+      "work": "「あきらむ【明】」「あきらめる【諦】」词条与四諦（satya）概念",
+      "year": "古典大和语至近世语义演变",
+      "publication_details": "小学館『日本国語大辞典』第二版；佛教四諦（苦集灭道）与諦観传统",
+      "core_concept": "「諦め」原义由「明らむ（明察使明）」与佛典「諦（真理 satya）」融合而成，本指看清实相而澄明放下，近世后才窄化为消极断念。",
+      "kireigoto_anchor": "照亮 L21「諦めを塗り重ねて『本当』が見えなくなってしまうんだ」的惊人词源反讽——现代防御性放弃反倒遮蔽了真实。",
+      "questions_mapped": ["Q4"],
+      "evidence_tier": "C",
+      "confidence": "High",
+      "attributed_to_artist_intent": false
+    },
+    {
+      "lens_id": "wrosch_goal_disengagement",
+      "author": "Carsten Wrosch, Michael F. Scheier, Gregory E. Miller, Richard Schulz, & Charles S. Carver",
+      "work": "Adaptive Self-Regulation of Unattainable Goals: Goal Disengagement, Goal Reengagement, and Subjective Well-Being",
+      "year": "2003",
+      "publication_details": "Personality and Social Psychology Bulletin, 29(12), 1494–1508",
+      "core_concept": "适应性自我调节：及时从不可达成目标中脱离（goal disengagement）并转向新目标（goal reengagement）有助于保护心理健康与生活意义。",
+      "kireigoto_anchor": "为理性、审慎的放弃正名，并指出对 Billboard L267 年长旧友「疲れちゃうし」须区分合理身体边界与防御麻木。",
+      "questions_mapped": ["Q4"],
+      "evidence_tier": "C/D",
+      "confidence": "High",
+      "attributed_to_artist_intent": false
+    },
+    {
+      "lens_id": "epictetus_control",
+      "author": "Epictetus",
+      "work": "Enchiridion (Handbook)",
+      "year": "c. 125 CE",
+      "publication_details": "Chapter 1 (Dichotomy of Control)",
+      "core_concept": "区分取决于我们之事（eph' hēmin）与不取决于我们之事，理性放下超出控制之执念以保全自主尊严。",
+      "kireigoto_anchor": "佐证“明察式止损”的实践理性价值，制衡盲目硬撑的伦理偏差。",
+      "questions_mapped": ["Q4"],
+      "evidence_tier": "C",
+      "confidence": "High",
+      "attributed_to_artist_intent": false
+    },
+    {
+      "lens_id": "sloterdijk_cynical_reason",
+      "author": "Peter Sloterdijk",
+      "work": "Kritik der zynischen Vernunft (Critique of Cynical Reason)",
+      "year": "1983 (German) / 1987 (English)",
+      "publication_details": "Frankfurt am Main: Suhrkamp (1983); Minneapolis: University of Minnesota Press (1987)",
+      "core_concept": "将现代犬儒主义（Zynismus）界定为“启蒙后的虚假意识”，并与第欧根尼式肉身反叛的古代犬儒（Kynismus）相对照。",
+      "kireigoto_anchor": "精准解剖 L05–L07 内化昔日厌恶的「狡猾さ」却受「潔癖な思考」撕扯的现代症候，及 L14–L16/L30 拒绝「綺麗なままで」的肉身发声。",
+      "questions_mapped": ["Q5"],
+      "evidence_tier": "C",
+      "confidence": "High",
+      "attributed_to_artist_intent": false
+    },
+    {
+      "lens_id": "metamodernism_informed_naivety",
+      "author": "Timotheus Vermeulen & Robin van den Akker",
+      "work": "Notes on Metamodernism",
+      "year": "2010",
+      "publication_details": "Journal of Aesthetics & Culture, 2(1), Article 5677 (DOI: 10.3402/jac.v2i0.5677)",
+      "core_concept": "“知情天真（informed naivety）”与“实用主义理想主义”：在熟知后现代解构与反讽之后，仍主动摆荡回真诚投入与热望。",
+      "kireigoto_anchor": "阐释明知「諦めるな」是綺麗事（informed）却仍愿守住童心并歌唱（naivety）的后犬儒结构（Billboard L271, L30–L31）。",
+      "questions_mapped": ["Q5"],
+      "evidence_tier": "C",
+      "confidence": "Medium-High",
+      "attributed_to_artist_intent": false
+    },
+    {
+      "lens_id": "austin_speech_acts",
+      "author": "J. L. Austin",
+      "work": "How to Do Things with Words",
+      "year": "1962 (based on 1955 William James Lectures)",
+      "publication_details": "Oxford: Clarendon Press",
+      "core_concept": "以言表意（locutionary）、以言行事（illocutionary）、以言取效（perlocutionary）三分法及言语行为适切条件（felicity conditions）。",
+      "kireigoto_anchor": "解释日常「諦めるな」为何触发以言取效反噬（L01「君の事を苦しめる」），而自我揭穿重塑了发声的适切性。",
+      "questions_mapped": ["Q6", "Q7"],
+      "evidence_tier": "C",
+      "confidence": "High",
+      "attributed_to_artist_intent": false
+    },
+    {
+      "lens_id": "searle_illocutionary_taxonomy",
+      "author": "John R. Searle",
+      "work": "Speech Acts (1969) & A Taxonomy of Illocutionary Acts (1975/1979)",
+      "year": "1969 / 1975 / 1979",
+      "publication_details": "Speech Acts (Cambridge University Press, 1969); 'A Taxonomy of Illocutionary Acts' (1975), collected in Expression and Meaning (1979)",
+      "core_concept": "以言行事五分法，特别是指令型（Directives）、表情型（Expressives）与承诺型（Commissives）的不同适配方向与规范约束对象。",
+      "kireigoto_anchor": "精准证明《綺麗事》删除指令型「諦めるな」，转向表情型自我剖白（L10–L17）与自我承诺型邀约（L30「それでも歌おう」）。",
+      "questions_mapped": ["Q6", "Q7"],
+      "evidence_tier": "C",
+      "confidence": "High",
+      "attributed_to_artist_intent": false
+    },
+    {
+      "lens_id": "langer_presentational_symbolism",
+      "author": "Susanne K. Langer",
+      "work": "Philosophy in a New Key (1942) & Feeling and Form (1953)",
+      "year": "1942 / 1953",
+      "publication_details": "Cambridge, MA: Harvard University Press (1942); New York: Charles Scribner's Sons (1953)",
+      "core_concept": "推论性符号（discursive symbolism，线性命题、强制真值/同意）与表现性符号（presentational symbolism，音乐整体呈现情感形态）。",
+      "kireigoto_anchor": "解释歌词中日常语言「言い返す/紡ぐ」（L13, L19）失效，而「歌を歌う」（L10, L24, L30）能在不逼迫服从下完成情感传达的符号学机制。",
+      "questions_mapped": ["Q7"],
+      "evidence_tier": "C",
+      "confidence": "High",
+      "attributed_to_artist_intent": false
+    },
+    {
+      "lens_id": "bullough_psychical_distance",
+      "author": "Edward Bullough",
+      "work": "'Psychical Distance' as a Factor in Art and an Aesthetic Principle",
+      "year": "1912",
+      "publication_details": "British Journal of Psychology, 5(2), 87–118",
+      "core_concept": "审美心理距离（Psychical Distance）：在脱离直接功利/伦理逼迫的缓冲距离中，允许主体安全直面强烈情感并保留自由裁量。",
+      "kireigoto_anchor": "解释听众为何在歌唱中保有阐释主权，而不像面对面说教那样被迫陷入顺从或反感（L01, L19）。",
+      "questions_mapped": ["Q7"],
+      "evidence_tier": "C",
+      "confidence": "High",
+      "attributed_to_artist_intent": false
+    },
+    {
+      "lens_id": "marcuse_affirmative_culture",
+      "author": "Herbert Marcuse",
+      "work": "Über den affirmativen Charakter der Kultur (The Affirmative Character of Culture)",
+      "year": "1937",
+      "publication_details": "Zeitschrift für Sozialforschung, 6(1), 54–94",
+      "core_concept": "肯定性文化：文化借提供高贵的内心审美慰藉安抚受压迫者，从而使制造苦难的现实物质结构免于改变。",
+      "kireigoto_anchor": "警示艺术鼓励的边界——若仅止于情绪宣泄，可能把现实结构性困境转化为私人的精神自我安抚。",
+      "questions_mapped": ["Q8"],
+      "evidence_tier": "C/D",
+      "confidence": "High",
+      "attributed_to_artist_intent": false
+    },
+    {
+      "lens_id": "horkheimer_adorno_culture_industry",
+      "author": "Max Horkheimer & Theodor W. Adorno",
+      "work": "Dialektik der Aufklärung (Dialectic of Enlightenment)",
+      "year": "1944 / 1947",
+      "publication_details": "Amsterdam: Querido (1947)",
+      "core_concept": "文化工业：将反叛、痛苦与真诚吸纳并标准化为可消费的娱乐奇观与情绪商品。",
+      "kireigoto_anchor": "对照 CloverWorks 千万播放 MV、PARCO 特展与武道馆激光舞美，评估“反漂亮话”被收编为热血情绪消费的结构风险。",
+      "questions_mapped": ["Q8"],
+      "evidence_tier": "C/D",
+      "confidence": "High",
+      "attributed_to_artist_intent": false
+    },
+    {
+      "lens_id": "berlant_cruel_optimism",
+      "author": "Lauren Berlant",
+      "work": "Cruel Optimism",
+      "year": "2011",
+      "publication_details": "Durham: Duke University Press",
+      "core_concept": "残酷的乐观主义：主体所渴望依附的“美好生活/梦想”客体在现实中反而成为持续消耗与阻碍生命繁荣的障碍。",
+      "kireigoto_anchor": "警示高感染力励志艺术可能固化听众对耗竭性梦想的执念，突显 L12/L26「伝わらなくて」自设边界的珍贵。",
+      "questions_mapped": ["Q8"],
+      "evidence_tier": "C/D",
+      "confidence": "High",
+      "attributed_to_artist_intent": false
+    },
+    {
+      "lens_id": "sartre_authenticity",
+      "author": "Jean-Paul Sartre",
+      "work": "L'Être et le Néant (1943) & L'Existentialisme est un humanisme (1946)",
+      "year": "1943 / 1946",
+      "publication_details": "Paris: Gallimard (1943); Paris: Nagel (1946)",
+      "core_concept": "自欺（mauvaise foi，假装自己别无选择以逃避自由责任）vs. 存在主义真实性（在无外部担保中承担自我筹划）。",
+      "kireigoto_anchor": "照亮 L20–L21 对借虚势与放弃逃避「本当」的质问，以及 PARCO L116「活動を自分のためにやる」「私はこうだから」的自主锚定。",
+      "questions_mapped": ["Q9"],
+      "evidence_tier": "C",
+      "confidence": "High",
+      "attributed_to_artist_intent": false
+    },
+    {
+      "lens_id": "beauvoir_ambiguity",
+      "author": "Simone de Beauvoir",
+      "work": "Pour une morale de l'ambiguïté (The Ethics of Ambiguity)",
+      "year": "1947",
+      "publication_details": "Paris: Gallimard",
+      "core_concept": "模糊性伦理：拒绝躲入既定角色的“严肃者”与嘲弄一切的“虚无主义者”，直面人类自由与有限性的永恒模糊，在不完全中筹划行动。",
+      "kireigoto_anchor": "对照 L18 嘲讽理想的虚无声音与终句 L30–L31「それでも歌おう / 不完全だから」的肯定性翻转。",
+      "questions_mapped": ["Q9"],
+      "evidence_tier": "C",
+      "confidence": "High",
+      "attributed_to_artist_intent": false
+    },
+    {
+      "lens_id": "camus_absurd_revolt",
+      "author": "Albert Camus",
+      "work": "Le Mythe de Sisyphe (The Myth of Sisyphus)",
+      "year": "1942",
+      "publication_details": "Paris: Gallimard",
+      "core_concept": "荒诞（意义渴求与沉默世界的碰撞）、拒斥“哲学自杀”（跳入虚假终极担保）以及不诉诸幻想的清醒反抗（la révolte）。",
+      "kireigoto_anchor": "对照 L03/L13 意义与完美词句渴求、L12 世界沉默、L16「今日も転げ落ちる」与 L30「それでも歌おう」的反抗弧线。",
+      "questions_mapped": ["Q9"],
+      "evidence_tier": "C",
+      "confidence": "High",
+      "attributed_to_artist_intent": false
+    },
+    {
+      "lens_id": "doi_honne_tatemae",
+      "author": "土居健郎 (Takeo Doi)",
+      "work": "『表と裏』 (English trans. The Anatomy of Self: The Individual Versus Society)",
+      "year": "1985 (Japanese) / 1988 (English)",
+      "publication_details": "東京: 弘文堂 (1985); Tokyo & New York: Kodansha International (1988)",
+      "core_concept": "日本社会「表（オモテ）／建前（タテマエ）」与「裏（ウラ）／本音（ホンネ）」的表里一体动态平衡及失衡时的主体异化。",
+      "kireigoto_anchor": "解剖 L04「カラーフィルター」、L18「本音も言えない日常」、L20「綺麗なままで」与 L21「『本当』が見えなくなる」所击中的当代日本文化痛点。",
+      "questions_mapped": ["Q9"],
+      "evidence_tier": "C",
+      "confidence": "High",
+      "attributed_to_artist_intent": false
+    }
+  ],
+  "speech_act_vs_song_model": {
+    "model_name": "从指令型说教到自我揭穿式歌唱的言语行为与伦理转换模型",
+    "evidence_tier": "C",
+    "confidence": "High",
+    "verb_ethics_taxonomy_in_lyrics": [
+      {
+        "verb": "吐く（綺麗事を吐く）",
+        "lines": ["L01", "L10", "L22", "L23", "L24"],
+        "ethical_valence": "强烈负向（排异、虚伪、折磨听者）",
+        "evidence_tier": "S"
+      },
+      {
+        "verb": "言い返す",
+        "lines": ["L19"],
+        "ethical_valence": "失效/失语（日常命题辩论在犬儒嘲讽前选不出词，徒增痛苦）",
+        "evidence_tier": "S"
+      },
+      {
+        "verb": "言葉を紡ぐ（もっと完璧な言葉を紡ぎたくて）",
+        "lines": ["L13", "L27"],
+        "ethical_valence": "未竟的理想（渴望完美散文表达却受限于 L12/L26 传达不到）",
+        "evidence_tier": "S"
+      },
+      {
+        "verb": "歌を歌う / それでも歌おう",
+        "lines": ["L10", "L24", "L30"],
+        "ethical_valence": "建设性伦理出口（承认不完全后选择的非强制审美发声与同行邀约）",
+        "evidence_tier": "S"
+      }
+    ],
+    "comparative_dimensions": [
+      {
+        "dimension": "符号系统（Langer, 1942）",
+        "direct_persuasion_kireigoto": "推论性符号（线性命题、语义封闭、逼迫赞同或反对）",
+        "self_implicated_singing": "表现性符号（同步呈现情感形态、张力、犹豫与呼吸，不颁布逻辑裁决）"
+      },
+      {
+        "dimension": "主导以言行事类型（Searle, 1975/1979）",
+        "direct_persuasion_kireigoto": "指令型（Directive）：世界适配词，要求听者改变行为以符合说者期望",
+        "self_implicated_singing": "表情型（Expressive：L10–L17自我剖白）+ 自我承诺型/邀约型（Commissive/Hortative：L30「それでも歌おう」首先约束说者自身）"
+      },
+      {
+        "dimension": "适切条件与认识论姿态（Austin, 1962）",
+        "direct_persuasion_kireigoto": "隐含全知或胜利者豁免权，缺乏共担下行风险的适切性",
+        "self_implicated_singing": "公开自我揭穿（Billboard L271）与承认失败/不完全（L12–L17, L31），以认识论谦逊重建适切性"
+      },
+      {
+        "dimension": "心理与审美距离（Bullough, 1912）",
+        "direct_persuasion_kireigoto": "零距离侵入性凝视，触发防御、逆反或羞耻",
+        "self_implicated_singing": "适度审美缓冲距离，构成安全的情绪共鸣容器"
+      },
+      {
+        "dimension": "主客权力结构",
+        "direct_persuasion_kireigoto": "垂直不对称（导师/成功者 → 受教者/弱者）",
+        "self_implicated_singing": "水平脆弱同行（双方共处不完全处境；叠加 PARCO L116“为自己而唱”拒绝道德恩主姿态）"
+      },
+      {
+        "dimension": "听众阐释主权",
+        "direct_persuasion_kireigoto": "极低（顺从或内疚/辩驳二选一，L19）",
+        "self_implicated_singing": "极高（听众可自由提取坚持勇气、悲伤共鸣或随时离场，无社交违约成本）"
+      },
+      {
+        "dimension": "典型以言取效（Perlocutionary Effect）",
+        "direct_persuasion_kireigoto": "道德压迫、排斥感与二次伤害（L01「君の事を苦しめる」）",
+        "self_implicated_singing": "非强制的情感共振与被看见感，同时坦然接受可能无法传达（L12/L26「伝わらなくて」）"
+      }
+    ],
+    "meta_kireigoto_inoculation_test": {
+      "problem": "公开承认“自己也在说漂亮话”是否可能退化为预先缴械批判的修辞免疫术（二阶漂亮话）？",
+      "verification_criteria": [
+        "是否实质撤回了对听者的祈使命令？（《綺麗事》通过：L01–L31 零次出现「諦めるな」）",
+        "是否承担了表达失败与自我暴露的真实脆弱性？（《綺麗事》通过：L12/L26 承认传达不到，PARCO L93 坦承作曲毫无自信）",
+        "是否通过媒介转换保留了听众拒绝与自由重释的权利？（《綺麗事》通过：转向歌唱容器并守住 PARCO L116 非恩主立场）"
+      ]
+    }
+  },
+  "honne_tatemae_analysis": {
+    "theoretical_anchor": {
+      "scholar": "土居健郎 (Takeo Doi)",
+      "work": "『表と裏』(1985) / The Anatomy of Self (1988)",
+      "evidence_tier": "C",
+      "confidence": "High"
+    },
+    "classical_equilibrium": "在日本传统人际结构中，「表（オモテ）／建前」与「裏（ウラ）／本音」并非简单的虚伪对立，而是维系社会礼仪和谐与保护个人内在“心のゆとり（私密自由空间）”的互补机制，前提是主体自身清楚区分何者为表、何者为里。",
+    "contemporary_pathology_in_kireigoto": [
+      {
+        "stage": "1. 认命建前的“成熟化”包装",
+        "mechanism": "把压抑热情、拒绝尝试（如 Billboard L267「もう自分も若くないから疲れちゃうし」）包装为懂事、不添麻烦的成年「建前」，而把坚持理想污名化为不读空气的幼稚。",
+        "anchors": ["Billboard L267", "L18", "L20"]
+      },
+      {
+        "stage": "2. 本音的数字化“滤镜囚禁”",
+        "mechanism": "SNS 时代的「カラーフィルター」（L04）将传统「表」升级为全天候精修的人格外壳，在同调压力的嘲笑声中形成「本音も言えない日常」（L18）。",
+        "anchors": ["L04", "L08-L09", "L18"]
+      },
+      {
+        "stage": "3. 表层反噬里层：内在「本当」的失明",
+        "mechanism": "土居健郎式平衡彻底崩解的临界点——主体为了“保持干净不被嘲笑”（L20「綺麗なままで」），不断用认命建前涂抹内心（L21「諦めを塗り重ねて」），最终连自己也再看不见「本当」。",
+        "anchors": ["L20", "L21"]
+      }
+    ],
+    "why_song_hits_the_cultural_nerve": "《綺麗事》并未要求日本听众在日常职场或人际中粗暴撕破建前、承受读空气失格的社会惩罚，而是开辟了“歌唱”这一在文化上被允许流露脆弱与欲望的合法「裏（ウラ）」通道，在不掩饰自身贪心、犯错与不完全的前提下（L28–L31），为被滤镜窒息的「本音」打开呼吸缝隙。"
+  },
+  "unresolved_ethical_tensions": [
+    {
+      "tension_id": "T1_winner_aura_vs_humble_text",
+      "description": "歌词文本内部高度反胜利主义与谦卑，但 294 万订阅、千万 MV 与武道馆的宏大成功场域仍持续把作品重新编码为幸存者偏差的励志神话。",
+      "evidence_tier": "B/D",
+      "confidence": "High"
+    },
+    {
+      "tension_id": "T2_defensive_resignation_vs_lucid_disengagement",
+      "description": "歌曲精准批判了遮蔽真实的「塗り重ね型諦め」，但未在文本内为佛教「明らめ」或基于身体/现实极限的理性止损（Wrosch et al., 2003）留出正面伦理位置。",
+      "evidence_tier": "D",
+      "confidence": "High"
+    },
+    {
+      "tension_id": "T3_aesthetic_witness_vs_culture_industry",
+      "description": "即便 L12/L26 清醒承认歌声的非万能边界，反抗空洞漂亮话的作品一旦进入商业展陈与娱乐消费循环，仍面临被吸纳为肯定性文化（Marcuse）与残酷乐观情绪消费（Berlant）的持久风险。",
+      "evidence_tier": "D",
+      "confidence": "High"
+    }
+  ]
+}

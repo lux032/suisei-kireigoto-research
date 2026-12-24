@@ -1,0 +1,3512 @@
+{
+  "meta": {
+    "group": "Group B: Japanese Linguistics & Close Reading",
+    "song_title": "綺麗事",
+    "artist_lyricist_composer": "星街すいせい",
+    "arranger": "TAKU INOUE",
+    "album": "新星目録 (2025-01-22)",
+    "verified_text_source": "local_media/utanet_366918_verified.txt (Uta-Net 366918, 31 lines / 11 stanzas)",
+    "verified_audio_source": "local_media/topic_studio_48k_24bit.wav (48kHz 24-bit, 226.46s)",
+    "primary_interviews_consulted": [
+      "sources/parsed/billboard_4717.txt",
+      "sources/parsed/parco_51078.txt",
+      "sources/parsed/pashplus_382898.txt",
+      "sources/parsed/prtimes_budokan.txt"
+    ],
+    "copyright_compliance": "No continuous full lyrics reproduced; line IDs (L01-L31), structural grammatical frames, short tokens, and quantitative metrics only.",
+    "reproducible_script": "scripts/group_B_phonetics_stats.py",
+    "round1_remediation_note": "ERR-06 (P1) 已修复：scripts/group_B_phonetics_stats.py 将「欲張る」修正为 konshugo 并重跑生成 data/group_B_phonetics_raw.json，全曲混种语比例更新为 3/65 = 4.62%（若计入「自分なり」则 ≥4/65 = 6.15%；和语更新为 46/65 = 70.77%），核心论断精确收敛为「唯二跨层重箱读混种名词（綺麗事/本音）」；同步将 PreChorus→Chorus1 主重拍校准为 65.0s，并附注 L30→L31 断奏 0.50s（核心底噪）/ 0.62s（全混音）/ 0.85s（纯人声带）三口径物理换算。"
+  },
+  "line_annotations": [
+    {
+      "line_id": "L01",
+      "section": "Intro (Solo)",
+      "structural_frame": "[連体: 〜を吐く]その口が　[目的語: 〜の事を]苦しめるから",
+      "key_tokens": [
+        "綺麗事",
+        "吐く",
+        "その口が",
+        "君の事",
+        "苦しめる",
+        "から"
+      ],
+      "particles": [
+        "を(×2)",
+        "が(原因・動作主主格)",
+        "の",
+        "から(主節省略・未完結因果)"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [
+          "君(目的語)"
+        ],
+        "grammatical_subject": "その口(身体部位の疎外化主語)"
+      },
+      "verb_morphology": [
+        "吐く(連体・非過去・他)",
+        "苦しめる(終止・非過去・他)"
+      ],
+      "negation": [],
+      "modality_ending": "接続助詞「から」止め（帰結節の留保→L10で回収）",
+      "orthography_notes": "全角スペースによる13+13拍の完全二分割；漢字「事」(綺麗事／君の事)の視覚的照応",
+      "rhetoric_pragmatics": "コソアド中称「その」による自己／他者の指示的両義性；冒頭0.30-0.70sの吸気音に続くアカペラ気味提示",
+      "stanza": 1,
+      "mora_count": 26,
+      "split_mora_parts": [
+        13,
+        13
+      ],
+      "orthography": {
+        "total_chars": 21,
+        "lexical_chars": 20,
+        "kanji": 8,
+        "hiragana": 12,
+        "katakana": 0,
+        "punct_space": 1,
+        "kanji_ratio": 0.4,
+        "hiragana_ratio": 0.6,
+        "katakana_ratio": 0.0,
+        "special_marks": [
+          "　"
+        ]
+      },
+      "vowel_skeleton": "i-e-i-o-o-o-a-u-o-o-u-i-a-i-i-o-o-o-o-u-u-i-e-u-a-a",
+      "sokuon_count": 0,
+      "hatsuon_count": 0,
+      "plosive_count": 11,
+      "fricative_count": 3,
+      "affricate_count": 1,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L02",
+      "section": "Verse 1 (1A)",
+      "structural_frame": "[反復連体: 同じこと〜]の[時間位格: 〜に]",
+      "key_tokens": [
+        "同じこと",
+        "ばかり",
+        "日々",
+        "に"
+      ],
+      "particles": [
+        "ばかり(限定・反復閉塞)",
+        "の",
+        "に(時間・状況の場)"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [],
+        "grammatical_subject": "ゼロ主語(L03へ跨行接続)"
+      },
+      "verb_morphology": [],
+      "negation": [],
+      "modality_ending": "格助詞「に」による跨行(Enjambment)",
+      "orthography_notes": "L01の漢字「事」と対照的な平仮名「こと」表記（空疎で無色な日常の反復）",
+      "rhetoric_pragmatics": "反復副助詞「ばかり」が時間的閉塞を規定し、次行L03の「ああ」を導く",
+      "stanza": 2,
+      "mora_count": 12,
+      "split_mora_parts": null,
+      "orthography": {
+        "total_chars": 11,
+        "lexical_chars": 11,
+        "kanji": 3,
+        "hiragana": 8,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.2727,
+        "hiragana_ratio": 0.7273,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "vowel_skeleton": "o-a-i-o-o-a-a-i-o-i-i-i",
+      "sokuon_count": 0,
+      "hatsuon_count": 0,
+      "plosive_count": 5,
+      "fricative_count": 2,
+      "affricate_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L03",
+      "section": "Verse 1 (1A)",
+      "structural_frame": "ああ　[目的語: 意味を]〜て[相互動詞: 〜合う]の",
+      "key_tokens": [
+        "ああ",
+        "意味",
+        "求めて",
+        "寄り添い合う",
+        "の"
+      ],
+      "particles": [
+        "を",
+        "て(付帯状況・目的)",
+        "の(終助詞・詠嘆／説明的疑問)"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [],
+        "grammatical_subject": "ゼロ主語(一般化された「私たち／人々」)"
+      },
+      "verb_morphology": [
+        "求める(テ形・他)",
+        "寄り添い合う(複合自動詞・相互態「〜合う」)"
+      ],
+      "negation": [],
+      "modality_ending": "終助詞「の」（柔らかな詠嘆と皮肉を含んだ諦念的問いかけ）",
+      "orthography_notes": "感動詞「ああ」の後に全角スペース（2+14拍の呼吸的間合い）",
+      "rhetoric_pragmatics": "相互動詞「寄り添い合う」の温もりが直後のL04「ひしめき合う」の過密な冷笑へと反転する伏線",
+      "stanza": 2,
+      "mora_count": 16,
+      "split_mora_parts": [
+        2,
+        14
+      ],
+      "orthography": {
+        "total_chars": 16,
+        "lexical_chars": 15,
+        "kanji": 6,
+        "hiragana": 9,
+        "katakana": 0,
+        "punct_space": 1,
+        "kanji_ratio": 0.4,
+        "hiragana_ratio": 0.6,
+        "katakana_ratio": 0.0,
+        "special_marks": [
+          "　"
+        ]
+      },
+      "vowel_skeleton": "a-a-i-i-o-o-o-e-e-o-i-o-i-a-u-o",
+      "sokuon_count": 0,
+      "hatsuon_count": 0,
+      "plosive_count": 2,
+      "fricative_count": 1,
+      "affricate_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L04",
+      "section": "Verse 1 (1A)",
+      "structural_frame": "[連体: 〜合う][外来語: カラーフィルター]の奥で[縮約進行: 〜てる]",
+      "key_tokens": [
+        "ひしめき合う",
+        "カラーフィルター",
+        "奥",
+        "笑ってる"
+      ],
+      "particles": [
+        "の",
+        "で(行為の場所・媒介)"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [],
+        "grammatical_subject": "ゼロ主語(不特定の他者群像／SNS的視線)"
+      },
+      "verb_morphology": [
+        "ひしめき合う(複合自・相互態)",
+        "笑ってる(「笑っている」のい抜き口語縮約・継続相)"
+      ],
+      "negation": [],
+      "modality_ending": "口語縮約進行形「〜てる」（現在進行中の乾いた観察）",
+      "orthography_notes": "全曲唯一の片仮名外来語「カラーフィルター」（8文字、語彙字数の1.90%）；長音「ー」×2＋促音「っ」×1",
+      "rhetoric_pragmatics": "和語「ひしめき合う」と外来語「カラーフィルター」の語種衝突による異化効果；光学的遮蔽モチーフの起点",
+      "stanza": 2,
+      "mora_count": 22,
+      "split_mora_parts": null,
+      "orthography": {
+        "total_chars": 21,
+        "lexical_chars": 21,
+        "kanji": 3,
+        "hiragana": 10,
+        "katakana": 8,
+        "punct_space": 0,
+        "kanji_ratio": 0.1429,
+        "hiragana_ratio": 0.4762,
+        "katakana_ratio": 0.381,
+        "special_marks": [
+          "ー",
+          "ー"
+        ]
+      },
+      "vowel_skeleton": "i-i-e-i-a-u-a-a-R(a)-i-u-a-R(a)-o-o-u-e-a-a-Q-e-u",
+      "sokuon_count": 1,
+      "hatsuon_count": 0,
+      "plosive_count": 6,
+      "fricative_count": 3,
+      "affricate_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L05",
+      "section": "Verse 1 (1A)",
+      "structural_frame": "[副詞+過去連体: 散々〜だ][漢語名詞化: 狡猾さ]が",
+      "key_tokens": [
+        "散々",
+        "恨んだ",
+        "狡猾さ",
+        "が"
+      ],
+      "particles": [
+        "が(主格・排他焦点；L06へ跨行)"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [],
+        "grammatical_subject": "狡猾さ(抽象性質の主語化)"
+      },
+      "verb_morphology": [
+        "恨む(タ形過去・他・連体修飾)",
+        "さ(形容動詞語幹の程度名詞化接尾辞)"
+      ],
+      "negation": [],
+      "modality_ending": "主格助詞「が」による跨行懸置（L06–07と三行一文を形成）",
+      "orthography_notes": "漢字率55.56%（5/9字）；撥音「ん」3連打（21.43%密度）による鬱屈した鼻音共鳴",
+      "rhetoric_pragmatics": "過去時制「恨んだ」（全曲稀少な明確過去形）がL06の「今、」と鋭い時間的対立を構築",
+      "stanza": 2,
+      "mora_count": 14,
+      "split_mora_parts": null,
+      "orthography": {
+        "total_chars": 9,
+        "lexical_chars": 9,
+        "kanji": 5,
+        "hiragana": 4,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.5556,
+        "hiragana_ratio": 0.4444,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "vowel_skeleton": "a-N-a-N-u-a-N-a-o-u-a-u-a-a",
+      "sokuon_count": 0,
+      "hatsuon_count": 3,
+      "plosive_count": 4,
+      "fricative_count": 3,
+      "affricate_count": 1,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L06",
+      "section": "Verse 1 (1A)",
+      "structural_frame": "今、[再帰連体: 自分なりの][名詞述語: 〜方]なのに",
+      "key_tokens": [
+        "今、",
+        "自分なり",
+        "生き方",
+        "なのに"
+      ],
+      "particles": [
+        "の",
+        "なのに(逆接接続助詞・不本意／苛立ち)"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [
+          "自分(連体修飾「自分なり」)"
+        ],
+        "grammatical_subject": "L05「狡猾さが」を継承"
+      },
+      "verb_morphology": [
+        "生き方(動詞連用形＋方、名詞化)"
+      ],
+      "negation": [],
+      "modality_ending": "逆接「なのに」（割り切れない葛藤を残してL07へ接続）",
+      "orthography_notes": "全曲唯一の読点「、」（「今、」の2+13拍分割；跨行後の時間的転換点と構文曖昧性回避を兼務）",
+      "rhetoric_pragmatics": "かつて憎んだ「狡猾さ」を現実の処世術「自分なりの生き方」として内面化しつつ、なお受容しきれない自己分裂",
+      "stanza": 2,
+      "mora_count": 15,
+      "split_mora_parts": [
+        2,
+        13
+      ],
+      "orthography": {
+        "total_chars": 13,
+        "lexical_chars": 12,
+        "kanji": 5,
+        "hiragana": 7,
+        "katakana": 0,
+        "punct_space": 1,
+        "kanji_ratio": 0.4167,
+        "hiragana_ratio": 0.5833,
+        "katakana_ratio": 0.0,
+        "special_marks": [
+          "、"
+        ]
+      },
+      "vowel_skeleton": "i-a-i-u-N-a-i-o-i-i-a-a-a-o-i",
+      "sokuon_count": 0,
+      "hatsuon_count": 1,
+      "plosive_count": 4,
+      "fricative_count": 1,
+      "affricate_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L07",
+      "section": "Verse 1 (1A)",
+      "structural_frame": "[ニ格動作主: 潔癖な〜に][受身完了: 縛られた]ままで",
+      "key_tokens": [
+        "潔癖",
+        "思考",
+        "縛られた",
+        "ままで"
+      ],
+      "particles": [
+        "に(受身動作主マーク)",
+        "で(付帯状態)"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [],
+        "grammatical_subject": "ゼロ主語(話者自身)"
+      },
+      "verb_morphology": [
+        "縛る(受身「縛られる」＋タ形・結果状態残存)"
+      ],
+      "negation": [],
+      "modality_ending": "状態維持「〜ままで」の中止止め（定動詞欠如による膠着感）",
+      "orthography_notes": "全曲僅か3回の無声両唇破裂音/p/の初出（「潔癖」けっぺき＝Q+p）",
+      "rhetoric_pragmatics": "自己の観念（「潔癖な思考」）が受身の動作主として主体を拘束する内的牢獄構文",
+      "stanza": 2,
+      "mora_count": 17,
+      "split_mora_parts": null,
+      "orthography": {
+        "total_chars": 13,
+        "lexical_chars": 13,
+        "kanji": 5,
+        "hiragana": 8,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.3846,
+        "hiragana_ratio": 0.6154,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "vowel_skeleton": "e-Q-e-i-a-i-o-u-i-i-a-a-e-a-a-a-e",
+      "sokuon_count": 1,
+      "hatsuon_count": 0,
+      "plosive_count": 7,
+      "fricative_count": 2,
+      "affricate_count": 0,
+      "bilabial_p_count": 1
+    },
+    {
+      "line_id": "L08",
+      "section": "Pre-Chorus (1B)",
+      "structural_frame": "[動詞: 強がる]くせに[身体部位: 〜を]噛む",
+      "key_tokens": [
+        "強がる",
+        "くせに",
+        "唇",
+        "噛む"
+      ],
+      "particles": [
+        "くせに(軽蔑・自嘲の逆接)",
+        "を"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [],
+        "grammatical_subject": "ゼロ主語(話者の自己観察／対者への視線)"
+      },
+      "verb_morphology": [
+        "強がる(接尾辞「〜がる」＝外面的振る舞い)",
+        "噛む(終止・非過去・他)"
+      ],
+      "negation": [],
+      "modality_ending": "終止形現在（習慣的・反復的身体反応の冷徹な描写）",
+      "orthography_notes": "7+7拍（14拍）の古典的七七調リズム；後半7拍に語頭/k/3連打（くせに／くちびる／かむ）",
+      "rhetoric_pragmatics": "「のに」より苛烈な非難・自嘲を帯びる「くせに」と、痛みを伴う口唇の身体動作「唇を噛む」の結合",
+      "stanza": 3,
+      "mora_count": 14,
+      "split_mora_parts": null,
+      "orthography": {
+        "total_chars": 10,
+        "lexical_chars": 10,
+        "kanji": 3,
+        "hiragana": 7,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.3,
+        "hiragana_ratio": 0.7,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "vowel_skeleton": "u-o-a-u-u-e-i-u-i-i-u-o-a-u",
+      "sokuon_count": 0,
+      "hatsuon_count": 0,
+      "plosive_count": 5,
+      "fricative_count": 1,
+      "affricate_count": 2,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L09",
+      "section": "Pre-Chorus (1B)",
+      "structural_frame": "[口語否定: 分かってない][名詞: 〜を]してばかり",
+      "key_tokens": [
+        "分かってない",
+        "素振り",
+        "てばかり"
+      ],
+      "particles": [
+        "を",
+        "てばかり(否定的反復アスペクト)"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [],
+        "grammatical_subject": "ゼロ主語(L08と連続)"
+      },
+      "verb_morphology": [
+        "分かる(「分かっていない」のい抜き否定)",
+        "する(テ形＋ばかり)"
+      ],
+      "negation": [
+        "分かってない(口語縮約否定)"
+      ],
+      "modality_ending": "「〜てばかり」止め（無為な演技のループでサビ前テンションを極大化）",
+      "orthography_notes": "漢字3字に対し平仮名12字（漢字率20.0%）；話し言葉的軽薄さ・装いの質感",
+      "rhetoric_pragmatics": "理解していながら無理解を装う（「素振り」）防衛機制の反復",
+      "stanza": 3,
+      "mora_count": 15,
+      "split_mora_parts": null,
+      "orthography": {
+        "total_chars": 15,
+        "lexical_chars": 15,
+        "kanji": 3,
+        "hiragana": 12,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.2,
+        "hiragana_ratio": 0.8,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "vowel_skeleton": "a-a-Q-e-a-i-o-u-i-o-i-e-a-a-i",
+      "sokuon_count": 1,
+      "hatsuon_count": 0,
+      "plosive_count": 6,
+      "fricative_count": 2,
+      "affricate_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L10",
+      "section": "Chorus 1 (1Sabi)",
+      "structural_frame": "[連体: 〜を吐く]その口が嫌いだから[同族目的語: 歌を〜]んだ",
+      "key_tokens": [
+        "綺麗事",
+        "吐く",
+        "その口が",
+        "嫌い",
+        "だから",
+        "歌を歌う",
+        "んだ"
+      ],
+      "particles": [
+        "を(×2)",
+        "が(感情対象主格へ転換)",
+        "だから(理由明示)",
+        "んだ(説明・吐露のモダリティ)"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [],
+        "grammatical_subject": "感情主体＝ゼロ主語(話者)／対象＝その口"
+      },
+      "verb_morphology": [
+        "吐く(連体・他)",
+        "歌う(終止・非過去・他)"
+      ],
+      "negation": [],
+      "modality_ending": "説明・決意の「〜んだ」（口語的切迫感と自己開示）",
+      "orthography_notes": "全曲創作の原初核句（Billboard/PARCO一次証言）；「きれい」↔「きらい」の最小音位対立（e vs a）",
+      "rhetoric_pragmatics": "L01の動作主「その口が」が感情対象「が」へ転換；同族目的語「歌を歌う」が歌唱行為の自律性を刻印",
+      "stanza": 4,
+      "mora_count": 27,
+      "split_mora_parts": null,
+      "orthography": {
+        "total_chars": 21,
+        "lexical_chars": 21,
+        "kanji": 8,
+        "hiragana": 13,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.381,
+        "hiragana_ratio": 0.619,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "vowel_skeleton": "i-e-i-o-o-o-a-u-o-o-u-i-a-i-a-i-a-a-a-u-a-o-u-a-u-N-a",
+      "sokuon_count": 0,
+      "hatsuon_count": 1,
+      "plosive_count": 12,
+      "fricative_count": 2,
+      "affricate_count": 1,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L11",
+      "section": "Chorus 1 (1Sabi)",
+      "structural_frame": "[継続連体: 諦めている]その顔が[目的語: 僕の〜を]曇らせる",
+      "key_tokens": [
+        "諦めている",
+        "その顔が",
+        "僕の事",
+        "曇らせる"
+      ],
+      "particles": [
+        "が(原因・動作主主格)",
+        "の",
+        "を"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [
+          "僕(全曲唯一・目的語)"
+        ],
+        "grammatical_subject": "その顔(表情の主体化)"
+      },
+      "verb_morphology": [
+        "諦める(非縮約「〜ている」・結果状態の定着)",
+        "曇らせる(自動詞「曇る」＋使役化他動詞)"
+      ],
+      "negation": [],
+      "modality_ending": "非過去終止形「曇らせる」（反復的・現在進行的ダメージの断定）",
+      "orthography_notes": "23拍（12+11）；「僕の事」の漢字「事」表記；「くもらせる」はL01/L25「くるしめる」と5拍ku-…-eru音韻双子",
+      "rhetoric_pragmatics": "一人称「僕」は全曲でここ1回のみ、しかも主語ではなく「曇らされる」受事対象として出現；光学・気象隠喩",
+      "stanza": 4,
+      "mora_count": 23,
+      "split_mora_parts": null,
+      "orthography": {
+        "total_chars": 17,
+        "lexical_chars": 17,
+        "kanji": 5,
+        "hiragana": 12,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.2941,
+        "hiragana_ratio": 0.7059,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "vowel_skeleton": "a-i-a-e-e-i-u-o-o-a-o-a-o-u-o-o-o-o-u-o-a-e-u",
+      "sokuon_count": 0,
+      "hatsuon_count": 0,
+      "plosive_count": 9,
+      "fricative_count": 2,
+      "affricate_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L12",
+      "section": "Post-Chorus 1 (1Sabi後)",
+      "structural_frame": "[指示貶下: こんな〜]だって[自動否定連用: 〜なくて]",
+      "key_tokens": [
+        "こんな",
+        "声",
+        "だって",
+        "伝わらなくて"
+      ],
+      "particles": [
+        "だって(譲歩・卑下的取り立て)",
+        "て(理由・並列連鎖の起点)"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [],
+        "grammatical_subject": "こんな声(主語相当・とりたて助詞で格標示吸収)"
+      },
+      "verb_morphology": [
+        "伝わる(自動詞・否定「伝わらない」連用テ形)"
+      ],
+      "negation": [
+        "伝わらなくて(自動詞否定・無力感)"
+      ],
+      "modality_ending": "「〜くて」連用中止（L13→L14→L15→L16への5連テ形加速の開始）",
+      "orthography_notes": "促音「っ」＋撥音「ん」の併存；摩擦音0・破裂音7の詰まった発声質感",
+      "rhetoric_pragmatics": "「歌を歌うんだ」(L10)の直後に「声」の届かなさを突きつける自己懐疑の急転",
+      "stanza": 5,
+      "mora_count": 15,
+      "split_mora_parts": null,
+      "orthography": {
+        "total_chars": 13,
+        "lexical_chars": 13,
+        "kanji": 2,
+        "hiragana": 11,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.1538,
+        "hiragana_ratio": 0.8462,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "vowel_skeleton": "o-N-a-o-e-a-Q-e-u-a-a-a-a-u-e",
+      "sokuon_count": 1,
+      "hatsuon_count": 1,
+      "plosive_count": 7,
+      "fricative_count": 0,
+      "affricate_count": 1,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L13",
+      "section": "Post-Chorus 1 (1Sabi後)",
+      "structural_frame": "もっと[漢語修飾: 完璧な〜]を[願望連用: 紡ぎたくて]",
+      "key_tokens": [
+        "もっと",
+        "完璧",
+        "言葉",
+        "紡ぎたくて"
+      ],
+      "particles": [
+        "を",
+        "て(願望・原因連鎖)"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [],
+        "grammatical_subject": "ゼロ主語(話者)"
+      },
+      "verb_morphology": [
+        "紡ぐ(連用形＋願望助動詞「たい」連用テ形「たくて」)"
+      ],
+      "negation": [],
+      "modality_ending": "願望連用「〜たくて」（未達成の渇望のままL14へ雪崩れ込む）",
+      "orthography_notes": "全曲3回の/p/のうち2回目（「完璧」かんぺき＝N+p）；破裂音11/18拍（61.1%）の高圧構音",
+      "rhetoric_pragmatics": "繊細な工芸動詞「紡ぐ」が「もっと完璧な」という強迫的修飾と結びつき、自己破壊的欲張り(L14)の引金となる",
+      "stanza": 5,
+      "mora_count": 18,
+      "split_mora_parts": null,
+      "orthography": {
+        "total_chars": 14,
+        "lexical_chars": 14,
+        "kanji": 5,
+        "hiragana": 9,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.3571,
+        "hiragana_ratio": 0.6429,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "vowel_skeleton": "o-Q-o-a-N-e-i-a-o-o-a-o-u-u-i-a-u-e",
+      "sokuon_count": 1,
+      "hatsuon_count": 1,
+      "plosive_count": 11,
+      "fricative_count": 0,
+      "affricate_count": 1,
+      "bilabial_p_count": 1
+    },
+    {
+      "line_id": "L14",
+      "section": "Post-Chorus 1 (1Sabi後)",
+      "structural_frame": "[継続副詞: ずっと]〜[促音テ形]",
+      "key_tokens": [
+        "ずっと",
+        "欲張って"
+      ],
+      "particles": [
+        "て(継続・累積の連鎖)"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [],
+        "grammatical_subject": "ゼロ主語(話者)"
+      },
+      "verb_morphology": [
+        "欲張る(五段・促音便テ形)"
+      ],
+      "negation": [],
+      "modality_ending": "テ形連鎖（8拍短行による息継ぎなき疾走）",
+      "orthography_notes": "8拍中促音「っ」×2（促音密度25.0%・全曲最高タイ）；L15との縦韻「ずっと…て／きっと…て」",
+      "rhetoric_pragmatics": "二重促音の声門閉鎖が、貪欲に掴み取ろうとする切迫感と息苦しさを身体化",
+      "stanza": 5,
+      "mora_count": 8,
+      "split_mora_parts": null,
+      "orthography": {
+        "total_chars": 7,
+        "lexical_chars": 7,
+        "kanji": 2,
+        "hiragana": 5,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.2857,
+        "hiragana_ratio": 0.7143,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "vowel_skeleton": "u-Q-o-o-u-a-Q-e",
+      "sokuon_count": 2,
+      "hatsuon_count": 0,
+      "plosive_count": 4,
+      "fricative_count": 1,
+      "affricate_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L15",
+      "section": "Post-Chorus 1 (1Sabi後)",
+      "structural_frame": "[推量副詞: きっと]〜[テ形]",
+      "key_tokens": [
+        "きっと",
+        "間違えて"
+      ],
+      "particles": [
+        "て(結果への滑落連鎖)"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [],
+        "grammatical_subject": "ゼロ主語(話者)"
+      },
+      "verb_morphology": [
+        "間違える(下一段・テ形)"
+      ],
+      "negation": [],
+      "modality_ending": "テ形連鎖（L14と8拍等尺対句）",
+      "orthography_notes": "8拍・促音「っ」×1；L14との形態音韻対句（-tto + 動詞テ形）",
+      "rhetoric_pragmatics": "「きっと」（確信副詞）が失敗を必然的ループとして予見する自己冷笑と宿命感",
+      "stanza": 5,
+      "mora_count": 8,
+      "split_mora_parts": null,
+      "orthography": {
+        "total_chars": 7,
+        "lexical_chars": 7,
+        "kanji": 2,
+        "hiragana": 5,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.2857,
+        "hiragana_ratio": 0.7143,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "vowel_skeleton": "i-Q-o-a-i-a-e-e",
+      "sokuon_count": 1,
+      "hatsuon_count": 0,
+      "plosive_count": 4,
+      "fricative_count": 0,
+      "affricate_count": 1,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L16",
+      "section": "Post-Chorus 1 (1Sabi後)",
+      "structural_frame": "[時＋係助詞: 〜も][複合自動詞: 転げ落ちる]",
+      "key_tokens": [
+        "今日",
+        "も",
+        "転げ落ちる"
+      ],
+      "particles": [
+        "も(反復累進「〜もまた」)"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [],
+        "grammatical_subject": "ゼロ主語(話者；あるいは連体修飾としてL17「朝」へ掛かる両義性)"
+      },
+      "verb_morphology": [
+        "転げ落ちる(複合自動詞「転げる＋落ちる」・非意志的重力落下)"
+      ],
+      "negation": [],
+      "modality_ending": "非過去終止／連体両義形（9拍の破調による韻律的つまずき）",
+      "orthography_notes": "S05終盤8-8-9-8拍における唯一の9拍「字余り」＝転落の物理的つまずきを音拍数で体現；/o/母音5/9拍",
+      "rhetoric_pragmatics": "L12–15の4連テ形がここで一挙に非意志的自動詞「転げ落ちる」へ墜落する（対照：L30は8拍意志形へ反転）",
+      "stanza": 5,
+      "mora_count": 9,
+      "split_mora_parts": null,
+      "orthography": {
+        "total_chars": 8,
+        "lexical_chars": 8,
+        "kanji": 4,
+        "hiragana": 4,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.5,
+        "hiragana_ratio": 0.5,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "vowel_skeleton": "o-u-o-o-o-e-o-i-u",
+      "sokuon_count": 0,
+      "hatsuon_count": 0,
+      "plosive_count": 3,
+      "fricative_count": 0,
+      "affricate_count": 1,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L17",
+      "section": "Post-Chorus 1 (1Sabi後)",
+      "structural_frame": "[否定漢語: 不完全な][体言止め: 〜]",
+      "key_tokens": [
+        "不完全",
+        "朝"
+      ],
+      "particles": [],
+      "pronouns_subject": {
+        "explicit_pronouns": [],
+        "grammatical_subject": "無動詞名詞句（体言止め）"
+      },
+      "verb_morphology": [],
+      "negation": [
+        "不完全(漢語否定接頭辞「不-」)"
+      ],
+      "modality_ending": "体言止め（冷徹な現実の凍結・静止画的着地）",
+      "orthography_notes": "漢字率80.0%（4/5字・全曲最高）；撥音密度25.0%（2/8拍）；元音骨格u-a-N-e-N-a-a-aはL31と100%完全一致！",
+      "rhetoric_pragmatics": "夜の葛藤の果てに訪れる容赦ない朝の光；L31で同じ音韻骨格のまま原因節へ劇的に意味転換される伏線",
+      "stanza": 5,
+      "mora_count": 8,
+      "split_mora_parts": null,
+      "orthography": {
+        "total_chars": 5,
+        "lexical_chars": 5,
+        "kanji": 4,
+        "hiragana": 1,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.8,
+        "hiragana_ratio": 0.2,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "vowel_skeleton": "u-a-N-e-N-a-a-a",
+      "sokuon_count": 0,
+      "hatsuon_count": 2,
+      "plosive_count": 1,
+      "fricative_count": 3,
+      "affricate_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L18",
+      "section": "Verse 2 (2A)",
+      "structural_frame": "[本音も〜ない]日常にはただ「理想なんて」と[連体: 嘲け笑う][体言: 〜]",
+      "key_tokens": [
+        "本音",
+        "言えない",
+        "日常には",
+        "ただ",
+        "「理想なんて」",
+        "嘲け笑う",
+        "声"
+      ],
+      "particles": [
+        "も(極小否定「〜さえ」)",
+        "に",
+        "は(全曲唯一の主題・対比ハ格！)",
+        "と(引用)"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [],
+        "grammatical_subject": "無動詞名詞句（体言止め「声」）"
+      },
+      "verb_morphology": [
+        "言えない(可能否定・連体)",
+        "嘲け笑う(複合他動詞・連体)"
+      ],
+      "negation": [
+        "言えない(可能態の否定)"
+      ],
+      "modality_ending": "体言止め「声」（外界の冷笑を無機質な名詞として突き放す）",
+      "orthography_notes": "全曲最長31拍；全曲唯一の主題助詞「は」；鉤括弧1例目（直接引用）；送仮名「嘲け笑う」で6拍訓読みあざけわらうを強制",
+      "rhetoric_pragmatics": "軽蔑副助詞「なんて」を伴う直接話法が、現実日常からの抑圧的シニシズムを音声再現；「本音」は「綺麗事」と並ぶ重箱読み混種語",
+      "stanza": 6,
+      "mora_count": 31,
+      "split_mora_parts": null,
+      "orthography": {
+        "total_chars": 26,
+        "lexical_chars": 24,
+        "kanji": 10,
+        "hiragana": 14,
+        "katakana": 0,
+        "punct_space": 2,
+        "kanji_ratio": 0.4167,
+        "hiragana_ratio": 0.5833,
+        "katakana_ratio": 0.0,
+        "special_marks": [
+          "「",
+          "」"
+        ]
+      },
+      "vowel_skeleton": "o-N-e-o-i-e-a-i-i-i-o-u-i-a-a-a-i-o-u-a-N-e-o-a-a-e-a-a-u-o-e",
+      "sokuon_count": 0,
+      "hatsuon_count": 2,
+      "plosive_count": 6,
+      "fricative_count": 4,
+      "affricate_count": 1,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L19",
+      "section": "Verse 2 (2A)",
+      "structural_frame": "[言い返す〜も]選べずに　ただ[方向進行: 増していく][体言: 〜]",
+      "key_tokens": [
+        "言い返す",
+        "言葉",
+        "選べずに",
+        "ただ",
+        "増していく",
+        "痛み"
+      ],
+      "particles": [
+        "も(極小否定の反復)",
+        "ずに(文語的否定付帯状況)"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [],
+        "grammatical_subject": "ゼロ主語(話者)＋名詞句中心「痛み」"
+      },
+      "verb_morphology": [
+        "言い返す(複合他動詞)",
+        "選べずに(可能動詞「選べる」＋古風否定「ずに」)",
+        "増していく(自動詞＋方向補助動詞「ていく」)"
+      ],
+      "negation": [
+        "選べずに(可能＋否定付帯「〜ずに」)"
+      ],
+      "modality_ending": "体言止め「痛み」（L17→L18→L19の3連続体言止めによる無力感の極点）",
+      "orthography_notes": "全角スペースによる14+10拍分割；L18との副詞「ただ」反復による閉塞的強調",
+      "rhetoric_pragmatics": "「選ばないで」ではなく硬質な「選べずに」を選ぶことで失語的硬直を強調し、「増していく」が痛みの不可逆な拡大を描く",
+      "stanza": 6,
+      "mora_count": 24,
+      "split_mora_parts": [
+        14,
+        10
+      ],
+      "orthography": {
+        "total_chars": 21,
+        "lexical_chars": 20,
+        "kanji": 7,
+        "hiragana": 13,
+        "katakana": 0,
+        "punct_space": 1,
+        "kanji_ratio": 0.35,
+        "hiragana_ratio": 0.65,
+        "katakana_ratio": 0.0,
+        "special_marks": [
+          "　"
+        ]
+      },
+      "vowel_skeleton": "i-i-a-e-u-o-o-a-o-e-a-e-u-i-a-a-a-i-e-i-u-i-a-i",
+      "sokuon_count": 0,
+      "hatsuon_count": 0,
+      "plosive_count": 10,
+      "fricative_count": 3,
+      "affricate_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L20",
+      "section": "Bridge (C-melo)",
+      "structural_frame": "[虚勢を張る〜で]隠して　[綺麗な〜で][口語疑問: 生きてたいのか]",
+      "key_tokens": [
+        "虚勢",
+        "張る",
+        "衝動",
+        "隠して",
+        "綺麗",
+        "ままで",
+        "生きてたいのか"
+      ],
+      "particles": [
+        "を",
+        "で(手段・動機)",
+        "て",
+        "で(状態維持)",
+        "のか(全曲唯一の詰問疑問モダリティ)"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [],
+        "grammatical_subject": "ゼロ主語(自己詰問かつ対者への問いかけ)"
+      },
+      "verb_morphology": [
+        "張る(他)",
+        "隠す(他・テ形)",
+        "生きてたい(「生きていたい」のい抜き縮約・継続願望)"
+      ],
+      "negation": [],
+      "modality_ending": "反語的詰問「〜のか」（全曲唯一の疑問終止・激しい自己弾劾）",
+      "orthography_notes": "29拍（全角スペース15+14拍）；「綺麗事」の語幹「綺麗」が単独形容動詞として初露出",
+      "rhetoric_pragmatics": "タイトル「綺麗事」の欺瞞性を「綺麗なままで（汚れず・傷つかず）」という無菌志向へ直結させ、い抜き縮約「生きてたいのか」で苛立ちを爆発",
+      "stanza": 7,
+      "mora_count": 29,
+      "split_mora_parts": [
+        15,
+        14
+      ],
+      "orthography": {
+        "total_chars": 25,
+        "lexical_chars": 24,
+        "kanji": 9,
+        "hiragana": 15,
+        "katakana": 0,
+        "punct_space": 1,
+        "kanji_ratio": 0.375,
+        "hiragana_ratio": 0.625,
+        "katakana_ratio": 0.0,
+        "special_marks": [
+          "　"
+        ]
+      },
+      "vowel_skeleton": "o-e-i-o-a-u-o-u-o-u-e-a-u-i-e-i-e-i-a-a-a-e-i-i-e-a-i-o-a",
+      "sokuon_count": 0,
+      "hatsuon_count": 0,
+      "plosive_count": 12,
+      "fricative_count": 4,
+      "affricate_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L21",
+      "section": "Bridge (C-melo)",
+      "structural_frame": "[諦めを〜重ねて]　[強調主格: 「本当」が][4層喪失: 〜てしまうんだ]",
+      "key_tokens": [
+        "諦め",
+        "塗り重ねて",
+        "「本当」",
+        "見えなくなってしまうんだ"
+      ],
+      "particles": [
+        "を",
+        "て(原因・手段)",
+        "が(知覚対象主格)",
+        "んだ(切迫した気づき・吐露)"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [],
+        "grammatical_subject": "前節＝ゼロ主語／後節＝「本当」が"
+      },
+      "verb_morphology": [
+        "塗り重ねる(複合他動詞・反復積層)",
+        "見える(自発可能)→見えない(否定)→見えなくなる(変化)→てしまう(不可逆・遺憾アスペクト)"
+      ],
+      "negation": [
+        "見えなくなって(可能否定＋状態変化)"
+      ],
+      "modality_ending": "遺憾・不可逆「〜てしまう」＋切迫吐露「〜んだ」の最大強度終止",
+      "orthography_notes": "28拍（全角スペース11+17拍）；全曲2例目の鉤括弧「本当」（引用「と」を伴わない認識論的留保・括弧付け）",
+      "rhetoric_pragmatics": "抽象感情「諦め」を顔料・塗料として「塗り重ねる」物質隠喩；L04カラーフィルター／L11曇らせるに連なる視覚遮蔽の終着点",
+      "stanza": 7,
+      "mora_count": 28,
+      "split_mora_parts": [
+        11,
+        17
+      ],
+      "orthography": {
+        "total_chars": 26,
+        "lexical_chars": 23,
+        "kanji": 6,
+        "hiragana": 17,
+        "katakana": 0,
+        "punct_space": 3,
+        "kanji_ratio": 0.2609,
+        "hiragana_ratio": 0.7391,
+        "katakana_ratio": 0.0,
+        "special_marks": [
+          "　",
+          "「",
+          "」"
+        ]
+      },
+      "vowel_skeleton": "a-i-a-e-o-u-i-a-a-e-e-o-N-o-u-a-i-e-a-u-a-Q-e-i-a-u-N-a",
+      "sokuon_count": 1,
+      "hatsuon_count": 2,
+      "plosive_count": 8,
+      "fricative_count": 3,
+      "affricate_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L22",
+      "section": "Drop-Refrain (落ちサビ前1)",
+      "structural_frame": "[連体: 〜を吐く]その口が（述語欠落・懸置）",
+      "key_tokens": [
+        "綺麗事",
+        "吐く",
+        "その口が"
+      ],
+      "particles": [
+        "を",
+        "が(懸置主格・述語遮断)"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [],
+        "grammatical_subject": "その口(述語喪失により動作主か感情対象か未決定)"
+      },
+      "verb_morphology": [
+        "吐く(連体・非過去・他)"
+      ],
+      "negation": [],
+      "modality_ending": "主格助詞「が」による統語的断裂（直後4.50秒の音響的真空：163.25-167.75s）",
+      "orthography_notes": "13拍単独行；漢字率50.0%（5/10字）；促音0・撥音0",
+      "rhetoric_pragmatics": "L01（苦しめる）とL10（嫌い）の共通主部のみを切り出し、述語を奪うことで「その口」の異様さと嫌悪を裸出",
+      "stanza": 8,
+      "mora_count": 13,
+      "split_mora_parts": null,
+      "orthography": {
+        "total_chars": 10,
+        "lexical_chars": 10,
+        "kanji": 5,
+        "hiragana": 5,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.5,
+        "hiragana_ratio": 0.5,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "vowel_skeleton": "i-e-i-o-o-o-a-u-o-o-u-i-a",
+      "sokuon_count": 0,
+      "hatsuon_count": 0,
+      "plosive_count": 6,
+      "fricative_count": 2,
+      "affricate_count": 1,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L23",
+      "section": "Drop-Refrain (落ちサビ前2)",
+      "structural_frame": "[連体: 〜を吐く]その口が（再懸置→L24へ解決）",
+      "key_tokens": [
+        "綺麗事",
+        "吐く",
+        "その口が"
+      ],
+      "particles": [
+        "を",
+        "が(二重懸置主格)"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [],
+        "grammatical_subject": "その口(L22の反復強調)"
+      },
+      "verb_morphology": [
+        "吐く(連体・非過去・他)"
+      ],
+      "negation": [],
+      "modality_ending": "主格「が」の再断裂（168.00-171.20s歌唱後、4.8秒のビルドアップを経てL24ラスサビへ爆発）",
+      "orthography_notes": "L22の完全反復（13拍）；L01の6.44拍/秒から4.06拍/秒へ約37%減速した重厚な提示",
+      "rhetoric_pragmatics": "二重の主格懸置が聴者の統語的予測圧を臨界点まで高め、L24での述語回収にカタルシスを付与",
+      "stanza": 8,
+      "mora_count": 13,
+      "split_mora_parts": null,
+      "orthography": {
+        "total_chars": 10,
+        "lexical_chars": 10,
+        "kanji": 5,
+        "hiragana": 5,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.5,
+        "hiragana_ratio": 0.5,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "vowel_skeleton": "i-e-i-o-o-o-a-u-o-o-u-i-a",
+      "sokuon_count": 0,
+      "hatsuon_count": 0,
+      "plosive_count": 6,
+      "fricative_count": 2,
+      "affricate_count": 1,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L24",
+      "section": "Final Chorus (ラスサビ)",
+      "structural_frame": "L10同型：[〜を吐く]その口が嫌いだから[歌を〜]んだ",
+      "key_tokens": [
+        "綺麗事",
+        "吐く",
+        "その口が",
+        "嫌い",
+        "だから",
+        "歌を歌う",
+        "んだ"
+      ],
+      "particles": [
+        "を(×2)",
+        "が(感情対象主格)",
+        "だから",
+        "んだ"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [],
+        "grammatical_subject": "ゼロ主語(話者)／感情対象＝その口"
+      },
+      "verb_morphology": [
+        "吐く(連体・他)",
+        "歌う(終止・非過去・他)"
+      ],
+      "negation": [],
+      "modality_ending": "説明・決意の「〜んだ」（L22–23の二重懸置を完全回収）",
+      "orthography_notes": "L10の完全再現（27拍）；「きれい」↔「きらい」の音韻衝突を再起動",
+      "rhetoric_pragmatics": "Bridge（L20–21）の自己詰問とL22–23の統語断裂を経たことで、「歌を歌うんだ」の重みが反発から自己救済へと深化",
+      "stanza": 9,
+      "mora_count": 27,
+      "split_mora_parts": null,
+      "orthography": {
+        "total_chars": 21,
+        "lexical_chars": 21,
+        "kanji": 8,
+        "hiragana": 13,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.381,
+        "hiragana_ratio": 0.619,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "vowel_skeleton": "i-e-i-o-o-o-a-u-o-o-u-i-a-i-a-i-a-a-a-u-a-o-u-a-u-N-a",
+      "sokuon_count": 0,
+      "hatsuon_count": 1,
+      "plosive_count": 12,
+      "fricative_count": 2,
+      "affricate_count": 1,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L25",
+      "section": "Final Chorus (ラスサビ)",
+      "structural_frame": "[継続連体: 諦めている]その顔が[目的語: 君の〜を]苦しめる",
+      "key_tokens": [
+        "諦めている",
+        "その顔が",
+        "君の事",
+        "苦しめる"
+      ],
+      "particles": [
+        "が(原因・動作主主格)",
+        "の",
+        "を"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [
+          "君(目的語)"
+        ],
+        "grammatical_subject": "その顔(主語B×述語Xの交錯組換え！)"
+      },
+      "verb_morphology": [
+        "諦める(非縮約「〜ている」)",
+        "苦しめる(終止・非過去・他)"
+      ],
+      "negation": [],
+      "modality_ending": "非過去終止形「苦しめる」（L01の「から」を落とし断定へ硬化）",
+      "orthography_notes": "L11と完全同拍23拍（12+11）；「僕の事を曇らせる」(11拍)→「君の事を苦しめる」(11拍)の等拍・同型置換",
+      "rhetoric_pragmatics": "全曲最大の構造的転回（交錯法／キアスムス）：L01(口→君を苦しめる)とL11(顔→僕を曇らせる)が合流し、「諦めた顔」自身が「君」を傷つける自己加害構造を暴く",
+      "stanza": 9,
+      "mora_count": 23,
+      "split_mora_parts": null,
+      "orthography": {
+        "total_chars": 17,
+        "lexical_chars": 17,
+        "kanji": 5,
+        "hiragana": 12,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.2941,
+        "hiragana_ratio": 0.7059,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "vowel_skeleton": "a-i-a-e-e-i-u-o-o-a-o-a-i-i-o-o-o-o-u-u-i-e-u",
+      "sokuon_count": 0,
+      "hatsuon_count": 0,
+      "plosive_count": 8,
+      "fricative_count": 2,
+      "affricate_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L26",
+      "section": "Final Post-Chorus 1",
+      "structural_frame": "L12同型：[こんな〜]だって[〜なくて]",
+      "key_tokens": [
+        "こんな",
+        "声",
+        "だって",
+        "伝わらなくて"
+      ],
+      "particles": [
+        "だって",
+        "て"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [],
+        "grammatical_subject": "こんな声"
+      },
+      "verb_morphology": [
+        "伝わる(自動詞・否定テ形)"
+      ],
+      "negation": [
+        "伝わらなくて"
+      ],
+      "modality_ending": "「〜くて」連用（L12の反復だが、直後にS11への分岐段落が挿入される）",
+      "orthography_notes": "15拍・促音1・撥音1；S05では6行一括だった後サビがS10(2行)＋S11(4行)へ段落分割され、結末への助走を視覚化",
+      "rhetoric_pragmatics": "「伝わらなさ」は奇跡的に解消されず、同じ欠落を抱えたまま最終決断へ進む誠実な構図",
+      "stanza": 10,
+      "mora_count": 15,
+      "split_mora_parts": null,
+      "orthography": {
+        "total_chars": 13,
+        "lexical_chars": 13,
+        "kanji": 2,
+        "hiragana": 11,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.1538,
+        "hiragana_ratio": 0.8462,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "vowel_skeleton": "o-N-a-o-e-a-Q-e-u-a-a-a-a-u-e",
+      "sokuon_count": 1,
+      "hatsuon_count": 1,
+      "plosive_count": 7,
+      "fricative_count": 0,
+      "affricate_count": 1,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L27",
+      "section": "Final Post-Chorus 1",
+      "structural_frame": "L13同型：もっと[完璧な〜]を[紡ぎたくて]",
+      "key_tokens": [
+        "もっと",
+        "完璧",
+        "言葉",
+        "紡ぎたくて"
+      ],
+      "particles": [
+        "を",
+        "て"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [],
+        "grammatical_subject": "ゼロ主語(話者)"
+      },
+      "verb_morphology": [
+        "紡ぐ(願望連用「紡ぎたくて」)"
+      ],
+      "negation": [],
+      "modality_ending": "願望連用「〜たくて」（S10末尾で空行による呼吸的溜めを形成）",
+      "orthography_notes": "全曲3回目・最後の/p/（「完璧」かんぺき）；S10の破裂音率54.55%（全段最高）",
+      "rhetoric_pragmatics": "完璧志向の痛みは消去されないまま、S11の「それでも」で肯定的に引き受け直される",
+      "stanza": 10,
+      "mora_count": 18,
+      "split_mora_parts": null,
+      "orthography": {
+        "total_chars": 14,
+        "lexical_chars": 14,
+        "kanji": 5,
+        "hiragana": 9,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.3571,
+        "hiragana_ratio": 0.6429,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "vowel_skeleton": "o-Q-o-a-N-e-i-a-o-o-a-o-u-u-i-a-u-e",
+      "sokuon_count": 1,
+      "hatsuon_count": 1,
+      "plosive_count": 11,
+      "fricative_count": 0,
+      "affricate_count": 1,
+      "bilabial_p_count": 1
+    },
+    {
+      "line_id": "L28",
+      "section": "Final Coda (S11)",
+      "structural_frame": "L14同型：[ずっと]〜[促音テ形]",
+      "key_tokens": [
+        "ずっと",
+        "欲張って"
+      ],
+      "particles": [
+        "て"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [],
+        "grammatical_subject": "ゼロ主語(話者)"
+      },
+      "verb_morphology": [
+        "欲張る(促音便テ形)"
+      ],
+      "negation": [],
+      "modality_ending": "テ形連鎖（S11の8-8-8-8等拍四連構造の第1拍群）",
+      "orthography_notes": "8拍・促音2（密度25.0%）；L14と同一ながら帰結先が「転落」から「歌唱」へ反転",
+      "rhetoric_pragmatics": "欲張ること自体を否定せず、不完全な人間性の駆動力として保持する",
+      "stanza": 11,
+      "mora_count": 8,
+      "split_mora_parts": null,
+      "orthography": {
+        "total_chars": 7,
+        "lexical_chars": 7,
+        "kanji": 2,
+        "hiragana": 5,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.2857,
+        "hiragana_ratio": 0.7143,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "vowel_skeleton": "u-Q-o-o-u-a-Q-e",
+      "sokuon_count": 2,
+      "hatsuon_count": 0,
+      "plosive_count": 4,
+      "fricative_count": 1,
+      "affricate_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L29",
+      "section": "Final Coda (S11)",
+      "structural_frame": "L15同型：[きっと]〜[テ形]",
+      "key_tokens": [
+        "きっと",
+        "間違えて"
+      ],
+      "particles": [
+        "て"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [],
+        "grammatical_subject": "ゼロ主語(話者)"
+      },
+      "verb_morphology": [
+        "間違える(テ形)"
+      ],
+      "negation": [],
+      "modality_ending": "テ形連鎖（L15と同一；直後のL30逆接接続詞が滑落を断ち切る）",
+      "orthography_notes": "8拍・促音1；L28との縦韻（-tto + -te）",
+      "rhetoric_pragmatics": "間違いの必然性を織り込んだ上でなお前へ進む譲歩的前提の完成",
+      "stanza": 11,
+      "mora_count": 8,
+      "split_mora_parts": null,
+      "orthography": {
+        "total_chars": 7,
+        "lexical_chars": 7,
+        "kanji": 2,
+        "hiragana": 5,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.2857,
+        "hiragana_ratio": 0.7143,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "vowel_skeleton": "i-Q-o-a-i-a-e-e",
+      "sokuon_count": 1,
+      "hatsuon_count": 0,
+      "plosive_count": 4,
+      "fricative_count": 0,
+      "affricate_count": 1,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L30",
+      "section": "Final Coda (S11)",
+      "structural_frame": "[逆接連詞: それでも][意志形: 〜おう]",
+      "key_tokens": [
+        "それでも",
+        "歌おう"
+      ],
+      "particles": [
+        "でも(逆接譲歩の接続詞化「それでも」)"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [],
+        "grammatical_subject": "ゼロ主語(一人称意志かつ聴者を含む勧誘的開放性)"
+      },
+      "verb_morphology": [
+        "歌う(全曲唯一の意志・勧誘形「歌おう」)"
+      ],
+      "negation": [],
+      "modality_ending": "意志形「〜おう」（全曲唯一の未来志向・能動的決意；205.9-207.0s G#4ロングトーン＋直後断奏（核心底噪0.50s / 全混音0.62s / 純人声帯0.85s））",
+      "orthography_notes": "L16の9拍破調「転げ落ちる」を8拍正調へ置換し、S11を完全8-8-8-8拍へ収束；破裂音わずか2/8拍の開放的響き",
+      "rhetoric_pragmatics": "「歌を歌うんだ」(反発的・説明的)から「それでも歌おう」(譲歩的・意志的・共同的)への倫理的跳躍",
+      "stanza": 11,
+      "mora_count": 8,
+      "split_mora_parts": null,
+      "orthography": {
+        "total_chars": 7,
+        "lexical_chars": 7,
+        "kanji": 1,
+        "hiragana": 6,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.1429,
+        "hiragana_ratio": 0.8571,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "vowel_skeleton": "o-e-e-o-u-a-o-u",
+      "sokuon_count": 0,
+      "hatsuon_count": 0,
+      "plosive_count": 2,
+      "fricative_count": 1,
+      "affricate_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L31",
+      "section": "Final Coda (S11)",
+      "structural_frame": "[否定漢語: 不完全][倒置因果: だから]",
+      "key_tokens": [
+        "不完全",
+        "だから"
+      ],
+      "particles": [
+        "だから(断定助動詞「だ」＋接続助詞「から」・倒置理由)"
+      ],
+      "pronouns_subject": {
+        "explicit_pronouns": [],
+        "grammatical_subject": "ゼロ主語(話者自身／君／人間の生そのもの)"
+      },
+      "verb_morphology": [],
+      "negation": [
+        "不完全(漢語否定接頭辞「不-」の価値反転)"
+      ],
+      "modality_ending": "倒置因果「〜だから」（L01「〜から」と首尾呼応する環状構造の完成）",
+      "orthography_notes": "8拍；撥音密度25.0%；元音骨格u-a-N-e-N-a-a-aはL17と100%一致！音源208.50-208.69sに「不完全｜だから」0.19s内部休止",
+      "rhetoric_pragmatics": "最大の逆説的カタルシス：「不完全なのに」ではなく「不完全だから」——欠如を敗北ではなく歌い続ける存在論的根拠へと転換",
+      "stanza": 11,
+      "mora_count": 8,
+      "split_mora_parts": null,
+      "orthography": {
+        "total_chars": 6,
+        "lexical_chars": 6,
+        "kanji": 3,
+        "hiragana": 3,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.5,
+        "hiragana_ratio": 0.5,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "vowel_skeleton": "u-a-N-e-N-a-a-a",
+      "sokuon_count": 0,
+      "hatsuon_count": 2,
+      "plosive_count": 3,
+      "fricative_count": 2,
+      "affricate_count": 0,
+      "bilabial_p_count": 0
+    }
+  ],
+  "lexicon_16": [
+    {
+      "term": "綺麗事",
+      "reading": "きれいごと",
+      "morae": 5,
+      "goshu": "混種語（漢語「綺麗」＋和語「事」・重箱読み＋連濁）",
+      "pos": "名詞",
+      "occurrences": [
+        "L01",
+        "L10",
+        "L22",
+        "L23",
+        "L24"
+      ],
+      "count": 5,
+      "native_nuance": "表面だけ美しく整え、現実の泥臭さ・痛み・利害を隠蔽する体裁良い言葉・建前。語源的に「綺麗」の視覚的清浄さと「事」の事態性を結合し、日本語母語話者には『耳障りは良いが血の通っていない薄っぺらな正論／慰め／諦めの言い訳』という強い軽蔑・違和感の語感を喚起する。",
+      "song_specific_role": "全曲の表題かつ核語。星街本人の一次証言（Billboard JAPAN／福岡公演MC）通り、他者が差し出す「もう若くないし」等の諦めの方便と、話者自身が口にする「諦めるな」という激励の両方を等しく刺す両刃の語として機能し、必ず動詞「吐く」の目的語として現れる。",
+      "semantic_field": [
+        "潔浄・塗抹・遮蔽場",
+        "言語行為・真偽場"
+      ],
+      "tensions": {
+        "opposed_to": [
+          "本音",
+          "本当",
+          "歌う"
+        ],
+        "allied_or_complicit_with": [
+          "綺麗",
+          "虚勢",
+          "諦め",
+          "カラーフィルター"
+        ]
+      },
+      "evidence_grade": {
+        "factual": "F1",
+        "intent": "I1"
+      }
+    },
+    {
+      "term": "綺麗",
+      "reading": "きれい",
+      "morae": 4,
+      "goshu": "漢語（形容動詞化）",
+      "pos": "形容動詞語幹（連体「綺麗な」）",
+      "occurrences": [
+        "L20"
+      ],
+      "count": 1,
+      "native_nuance": "「美しい（審美的）」と「清潔・無垢（衛生的）」を併せ持つ日本語独特の多義語。ここでは特に「泥を被らない・手を汚さない・傷一つない無菌の体面」という潔癖的ニュアンスが前面化する。",
+      "song_specific_role": "表題「綺麗事」の語幹がL20（Bridge）で一度だけ単独露出し、「虚勢を張る衝動で隠して」と直結されることで、『綺麗なままで生きる』こと自体が虚勢と隠蔽の産物であると暴かれる。またL10/L24では「嫌い（きらい）」と最小音位対立（e↔a）を形成。",
+      "semantic_field": [
+        "潔浄・塗抹・遮蔽場"
+      ],
+      "tensions": {
+        "opposed_to": [
+          "不完全",
+          "狡猾",
+          "痛み"
+        ],
+        "allied_or_complicit_with": [
+          "綺麗事",
+          "潔癖",
+          "完璧",
+          "虚勢"
+        ]
+      },
+      "evidence_grade": {
+        "factual": "F1",
+        "intent": "I3"
+      }
+    },
+    {
+      "term": "潔癖",
+      "reading": "けっぺき",
+      "morae": 4,
+      "goshu": "漢語",
+      "pos": "形容動詞語幹（「潔癖な」）",
+      "occurrences": [
+        "L07"
+      ],
+      "count": 1,
+      "native_nuance": "わずかな汚れ・不正・妥協も許せない極端な清浄志向。単なる「清潔好き」を超え、道徳的・思想的な純粋主義（ピュアリズム）とそれゆえの窮屈さ・神経症的硬直を含意する。",
+      "song_specific_role": "L05–06の「狡猾さ（現実的処世）」と真正面から衝突し、「縛られたままで」（受身）の動作主として話者を拘束する。音韻的には全曲3回のみの無声両唇破裂音/p/を「完璧」（L13/L27）と独占共有（けっぺき↔かんぺき）。",
+      "semantic_field": [
+        "潔浄・塗抹・遮蔽場",
+        "完美・崩落場",
+        "暴力・身体感場"
+      ],
+      "tensions": {
+        "opposed_to": [
+          "狡猾",
+          "不完全"
+        ],
+        "allied_or_complicit_with": [
+          "完璧",
+          "綺麗",
+          "縛られる"
+        ]
+      },
+      "evidence_grade": {
+        "factual": "F1",
+        "intent": "I3"
+      }
+    },
+    {
+      "term": "狡猾",
+      "reading": "こうかつ",
+      "morae": 4,
+      "goshu": "漢語",
+      "pos": "形容動詞語幹→名詞化（「狡猾さ」5拍）",
+      "occurrences": [
+        "L05"
+      ],
+      "count": 1,
+      "native_nuance": "ずる賢く立ち回るさま。単なる「賢さ」ではなく道徳的嫌悪を伴う硬質な漢語で、大人社会の計算高さや保身・処世術への強烈な反発を表す。",
+      "song_specific_role": "過去には「散々恨んだ」他者の悪徳でありながら、「今、自分なりの生き方なのに」(L06)と現在形の自己へ反転する。名詞化接尾辞「-さ」により性質として対象化され、潔癖な理想主義との自己矛盾の震源地となる。",
+      "semantic_field": [
+        "完美・崩落場",
+        "潔浄・塗抹・遮蔽場"
+      ],
+      "tensions": {
+        "opposed_to": [
+          "潔癖",
+          "綺麗",
+          "理想"
+        ],
+        "allied_or_complicit_with": [
+          "カラーフィルター",
+          "虚勢",
+          "素振り"
+        ]
+      },
+      "evidence_grade": {
+        "factual": "F1",
+        "intent": "I3"
+      }
+    },
+    {
+      "term": "虚勢",
+      "reading": "きょせい",
+      "morae": 4,
+      "goshu": "漢語",
+      "pos": "名詞（慣用句「虚勢を張る」）",
+      "occurrences": [
+        "L20"
+      ],
+      "count": 1,
+      "native_nuance": "内実の伴わない見せかけの勢い・強がり。「強がる」(L08, 和語)が幼さや痛々しさを残す日常語であるのに対し、「虚勢を張る」(L20, 漢語＋和語)はより構造的・防衛的な装甲の構築を指す。",
+      "song_specific_role": "L08「強がるくせに」が後半のBridgeで「虚勢を張る衝動」へと硬質化・衝動化し、傷や本音を「隠して」しまうための防衛的暴力として自問される。",
+      "semantic_field": [
+        "潔浄・塗抹・遮蔽場",
+        "暴力・身体感場"
+      ],
+      "tensions": {
+        "opposed_to": [
+          "本音",
+          "本当",
+          "不完全"
+        ],
+        "allied_or_complicit_with": [
+          "強がる",
+          "綺麗",
+          "綺麗事",
+          "隠す"
+        ]
+      },
+      "evidence_grade": {
+        "factual": "F1",
+        "intent": "I3"
+      }
+    },
+    {
+      "term": "本音",
+      "reading": "ほんね",
+      "morae": 4,
+      "goshu": "混種語（漢語「本」＋和語「音（ね）」・重箱読み）",
+      "pos": "名詞",
+      "occurrences": [
+        "L18"
+      ],
+      "count": 1,
+      "native_nuance": "建前（外向きの体裁）に対置される、心の奥底の偽らざる声。「音（ね）」という和語語根を内蔵するため、もともと「声・響き（聴覚的真実）」の身体性を帯びる。",
+      "song_specific_role": "全曲唯一の「は」構文（L18）において「本音も言えない」と極小否定「も」＋可能否定の枠内に封じられる。「綺麗事」とともに全曲唯二の跨層重箱読み混種名詞（漢＋和）として楽曲の言語倫理の対極をなす。",
+      "semantic_field": [
+        "言語行為・真偽場"
+      ],
+      "tensions": {
+        "opposed_to": [
+          "綺麗事",
+          "虚勢",
+          "素振り"
+        ],
+        "allied_or_complicit_with": [
+          "本当",
+          "声",
+          "歌う"
+        ]
+      },
+      "evidence_grade": {
+        "factual": "F1",
+        "intent": "I3"
+      }
+    },
+    {
+      "term": "本当",
+      "reading": "ほんとう",
+      "morae": 4,
+      "goshu": "漢語",
+      "pos": "名詞（鉤括弧付き「本当」）",
+      "occurrences": [
+        "L21"
+      ],
+      "count": 1,
+      "native_nuance": "偽りのない事実・真実・実相。「真実」ほど哲学的・硬直的ではなく、口語的な切実さと「本当に望んでいること／本来の姿」という実存的実感を含む。",
+      "song_specific_role": "引用助詞「と」を伴わない単独の鉤括弧「本当」としてL21の主格に立ち、「諦めを塗り重ねて」いく結果として「見えなくなってしまう」視覚的喪失の対象となる。括弧付け自体が、すでに直視困難になった危うい実在を記号化する。",
+      "semantic_field": [
+        "言語行為・真偽場",
+        "潔浄・塗抹・遮蔽場"
+      ],
+      "tensions": {
+        "opposed_to": [
+          "綺麗事",
+          "虚勢",
+          "諦め",
+          "カラーフィルター"
+        ],
+        "allied_or_complicit_with": [
+          "本音",
+          "理想"
+        ]
+      },
+      "evidence_grade": {
+        "factual": "F1",
+        "intent": "I3"
+      }
+    },
+    {
+      "term": "理想",
+      "reading": "りそう",
+      "morae": 4,
+      "goshu": "漢語",
+      "pos": "名詞（鉤括弧引用「理想なんて」）",
+      "occurrences": [
+        "L18"
+      ],
+      "count": 1,
+      "native_nuance": "考えうる最も望ましい到達点・夢。現実主義的日常の中ではしばしば青臭い幻想として嘲笑の対象となりやすい語。",
+      "song_specific_role": "軽蔑・矮小化の副助詞「なんて」と一体化した直接話法「理想なんて」としてのみ出現し、日常の「嘲け笑う声」によって打ち消される。話者が直接「理想」を誇ることは一度もなく、攻撃される脆い標的として配置される。",
+      "semantic_field": [
+        "言語行為・真偽場",
+        "完美・崩落場"
+      ],
+      "tensions": {
+        "opposed_to": [
+          "諦め",
+          "狡猾",
+          "日常"
+        ],
+        "allied_or_complicit_with": [
+          "本当",
+          "完璧",
+          "欲張る"
+        ]
+      },
+      "evidence_grade": {
+        "factual": "F1",
+        "intent": "I2"
+      }
+    },
+    {
+      "term": "諦め",
+      "reading": "あきらめ",
+      "morae": 4,
+      "goshu": "和語（動詞「諦める」連用形名詞化）",
+      "pos": "名詞（L21）／動詞継続「諦めている」（L11, L25）",
+      "occurrences": [
+        "L11",
+        "L21",
+        "L25"
+      ],
+      "count": 3,
+      "native_nuance": "古語「明らむ（明らかに見極める）」を語源とし、現代語では希望を断念して納得・放棄する心理状態。単なる断念だけでなく、傷つかないために自ら納得し蓋をする受動的防衛を含む。",
+      "song_specific_role": "星街本人がBillboard JAPANで『諦める人間たちに対して、そこで諦めたら試合終了だよ』と明言した核心的敵役。L11/L25では非縮約「諦めている」で表情に固定化された顔貌として現れ、L21では名詞「諦め」が「塗り重ねる」対象（塗料・厚化粧の物質隠喩）へと変質し、L25ではついに「君の事を苦しめる」自傷装置として暴露される。",
+      "semantic_field": [
+        "完美・崩落場",
+        "潔浄・塗抹・遮蔽場"
+      ],
+      "tensions": {
+        "opposed_to": [
+          "欲張る",
+          "理想",
+          "歌う"
+        ],
+        "allied_or_complicit_with": [
+          "綺麗事",
+          "塗り重ねる",
+          "曇らせる",
+          "苦しめる"
+        ]
+      },
+      "evidence_grade": {
+        "factual": "F1",
+        "intent": "I1"
+      }
+    },
+    {
+      "term": "完璧",
+      "reading": "かんぺき",
+      "morae": 4,
+      "goshu": "漢語",
+      "pos": "形容動詞語幹（「完璧な」）",
+      "occurrences": [
+        "L13",
+        "L27"
+      ],
+      "count": 2,
+      "native_nuance": "「瑕のない玉（璧）を完うする」故事に由来し、一点の欠陥・不足もない完全無欠。日本語では「完全」以上に美意識・出来栄えへの強迫的基準を帯びる。",
+      "song_specific_role": "常に程度副詞「もっと」と結合して「言葉を紡ぎたくて」を修飾し、不可能な到達点への自己強迫を生む。「潔癖」(L07)とともに全曲唯一の/p/音素（-peki）を占有し、対極の「不完全」(L17, L31)と撥音「ん」のリズムで対置される。",
+      "semantic_field": [
+        "完美・崩落場",
+        "言語行為・真偽場"
+      ],
+      "tensions": {
+        "opposed_to": [
+          "不完全",
+          "間違える",
+          "転げ落ちる"
+        ],
+        "allied_or_complicit_with": [
+          "潔癖",
+          "紡ぐ",
+          "欲張る"
+        ]
+      },
+      "evidence_grade": {
+        "factual": "F1",
+        "intent": "I3"
+      }
+    },
+    {
+      "term": "不完全",
+      "reading": "ふかんぜん",
+      "morae": 5,
+      "goshu": "漢語（否定接頭辞「不」＋「完全」）",
+      "pos": "形容動詞語幹（「不完全な」L17／「不完全だから」L31）",
+      "occurrences": [
+        "L17",
+        "L31"
+      ],
+      "count": 2,
+      "native_nuance": "欠けている・未完成である・満たされていない状態。「完璧」が玉の無瑕性を指すのに対し、「不完全」は構造的・存在論的な欠損を指す。",
+      "song_specific_role": "全曲最大の価値転倒を担う語。L17では転落の果ての冷たい名詞修飾「不完全な朝」として敗北感を刻印するが、L31では100%同一の元音骨格（u-a-N-e-N-a-a-a）のまま倒置因果「不完全だから」へ反転し、「それでも歌おう」の存在論的根拠となる。",
+      "semantic_field": [
+        "完美・崩落場"
+      ],
+      "tensions": {
+        "opposed_to": [
+          "完璧",
+          "潔癖",
+          "綺麗なままで"
+        ],
+        "allied_or_complicit_with": [
+          "歌う",
+          "欲張る",
+          "間違える"
+        ]
+      },
+      "evidence_grade": {
+        "factual": "F1",
+        "intent": "I2"
+      }
+    },
+    {
+      "term": "曇る",
+      "surface_form": "曇らせる",
+      "reading": "くもる（曲中：くもらせる）",
+      "morae": 5,
+      "goshu": "和語（自動詞「曇る」＋使役他動詞化「曇らせる」）",
+      "pos": "動詞（L11「曇らせる」）",
+      "occurrences": [
+        "L11"
+      ],
+      "count": 1,
+      "native_nuance": "空・鏡・レンズ・表情・心が晴れやかさを失い濁る・翳ること。気象・光学・心理の三重領域を横断する極めて日本語的な感性語。",
+      "song_specific_role": "L11で「諦めているその顔」が「僕の事」に対して及ぼす使役的他動作用として出現。L04「カラーフィルター」（光学透過の変色）とL21「見えなくなってしまう」（視界喪失）の中間項として、本作の光学・曇天メタファー系譜を貫通する。音韻的にはL01/L25「苦しめる」と5拍ku-…-eruで共鳴。",
+      "semantic_field": [
+        "潔浄・塗抹・遮蔽場",
+        "暴力・身体感場"
+      ],
+      "tensions": {
+        "opposed_to": [
+          "本当（見える）",
+          "綺麗"
+        ],
+        "allied_or_complicit_with": [
+          "カラーフィルター",
+          "塗り重ねる",
+          "苦しめる",
+          "諦め"
+        ]
+      },
+      "evidence_grade": {
+        "factual": "F1",
+        "intent": "I3"
+      }
+    },
+    {
+      "term": "苦しめる",
+      "reading": "くるしめる",
+      "morae": 5,
+      "goshu": "和語（他動詞）",
+      "pos": "動詞（下一段他動詞）",
+      "occurrences": [
+        "L01",
+        "L25"
+      ],
+      "count": 2,
+      "native_nuance": "苦痛を与える・苛む。自動詞「苦しむ」ではなく他動詞「苦しめる」を用いることで、明確な加害主体（原因者）と被害対象（「君の事」）の力学的非対称を刻む。",
+      "song_specific_role": "L01では「綺麗事を吐くその口」が、L25では「諦めているその顔」がそれぞれ「君の事」を苦しめる主語となる。この述語共有により、綺麗事（偽りの前向き／言い訳）と諦め（希望の放棄）が同根の加害構造であることが統語的に証明される。",
+      "semantic_field": [
+        "暴力・身体感場"
+      ],
+      "tensions": {
+        "opposed_to": [
+          "歌う",
+          "寄り添い合う"
+        ],
+        "allied_or_complicit_with": [
+          "痛み",
+          "縛られる",
+          "曇らせる",
+          "吐く",
+          "諦め"
+        ]
+      },
+      "evidence_grade": {
+        "factual": "F1",
+        "intent": "I2"
+      }
+    },
+    {
+      "term": "吐く",
+      "reading": "はく",
+      "morae": 2,
+      "goshu": "和語",
+      "pos": "動詞（五段他動詞）",
+      "occurrences": [
+        "L01",
+        "L10",
+        "L22",
+        "L23",
+        "L24"
+      ],
+      "count": 5,
+      "native_nuance": "口から体外へ押し出す身体行為全般を覆う多義語：①嘔吐する・唾を吐く（生理的排泄・嫌悪）、②息・ため息を吐く（呼気放出）、③嘘・弱音・暴言・綺麗事を吐く（軽蔑的・無責任あるいは抑えきれない言語排出）。",
+      "song_specific_role": "全曲で5回すべて「綺麗事を吐くその口が」の固定コロケーションで出現。「言う」「語る」といった中立動詞を排し、口腔からの生理的排出・汚物視に近い「吐く」を選ぶことで、綺麗事の表面的な清浄さ（「綺麗」）と発話行為の醜悪さ（「吐く」）の間に強烈な撞着語法（オクシモロン）を生む。",
+      "semantic_field": [
+        "言語行為・真偽場",
+        "暴力・身体感場"
+      ],
+      "tensions": {
+        "opposed_to": [
+          "紡ぐ",
+          "歌う",
+          "唇を噛む"
+        ],
+        "allied_or_complicit_with": [
+          "綺麗事",
+          "その口",
+          "苦しめる"
+        ]
+      },
+      "evidence_grade": {
+        "factual": "F1",
+        "intent": "I1"
+      }
+    },
+    {
+      "term": "紡ぐ",
+      "reading": "つむぐ",
+      "morae": 3,
+      "goshu": "和語",
+      "pos": "動詞（L13, L27「紡ぎたくて」）",
+      "occurrences": [
+        "L13",
+        "L27"
+      ],
+      "count": 2,
+      "native_nuance": "繭や綿から繊維を引き出し撚りをかけて一本の糸にする伝統工芸行為。比喩的に「言葉を紡ぐ」は、時間をかけ細心の注意で美しく確かな表現を編み上げる尊く繊細な営みを表す。",
+      "song_specific_role": "本作では一度も完了形・現在形として達成されず、常に未達成の願望連用形「もっと完璧な言葉を紡ぎたくて」としてのみ出現する。「吐く」の粗雑さに対する誠実な対抗行為でありながら、「完璧」に縛られた瞬間に欲張り・間違い・転落を招く完璧主義の罠へと変じる。",
+      "semantic_field": [
+        "言語行為・真偽場",
+        "完美・崩落場"
+      ],
+      "tensions": {
+        "opposed_to": [
+          "吐く",
+          "言い返す言葉も選べずに"
+        ],
+        "allied_or_complicit_with": [
+          "完璧",
+          "言葉",
+          "潔癖",
+          "欲張る"
+        ]
+      },
+      "evidence_grade": {
+        "factual": "F1",
+        "intent": "I3"
+      }
+    },
+    {
+      "term": "歌う",
+      "reading": "うたう",
+      "morae": 3,
+      "goshu": "和語",
+      "pos": "動詞（L10, L24「歌を歌うんだ」／L30「歌おう」）",
+      "occurrences": [
+        "L10",
+        "L24",
+        "L30"
+      ],
+      "count": 3,
+      "native_nuance": "声に節と息を乗せて響かせる身体行為。古語「訴ふ（うたふ）」との語源的近縁性も議論される通り、単なる娯楽を超えた切実な表出・呼びかけの響きを併せ持つ。",
+      "song_specific_role": "「吐く」（廉価な偽善）と「紡ぐ」（完璧主義の行き詰まり）の二律背反を突破する第三の言語行為。L10/L24では同族目的語「歌を歌うんだ」で反発的・自律的行為として宣言され、L30では全曲唯一の意志形「それでも歌おう」へ昇華し、L31「不完全だから」と結合して真偽命題を超えた身体共振の倫理を確立する。",
+      "semantic_field": [
+        "言語行為・真偽場"
+      ],
+      "tensions": {
+        "opposed_to": [
+          "吐く",
+          "綺麗事",
+          "諦め"
+        ],
+        "allied_or_complicit_with": [
+          "声",
+          "不完全",
+          "本音"
+        ]
+      },
+      "evidence_grade": {
+        "factual": "F1",
+        "intent": "I1"
+      }
+    }
+  ],
+  "supplementary_lexicon_4": [
+    {
+      "term": "カラーフィルター",
+      "reading": "からーふぃるたー",
+      "morae": 7,
+      "goshu": "外来語（英語 color filter）",
+      "pos": "名詞",
+      "occurrences": [
+        "L04"
+      ],
+      "count": 1,
+      "native_nuance": "レンズ・照明・SNS加工等で特定波長だけを通過させ現実の色調を改変する光学的・デジタル的被膜。和語「色眼鏡（偏見）」よりも現代的・表層的・多数並列（「ひしめき合う」）な演出性を帯びる。",
+      "song_specific_role": "全曲唯一の片仮名外来語（1.90%）。他者の視線や社会的ペルソナが多重に重なり合う現代的疎外空間を視覚化し、L11「曇らせる」・L21「塗り重ねて」「見えなくなってしまう」へと続く光学遮蔽ネットワークの起点をなす。",
+      "semantic_field": [
+        "潔浄・塗抹・遮蔽場"
+      ],
+      "evidence_grade": {
+        "factual": "F1",
+        "intent": "I3"
+      }
+    },
+    {
+      "term": "転げ落ちる",
+      "reading": "ころげおちる",
+      "morae": 6,
+      "goshu": "和語（複合自動詞）",
+      "pos": "動詞",
+      "occurrences": [
+        "L16"
+      ],
+      "count": 1,
+      "native_nuance": "足を踏み外し制御不能のまま斜面や階段を転がり落ちる激しい運動感覚。単なる「落ちる」より惨めさ・反復衝撃・無力感が強い。",
+      "song_specific_role": "L12–15の4連テ形加速の帰着点かつ9拍破調の中核。完璧な言葉を求めて欲張った果ての日常的挫折を重力的・身体的に表現し、S11の「それでも歌おう」(L30)によって明確に書き換えられる。",
+      "semantic_field": [
+        "完美・崩落場",
+        "暴力・身体感場"
+      ],
+      "evidence_grade": {
+        "factual": "F1",
+        "intent": "I3"
+      }
+    },
+    {
+      "term": "塗り重ねる",
+      "reading": "ぬりかさねる",
+      "morae": 6,
+      "goshu": "和語（複合他動詞）",
+      "pos": "動詞（L21「塗り重ねて」）",
+      "occurrences": [
+        "L21"
+      ],
+      "count": 1,
+      "native_nuance": "絵具・塗料・化粧などを何層も上塗りし、下地を覆い隠して厚く固める行為。一回限りの隠蔽ではなく、習慣的・累積的な厚塗りを示す。",
+      "song_specific_role": "「諦め」を目的語に取ることで、心理的断念を「下地の『本当』を物理的に見えなくする不透明な塗膜」へと物質化する。L04「カラーフィルター」（半透明な着色）からL21「塗り重ねる」（完全不透明な遮蔽）への隠喩的悪化を完成させる。",
+      "semantic_field": [
+        "潔浄・塗抹・遮蔽場"
+      ],
+      "evidence_grade": {
+        "factual": "F1",
+        "intent": "I3"
+      }
+    },
+    {
+      "term": "欲張る",
+      "reading": "よくばる",
+      "morae": 4,
+      "goshu": "混種語動詞（漢語音読「欲（よく）」＋和語訓読「張る（はる）」）",
+      "pos": "動詞（L14, L28「欲張って」）",
+      "occurrences": [
+        "L14",
+        "L28"
+      ],
+      "count": 2,
+      "native_nuance": "分不相応に多くを望むこと。通常は道徳的戒めを伴うが、創作・人生論の文脈では「諦めない執着・貪欲な生のエネルギー」という両義性を帯びる。",
+      "song_specific_role": "L14では「完璧な言葉」への過剰欲望として「間違えて→転げ落ちる」へ連なるが、L28では「それでも歌おう」の前提として肯定的に引き受け直される。同じ「張る」語根がL20「虚勢を張る」（空虚な防衛）と対比をなす点も注目に値する。",
+      "semantic_field": [
+        "完美・崩落場"
+      ],
+      "evidence_grade": {
+        "factual": "F1",
+        "intent": "I3"
+      }
+    }
+  ],
+  "speech_acts_triad": {
+    "overview": "全31行において口腔・声道を経由する三つの核心動詞「吐く」(5回)・「紡ぐ」(2回)・「歌う」(3回)は、単なる類義語の言い換えではなく、身体力学・時間コスト・真偽命題との関係・倫理的帰結が段階的に転回する三元言語行為アーキテクチャを構成する。",
+    "primary_intent_anchor": {
+      "sources": [
+        "Billboard JAPAN Interview (Takuto Ueda)",
+        "PARCO SUISEI ARCHIVES Interview (Jin Sugiyama)",
+        "PASH! PLUS Fukuoka Tour Report (2024.12.28 MC)"
+      ],
+      "verified_author_stance": "星街すいせい本人は「『諦めるな』という言葉も綺麗事」「私自身の綺麗事も嫌いだし、相手が言ってくる綺麗事も嫌いだし、だから私、とりあえず歌います」と明言。これにより『吐く（綺麗事）→歌う』の対立軸はI1（一手本人明证）で裏付けられる一方、『紡ぐ』を中間媒介とする三元構造の理論化はF2/I3の言語学的精読推論として区別される。"
+    },
+    "acts": [
+      {
+        "verb": "吐く",
+        "reading": "はく",
+        "occurrences": [
+          "L01",
+          "L10",
+          "L22",
+          "L23",
+          "L24"
+        ],
+        "collocation": "綺麗事を吐くその口が",
+        "bodily_mechanics": "咽頭・胃・口腔からの遠心的・排泄的吐出（嘔吐・唾・呼気・暴言と語根共有）。身体全体から切り離された疎外器官「その口」のみが作動する。",
+        "temporal_cost": "瞬間的・低コスト・反射的・反復的（無責任な言い訳や安易な励ましの自動出力）。",
+        "epistemic_mode": "真偽の空洞化（表面は「綺麗」だが実質は欺瞞・回避であり、正論であっても発話した瞬間に腐敗する）。",
+        "pragmatic_ethical_effect": "他者加害（「君の事を苦しめる」L01）と自己嫌悪（「嫌いだから」L10/L24）を同時に産出する。類縁語「吐き出す」の瀉下的両義性を潜めつつ、本作では「綺麗事」との衝突により強い生理的嫌悪へ傾く。"
+      },
+      {
+        "verb": "紡ぐ",
+        "reading": "つむぐ",
+        "occurrences": [
+          "L13",
+          "L27"
+        ],
+        "collocation": "もっと完璧な言葉を紡ぎたくて",
+        "bodily_mechanics": "指先と糸車による求心的・精密な手工業（繭・綿から一筋の糸を引き出す繊細で脆弱な労働）。声（L12）ではなく精緻な「言葉」（L13）の織成。",
+        "temporal_cost": "高コスト・漸進的・未完結（全曲で一度も実現せず、願望連用形「紡ぎたくて」に留まる）。",
+        "epistemic_mode": "完全真理・無謬表現への強迫的希求（「もっと完璧な言葉」）。「潔癖な思考」(L07)の言語版。",
+        "pragmatic_ethical_effect": "「吐く」の安易さへの誠実な対抗であるにもかかわらず、完璧主義と結合した瞬間に「欲張って→間違えて→転げ落ちる」(L14–16)という自壊ループと失語（「言い返す言葉も選べずに」L19）を招く。"
+      },
+      {
+        "verb": "歌う",
+        "reading": "うたう",
+        "occurrences": [
+          "L10",
+          "L24",
+          "L30"
+        ],
+        "collocation": "歌を歌うんだ（L10, L24）／それでも歌おう（L30）",
+        "bodily_mechanics": "横隔膜・呼吸・声帯・胸腔・頭蓋の全身共鳴と時間的持続。疎外された「その口」ではなく生きた呼吸主体全体による音響的実践（音源0.30sの吸気音から205.9sのG#4ロングトーンまで一貫）。",
+        "temporal_cost": "一回的・持続的・身体的リスクを伴う現在進行の賭け。",
+        "epistemic_mode": "真偽命題判断の超越（オースティン的遂行発話／身体共振）。命題は「綺麗事（偽善）」か「不完全（失敗）」かで裁かれるが、歌は欠如（「不完全だから」）そのものを響きの前提として引き受ける。",
+        "pragmatic_ethical_effect": "前半（L10/L24）の同族目的語「歌を歌うんだ」による反発的・自律的行為宣言から、終結（L30–31）の意志形「それでも歌おう／不完全だから」による自己肯定と聴者への開かれた呼びかけへと倫理的跳躍を遂げる。"
+      }
+    ]
+  },
+  "semantic_network": {
+    "fields": [
+      {
+        "id": "field_purity_occlusion",
+        "name": "潔浄・塗抹・遮蔽場（Purity, Coating & Optical Occlusion）",
+        "nodes": [
+          "綺麗事",
+          "綺麗",
+          "潔癖",
+          "カラーフィルター",
+          "曇らせる",
+          "隠す",
+          "塗り重ねる",
+          "見えなくなる",
+          "虚勢"
+        ],
+        "axis_description": "無菌的清浄（「綺麗」「潔癖」）への執着が、かえって光学的着色（「カラーフィルター」）、曇天化（「曇らせる」）、厚塗り隠蔽（「塗り重ねる」）を経て「本当」の視界喪失へと反転する逆説的連鎖。"
+      },
+      {
+        "id": "field_somatic_violence",
+        "name": "暴力・身体感場（Somatic Violence & Constraint）",
+        "nodes": [
+          "その口",
+          "その顔",
+          "唇を噛む",
+          "吐く",
+          "縛られる",
+          "苦しめる",
+          "痛み",
+          "衝動",
+          "転げ落ちる"
+        ],
+        "axis_description": "抽象的心理葛藤を「口・顔・唇」という顔面・口腔の局所器官と、「縛る・噛む・苦しめる・転げ落ちる」という強い物理的拘束・痛覚へ変換する身体詩学。"
+      },
+      {
+        "id": "field_speech_veracity",
+        "name": "言語行為・真偽場（Speech Acts & Epistemic Veracity）",
+        "nodes": [
+          "綺麗事",
+          "本音",
+          "本当",
+          "理想",
+          "言葉",
+          "声",
+          "嘲け笑う",
+          "言い返す",
+          "吐く",
+          "紡ぐ",
+          "歌う"
+        ],
+        "axis_description": "重箱読み混種語の対極「綺麗事↔本音」を軸に、抑圧された日常言語（「言えない」「選べずに」「嘲け笑う」）から三元発声行為（吐く／紡ぐ／歌う）への突破を描く。"
+      },
+      {
+        "id": "field_perfection_collapse",
+        "name": "完美・貪欲・崩落場（Perfectionism, Desire & Collapse）",
+        "nodes": [
+          "完璧",
+          "潔癖",
+          "不完全",
+          "欲張る",
+          "間違える",
+          "転げ落ちる",
+          "諦め",
+          "狡猾",
+          "不完全な朝"
+        ],
+        "axis_description": "「潔癖／完璧」（/p/音素独占）の過剰基準が「欲張る→間違える→転げ落ちる」と「諦め／狡猾」の二極分解を生み、最終的に「不完全」の倒置的再肯定（L31）によって止揚される力学。"
+      }
+    ],
+    "key_tension_edges": [
+      {
+        "from": "綺麗事",
+        "to": "綺麗",
+        "relation": "語幹共有・欺瞞の露出（L01/10/22-24 → L20）"
+      },
+      {
+        "from": "綺麗事",
+        "to": "本音",
+        "relation": "重箱読み混種語の対立軸（建前・表層 ↔ 内声・実音）"
+      },
+      {
+        "from": "潔癖",
+        "to": "完璧",
+        "relation": "無声両唇破裂音/p/の排他的共有（-peki双子・強迫的純粋基準）"
+      },
+      {
+        "from": "潔癖",
+        "to": "狡猾",
+        "relation": "内面化された二律背反（L05-07の三行一文葛藤）"
+      },
+      {
+        "from": "カラーフィルター",
+        "to": "曇らせる",
+        "relation": "光学遮蔽の深化（着色透過 → 濁り・曇天化）"
+      },
+      {
+        "from": "曇らせる",
+        "to": "塗り重ねる",
+        "relation": "視覚喪失への移行（曇り → 不透明な積層塗抹 → 「本当」不可視）"
+      },
+      {
+        "from": "吐く",
+        "to": "紡ぐ",
+        "relation": "言語行為の極性対立（安価な排泄 ↔ 高価な完璧主義工芸）"
+      },
+      {
+        "from": "紡ぐ",
+        "to": "歌う",
+        "relation": "未達成の願望（紡ぎたくて）から遂行的決断（歌おう）への突破"
+      },
+      {
+        "from": "完璧",
+        "to": "不完全",
+        "relation": "対義軸かつ最終的価値反転（L13/27の呪縛 → L31の存在根拠）"
+      },
+      {
+        "from": "諦め",
+        "to": "苦しめる",
+        "relation": "L11→L25の交錯組換えによる自己加害構造の暴露"
+      }
+    ]
+  },
+  "phonetic_summary": {
+    "global_orthography": {
+      "total_chars": 431,
+      "lexical_chars": 421,
+      "kanji": 143,
+      "hiragana": 270,
+      "katakana": 8,
+      "punct_space": 10,
+      "kanji_pct_of_lexical": 33.97,
+      "hiragana_pct_of_lexical": 64.13,
+      "katakana_pct_of_lexical": 1.9,
+      "punct_audit": {
+        "fullwidth_space_lines": [
+          "L01",
+          "L03",
+          "L19",
+          "L20",
+          "L21"
+        ],
+        "comma_lines": [
+          "L06"
+        ],
+        "kagikakko_lines": [
+          "L18",
+          "L21"
+        ],
+        "period_count": 0,
+        "excl_quest_count": 0
+      }
+    },
+    "global_phonetics": {
+      "total_morae": 520,
+      "mean_morae_per_line": 16.77,
+      "min_mora_line": "L14",
+      "min_mora_count": 8,
+      "max_mora_line": "L18",
+      "max_mora_count": 31,
+      "vowel_counts": {
+        "i": 92,
+        "e": 65,
+        "o": 112,
+        "a": 139,
+        "u": 78,
+        "R": 2,
+        "Q": 14,
+        "N": 18
+      },
+      "pure_vowel_pct": {
+        "a": 28.6,
+        "i": 18.93,
+        "u": 16.05,
+        "e": 13.37,
+        "o": 23.05
+      },
+      "all_morae_pct": {
+        "a": 26.73,
+        "i": 17.69,
+        "u": 15.0,
+        "e": 12.5,
+        "o": 21.54,
+        "N": 3.46,
+        "Q": 2.69,
+        "R": 0.38
+      },
+      "consonant_class_counts": {
+        "plosive_vl": 149,
+        "flap": 47,
+        "zero": 86,
+        "plosive_vd": 51,
+        "fricative_vl": 42,
+        "nasal": 75,
+        "affricate_vl": 16,
+        "fricative_vd": 10,
+        "approximant": 10,
+        "choon": 2,
+        "sokuon": 14,
+        "hatsuon": 18
+      },
+      "consonant_ipa_counts": {
+        "k": 85,
+        "ɾ": 47,
+        "g": 20,
+        "t": 59,
+        "h": 8,
+        "s": 19,
+        "n": 36,
+        "tɕ": 10,
+        "m": 32,
+        "ɕ": 10,
+        "ʑ": 3,
+        "b": 14,
+        "ç": 2,
+        "ɲ": 7,
+        "j": 4,
+        "R": 2,
+        "ɸ": 3,
+        "d": 17,
+        "w": 6,
+        "Q": 14,
+        "N": 18,
+        "z": 7,
+        "ts": 6,
+        "p": 3,
+        "kj": 2
+      },
+      "bilabial_p_exclusive_lines": [
+        {
+          "line_id": "L07",
+          "p_count": 1
+        },
+        {
+          "line_id": "L13",
+          "p_count": 1
+        },
+        {
+          "line_id": "L27",
+          "p_count": 1
+        }
+      ],
+      "sokuon_lines": [
+        {
+          "line_id": "L04",
+          "sokuon_count": 1,
+          "density": 0.0455
+        },
+        {
+          "line_id": "L07",
+          "sokuon_count": 1,
+          "density": 0.0588
+        },
+        {
+          "line_id": "L09",
+          "sokuon_count": 1,
+          "density": 0.0667
+        },
+        {
+          "line_id": "L12",
+          "sokuon_count": 1,
+          "density": 0.0667
+        },
+        {
+          "line_id": "L13",
+          "sokuon_count": 1,
+          "density": 0.0556
+        },
+        {
+          "line_id": "L14",
+          "sokuon_count": 2,
+          "density": 0.25
+        },
+        {
+          "line_id": "L15",
+          "sokuon_count": 1,
+          "density": 0.125
+        },
+        {
+          "line_id": "L21",
+          "sokuon_count": 1,
+          "density": 0.0357
+        },
+        {
+          "line_id": "L26",
+          "sokuon_count": 1,
+          "density": 0.0667
+        },
+        {
+          "line_id": "L27",
+          "sokuon_count": 1,
+          "density": 0.0556
+        },
+        {
+          "line_id": "L28",
+          "sokuon_count": 2,
+          "density": 0.25
+        },
+        {
+          "line_id": "L29",
+          "sokuon_count": 1,
+          "density": 0.125
+        }
+      ],
+      "hatsuon_lines": [
+        {
+          "line_id": "L05",
+          "hatsuon_count": 3,
+          "density": 0.2143
+        },
+        {
+          "line_id": "L06",
+          "hatsuon_count": 1,
+          "density": 0.0667
+        },
+        {
+          "line_id": "L10",
+          "hatsuon_count": 1,
+          "density": 0.037
+        },
+        {
+          "line_id": "L12",
+          "hatsuon_count": 1,
+          "density": 0.0667
+        },
+        {
+          "line_id": "L13",
+          "hatsuon_count": 1,
+          "density": 0.0556
+        },
+        {
+          "line_id": "L17",
+          "hatsuon_count": 2,
+          "density": 0.25
+        },
+        {
+          "line_id": "L18",
+          "hatsuon_count": 2,
+          "density": 0.0645
+        },
+        {
+          "line_id": "L21",
+          "hatsuon_count": 2,
+          "density": 0.0714
+        },
+        {
+          "line_id": "L24",
+          "hatsuon_count": 1,
+          "density": 0.037
+        },
+        {
+          "line_id": "L26",
+          "hatsuon_count": 1,
+          "density": 0.0667
+        },
+        {
+          "line_id": "L27",
+          "hatsuon_count": 1,
+          "density": 0.0556
+        },
+        {
+          "line_id": "L31",
+          "hatsuon_count": 2,
+          "density": 0.25
+        }
+      ],
+      "rhyme_verifications": {
+        "L17_vs_L31_exact_vowel_skeleton_match": true,
+        "L17_L31_vowel_skeleton": "u-a-N-e-N-a-a-a",
+        "L01_bilateral_mora_symmetry": [
+          13,
+          13
+        ],
+        "L11_vs_L25_equal_mora_count": true,
+        "L14_to_L17_mora_pattern": [
+          8,
+          8,
+          9,
+          8
+        ],
+        "L28_to_L31_mora_pattern": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "velar_plosive_k_kj_g_total": 107,
+        "velar_plosive_pct_of_morae": 20.58,
+        "voiceless_plosive_k_t_p_pct_of_morae": 28.65,
+        "all_plosive_pct_of_morae": 38.46
+      }
+    },
+    "pronoun_distribution": {
+      "君": 2,
+      "自分": 1,
+      "僕": 1
+    },
+    "grammar_markers": {
+      "particle_ga_nominative": [
+        "L01",
+        "L05",
+        "L10",
+        "L11",
+        "L21",
+        "L22",
+        "L23",
+        "L24",
+        "L25"
+      ],
+      "particle_wa_topic": [
+        "L18"
+      ],
+      "particle_o_accusative_count": 17,
+      "explanatory_nda": [
+        "L10",
+        "L21",
+        "L24"
+      ],
+      "causal_kara_non_dakara": [
+        "L01"
+      ],
+      "causal_dakara": [
+        "L10",
+        "L24",
+        "L31"
+      ],
+      "adversative_nanoni": [
+        "L06"
+      ],
+      "reproach_kuseni": [
+        "L08"
+      ],
+      "concessive_datte": [
+        "L12",
+        "L26"
+      ],
+      "repetitive_bakari": [
+        "L02",
+        "L09"
+      ],
+      "interrogative_noka": [
+        "L20"
+      ],
+      "volitional_utaou": [
+        "L30"
+      ],
+      "taigendome_nominal_ending": [
+        "L17",
+        "L18",
+        "L19"
+      ]
+    },
+    "stanza_summary": [
+      {
+        "stanza": 1,
+        "lines": [
+          "L01"
+        ],
+        "line_count": 1,
+        "mora_counts": [
+          26
+        ],
+        "total_morae": 26,
+        "kanji_pct": 40.0,
+        "sokuon_count": 0,
+        "sokuon_density_pct": 0.0,
+        "hatsuon_count": 0,
+        "hatsuon_density_pct": 0.0,
+        "plosive_pct": 42.31
+      },
+      {
+        "stanza": 2,
+        "lines": [
+          "L02",
+          "L03",
+          "L04",
+          "L05",
+          "L06",
+          "L07"
+        ],
+        "line_count": 6,
+        "mora_counts": [
+          12,
+          16,
+          22,
+          14,
+          15,
+          17
+        ],
+        "total_morae": 96,
+        "kanji_pct": 33.33,
+        "sokuon_count": 2,
+        "sokuon_density_pct": 2.08,
+        "hatsuon_count": 4,
+        "hatsuon_density_pct": 4.17,
+        "plosive_pct": 29.17
+      },
+      {
+        "stanza": 3,
+        "lines": [
+          "L08",
+          "L09"
+        ],
+        "line_count": 2,
+        "mora_counts": [
+          14,
+          15
+        ],
+        "total_morae": 29,
+        "kanji_pct": 24.0,
+        "sokuon_count": 1,
+        "sokuon_density_pct": 3.45,
+        "hatsuon_count": 0,
+        "hatsuon_density_pct": 0.0,
+        "plosive_pct": 37.93
+      },
+      {
+        "stanza": 4,
+        "lines": [
+          "L10",
+          "L11"
+        ],
+        "line_count": 2,
+        "mora_counts": [
+          27,
+          23
+        ],
+        "total_morae": 50,
+        "kanji_pct": 34.21,
+        "sokuon_count": 0,
+        "sokuon_density_pct": 0.0,
+        "hatsuon_count": 1,
+        "hatsuon_density_pct": 2.0,
+        "plosive_pct": 42.0
+      },
+      {
+        "stanza": 5,
+        "lines": [
+          "L12",
+          "L13",
+          "L14",
+          "L15",
+          "L16",
+          "L17"
+        ],
+        "line_count": 6,
+        "mora_counts": [
+          15,
+          18,
+          8,
+          8,
+          9,
+          8
+        ],
+        "total_morae": 66,
+        "kanji_pct": 35.19,
+        "sokuon_count": 5,
+        "sokuon_density_pct": 7.58,
+        "hatsuon_count": 4,
+        "hatsuon_density_pct": 6.06,
+        "plosive_pct": 45.45
+      },
+      {
+        "stanza": 6,
+        "lines": [
+          "L18",
+          "L19"
+        ],
+        "line_count": 2,
+        "mora_counts": [
+          31,
+          24
+        ],
+        "total_morae": 55,
+        "kanji_pct": 38.64,
+        "sokuon_count": 0,
+        "sokuon_density_pct": 0.0,
+        "hatsuon_count": 2,
+        "hatsuon_density_pct": 3.64,
+        "plosive_pct": 29.09
+      },
+      {
+        "stanza": 7,
+        "lines": [
+          "L20",
+          "L21"
+        ],
+        "line_count": 2,
+        "mora_counts": [
+          29,
+          28
+        ],
+        "total_morae": 57,
+        "kanji_pct": 31.91,
+        "sokuon_count": 1,
+        "sokuon_density_pct": 1.75,
+        "hatsuon_count": 2,
+        "hatsuon_density_pct": 3.51,
+        "plosive_pct": 35.09
+      },
+      {
+        "stanza": 8,
+        "lines": [
+          "L22",
+          "L23"
+        ],
+        "line_count": 2,
+        "mora_counts": [
+          13,
+          13
+        ],
+        "total_morae": 26,
+        "kanji_pct": 50.0,
+        "sokuon_count": 0,
+        "sokuon_density_pct": 0.0,
+        "hatsuon_count": 0,
+        "hatsuon_density_pct": 0.0,
+        "plosive_pct": 46.15
+      },
+      {
+        "stanza": 9,
+        "lines": [
+          "L24",
+          "L25"
+        ],
+        "line_count": 2,
+        "mora_counts": [
+          27,
+          23
+        ],
+        "total_morae": 50,
+        "kanji_pct": 34.21,
+        "sokuon_count": 0,
+        "sokuon_density_pct": 0.0,
+        "hatsuon_count": 1,
+        "hatsuon_density_pct": 2.0,
+        "plosive_pct": 40.0
+      },
+      {
+        "stanza": 10,
+        "lines": [
+          "L26",
+          "L27"
+        ],
+        "line_count": 2,
+        "mora_counts": [
+          15,
+          18
+        ],
+        "total_morae": 33,
+        "kanji_pct": 25.93,
+        "sokuon_count": 2,
+        "sokuon_density_pct": 6.06,
+        "hatsuon_count": 2,
+        "hatsuon_density_pct": 6.06,
+        "plosive_pct": 54.55
+      },
+      {
+        "stanza": 11,
+        "lines": [
+          "L28",
+          "L29",
+          "L30",
+          "L31"
+        ],
+        "line_count": 4,
+        "mora_counts": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "total_morae": 32,
+        "kanji_pct": 29.63,
+        "sokuon_count": 3,
+        "sokuon_density_pct": 9.38,
+        "hatsuon_count": 2,
+        "hatsuon_density_pct": 6.25,
+        "plosive_pct": 40.62
+      }
+    ],
+    "content_lexicon_strata_types": {
+      "counts": {
+        "konshugo": 3,
+        "wago": 46,
+        "kango": 15,
+        "gairaigo": 1
+      },
+      "total_types": 65,
+      "pct": {
+        "konshugo": 4.62,
+        "wago": 70.77,
+        "kango": 23.08,
+        "gairaigo": 1.54
+      },
+      "by_stratum": {
+        "konshugo": [
+          "綺麗事",
+          "欲張る",
+          "本音"
+        ],
+        "wago": [
+          "吐く",
+          "口",
+          "君",
+          "事",
+          "苦しめる",
+          "同じ",
+          "日々",
+          "求める",
+          "寄り添い合う",
+          "ひしめき合う",
+          "奥",
+          "笑う",
+          "恨む",
+          "今",
+          "生き方",
+          "縛る",
+          "強がる",
+          "唇",
+          "噛む",
+          "分かる",
+          "素振り",
+          "嫌い",
+          "歌",
+          "歌う",
+          "諦める",
+          "顔",
+          "曇らせる",
+          "声",
+          "伝わる",
+          "言葉",
+          "紡ぐ",
+          "間違える",
+          "今日",
+          "転げ落ちる",
+          "朝",
+          "言う",
+          "嘲け笑う",
+          "言い返す",
+          "選ぶ",
+          "増す",
+          "痛み",
+          "張る",
+          "隠す",
+          "生きる",
+          "塗り重ねる",
+          "見える"
+        ],
+        "kango": [
+          "意味",
+          "散々",
+          "狡猾",
+          "自分",
+          "潔癖",
+          "思考",
+          "僕",
+          "完璧",
+          "不完全",
+          "日常",
+          "理想",
+          "虚勢",
+          "衝動",
+          "綺麗",
+          "本当"
+        ],
+        "gairaigo": [
+          "カラーフィルター"
+        ]
+      },
+      "note_zh": "混种语共 3 词（4.62%：重箱读混种名词 綺麗事/本音 + 混种语动词 欲張る；若将 自分なり 计为复合词位则达 4/65 = 6.15%）；「綺麗事」与「本音」为全曲唯二跨层重箱读混种名词。"
+    },
+    "audio_phrasing_metrics": {
+      "sample_rate": 48000,
+      "duration_sec": 226.46,
+      "estimated_bpm_autocorr_peak": 120,
+      "bpm_autocorr_grid": {
+        "116": {
+          "ac1": 0.6481,
+          "ac2": 0.5795
+        },
+        "117": {
+          "ac1": 0.7172,
+          "ac2": 0.6511
+        },
+        "118": {
+          "ac1": 0.7172,
+          "ac2": 0.6511
+        },
+        "119": {
+          "ac1": 0.7446,
+          "ac2": 0.7188
+        },
+        "120": {
+          "ac1": 0.7446,
+          "ac2": 0.7433
+        },
+        "121": {
+          "ac1": 0.7446,
+          "ac2": 0.7047
+        },
+        "122": {
+          "ac1": 0.7123,
+          "ac2": 0.7047
+        },
+        "123": {
+          "ac1": 0.7123,
+          "ac2": 0.6299
+        },
+        "124": {
+          "ac1": 0.7123,
+          "ac2": 0.5609
+        }
+      },
+      "intro_L01_voiced_segments": [
+        {
+          "start": 0.871,
+          "end": 1.683,
+          "dur": 0.813
+        },
+        {
+          "start": 1.707,
+          "end": 1.811,
+          "dur": 0.104
+        },
+        {
+          "start": 1.846,
+          "end": 2.694,
+          "dur": 0.848
+        },
+        {
+          "start": 2.717,
+          "end": 2.868,
+          "dur": 0.151
+        },
+        {
+          "start": 2.961,
+          "end": 3.181,
+          "dur": 0.221
+        },
+        {
+          "start": 3.204,
+          "end": 3.286,
+          "dur": 0.081
+        },
+        {
+          "start": 3.344,
+          "end": 3.622,
+          "dur": 0.279
+        },
+        {
+          "start": 3.704,
+          "end": 4.18,
+          "dur": 0.476
+        },
+        {
+          "start": 4.493,
+          "end": 4.911,
+          "dur": 0.418
+        },
+        {
+          "start": 4.992,
+          "end": 5.19,
+          "dur": 0.197
+        }
+      ],
+      "intro_L01_internal_gaps_ge_80ms": [
+        {
+          "from": 2.868,
+          "to": 2.961,
+          "gap_sec": 0.093
+        },
+        {
+          "from": 3.622,
+          "to": 3.704,
+          "gap_sec": 0.082
+        },
+        {
+          "from": 4.18,
+          "to": 4.493,
+          "gap_sec": 0.313
+        },
+        {
+          "from": 4.911,
+          "to": 4.992,
+          "gap_sec": 0.081
+        }
+      ],
+      "speech_rate_estimates_morae_per_sec": {
+        "L01_intro_26m_in_4.04s": 6.44,
+        "L22_drop_13m_in_3.20s": 4.06,
+        "L23_drop_13m_in_3.20s": 4.06,
+        "L31_outro_8m_in_2.05s": 3.9
+      },
+      "sections": [
+        {
+          "section": "Intro_breath_intake",
+          "t0": 0.3,
+          "t1": 0.7,
+          "mid_v_db": -38.74,
+          "mid_hi_db": -43.14,
+          "ms_ratio": 42.85
+        },
+        {
+          "section": "Intro_L01_solo_vocal",
+          "t0": 0.85,
+          "t1": 4.91,
+          "mid_v_db": -14.99,
+          "mid_hi_db": -29.57,
+          "ms_ratio": 12.07
+        },
+        {
+          "section": "Instrumental_intro",
+          "t0": 5.0,
+          "t1": 18.0,
+          "mid_v_db": -15.08,
+          "mid_hi_db": -22.7,
+          "ms_ratio": 2.18
+        },
+        {
+          "section": "Verse1_S02",
+          "t0": 18.0,
+          "t1": 48.0,
+          "mid_v_db": -15.84,
+          "mid_hi_db": -25.87,
+          "ms_ratio": 4.58
+        },
+        {
+          "section": "PreChorus_S03",
+          "t0": 49.0,
+          "t1": 65.0,
+          "mid_v_db": -15.96,
+          "mid_hi_db": -26.07,
+          "ms_ratio": 3.5
+        },
+        {
+          "section": "Chorus1_PostChorus1_S04_S05",
+          "t0": 65.0,
+          "t1": 99.0,
+          "mid_v_db": -13.38,
+          "mid_hi_db": -22.77,
+          "ms_ratio": 2.0
+        },
+        {
+          "section": "Interlude",
+          "t0": 99.0,
+          "t1": 107.0,
+          "mid_v_db": -16.04,
+          "mid_hi_db": -23.08,
+          "ms_ratio": 1.82
+        },
+        {
+          "section": "Verse2_Bridge_S06_S07",
+          "t0": 108.0,
+          "t1": 140.0,
+          "mid_v_db": -14.13,
+          "mid_hi_db": -23.44,
+          "ms_ratio": 2.26
+        },
+        {
+          "section": "Guitar_Solo",
+          "t0": 140.0,
+          "t1": 159.75,
+          "mid_v_db": -16.3,
+          "mid_hi_db": -22.53,
+          "ms_ratio": 2.13
+        },
+        {
+          "section": "DropRefrain_L22_vocal",
+          "t0": 160.0,
+          "t1": 163.2,
+          "mid_v_db": -16.38,
+          "mid_hi_db": -30.14,
+          "ms_ratio": 9.08
+        },
+        {
+          "section": "DropRefrain_syntactic_vacuum_L22_to_L23",
+          "t0": 163.25,
+          "t1": 167.75,
+          "mid_v_db": -26.97,
+          "mid_hi_db": -39.73,
+          "ms_ratio": 3.8
+        },
+        {
+          "section": "DropRefrain_L23_vocal",
+          "t0": 168.0,
+          "t1": 171.2,
+          "mid_v_db": -15.84,
+          "mid_hi_db": -27.86,
+          "ms_ratio": 7.73
+        },
+        {
+          "section": "DropRefrain_tension_bridge",
+          "t0": 171.25,
+          "t1": 176.0,
+          "mid_v_db": -18.07,
+          "mid_hi_db": -25.39,
+          "ms_ratio": 1.84
+        },
+        {
+          "section": "FinalChorus_S09_S10_S11_pre_break",
+          "t0": 176.0,
+          "t1": 207.0,
+          "mid_v_db": -13.42,
+          "mid_hi_db": -22.53,
+          "ms_ratio": 1.95
+        },
+        {
+          "section": "Outro_L30_to_L31_dramatic_break",
+          "t0": 207.15,
+          "t1": 207.65,
+          "mid_v_db": -28.26,
+          "mid_hi_db": -40.38,
+          "ms_ratio": 1.04
+        },
+        {
+          "section": "Outro_L31_fukanzen_part",
+          "t0": 207.9,
+          "t1": 208.48,
+          "mid_v_db": -13.71,
+          "mid_hi_db": -30.01,
+          "ms_ratio": 4.38
+        },
+        {
+          "section": "Outro_L31_internal_hiatus",
+          "t0": 208.5,
+          "t1": 208.69,
+          "mid_v_db": -21.5,
+          "mid_hi_db": -25.15,
+          "ms_ratio": 2.38
+        },
+        {
+          "section": "Outro_L31_dakara_part",
+          "t0": 208.7,
+          "t1": 209.95,
+          "mid_v_db": -12.72,
+          "mid_hi_db": -23.41,
+          "ms_ratio": 4.21
+        },
+        {
+          "section": "Instrumental_outro",
+          "t0": 210.0,
+          "t1": 222.5,
+          "mid_v_db": -16.2,
+          "mid_hi_db": -23.01,
+          "ms_ratio": 1.72
+        }
+      ],
+      "cross_group_reconciliation_notes": {
+        "PreChorus_to_Chorus1_downbeat_sec": 65.0,
+        "PreChorus_1bar_band_hit_sec": 63.0,
+        "L30_to_L31_break_tri_calibration": {
+          "core_deepest_floor_sec_Group_B": "0.50s (207.15–207.65s)",
+          "full_mix_threshold_sec_Group_G": "0.62s (207.11–207.72s, interrupted by soft 240–260 Hz pickup at 207.75s)",
+          "pure_vocal_band_300_3500Hz_sec_Group_Z": "0.85s (207.10–207.95s, continuous vocal silence until L31 onset)"
+        }
+      }
+    }
+  },
+  "translation_nuances": [
+    {
+      "source_jp": "綺麗事（L01, L10, L22–24）× 綺麗なままで（L20）",
+      "chinese_options": {
+        "literal": "漂亮话 / 冠冕堂皇的话 × 保持干净/漂亮的样子",
+        "contextual": "场面话、体面的废话、粉饰太平的说辞 × 保持体面无瑕/不沾泥泞地活着",
+        "literary": "光鲜辞令 / 净美空谈 × 纤尘不染地苟活"
+      },
+      "lost_nuances": "中文若译「漂亮话/场面话」，会瞬间斩断它与 L20「綺麗なままで」及 L07「潔癖」的同根视觉—洁净关联（日语『綺麗』兼具审美漂亮与卫生洁净双义）；此外『綺麗事』的『事』与 L01/11/25 汉字『君の事／僕の事』的视觉牵连在中文中完全不可见，且 L10『きれい↔きらい』一音之差的音韵双关亦无法直译保留。",
+      "strategy": "建议保留核心词「漂亮话」或「净美空谈」作标题/主线，并在 L20 通过同词根呼应（如「一尘不染的漂亮模样」「干干净净地活下去」）重建与表题的回响。"
+    },
+    {
+      "source_jp": "その口が（L01, L10, L22–24）",
+      "chinese_options": {
+        "literal": "那张嘴",
+        "contextual": "那张吐出漂亮话的嘴（可指你，亦可指我自己）",
+        "literary": "那张口（疏离化、客体化的发声器官）"
+      },
+      "lost_nuances": "日语中称指示词『その』兼有指代听话人领域与将自身器官客体化疏离的双重语用潜能（星街本人明证兼指自己与他者）；中文若译成「你那张嘴」会强行锁死为指责他人，译成「我这张嘴」又抹去对现实劝退者的反击，极易丢失双刃自指性。",
+      "strategy": "严禁擅自补入人称定语「你/我」，保留中性疏离的「那张嘴」，让上下文与听者自行体验自他重叠的刺痛。"
+    },
+    {
+      "source_jp": "〜のに（L06：今、自分なりの生き方なのに）",
+      "chinese_options": {
+        "literal": "明明现在已经是我自己的活法了，却……",
+        "contextual": "如今这明明已是属于我自己的生存之道，偏偏……",
+        "literary": "明明如今已化作我独有的活法，却仍……"
+      },
+      "lost_nuances": "日语『なのに』内置强烈的不甘、意外与未竟遗憾，且与前文跨行主语『狡猾さが』及后文无定动词中止『縛られたままで』构成三行悬置句。中文若译成平淡的「虽然……但是……」，会大幅削弱主体被自身洁癖困住的憋屈与自我撕裂感。",
+      "strategy": "宜用「明明……却仍……」并保持 L07 结尾的未完成状态感（避免强行补出圆满结句）。"
+    },
+    {
+      "source_jp": "〜くせに（L08：強がるくせに唇を噛む）",
+      "chinese_options": {
+        "literal": "明明逞强却咬着嘴唇",
+        "contextual": "偏爱逞强，背地里却死死咬住嘴唇",
+        "literary": "空作强颜，反咬紧双唇"
+      },
+      "lost_nuances": "『くせに』比『のに』更具苛责、不屑与带刺的自嘲语气（近似中文「亏你还……」「偏要……却……」）；『強がる』的接尾词『〜がる』标示外显的装腔作势而非真强。若仅译作「虽然逞强但咬嘴唇」，会完全抹平『くせに』的尖刻刺痛感。",
+      "strategy": "采用「明明硬要逞强，偏偏咬紧嘴唇」或「偏要装作坚强，却暗自咬破嘴唇」以传递自嘲苛责。"
+    },
+    {
+      "source_jp": "〜てばかり（L02, L09：同じことばかり / 素振りをしてばかり）",
+      "chinese_options": {
+        "literal": "尽是同样的事 / 光是装作不懂的样子",
+        "contextual": "周而复始一成不变的日子 / 一味装出一副一无所知的模样",
+        "literary": "唯余雷同的日复一日 / 徒然反复着佯装不知的姿态"
+      },
+      "lost_nuances": "『ばかり』在日语中不仅是数量上的「只有」，更在『〜てばかり』结构中负载强烈的厌倦、贬斥与循环困锁感（停滞不前的负向评估）。译作「只是……」会显得过于中性。",
+      "strategy": "使用「尽是……」「一味……」「反反复复只会……」传达负面停滞的压迫感。"
+    },
+    {
+      "source_jp": "歌を歌うんだ（L10, L24）vs それでも歌おう（L30）",
+      "chinese_options": {
+        "literal": "所以我才唱歌呀 vs 即使如此也要唱吧",
+        "contextual": "正因厌恶，所以我才要放声歌唱 vs 即便如此，还是唱下去吧",
+        "literary": "故我唯以歌咏作答 vs 纵然如此，且引吭高歌"
+      },
+      "lost_nuances": "①『歌を歌う』是刻意叠用的同源宾语（figura etymologica），强调「只为歌唱而歌唱」的纯粹自律性，中文直译「唱着歌」往往流于平庸口语；②句末『んだ』带强烈的解释辩白与胸口憋闷的宣泄感；③L30『歌おう』为全曲唯一意志形，同时涵盖第一人称自我决断（「我要唱」）与向听众发出的温和邀约（「让我们唱吧」），中文单选「我要唱」或「一起唱吧」都会损失其一端。",
+      "strategy": "L10/24 可译「所以我才要这样唱歌啊 / 所以我才选择唱歌」，L30 可译「即便如此，还是唱下去吧」（兼含自勉与邀约）。"
+    },
+    {
+      "source_jp": "僕の事を曇らせる（L11）× カラーフィルター（L04）× 塗り重ねて（L21）",
+      "chinese_options": {
+        "literal": "让我变得阴沉/蒙上阴霾 × 彩色滤镜 × 层层涂抹覆盖",
+        "contextual": "让我的心镜蒙上雾气 × 挤挤挨挨的彩色滤镜 × 将放弃一层层厚涂叠加",
+        "literary": "令我眉宇/心景生翳 × 摩肩接踵的色片滤镜 × 重重覆涂着妥协与放弃"
+      },
+      "lost_nuances": "『曇らせる』兼有天空阴云、镜面起雾、神色黯淡三重语义，与 L04 光学滤镜及 L21『塗り重ねて→見えなくなってしまう』构成严密的「光学—透光—失明」隐喻链。中文若将 L11 意译为「让我难过/郁闷」，会彻底切断它与光学视觉遮蔽场的呼应。",
+      "strategy": "务必保留视觉/光影/雾翳意象（「让我蒙上阴霾/令我眼中生雾」），使其与「彩色滤镜」「层层覆涂」「再也看不见『真实』」形成贯穿全曲的视觉隐喻闭环。"
+    },
+    {
+      "source_jp": "〜てたいのか（L20：綺麗なままで生きてたいのか）",
+      "chinese_options": {
+        "literal": "就想干干净净地活下去吗",
+        "contextual": "难道就只想维持着体面无瑕的样子苟活下去吗",
+        "literary": "莫非妄想纤尘不染地偷生吗"
+      },
+      "lost_nuances": "『生きていたいのか』缩约为口语い抜き『生きてたいのか』，配合全曲唯一的句末疑问『のか』，呈现急促、粗粝、近乎揪住自己衣领般的质问语气。若译作优雅平稳的反问句，会丢失口语缩约带来的焦躁感与呼吸压迫。",
+      "strategy": "用短促尖锐的口语反诘（「难道就只想这样干干净净地活下去吗？」）并保留质问的冲击力。"
+    },
+    {
+      "source_jp": "「本当」が見えなくなってしまうんだ（L21）",
+      "chinese_options": {
+        "literal": "会变得看不见「真实」的啊",
+        "contextual": "「真实」终将彻底从眼前消失不见啊",
+        "literary": "那份「真」便会无可挽回地隐没无踪"
+      },
+      "lost_nuances": "句尾叠合四层语法算子：自发可能『見える』＋否定『ない』＋状态变化『くなる』＋不可逆遗憾体『てしまう』＋切迫吐露『んだ』。普通中文译「就看不见真实了」极易丢失『てしまう』那种一旦发生便覆水难收的痛惜与恐慌，且往往擅自删去『「本当」』外侧极具认识论留保意味的引号。",
+      "strategy": "必须保留引号「真实」/「本真」，并以「终究会彻底看不见……啊 / 无可挽回地迷失」补足『てしまうんだ』的不可逆痛感。"
+    },
+    {
+      "source_jp": "不完全な朝（L17）vs 不完全だから（L31）",
+      "chinese_options": {
+        "literal": "不完整的清晨 vs 因为不完整",
+        "contextual": "残缺不全的清晨 vs 正因为我们本就不完美",
+        "literary": "未竟残缺之晨 vs 唯其残缺未竟"
+      },
+      "lost_nuances": "日语原文中 L17 与 L31 共享 100% 完全一致的 8 拍元音骨架（u-a-N-e-N-a-a-a），且 L31 是倒置于 L30『それでも歌おう』之后的决绝因果句（经 断奏（核心底噪 0.50s / 全混音 0.62s / 纯人声带 0.85s）与 0.19 秒『不完全｜だから』内部切分后砸下）。中文若将 L30–L31 顺译为「正因为不完美，所以即便如此也要唱」，会彻底摧毁日语倒装句先行动、后揭晓存在论根基的震撼力，也无法复现 L17/L31 的同音镜像。",
+      "strategy": "绝对严禁调整 L30–L31 语序！必须保持「即便如此，仍要歌唱 / 正因为不完美」的倒装结构，并确保 L17 与 L31 对『不完全』使用完全相同的中文词（如统一用「不完美」或「残缺」），以在视觉与听觉上保留首尾价值翻转的对照。"
+    },
+    {
+      "source_jp": "「理想なんて」と嘲け笑う声 / 言い返す言葉も選べずに（L18–19）",
+      "chinese_options": {
+        "literal": "嘲笑着「什么理想啊」的声音 / 连反驳的话语也无从挑选",
+        "contextual": "嗤笑着「谈什么理想」的冷言 / 找不到一句足以回击的言辞",
+        "literary": "哂笑「何谈理想」的噪响 / 失语于无辞可辩之际"
+      },
+      "lost_nuances": "①『なんて』带有居高临下的轻蔑矮化；②送假名『嘲け笑う』强制 6 拍训读，比『嘲笑』更具咬牙切齿的刺耳听感；③『選べずに』使用硬质文语否定『ずに』＋可能态『選べ』，指不是不想反驳，而是内心在无数词句间冻僵失语；④L18『声』与 L19『痛み』连续体言止め的冰冷悬停感在中文补出谓语后极易被稀释。",
+      "strategy": "保留「谈什么理想」的引号与轻蔑感，并以名词化收束（「……的嗤笑声」「……只余不断蔓延的痛楚」）保留体言止め的冷峻定格。"
+    },
+    {
+      "source_jp": "ずっと欲張って（L14）→ きっと間違えて（L15）→ 転げ落ちる（L16）",
+      "chinese_options": {
+        "literal": "一直贪心 / 一定会犯错 / 今天也滚落下去",
+        "contextual": "一味贪求不止 / 注定一错再错 / 今天又狼狈跌落",
+        "literary": "恒常贪求 / 必然谬误 / 今日复坠落滚翻"
+      },
+      "lost_nuances": "原文以双重促音『ずっと欲張って』『きっと間違えて』制造窒息般的急促顿挫，再借 L16 唯一的 9 拍破调『今日も転げ落ちる』以音拍「多出一拍」模拟失足滚落。中文翻译极易把 L14–15 译得过于舒缓，也常把动态惨烈的复合动词『転げ落ちる』弱化为平淡的「跌倒/坠落」。",
+      "strategy": "选用短促有力的四字格或紧促节拍（「一味贪求 / 注定犯错 / 今天依旧狼狈滚落」），保留连用加速与重力失控感。"
+    }
+  ],
+  "evidence_ledger": [
+    {
+      "id": "C01",
+      "claim": "L10（「綺麗事を吐く〜歌を歌うんだ」）是全曲歌词与旋律同时诞生的「原初种子句」，并衍生出 L01/L11/L22–25 的句法矩阵；「綺麗事」与「その口」兼指他者的劝退说辞与话者自身的激励言辞。",
+      "factual_grade": "F1（直接文本与一手文献核验）",
+      "intent_grade": "I1（一手本人明证：Billboard JAPAN、PARCO SUISEI ARCHIVES、PASH! PLUS 福岡MC 三重交叉印证）",
+      "competing_explanations": "歌词终稿是在与 TAKU INOUE 反复往返制作中逐步扩展完成的，不排除除 L10 之外的部分段落受编曲氛围与截稿期紧迫影响而即兴定型。",
+      "falsifying_evidence": "若未来公开早期未采用 Demo 手稿显示 L01 或其他乐句早于 L10 诞生，或作者明确否认 L01/L25 与 L10 的自指双义性，则需修正该推导链。"
+    },
+    {
+      "id": "C02",
+      "claim": "格助词系统呈现极端不对称：主格「が」9次高密度聚光，而主题助词「は」全曲仅1次（L18「日常には」）；人称代词极度稀缺（「君」2/「僕」1/「自分」1/「私」0），且「君」「僕」从未担任主语，仅以受事宾语「〜の事を」出现。",
+      "factual_grade": "F1（Python 脚本对 Uta-Net 366918 核验本全量计数实证）",
+      "intent_grade": "I3（文本内隐推论；作者未在已知专访中讨论助词或零主语策略）",
+      "competing_explanations": "J-POP 抒情/摇滚歌词普遍倾向省略第一人称主语以增强听众代入感并节省音拍，因此低「は」率与零主语可能是母语作词直觉与旋律节拍约束共同作用的结果，未必出自有意识的语法学设计。",
+      "falsifying_evidence": "若在星街すいせい其他自词作品（如『GHOST』等）语料库对比中发现同类「は」稀缺度仅为常态而非本作特异，则需将其归类为个人通用语体习惯而非本作专属修辞。"
+    },
+    {
+      "id": "C03",
+      "claim": "L01（口→君を苦しめる）、L11（顔→僕を曇らせる）、L25（顔→君を苦しめる）构成精确的等拍交错重组（Chiasmus），且「曇らせる」与「苦しめる」为 5 拍 ku-…-eru 音韵双子，在终段揭露「諦め」即自我加害。",
+      "factual_grade": "F1（逐拍逐字结构同构实证：L11 与 L25 均严格为 12+11=23 拍）",
+      "intent_grade": "I2（词曲一体创作流程间接佐证；且与作者「不要放弃」主题明言高度吻合，但无针对该行改写的直接自述）",
+      "competing_explanations": "副歌二段常采用微调末尾动词避免机械重复的流行歌常规写法，L25 回收 L01 动词「苦しめる」也可能是出于顺口与首尾呼应的直觉，而非刻意运用修辞学上的交错法。",
+      "falsifying_evidence": "若官方歌词本或词曲草稿表明 L25 原本仅为 L11 的同词重复、后因押韵或编曲总监建议临时改动，则其语义深意仍属文本有效结构，但作者意图等级需下调。"
+    },
+    {
+      "id": "C04",
+      "claim": "全曲 520 拍中无声双唇破裂音 /p/ 仅出现 3 次，100% 独占于「潔癖」（L07）与「完璧」（L13, L27）两个完美主义/洁癖强迫汉词；同时 L17（「不完全な朝」）与 L31（「不完全だから」）拥有 100% 完全一致的元音骨架 u-a-N-e-N-a-a-a，并将 S05 的 8-8-9-8 破调转落修正为 S11 的 8-8-8-8 意志收束。",
+      "factual_grade": "F1（scripts/group_B_phonetics_stats.py 确定性音韵切分实证）",
+      "intent_grade": "I3（/p/ 独占为无直接自述的文本统计发现）；I2（L17→L31 同拍同韵替换受同一终结旋律乐句强约束，属词曲一体必然耦合）",
+      "competing_explanations": "①现代日语词汇中 /p/ 本身频度极低（多见于促音/拨音后的汉词连浊半浊音化及外来语），仅有少量汉词触发 /p/ 具有统计学偶然基底；②L17 与 L31 共享完全相同的结尾旋律，故 8 拍定长与开口元音 -a-a-a 收尾高度受歌唱发声舒适度（高音/收尾偏好开口 /a/）驱动。",
+      "falsifying_evidence": "若现场演唱或官方谱面显示 L16/L30 在歌唱时均做压缩等拍处理而非 9 vs 8 拍差异，或对比基准 J-POP 语料发现同长度歌词中 /p/ 同样常集中于 1–2 个汉词，则应调降其修辞独特性权重。"
+    },
+    {
+      "id": "C05",
+      "claim": "表记系统构成精微的视觉异化矩阵：全曲唯一片假名外来语「カラーフィルター」（1.90%）、唯一双钩括号「理想なんて」（直接引用嘲讽）与「本当」（认识论留保）、唯一逗号「今、」（跨行时间转折）以及汉字「事」（綺麗事／君の事／僕の事）与平假名「こと」（同じこと）的区分。",
+      "factual_grade": "F1（基于 Uta-Net 366918 逐字核验本的字符级审计实证）",
+      "intent_grade": "I3（需区分作词者原稿意图与唱片公司/Uta-Net 校对排版规范；MV 字幕手写体由星街本人担任『書き文字』可作交叉旁证但本组未逐帧读取 MV 文本）",
+      "competing_explanations": "①「カラーフィルター」在现代日语中缺乏自然对等的和语/汉语词（「色眼鏡」语义过窄），属词汇刚需；②「今、」与全角空格混用常见于日本歌词库录入或专辑歌词册编辑统一体例；③「嘲け笑う」送假名可能是输入法候选项自然带入。",
+      "falsifying_evidence": "若比对『新星目録』实体 CD 歌词本及 MV 中星街本人『書き文字』发现「今、」无逗号、钩括号缺失或「君の事」写作平假名「きみのこと」，则上述表记结论须按实体原稿修订。"
+    },
+    {
+      "id": "C06",
+      "claim": "录音室母带（topic_studio_48k_24bit.wav，120 BPM）在关键句法节点呈现高度同步的声学物化：0.30–0.70s 独唱前吸气声、L22→L23 主格「が」断裂后的 4.50 秒低能量真空（163.25–167.75s, -26.97 dB）、以及 L30→L31 间的 L30→L31 断奏（核心底噪 0.50s / 全混音 0.62s / 纯人声带 0.85s 三口径对应）与「不完全｜だから」0.19 秒内部休止。",
+      "factual_grade": "F1（48kHz WAV Mid/Side 声带频段能量与 pyin 基频实测数据）",
+      "intent_grade": "I2（星街作曲与 TAKU INOUE 编曲『二人三脚』协作的录音室成品实证，但具体休止毫秒数属编曲/混音协同决策而非单方面作词意图）",
+      "competing_explanations": "落ちサビ前（Drop-Refrain）抽空乐器制造 2 小节留白、以及全曲末句前全乐队 Break 均是现代 J-Rock / Anime-Pop 编曲（尤其 TAKU INOUE 风格）的高频戏剧手法，声学效果是编曲戏剧性与句法悬置的共振，而非单纯由语法单向决定。",
+      "falsifying_evidence": "若获取纯人声分轨（Vocal Stem）后发现 163.25–167.75s 存在被混响掩蔽的微弱和声，或 208.50–208.69s 凹陷仅对应无声塞音 /d/ 闭塞而非有意休止，则须微调对应声学解释粒度。"
+    },
+    {
+      "id": "C07",
+      "claim": "「吐く（排泄式廉价伪善）→ 紡ぐ（完美主义自缚工艺）→ 歌う（超越真伪判断的全身共振）」构成歌词深层的三元言语行为伦理架构。",
+      "factual_grade": "F2（基于日语词汇学、语用学与言语行为理论的文本结构分析）",
+      "intent_grade": "I1（『吐く↔歌う』二元对立获作者多篇专访明证）／ I3（『紡ぐ』作为完美主义中间陷阱的三元体系化属批评阐释）",
+      "competing_explanations": "在当代日语流行歌词中，「言葉を紡ぐ」已是高度习语化的高频抒情搭配（cliché/定型句），作词者选用「紡ぐ」可能仅出于自然表达「好好写词/好好表达」的日常语感，未必有意构建与「吐く」「歌う」平行的三元言语哲学。",
+      "falsifying_evidence": "若作者明确表示 L13「言葉を紡ぎたくて」指向的就是作曲/歌唱本身而非与「歌う」相对的言语困境，则「紡ぐ」与「歌う」的张力需重新校准为同向递进而非对立扬弃。"
+    }
+  ]
+}

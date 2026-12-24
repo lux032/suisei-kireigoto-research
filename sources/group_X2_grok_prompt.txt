@@ -1,0 +1,49 @@
+你是「星街すいせい《綺麗事》跨学科深度研究计划」的 **Group X2：原生 Grok CLI（grok-4.7）X/Twitter 深度历史考古特派员**。
+
+【工作目录与输出文件】
+- 工作目录：`./`（`suisei-kireigoto-research/`）
+- 独立研究报告写入：`reports/group_X2_native_grok_twitter_archaeology.md`
+- 结构化数据写入：`data/group_X2_tweets.json`（务必用 Python 校验为合法 UTF-8 JSON）
+- 认识论隔离铁律：严禁读取 `reports/group_*.md` 或 `data/group_*.json`（包括此前的 Cursor 版 `group_X_*`）。仅可参考 `sources/parsed/mv_VPhLXeU25KA_meta.json` 中的官方制作人员名单。
+
+【最高伦理与零虚构铁律】
+1. 充分调用你独有的**原生 X / Twitter 检索工具**，覆盖 **2018 年至 2026 年 12 月 24 日**！
+2. 严禁虚构、拼凑或脑补任何 URL、Status ID、作者、日期或已删除推文！每一条进入 `verified_tweets[]` 的推文必须来自你原生 X 搜索真实返回的帖文（强烈建议对关键推文同时用 `curl -s https://api.fxtwitter.com/status/{id}` 复核确认 200）。
+3. 严禁调查、猜测或泄露任何未公开现实私人身份或现实网友身份，仅限公开艺术家身份与公开发表推文。
+4. 查不到的内容诚实写入 `unverified_or_not_found[]`，绝不假装穷尽。
+
+【四大核心 X 考古战区（尽量挖深、挖全、跨 2018–2026 全周期）】
+1. **星街すいせい本人公开账号（`@suisei_hosimati`、`@suisei_submati`）**：
+   - **A. 《綺麗事》全周期一手帖（2024.12–2026.12）**：首次宣布自己作词作曲、鼻歌/截稿期吐槽、福冈首演感言、2025-01-22 专辑发售、武道馆演唱、2025-05-19 CloverWorks MV 公开与感想、SUISEI ARCHIVES 观展与手写留言、2025-10-01 TikTok ライブステージで歌ってみた、2026 REBOOT / 8周年不插电 / Arena Tour 提及《綺麗事》的真实推文。
+   - **B. 2018–2026 核心价值观与关键词历史考古**：在 `@suisei_hosimati` 与 `@suisei_submati` 上逐组检索以下日语关键词及其自然变体：
+     `綺麗事` / `作詞` / `作曲` / `鼻歌` / `諦める` / `諦めない` / `理想` / `本音` / `完璧` / `不完全` / `大人` / `子供心` / `童心` / `年齢` / `夢` / `努力` / `才能` / `悔しい` / `歌う理由` / `上京` / `インターネット` / `遊園地` / `ジェットコースター`
+     （尤其注重挖掘 2018–2023 年早年关于互联网、地方/上京、努力与才能、不甘、完美主义、童心/游乐园、不要放弃的一手推文！）
+2. **音乐制作团队（TAKU INOUE 与全实录乐手/混音师）**：
+   - `@ino_tac`（TAKU INOUE）：关于《綺麗事》编曲、鼻歌合作、星街首次作曲、《新星目録》的任何推文与转发回复。
+   - 後藤貴徳（Guitar Solo）、永山ひろなお（Piano）、西浦謙助（Drums）、吉井雅之（Aobadai Studio Mix）、柴晃宏（TEMAS Mastering）关于参与《綺麗事》的担当帖文与幕后细节。
+3. **CloverWorks MV 团队与 SUISEI ARCHIVES 官方/工作人员**：
+   - 监督 加藤誠、人设作监 安野将人（`@atasom` 含三面图/设定图/感言）、舞台衣装 高瀬丸、美术监督 林書揚、色彩設計 中島和子、动画制片 福島祐一、撮影 伊藤誠将/佐久間悠也、音响効果 八十正太、CloverWorks 官方（`@CloverWorks`、`@CLW_Sakuga` 原画/动画系列）、参与原画师/背景师。
+   - PARCO 官方（`@parco_art`、`@parco_ikebukuro`、`@ngparco_gallery`）、`@hololivetv`、`@hololive_event` 关于 SUISEI ARCHIVES、KIREIGOTO THEATER 与《綺麗事》的官方帖文。
+4. **深度听众分析、音乐人/业界评价与争议帖**：
+   - 检索日语母语者、音乐制作人、歌手、动画从业者或资深星詠み关于《綺麗事》歌词（`僕`/`君`/`その口`）、编曲、MV 分镜/彩蛋、以及对歌曲价值观的不同解读或批评性讨论的优质 X 帖文（标注原始 URL、Status ID、上下文与争议点）。
+
+【数据 Schema 要求（`data/group_X2_tweets.json`）】
+JSON 顶层含 `meta`、`counts`、`verified_tweets[]`、`unverified_or_not_found[]`、`key_findings[]`、`controversies_and_counterexamples[]`。
+每条 `verified_tweets[]` 元素必须包含：
+- `status_id`（字符串，精确数字 ID）
+- `url`（`https://x.com/{handle}/status/{status_id}`）
+- `author_handle`
+- `author_name`
+- `author_role`（如 artist / arranger / musician / mv_staff / official / community_analyst）
+- `category`（`suisei_kireigoto` / `suisei_values_2018_2026` / `music_staff` / `mv_and_exhibition_staff` / `community_analysis`）
+- `date_jst`（YYYY-MM-DD HH:MM JST 或 ISO UTC）
+- `text_jp`（核验原推日文正文）
+- `context_zh`（中文语境说明与精译要点）
+- `relevance`（与本研究具体命题/研究组的关联）
+- `fact_grade`（S/A/B/C/D）与 `intent_grade`（S/A/B/C/D）
+- `fxtwitter_checked`（true/false）
+
+【报告要求（`reports/group_X2_native_grok_twitter_archaeology.md`）】
+包含：摘要、检索方法与核验统计、四大战区按时序与主题归档的完整一手推文与语境分析、2018–2026 价值观推文纵深脉络、未核实与检索无果记录、反例与争议、适合可视化的数据建议。
+
+请尽可能扎实、全面地使用原生 X 搜索工具完成本次深度考古，写入上述两个文件并验证 JSON 合法后结束。

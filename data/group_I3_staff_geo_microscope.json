@@ -1,0 +1,1353 @@
+{
+  "meta": {
+    "group": "Group I3",
+    "title": "CloverWorks《綺麗事》MV：职员表全链剖析、光が丘空间圣地地理考证 & 1080p 视觉显微镜 16 组微距取证",
+    "subject": "星街すいせい《綺麗事》Official MV (YouTube ID: VPhLXeU25KA, 1920x1080, 23.976fps, 7095 frames, 295.92s)",
+    "verification_date_utc": "2026-12-24",
+    "frame_resolution": [
+      1920,
+      1080
+    ],
+    "path_policy": "All file paths strictly relative to project root; zero host absolute paths.",
+    "credits_summary": {
+      "total_cards": 7,
+      "total_role_rows": 51,
+      "unique_individuals_count": 79,
+      "unique_studios_and_orgs_listed_as_entries": 19,
+      "cloverworks_inhouse_key_animators_count": 9,
+      "cloverworks_inhouse_inbetweeners_count": 25,
+      "character_variants_card_vs_youtube_desc": [
+        {
+          "card_3_ocr": "高木悠平",
+          "youtube_desc": "髙木悠平"
+        },
+        {
+          "card_3_ocr": "牛崎伶菜",
+          "youtube_desc": "牛﨑伶菜"
+        },
+        {
+          "card_1_ocr": "「綺麗事」／星街すいせい（顶栏统领）",
+          "youtube_desc": "显式单列「Vocal：星街すいせい」"
+        }
+      ]
+    }
+  },
+  "credits_7cards": [
+    {
+      "card_no": 1,
+      "timecode_range": "04:35.0–04:37.9",
+      "exact_sample_sec": 275.043,
+      "source_frame_rel": "local_media/mv_deep/credits/cred_02.png",
+      "section_zh": "音乐词曲、演奏与混音母带",
+      "header": "「綺麗事」 / 星街すいせい",
+      "entries": [
+        {
+          "role": "Lyrics by",
+          "names": [
+            "星街すいせい"
+          ],
+          "org": null
+        },
+        {
+          "role": "Composed by",
+          "names": [
+            "星街すいせい"
+          ],
+          "org": null
+        },
+        {
+          "role": "Arranged by",
+          "names": [
+            "TAKU INOUE"
+          ],
+          "org": null
+        },
+        {
+          "role": "Mixed by",
+          "names": [
+            "吉井雅之"
+          ],
+          "org": "Aobadai Studio"
+        },
+        {
+          "role": "Guitar & Bass",
+          "names": [
+            "TAKU INOUE"
+          ],
+          "org": null
+        },
+        {
+          "role": "Guitar Solo",
+          "names": [
+            "後藤貴徳"
+          ],
+          "org": null
+        },
+        {
+          "role": "Piano",
+          "names": [
+            "永山ひろなお"
+          ],
+          "org": null
+        },
+        {
+          "role": "Drums",
+          "names": [
+            "西浦謙助"
+          ],
+          "org": null
+        },
+        {
+          "role": "Mastered by",
+          "names": [
+            "柴晃宏"
+          ],
+          "org": "TEMAS"
+        }
+      ],
+      "notes": "片尾第1卡完全纯静音（-120.0 dB）黑底白字呈现音乐本体署名；YouTube简介补充了「Vocal：星街すいせい」，而片尾卡直接以顶栏「『綺麗事』／星街すいせい」统领。母带师确认为「柴晃宏（TEMAS）」（非误传「柴晃弘」）。"
+    },
+    {
+      "card_no": 2,
+      "timecode_range": "04:38.0–04:40.9",
+      "exact_sample_sec": 278.046,
+      "source_frame_rel": "local_media/mv_deep/credits/cred_06.png",
+      "section_zh": "核心监督、人设、服装、色彩、美术、摄影与剪辑主创",
+      "header": null,
+      "entries": [
+        {
+          "role": "監督・絵コンテ・演出",
+          "names": [
+            "加藤 誠"
+          ],
+          "org": null
+        },
+        {
+          "role": "キャラクターデザイン・作画監督",
+          "names": [
+            "安野将人"
+          ],
+          "org": "CloverWorks"
+        },
+        {
+          "role": "ステージ衣装デザイン",
+          "names": [
+            "高瀬丸"
+          ],
+          "org": null
+        },
+        {
+          "role": "動画検査",
+          "names": [
+            "平賀媛陽",
+            "中田帆南"
+          ],
+          "org": "CloverWorks"
+        },
+        {
+          "role": "色彩設計",
+          "names": [
+            "中島和子"
+          ],
+          "org": "CloverWorks"
+        },
+        {
+          "role": "美術監督",
+          "names": [
+            "林 書揚"
+          ],
+          "org": "CloverWorks"
+        },
+        {
+          "role": "撮影監督",
+          "names": [
+            "伊藤誠将"
+          ],
+          "org": "CloverWorks"
+        },
+        {
+          "role": "テクニカルディレクター/撮影監修",
+          "names": [
+            "佐久間悠也"
+          ],
+          "org": "CloverWorks"
+        },
+        {
+          "role": "CGディレクター",
+          "names": [
+            "宮原洋平"
+          ],
+          "org": "カプセル"
+        },
+        {
+          "role": "編集",
+          "names": [
+            "新居和弘"
+          ],
+          "org": null
+        }
+      ],
+      "notes": "集结CloverWorks社内三大核心部门室长/主将（仕上げルーム室长中島和子、撮影ルーム室长佐久間悠也、美術ルーム林書揚、核心人设安野将人），并跨社延揽TROYCA出身演出名家加藤誠（《やがて君になる》《ロード・エルメロイII世の事件簿》《明日ちゃんのセーラー服》第2话）与前京都动画《紫罗兰永恒花园》人设/总作监高瀬丸（高瀬亜貴子）。"
+    },
+    {
+      "card_no": 3,
+      "timecode_range": "04:41.0–04:44.0",
+      "exact_sample_sec": 282.675,
+      "source_frame_rel": "local_media/mv_deep/credits/cred_09.png",
+      "section_zh": "本社青年原画、作画育成监督与动画外协阵营",
+      "header": null,
+      "entries": [
+        {
+          "role": "原画",
+          "names": [
+            "東可楠子",
+            "後久桃子",
+            "岡本敦紀",
+            "庄司瑠香",
+            "坂田陽斗",
+            "田村 圭",
+            "原輝陽人",
+            "喜多一葉",
+            "助永理恵"
+          ],
+          "org": "CloverWorks"
+        },
+        {
+          "role": "作画サポート",
+          "names": [
+            "浦未希子"
+          ],
+          "org": "CloverWorks"
+        },
+        {
+          "role": "作画育成監督",
+          "names": [
+            "岡 勇一"
+          ],
+          "org": "CloverWorks"
+        },
+        {
+          "role": "作画管理",
+          "names": [
+            "賀数季利"
+          ],
+          "org": "CloverWorks"
+        },
+        {
+          "role": "動画検査補佐",
+          "names": [
+            "谷口梓紗"
+          ],
+          "org": "CloverWorks"
+        },
+        {
+          "role": "動画（CloverWorks本社）",
+          "names": [
+            "平賀媛陽",
+            "中田帆南",
+            "李 星之",
+            "久米美陽",
+            "南 昇吾",
+            "五十嵐七海",
+            "小林寛武",
+            "谷口梓紗",
+            "佐久間瑠々",
+            "伴藤優々",
+            "高木悠平",
+            "松井八雲",
+            "キムソンジェ",
+            "宮部 柊",
+            "後藤彩水",
+            "牛崎伶菜",
+            "浦川涼香",
+            "松本百加",
+            "遠藤亮祐",
+            "安齋涼奈",
+            "大倉理子",
+            "中村未奈美",
+            "藤澤美紗希",
+            "佐藤美澄",
+            "大野真依"
+          ],
+          "org": "CloverWorks"
+        },
+        {
+          "role": "動画（協力スタジオ）",
+          "names": [],
+          "studios": [
+            "ENGI",
+            "PINE JAM",
+            "TRIGGER",
+            "雲雀ベトナム",
+            "A st.",
+            "无锡木木欣动画有限公司"
+          ]
+        }
+      ],
+      "notes": "全片9位原画师清一色为CloverWorks本社新卒/青年原画阵容（如後久桃子为2023年入社），由CloverWorksクリエイティブ事業部演出・作画ルーム「作画育成監督」岡勇一（《我想吃掉你的胰脏》人设总作监）统筹育成护航、安野将人任单人作监兜底。细节核校：画面原卡字形为「高木悠平」「牛崎伶菜」，YouTube简介文本则作异体字「髙木悠平」「牛﨑伶菜」。"
+    },
+    {
+      "card_no": 4,
+      "timecode_range": "04:44.1–04:47.1",
+      "exact_sample_sec": 284.093,
+      "source_frame_rel": "local_media/mv_deep/credits/cred_12.png",
+      "section_zh": "色指定检查、上色外协与三人全片背景美术",
+      "header": null,
+      "entries": [
+        {
+          "role": "色指定・検査",
+          "names": [
+            "辻 桃佳"
+          ],
+          "org": "CloverWorks"
+        },
+        {
+          "role": "ペイント（個人）",
+          "names": [
+            "小林左京",
+            "坂爪莉子",
+            "竹本真衣"
+          ],
+          "org": "CloverWorks"
+        },
+        {
+          "role": "ペイント（協力スタジオ）",
+          "names": [],
+          "studios": [
+            "デファー",
+            "スタジオエル",
+            "Wish",
+            "R.I.C",
+            "D-COLORS",
+            "オフィス フウ",
+            "スタジオ タージ",
+            "CloverWorks海外作画仕上げルーム"
+          ]
+        },
+        {
+          "role": "背景",
+          "names": [
+            "林 書揚",
+            "飯田葉月",
+            "井上岳士"
+          ],
+          "org": "CloverWorks"
+        },
+        {
+          "role": "美術管理",
+          "names": [
+            "薄井久代"
+          ],
+          "org": "CloverWorks"
+        }
+      ],
+      "notes": "整部MV横跨地下铁站台、青蓝私室、光が丘银杏大道、雨夜电话亭、高楼团地、玫瑰广场、极光星空与樱花湖畔，却仅由林書揚、飯田葉月、井上岳士三人精锐背景班底完成；CloverWorks官方X（1933358741136814384）亦证实正片CRT监视器内的20余格幼年与创作插画均由本社美术班底手绘。"
+    },
+    {
+      "card_no": 5,
+      "timecode_range": "04:47.2–04:50.0",
+      "exact_sample_sec": 287.222,
+      "source_frame_rel": "local_media/mv_deep/credits/cred_15.png",
+      "section_zh": "3DCGI、2D特効、摄影合成、插件协力与書き文字题字",
+      "header": null,
+      "entries": [
+        {
+          "role": "3DCGI",
+          "names": [],
+          "studios": [
+            "カプセル"
+          ]
+        },
+        {
+          "role": "CGデザイナー",
+          "names": [
+            "白石あかり",
+            "名倉明日香"
+          ],
+          "org": "カプセル"
+        },
+        {
+          "role": "2Dデザイン・特効",
+          "names": [
+            "関 香織"
+          ],
+          "org": null
+        },
+        {
+          "role": "モデリング協力",
+          "names": [
+            "岩松海豊"
+          ],
+          "studios": [
+            "さかもと商会"
+          ]
+        },
+        {
+          "role": "撮影監督補佐",
+          "names": [
+            "石坂海斗"
+          ],
+          "org": "CloverWorks"
+        },
+        {
+          "role": "撮影",
+          "names": [
+            "佐久間悠也",
+            "伊藤誠将",
+            "石坂海斗"
+          ],
+          "org": "CloverWorks"
+        },
+        {
+          "role": "プラグイン協力",
+          "names": [
+            "北村浩久",
+            "bry-ful"
+          ],
+          "org": "SILVER LINK. / OSS"
+        },
+        {
+          "role": "書き文字",
+          "names": [
+            "星街すいせい"
+          ],
+          "org": null
+        },
+        {
+          "role": "タイトルデザイン協力",
+          "names": [
+            "太田規介"
+          ],
+          "org": "weight (元BALCOLONY.)"
+        }
+      ],
+      "notes": "核心技术与署名铁证卡：① Studio Capsule（カプセル）负责大江户线12-600系3D车厢、站台纵深与360度舞台空间；② 関香織担纲手机UI、站牌、82日元邮票消印及碎屏数字Glitch特効；③ 佐久間悠也×伊藤誠将×石坂海斗引入SILVER LINK.北村浩久与开源AE动画摄影插件作者bry-ful的技术支持，实现电影级光晕、色差与0.9秒无痕泪滴叠化；④ 星街すいせい亲笔「書き文字」由前BALCOLONY.资深平面设计师太田規介（现主宰weight，曾任CloverWorks剧场版《トラペジウム》BD封装设计）协力排版。"
+    },
+    {
+      "card_no": 6,
+      "timecode_range": "04:50.1–04:53.0",
+      "exact_sample_sec": 290.058,
+      "source_frame_rel": "local_media/mv_deep/credits/cred_18.png",
+      "section_zh": "音响效果、在线剪辑与制作协力",
+      "header": null,
+      "entries": [
+        {
+          "role": "音響効果",
+          "names": [
+            "八十正太"
+          ],
+          "org": "INSPIONエッジ"
+        },
+        {
+          "role": "調整",
+          "names": [
+            "小島信人"
+          ],
+          "org": "INSPIONエッジ"
+        },
+        {
+          "role": "録音",
+          "names": [
+            "柳川比苗"
+          ],
+          "org": "INSPIONエッジ"
+        },
+        {
+          "role": "音響制作担当",
+          "names": [
+            "渡辺悠介"
+          ],
+          "org": "INSPIONエッジ"
+        },
+        {
+          "role": "音響制作",
+          "names": [],
+          "studios": [
+            "INSPIONエッジ"
+          ]
+        },
+        {
+          "role": "オンライン編集",
+          "names": [
+            "大西邦侑",
+            "中村怜央"
+          ],
+          "org": "Imagica EMS"
+        },
+        {
+          "role": "編集スタジオ",
+          "names": [],
+          "studios": [
+            "Imagica EMS"
+          ]
+        },
+        {
+          "role": "協力",
+          "names": [
+            "井上貴允",
+            "宗我部百音"
+          ],
+          "org": null
+        }
+      ],
+      "notes": "由《孤独摇滚！》《胆大党》王牌音效师八十正太领衔INSPIONエッジ团队操刀全片前后共69.47秒的电影化声景，精准还原都营大江户线12-600型列车电机声、开关门提示音、警备员脚步唤醒与片尾六本木方面列车疾驰，并将录音室-6.8 LUFS母带重整至影院级-14.0 LUFS，尾部留出24.06秒纯数字静音（-120.0 dB）。"
+    },
+    {
+      "card_no": 7,
+      "timecode_range": "04:53.0–04:55.9",
+      "exact_sample_sec": 293.019,
+      "source_frame_rel": "local_media/mv_deep/credits/cred_21.png",
+      "section_zh": "动画制片人、制作担当与动画制作总署名",
+      "header": null,
+      "entries": [
+        {
+          "role": "アニメーションプロデューサー",
+          "names": [
+            "福島祐一"
+          ],
+          "org": "CloverWorks"
+        },
+        {
+          "role": "制作担当",
+          "names": [
+            "三好千紗",
+            "太田睦菜"
+          ],
+          "org": "CloverWorks"
+        },
+        {
+          "role": "アニメーション制作",
+          "names": [],
+          "studios": [
+            "CloverWorks"
+          ]
+        }
+      ],
+      "notes": "福島祐一为CloverWorks核心制片谱系（福島P组，代表作《DARLING in the FRANXX》《约定的梦幻岛》《明日酱的水手服》《间谍过家家》《逃跑殿下》）掌舵人；此次启用《明日酱的水手服》协作班底（加藤誠×安野将人×中島和子×佐久間悠也）叠加岡勇一作画育成体系，将4分56秒音乐MV按剧场级制作规格与社内新卒实战毕业考双重标准落地。"
+    }
+  ],
+  "geography_landmarks": [
+    {
+      "id": "GEO-01",
+      "mv_name": "T-38 光が岳駅（東京環状線 / TokyoKanjo Line）地下站台与12-600系车厢",
+      "real_world_name": "都営地下鉄大江戸線 光が丘駅（E-38）地下站台与12-600形电车",
+      "ward_area": "東京都練馬区光が丘二丁目（大江戸線最西端终点/始发站）",
+      "mv_timecodes": [
+        "00:00–00:46",
+        "04:10–04:15",
+        "04:26–04:30"
+      ],
+      "reference_frames_rel": [
+        "local_media/mv_contact_sheets/hd_frames/01_station_sign_t002.0.png",
+        "local_media/mv_contact_sheets/hd_frames/03_train_dest_t013.0.png",
+        "local_media/mv_contact_sheets/hd_frames/05_attendant_t027.5.png",
+        "local_media/mv_contact_sheets/hd_frames/45_train_roppongi_2675_t267.5.png",
+        "local_media/mv_contact_sheets/hd_frames/47_station_close_2705_t270.5.png"
+      ],
+      "pixel_correspondence": [
+        "实测00:27.5门楣铭牌写明「東京環状線をご利用くださいまして、ありがとうございました。 / Thank you for using the TokyoKanjo Line」，一举破解站号由现实E-38（Oedo）改作T-38（TokyoKanjo）的构词逻辑。",
+        "终点番号38与右侧相邻站牌「37 練馬[春日]町」严格对应现实E-38光が丘↔E-37練馬春日町；车体腰线还原大江户线洋红/红宝石色带（现实#B6007A，MV暗调分级为#8B4B5F）。",
+        "车体侧面00:03惊现红色车号「12-618」（对应现实都营12-600形），车门旁绘有绿三叶草变体标（呼应东京都交通局绿色银杏/T标与CloverWorks厂牌意象），并配「8号車 3番ドア」「防犯カメラ作動中」真实细节。",
+        "行先LED首尾反转：00:13.0「光が岳行 for Hikarigatake」（驶入终点停滞/沉睡唤醒）→ 04:27.5「六本木方面 for Roppongi」（从郊区终点站折返驶向东京核心娱乐与文化腹地）。"
+      ],
+      "psychogeography_meaning": "都营大江户线呈「6字形」放射+环状结构，光が丘（E-38）恰是整条线路最西端的尽头（死胡同终点站），同时又无需换乘直达都厅前、新宿、六本木（E-23）与汐留。CloverWorks借此构造出极具都市心理地理学张力的空间隐喻：主角开篇沉睡至终点站（停滞、无星、被现实困住），历经一整圈郊区记忆回溯后，最终在同一座终点站重燃星瞳，目送/启程驶向「六本木方面」——将「尽头（終点）」翻转为「始发（起点）」。",
+      "fact_grade": "S",
+      "intent_grade": "A"
+    },
+    {
+      "id": "GEO-02",
+      "mv_name": "光が岳站地上混凝土出口与红灯人行横道",
+      "real_world_name": "都営大江戸線 光が丘駅 A1/A3出口及光が丘大通り横断歩道",
+      "ward_area": "東京都練馬区光が丘二〜五丁目",
+      "mv_timecodes": [
+        "00:54–01:06"
+      ],
+      "reference_frames_rel": [
+        "local_media/mv_contact_sheets/sheet_03_s061_s090.jpg"
+      ],
+      "pixel_correspondence": [
+        "方盒状浅灰混凝土地下铁出入口与宽阔双向车道、按钮式红色行人信号灯（「ボタン式」）、绿色「自転車」标识牌均贴合光が丘站地上接口构造。",
+        "红灯将现代P1阻拦在马路此端，只能隔着往来车流遥望对岸背吉他盒的过去学生P2，出租车掠过镜头成为後久桃子原画段落进入青蓝私室的遮挡切镜点（@CLW_Sakuga 1924801174500475042证实）。"
+      ],
+      "psychogeography_meaning": "刚离开地下铁的开阔地平线立刻遭遇红灯与车流阻隔，具象化「看似近在咫尺、实则隔着十年时间与现实规则的无法触及」。",
+      "fact_grade": "A",
+      "intent_grade": "B"
+    },
+    {
+      "id": "GEO-03",
+      "mv_name": "三角锥形公园钟塔与下穿立体通道阶梯",
+      "real_world_name": "都立光が丘公園 ちびっこ広場の時計 & 光が丘地区区民館周辺アンダーパス階段",
+      "ward_area": "東京都練馬区光が丘四丁目（旧成增陆军飞行场→战后美军Grant Heights→战后计划绿地）",
+      "mv_timecodes": [
+        "01:22–01:36"
+      ],
+      "reference_frames_rel": [
+        "local_media/mv_contact_sheets/sheet_03_s061_s090.jpg",
+        "local_media/mv_contact_sheets/sheet_04_s091_s120.jpg"
+      ],
+      "pixel_correspondence": [
+        "01:22单柱托举的三角锥形时钟塔与底部投射灯精准复刻光が丘公园地标钟塔。",
+        "01:23–01:34人车立体分离的灰混凝土下穿地道与宽阔对称石阶高度吻合光が丘新市镇「步车分离」都市规划特征，庄司瑠香原画呈现P1在陆桥阴翳下追逐P2的疾走动态。"
+      ],
+      "psychogeography_meaning": "钟塔直指流逝的十年时间压迫，下穿地道与向上阶梯构成「潜入记忆深处再攀升至银杏光明」的空间过渡通道。",
+      "fact_grade": "A",
+      "intent_grade": "B"
+    },
+    {
+      "id": "GEO-04",
+      "mv_name": "金黄银杏并木行人专用道（水洼倒影 & 180°翻转镜）",
+      "real_world_name": "夏の雲公園 イチョウ並木道（练马光が丘南邻银杏并木道；Z3 精校更正原“ふれあいの径”误指）",
+      "ward_area": "東京都練馬区光が丘二〜四丁目（串联光が丘站、IMA与光が丘公园之主轴）",
+      "mv_timecodes": [
+        "01:38–02:01"
+      ],
+      "reference_frames_rel": [
+        "local_media/mv_contact_sheets/hd_frames/14_past_closeup_t119.0.png",
+        "local_media/mv_contact_sheets/hd_frames/15_caller_watashi_t121.0.png",
+        "local_media/mv_contact_sheets/sheet_04_s091_s120.jpg"
+      ],
+      "pixel_correspondence": [
+        "双排高大金黄银杏树冠、石砖拼花步行道与落叶水洼精准还原「ふれあいの径」秋日实景（全片最暖色温峰值：WC=+0.30, S=0.66）。",
+        "冈本敦纪原画段于此完成P1与P2相向而行及180°镜头倒转，揭示P2手持2010年代粉色翻盖机拨通现代P1智能机（「ワタシ」来电）。"
+      ],
+      "psychogeography_meaning": "「ふれあいの径」本意为“相遇与交会之径”，且银杏（イチョウ）既是东京都都树、大江户线绿标渊源，也以炽热金秋色彩反衬青蓝私室的寒绝——成为全片最温暖却即将碎裂的青春回忆主舞台。",
+      "fact_grade": "A",
+      "intent_grade": "A"
+    },
+    {
+      "id": "GEO-05",
+      "mv_name": "雨夜森林双格玻璃公用电话亭",
+      "real_world_name": "都立光が丘公園 電話BOX（经社区 2025/2026 实拍确认，MV 意象化重塑为雨夜森林玻璃亭；Z3 精校更正原误指）",
+      "ward_area": "東京都練馬区光が丘三丁目",
+      "mv_timecodes": [
+        "02:02–02:09"
+      ],
+      "reference_frames_rel": [
+        "local_media/mv_contact_sheets/hd_frames/16_phonebooth_glass_t126.0.png",
+        "local_media/mv_contact_sheets/hd_frames/17_glass_crack_smile_t128.5.png",
+        "local_media/mv_contact_sheets/sheet_05_s121_s150.jpg"
+      ],
+      "pixel_correspondence": [
+        "双格铝合金框玻璃电话亭被坂田陽斗原画抽离出写实街景，置入冷青色雨雾森林意象空间（WC骤降至-0.16）；当地居民评论（Group M实证）指出其原型位于银杏大道紧邻之「夏の雲公園」旁，而非北侧光が丘公园主园区内。",
+        "湿冷玻璃同时充当透明屏障与反光镜面，将P1的按掌焦虑与P2的微笑双唇切割在两个平行世界。"
+      ],
+      "psychogeography_meaning": "电话亭是旧时代实体通讯媒介的残影，与「ガラケー→智能机」构成跨十年通讯装置隐喻：明明已经接通，却隔着一层冰冷玻璃听不清或不敢直面真实心声。",
+      "fact_grade": "A",
+      "intent_grade": "B"
+    },
+    {
+      "id": "GEO-06",
+      "mv_name": "公园木长椅、双子桥、高架人行天桥与高层团地群",
+      "real_world_name": "光が丘公園 ふたご橋 / 春の風公園つつじ園 / 光が丘地区区民館及光が丘西大通り陸橋（UR 团地具体机位保留 B 级）",
+      "ward_area": "東京都練馬区光が丘二〜五丁目",
+      "mv_timecodes": [
+        "02:14–02:45"
+      ],
+      "reference_frames_rel": [
+        "local_media/mv_contact_sheets/sheet_05_s121_s150.jpg",
+        "local_media/mv_contact_sheets/sheet_06_s151_s180.jpg"
+      ],
+      "pixel_correspondence": [
+        "02:14–02:21阳光木长椅、散落橡果的锯断树桩、02:22–02:29混凝土栅栏人行天桥（助永理恵原画）与02:38–02:41穿过球场铁丝网仰拍的成对米白/灰棕高层集合住宅楼，构成战后日本最大规模新市镇之一「光が丘団地」的标志性几何天际线。",
+        "02:42–02:43公园藤架（パーゴラ）与02:45双拱形路灯桥面均源自光が丘大通り南侧步车分离步道网。"
+      ],
+      "psychogeography_meaning": "高度秩序化、均质重复的昭和末—平成初郊区团地（ニュータウン）建筑群，视觉化了歌词中「一成不变的日常循环」与东亚普通上班族/学生共同的郊区通勤经验：它并非名胜地标，而是无数人把梦想悄悄藏进格子间卧室的真实生活现场。",
+      "fact_grade": "A",
+      "intent_grade": "A"
+    },
+    {
+      "id": "GEO-07",
+      "mv_name": "「U[…]TREET」商店街连廊 & 圆形广场玫瑰意象",
+      "real_world_name": "光が丘IMA 1F 光の広場（商业连廊）& 夏の雲公園太陽の広場周边圆形广场意象",
+      "ward_area": "東京都練馬区光が丘五丁目",
+      "mv_timecodes": [
+        "02:44",
+        "03:04"
+      ],
+      "reference_frames_rel": [
+        "local_media/mv_contact_sheets/sheet_06_s151_s180.jpg",
+        "local_media/mv_contact_sheets/hd_frames/22_rose_mosaic_t184.0.png"
+      ],
+      "pixel_correspondence": [
+        "02:44 P1步行穿过带玻璃幕墙、半露天挑高屋顶与「U[…]TREET」英文吊牌的现代社区商业连廊，视觉原型指向光が丘站直结商业体光が丘IMA（イマミセ）周边通道。",
+        "03:04俯拍装满粉红玫瑰的敞开黑色吉他盒置身于带同心放射刻度与马赛克地砖的圆形广场中央，随后在03:06中心迸发电光青蓝火焰，完成由写实练马郊区向超现实心象舞台的彻底跃迁。"
+      ],
+      "psychogeography_meaning": "P1自商店街步出，脚下地砖于02:46–02:51无缝蜕变为银杏石板→落叶林地→茂密草坡，最终面向金紫地平线——标志着叙事空间彻底脱离物理通勤路线，进入直面十年信封与自我救赎的精神旷野。",
+      "fact_grade": "A",
+      "intent_grade": "B"
+    }
+  ],
+  "microscope_specimens": [
+    {
+      "id": "MS-01",
+      "title": "T-38 光が岳 站牌与大江户线洋红条纹",
+      "timecode": "00:02.0",
+      "source_frame_rel": "local_media/mv_contact_sheets/hd_frames/01_station_sign_t002.0.png",
+      "crop_box": [
+        360,
+        340,
+        1510,
+        745
+      ],
+      "paired_frame_rel": "local_media/mv_contact_sheets/hd_frames/03_train_dest_t013.0.png",
+      "paired_crop_box": [
+        660,
+        100,
+        1260,
+        340
+      ],
+      "pixel_evidence": "1920×1080原帧清晰呈现深灰哑光铝框内嵌白色背光站牌：左侧洋红圆圈内标「T / 38」，右侧汉字「光が[岳]」被柔和轨道顶光晕化，上下镶嵌暗调红宝石/洋红腰带（现实大江户线#B6007A，本片色彩分级均色#8B4B5F）；对照00:13.0列车LED点阵屏完整拼出「光が岳行 / for Hikarigatake」，而04:30.5空站台镜头右侧显露相邻站「37 練馬[春日]町」。裁切区实测Y=140.6, WC=+0.011（极度克制的低饱和轨道灰）。",
+      "lyric_audio_sync": "MV序幕环境音第2秒（入曲前-32.93s），八十正太团队以都营12-600形电机减速进站轰鸣推至-11.7 dB首波声压峰。",
+      "symbolic_reading": "以东京都最西端终点站「E-38 光が丘」虚构转写为「T-38 光が岳」（东京环状线），在开片第2秒即奠定「被困于日常尽头」的空间困境，并为片尾「六本木方面」的反转埋下首尾对称伏笔。",
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "competing_reading": "写实主义考据派将其解读为星街本人的个人通勤足迹，但PARCO访谈仅证实MV开场致敬都营大江户线沿线站台，未证实星街现实居住或通勤于光が丘，故更宜归因于加藤誠×林書揚选定的东京典型新市镇终点站空间原型。"
+    },
+    {
+      "id": "MS-02",
+      "title": "片头黑墨 vs 片尾反白发光手写题字「綺麗事」",
+      "timecode": "00:07.5 / 04:29.5",
+      "source_frame_rel": "local_media/mv_contact_sheets/hd_frames/02_title_open_t007.5.png",
+      "crop_box": [
+        540,
+        180,
+        1380,
+        1020
+      ],
+      "paired_frame_rel": "local_media/mv_contact_sheets/hd_frames/36_title_close_t269.5.png",
+      "paired_crop_box": [
+        540,
+        180,
+        1380,
+        1020
+      ],
+      "pixel_evidence": "同一套「書き文字：星街すいせい」竖排墨笔手写字（「糸」旁略带自然收锋、「麗」字鹿部微倾、「事」字竖钩遒劲）配「タイトルデザイン協力：太田規介」宽字距英文衬线体「S U I S E I   H O S H I M A C H I」。片头00:07.5为实心深黑墨色压在呼啸进站的12-600车厢之上；片尾04:29.5精确锁在同一像素坐标[540,180,1380,1020]，却彻底反转为带微羽化光晕的纯白发光字，背景转为列车驶离后的空旷T-38站牌。",
+      "lyric_audio_sync": "片头00:07.5伴随列车减速风噪；片尾04:29.5紧接「六本木方面」列车-10.6 dB呼啸远去，随后切入24.06秒-120.0 dB绝对数字静音职员表。",
+      "symbolic_reading": "极简的「黑墨压抑 → 反白自发光」排印反转，无需台词即完成整部影片的语义升华：同一个「綺麗事」，开场是沉重自厌的讽刺标签，终局却转化为不再羞于开口、照亮空站台的自我宣言。",
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "competing_reading": "纯平面功能解读认为片尾反白仅因空站台暗部面积增大、为提升可读性与片尾黑屏衔接所致；但两帧裁切区平均亮度实测几乎一致（Y=133.2 vs 132.2），说明反白并非被迫提亮，而是刻意的视觉语义翻转。"
+    },
+    {
+      "id": "MS-03",
+      "title": "车厢沉睡唤醒与「東京環状線 (TokyoKanjo Line)」警备细节",
+      "timecode": "00:24.5 / 00:27.5",
+      "source_frame_rel": "local_media/mv_contact_sheets/hd_frames/05_attendant_t027.5.png",
+      "crop_box": [
+        60,
+        0,
+        1520,
+        740
+      ],
+      "paired_frame_rel": "local_media/mv_contact_sheets/hd_frames/04_sleeping_train_t024.5.png",
+      "paired_crop_box": [
+        220,
+        0,
+        1700,
+        1080
+      ],
+      "pixel_evidence": "00:24.5采用眨眼暗角POV呈现P1双手紧握手机蜷睡于终点站空车厢长椅；00:27.5抬头仰视唤醒者——微距核查发现两项重大新细节：① 车门上方白色铭牌配绿色三叶标，清晰印有「東京環状線をご利用くださいまして、ありがとうございました。 / Thank you for using the TokyoKanjo Line」（破解T-38之T字源头！）；② 浅蓝制服女职员胸徽非乘务徽章，而是银翼盾牌下书「東京警備保障」的车站巡逻警备员，右肩配白色编织饰绪。",
+      "lyric_audio_sync": "00:23瞬时寂静（-60.5 dB）后，00:25–00:33仅以衣物摩擦、警备员提示与脚步踏出车门的拟音推进至00:34.933原曲清唱。",
+      "symbolic_reading": "睡过站直至终点清车被警备员叫醒，精准锚定当代东京社畜过劳麻木的躯体体验，将观众强行拽入第一人称（POV）的昏沉苏醒感。",
+      "fact_grade": "S",
+      "intent_grade": "A",
+      "competing_reading": "部分观众初看误以为唤醒者是普通地铁女站务员；1080p微距胸徽「東京警備保障」证实其为终点站清车保安人员，更强化夜间/末班车清场的孤寂与被规训感。"
+    },
+    {
+      "id": "MS-04",
+      "title": "求职/试镜拒信「お祈り申し上げます」微距逐字放大",
+      "timecode": "01:11.2",
+      "source_frame_rel": "local_media/mv_contact_sheets/hd_frames/10_rejection_msg_t071.2.png",
+      "crop_box": [
+        0,
+        100,
+        1920,
+        720
+      ],
+      "pixel_evidence": "微倾浅景深特写（Y=215.4高白屏强光刺目，带轻微光学色散边缘），逐字清晰可读三行标准日本式委婉拒信（お祈りメール/レター）文面：第1行「……いました。」；第2行「……いた履歴書等を返却いた[します]」；第3行「……をお祈り申し上げます。」——精准对应日本就职与试镜落选定型句「お送りいただいた履歴書等を返却いたします／今後のご活躍をお祈り申し上げます」。",
+      "lyric_audio_sync": "对应专辑音源36.3s（S04 Verse 1B，乐队律动抬升、16分踩镲驱动升至6.00/s），歌词步入对日复一日挫败的直述。",
+      "symbolic_reading": "「お祈り（祈愿您今后大展宏图）」本身即日本职场社会最具代表性的礼貌性「綺麗事（漂亮话）」，将星街个人势出道前屡次试镜落选与上京求职的真实痛楚具象为冰冷的宋体/黑体印刷字。",
+      "fact_grade": "S",
+      "intent_grade": "A",
+      "competing_reading": "文字虽未写明是声优/偶像试镜抑或普通公司就职，但「履歴書等を返却（退还纸质简历）」在日语语境中同时覆盖演艺事务所选拔与一般企业就活，恰令大量应届生听众（Group M实证）瞬间投射自身处境。"
+    },
+    {
+      "id": "MS-05",
+      "title": "全片最冷青蓝私室全景与个人势自宅录歌设备清单",
+      "timecode": "01:15.5",
+      "source_frame_rel": "local_media/mv_contact_sheets/hd_frames/11_bedroom_wide_t075.5.png",
+      "crop_box": [
+        360,
+        150,
+        1910,
+        1070
+      ],
+      "pixel_evidence": "全片极端寒调青蓝单色低谷（裁切区实测Y=70.3, WC=-0.164, 均色#324B55）。P3卫衣星街赤脚蜷坐暗蓝单人床沿，手持手机仰望天花板；右侧墙面与书桌像素级完整陈列个人势宅录全套装备：① 靠墙直立木吉他；② 悬臂支架+防震电容麦+圆形防喷罩（ポップガード）；③ 左右成对监听音箱；④ 黑色PC显示器；⑤ 桌面右侧紧凑音频接口；⑥ 全尺寸MIDI键盘+前置打字键盘；⑦ 鼠标与头戴式监听耳机；前景小圆桌置有标志性黄黑几何菱格封面的Maruman図案素描本与黑马克笔。",
+      "lyric_audio_sync": "对应音源40.6s（S04 Verse 1B中段，低频保持紧收SW=0.035，呈现狭小封闭声场），完美呼应无氧封闭的卧室心理空间。",
+      "symbolic_reading": "将星街在PARCO访谈中自述的「个人势时期绘画、剪辑、唱歌全靠自己」的孤独起跑线建筑化呈现：在毫无舞台灯光的6叠窄房里，这套简陋却齐备的桌面设备就是她连接世界的唯一发射塔。",
+      "fact_grade": "S",
+      "intent_grade": "A",
+      "competing_reading": "需严守作者权边界：桌面设备型号细节由CloverWorks美术班底根据星街书面自述与典型DTM创作者生态艺术建构，并非星街真实旧居的实景复原。"
+    },
+    {
+      "id": "MS-06",
+      "title": "01:19.04 摊开 Maruman 素描本：无遮挡「武道館!!」+ 预绘 P4 高瀬丸舞台装 + 82 日元信封",
+      "timecode": "01:19.04",
+      "source_frame_rel": "local_media/mv_deep/sketch_eyes/sk_07.png",
+      "crop_box": [
+        480,
+        200,
+        1740,
+        1030
+      ],
+      "pixel_evidence": "经10fps微距序列sk_01..09逐帧比对（sk_01–03翻页遮挡、sk_04右上角仍有纸角悬垂、sk_07 t=79.043s lap_var=10.64无任何动态模糊且上页完全掀离装订线圈），本帧为全片最清晰无遮挡铁证！三大震撼元素同框：① 右下角粗黑马克笔完全无遮挡大字「武道館!!」（S级画面实证）；② 中右叠放贴有82日元邮票与12-18消印的「10年後のワタシへ」信封；③ 【新像素发现】左侧素描纸上所绘聚光灯下举起左手的舞台少女背影，身着格纹短夹克、黑绑带过膝靴、高马尾与左侧曳地绯红长披风——赫然正是片尾03:30由高瀬丸设计的P4舞台服原型！",
+      "lyric_audio_sync": "对应音源44.1s（S04 Verse 1B尾声，紧接切入sk_10 P3掩面含泪却仍耀五芒金星的特写）。",
+      "symbolic_reading": "实现令人战栗的闭环伏笔：片尾万人360度体育馆中P4所穿的高瀬丸绯红披风舞台装，在片中叙事逻辑里竟是十年前暗室苦挣期的自己亲手画在「武道館!!」素描本上的梦想草图！",
+      "fact_grade": "S",
+      "intent_grade": "A",
+      "competing_reading": "依Group Z Round 2终审裁决：画面中「武道館!!」与「10年後のワタシへ」的存在为S级铁证，但其道具字迹是否由星街本人亲笔执笔属B/C级推断（不可与S级主标题書き文字混同）。"
+    },
+    {
+      "id": "MS-07",
+      "title": "01:35.5 纯黑闪帧：直立钴蓝星徽金冠荧光棒",
+      "timecode": "01:35.5",
+      "source_frame_rel": "local_media/mv_contact_sheets/hd_frames/38_penlight_blue_955_t095.5.png",
+      "crop_box": [
+        640,
+        130,
+        1280,
+        1020
+      ],
+      "pixel_evidence": "黑屏切换中仅存瞬息的直立特写（注意13_penlight_blue_t095.0.png为纯黑过渡帧，38_penlight_blue_955_t095.5.png方为精确发光帧）：深海军蓝握柄中央印有银白八芒星/彗星徽记，灯管底座环绕金色皇冠雕花项圈，灯管内部闪烁细密星尘微粒并散发纯正钴蓝冷光（核心色#2C82E4，裁切区WC=-0.223）。",
+      "lyric_audio_sync": "精确卡在音源60.6s——距Pre-Chorus 1→Chorus 1那段1.61秒撤鼓悬崖（B2: 61.36–62.96s）仅差0.8秒，宛如副歌引爆前夜的心跳闪光。",
+      "symbolic_reading": "直指星街在PARCO访谈中铭刻一生的「AZKi 1st Live『The Shitest Start』开场客串时，满场陌生观众为她切亮蓝色荧光棒」的初心记忆，同时作为全片荧光棒三色弧光（01:35.5钴蓝 → 04:16纯白 → 04:24.6品红）的起点。",
+      "fact_grade": "S",
+      "intent_grade": "A",
+      "competing_reading": "荧光棒四色/三色在粉丝社群存在四大竞逐解读（历代个唱色说、蓝+红=紫色彩炼金说、同僚个唱时序说、Bibbidiba机遇说），本研究仅将颜色变迁作为S级实测事实，将具体应援色对应列为开放诠释。"
+    },
+    {
+      "id": "MS-08",
+      "title": "180° 倒转粉色翻盖机（ガラケー）与现代智能机「ワタシ」来电",
+      "timecode": "01:59.0 / 02:01.0",
+      "source_frame_rel": "local_media/mv_contact_sheets/hd_frames/15_caller_watashi_t121.0.png",
+      "crop_box": [
+        840,
+        420,
+        1380,
+        920
+      ],
+      "paired_frame_rel": "local_media/mv_contact_sheets/hd_frames/14_past_closeup_t119.0.png",
+      "paired_crop_box": [
+        440,
+        40,
+        1460,
+        1080
+      ],
+      "pixel_evidence": "01:55–01:59镜头自银杏大道倒置旋转180°回正，14_past_closeup_t119.0.png清晰呈现短发学生P2双目闪耀五芒金星、微笑手持2010年代金属粉色翻盖手机（ガラケー）贴耳通话；2秒后的02:01.0（15_caller_watashi_t121.0.png）切至现代P1双手紧握全面屏智能机，深绿来电界面居中清晰显示片假名来电人名「ワタシ」（下方配红色拒接/绿色接听双钮及提醒/短信图标），脚下铺满金色银杏落叶。",
+      "lyric_audio_sync": "精准落在音源84.1–86.1s（S06 Chorus 1中后段，全乐队满负荷高能托举L12–L13无力自白，-5.65 LUFS / SW=0.147）。",
+      "symbolic_reading": "以10年硬件代差（翻盖机↔全面屏）与「ワタシ」片假名署名（与02:55信封「10年後のワタシへ」严格统一），将抽象的自我拷问戏剧化为「十年前怀揣初心的自己打来的一通跨时空电话」。",
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "competing_reading": "纯音频期听众几乎无人联想到「跨时空自来电」，证明这一意象100%属于CloverWorks加藤誠导演层的视觉转译发明（Layer 4），不可倒推为2024年写词时的原始画面。"
+    },
+    {
+      "id": "MS-09",
+      "title": "雨夜森林玻璃电话亭按掌对视与冷光掠唇",
+      "timecode": "02:06.0 / 02:08.5",
+      "source_frame_rel": "local_media/mv_contact_sheets/hd_frames/16_phonebooth_glass_t126.0.png",
+      "crop_box": [
+        220,
+        110,
+        1240,
+        1060
+      ],
+      "paired_frame_rel": "local_media/mv_contact_sheets/hd_frames/17_glass_crack_smile_t128.5.png",
+      "paired_crop_box": [
+        280,
+        240,
+        1640,
+        1020
+      ],
+      "pixel_evidence": "02:06.0（16_phonebooth_glass_t126.0.png）色温骤跌至寒夜青绿（WC=-0.164）：P1双手指尖紧贴雨滴滑落的玻璃壁，隔窗直视亭内面带温柔微笑、胸袋绣有哥特体「H」校徽（Hikarigaoka/Hoshimachi/Hololive三重呼应）且双眼带五芒金星的P2；02:08.5（17_glass_crack_smile_t128.5.png）极微距锁定P2嘴部特写，一道弧形青白玻璃反光掠过微扬双唇，唇形轻微开合却完全无声。",
+      "lyric_audio_sync": "对应音源91.1–93.6s（S06 Chorus 1临近L15高音C♯5甩音与L16–L17坠落前夕），全片首次在副歌高能音墙下实施冷暖骤冷视觉撞击。",
+      "symbolic_reading": "玻璃成为全片核心媒介隐喻：看得见彼此却触碰不到、听得见风声却隔绝了真实话语，精准外化歌词中「声音传达不到」的失语孤绝。",
+      "fact_grade": "S",
+      "intent_grade": "A",
+      "competing_reading": "关于02:08.5无声唇语，粉丝社群形成对立两大假说——「無理だよ（不可能的）」自我怀疑说（👍133）vs「今私は楽しく歌えてますか？（现在正开心地唱歌吗？）」初心质问说（👍92）；画面无台词字幕且主创未公开台本，两种解读在像素层均不可证伪，须并列呈现。"
+    },
+    {
+      "id": "MS-10",
+      "title": "蛛网碎屏倒影与水平数字 Glitch 故障叠加",
+      "timecode": "02:31.0",
+      "source_frame_rel": "local_media/mv_contact_sheets/hd_frames/19_cracked_reflection_t151.0.png",
+      "crop_box": [
+        160,
+        60,
+        1760,
+        1020
+      ],
+      "paired_frame_rel": "local_media/mv_contact_sheets/hd_frames/18_cracked_phone_float_t150.2.png",
+      "paired_crop_box": [
+        440,
+        40,
+        1480,
+        960
+      ],
+      "pixel_evidence": "紧接02:30.2拾起跌落碎裂的全面屏手机（18_cracked_phone_float_t150.2.png），02:31.0推至极近微距：物理玻璃蛛网状裂纹伴随红蓝光学色散穿过P1毫无星光的黯淡倒影双眼，同时画面叠加十余条横贯屏面的矩形数字编码撕裂条块（関香織2D特効），含明显品红/青绿块状宏块失真，开启全片最高切镜密度段S11（67.5次/分，为全片均速4.3倍）。",
+      "lyric_audio_sync": "对应音源116.1s（S08 Verse 2刚走出L18窒息剥离区、向S09 Pre-Ch2 Hook重武装质问「綺麗なままで生きてたいのか」骤然推爆的前夜）。",
+      "symbolic_reading": "同时叠加「物理碎裂（玻璃）」与「数字故障（Glitch）」，精准刺中虚拟艺人/数字世代「隔着屏幕、借虚势滤镜伪装却终致自我认知撕裂」的跨次元痛感。",
+      "fact_grade": "S",
+      "intent_grade": "A",
+      "competing_reading": "动画技术视角可将其视为快速转场至暗室闪回与24fps生物蜕变三连切的视效冲击器；符号学视角则将其读作VTuber媒介本体论的自我指涉。"
+    },
+    {
+      "id": "MS-11",
+      "title": "02:37 24fps 生物蜕变三连切（茧 → 蝉蜕 → 残翅凤蝶）",
+      "timecode": "02:37.04–02:37.75",
+      "source_frame_rel": "local_media/mv_deep/meta24fps/m_19.png",
+      "crop_box": [
+        680,
+        270,
+        1320,
+        860
+      ],
+      "pixel_evidence": "24fps逐帧（m_01..26）实测揭开亚秒级三镜绝对真序（每镜精准停留6帧 ≈ 0.25s）：① m_04–09（157.04–157.25s，最清晰m_06.png）：锈迹斑驳的公园铁栏上悬挂一只以金黄银杏碎叶与枯枝编织的蓑虫茧（ミノムシ）；② m_10–15（157.29–157.50s，最清晰m_12.png）：金黄银杏叶背倒挂一枚空心琥珀色蝉蜕（蝉の抜け殻）；③ m_16–21（157.54–157.75s，最清晰m_19.png）：盛放橙黄秋英（キバナコスモス）上一只柑橘凤蝶（ナミアゲハ）——其左翼外缘明显缺损一大块锯齿状半圆豁口（残翅）！",
+      "lyric_audio_sync": "对应音源122.1–122.8s——恰好卡在S08 Verse 2尾拍跨入S09 Pre-Ch2 Hook（123.0s，响度骤炸至-5.52 LUFS / SW=0.156）的最后0.7秒引信上！",
+      "symbolic_reading": "严格遵循「蛰伏受困之茧（同时暗合《新星目録》Track 10前曲《繭と心》）→ 脱壳留痕之蝉蜕 → 羽化飞翔却带着残缺羽翼之成蝶」的生物学递进，直扣全曲终极句「不完全だから」：蜕变不是变得完美无瑕，而是带着缺损依然振翅采蜜。",
+      "fact_grade": "S",
+      "intent_grade": "A",
+      "competing_reading": "此三连切在正常24fps播放下合计仅0.71秒，普通观众肉眼几乎只能留下瞬时潜意识闪影（首轮初稿甚至曾误判顺序为茧→蝶→蝉蜕），反映加藤誠极具实验电影气息的潜意识蒙太奇手法。"
+    },
+    {
+      "id": "MS-12",
+      "title": "贴有 82 日元「ウメ」邮票与「12-18」消印的「10年後のワタシへ」信封",
+      "timecode": "02:55.5",
+      "source_frame_rel": "local_media/mv_contact_sheets/hd_frames/21_envelope_10yr_t175.5.png",
+      "crop_box": [
+        460,
+        270,
+        1380,
+        850
+      ],
+      "pixel_evidence": "暗室P3左手高举浅灰横式信封遮住半张脸，信封正中清秀手写「10年後のワタシへ」；【新像素铁证】1:1微距放大右上角邮票与邮戳发现：左侧竖印「日本郵便」，右下角印面额「82」，票面为淡绿底红梅枝干——精确复刻日本邮政于2014年3月3日至2019年9月30日（消费税8%时期）发行的82日元普通切手「ウメ」（贝渊纯子设计）！其左下压盖的圆形黑色邮戳底弧更细绘日本真实邮戳收寄时段码「12-18」（午后12时至18时集信），中栏显「10...」字样。",
+      "lyric_audio_sync": "精确卡在音源140.6s——後藤貴徳10.5小节电吉他独奏（S10: 139.0–160.0s）刚启幕1.6秒，以乐器高能独白接管拆信仪式。",
+      "symbolic_reading": "2025年MV公开日回溯10年恰为2015年——正处于日本82日元定形邮资历史窗口（2014.04–2019.09）正中！这枚60×60像素的邮票与「12-18」消印成为全片最硬核的历史时间锚，证明CloverWorks以电影美术考据级严密性坐实「十年前真实寄出的时空胶囊」。",
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "competing_reading": "信封上82日元邮票与「12-18」消印的精确考据属S级画面事实；但「10年後のワタシへ」题款手写字归属星街本人抑或美术组则按Group Z终审保持B/C级审慎标注。"
+    },
+    {
+      "id": "MS-13",
+      "title": "盛满粉红玫瑰的黑色吉他盒燃起电光青蓝火焰",
+      "timecode": "03:04.0 / 03:06.2",
+      "source_frame_rel": "local_media/mv_contact_sheets/hd_frames/23_blue_flame_roses_t186.2.png",
+      "crop_box": [
+        460,
+        140,
+        1460,
+        960
+      ],
+      "paired_frame_rel": "local_media/mv_contact_sheets/hd_frames/22_rose_mosaic_t184.0.png",
+      "paired_crop_box": [
+        520,
+        220,
+        1420,
+        860
+      ],
+      "pixel_evidence": "03:04.0（22_rose_mosaic_t184.0.png）正上方鸟瞰圆形罗盘马赛克广场中央敞开的黑色吉他盒，盒内不再是冰冷乐器而是层叠溢出的粉红玫瑰；03:06.2（23_blue_flame_roses_t186.2.png）镜头俯冲贴近盛放的粉色玫瑰墙，正中心骤然爆发一团纯白核心、边缘呈电光青蓝（#52A7D4 / #2C82E4）的炽热火焰，瞬间吞噬粉红花海（喜多一葉原画证言：反复试画多种火势，以正上方视角追求画面冲击力）。",
+      "lyric_audio_sync": "对应音源149.1–151.3s——精确咬合後藤貴徳吉他独奏打破Riff循环、进入半音阶梯爬升（Emaj7→Fmaj7→F♯maj7→G♯7，2–6kHz冲至全曲峰值-17.39 dB）的爆燃转折点！",
+      "symbolic_reading": "柔美粉红玫瑰象征甜美世俗的「綺麗事」与童话幻想，由内而外迸发的电光青蓝火焰则直指星街すいせい的代表意象「Bluerose / 青炎」——焚毁粉饰，以星蓝烈焰浴火重生。",
+      "fact_grade": "S",
+      "intent_grade": "A",
+      "competing_reading": "喜多一葉在@CLW_Sakuga（1930957845744280032）强调火焰绘制优先考虑「俯视视角的画面趣味与视觉张力」，提示分析者不可将每一帧特效机械简化为单一粉丝梗，而应兼顾纯动画演出动力学。"
+    },
+    {
+      "id": "MS-14",
+      "title": "03:21.58–03:22.38 冷蓝 P3 → 暖金 P1 侧脸泪滴 21 帧同位光学叠化匹配剪辑",
+      "timecode": "03:21.58 → 03:22.38",
+      "source_frame_rel": "local_media/mv_deep/key_moments/matchcut_01.png",
+      "crop_box": [
+        380,
+        0,
+        1520,
+        1040
+      ],
+      "paired_frame_rel": "local_media/mv_deep/key_moments/matchcut_05.png",
+      "paired_crop_box": [
+        420,
+        0,
+        1780,
+        1040
+      ],
+      "pixel_evidence": "【重要新像素修正】经24fps逐帧色温扫描（201.40–202.38s），此处并非瞬间单帧硬切，而是长达约0.9秒（21+帧）的精密「同位光学叠化匹配剪辑（Dissolve Graphic Match Cut）」！冷蓝暗室流泪的P3（matchcut_01.png, t=201.584s, WC=-0.121，无耳饰，鼻尖下颔微昂，晶莹泪珠悬于下巴尖）与暖金暮/晨光中的P1（matchcut_05.png, t=202.376s, WC=+0.148，右侧渐显三颗串联银色圆珠耳坠，泪珠同位滑落）在下颔轮廓线与双唇弧度上实现像素级严丝合缝叠化（中点matchcut_02.png t=201.792s色温穿越零点）。",
+      "lyric_audio_sync": "201.58s对应音源166.65s（Bridge L22 7.34s极静深渊-15.38 LUFS尾声），暖金叠化推向音源168.0s Bridge L23鼓组暴力叠进，紧接在MV 03:30引爆最终副歌！",
+      "symbolic_reading": "用近一秒钟的无缝光学溶解取代生硬切换，以纯粹电影剪辑语法宣告：暗室哭泣的「过去弱者P3」与走入夕阳的「现代自己P1」本就是同一具肉身与同一滴眼泪的连续延续。",
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "competing_reading": "此前研究常笼统称为「03:22瞬间硬切」，本次24fps色温逐帧实测将其精确修订为「201.44–202.38s跨21帧连续冷暖叠化」，凸显伊藤誠将×佐久間悠也×新居和弘的精细后期合成工艺。"
+    },
+    {
+      "id": "MS-15",
+      "title": "高瀬丸舞台服 P4（360° 黄金十字舞台）与极光星空告别",
+      "timecode": "03:30.5 / 03:33.5 / 03:41.5",
+      "source_frame_rel": "local_media/mv_contact_sheets/hd_frames/25_stage_costume_front_t210.5.png",
+      "crop_box": [
+        380,
+        15,
+        1560,
+        1060
+      ],
+      "paired_frame_rel": "local_media/mv_contact_sheets/hd_frames/26_stage_costume_cape_t213.5.png",
+      "paired_crop_box": [
+        480,
+        180,
+        1460,
+        960
+      ],
+      "pixel_evidence": "前京都动画《紫罗兰永恒花园》人设高瀬丸（高瀬亜貴子）于安野将人角色基础上打造（@takasemaru919 1928396140594020814一手证实）：锯齿状黑色发箍配高丸子头、金色圆珠项圈、墨绿黑苏格兰格纹短剪裁西装、左肩粉缎底金色尖刺星爆胸针，以及在03:33.5（26_stage_costume_cape_t213.5.png）金色十字圆形360°万人武道馆式舞台中央旋转翻卷的巨幅绯红丝绸披风；03:41.5（28_aurora_two_suisei_t221.5.png）切至靛蓝极光星空（WC=-0.259），现代P1与怀抱电吉他的学生P2含笑擦肩告别。",
+      "lyric_audio_sync": "精确锁相音源175.6–186.6s——即B5 460ms低频悬停后炸开的Final Chorus Part A（全曲最高16秒响度平台-5.33 LUFS / SW=0.158），由原輝陽人倾力绘制高难度表情与编舞同步作画。",
+      "symbolic_reading": "不仅回应了01:19.04素描本上「武道館!!」的草图预言，更在2026年2月21日K-Arena横滨《SuperNova: REBOOT》演唱会《綺麗事》最终副歌处作为全新3D「REBOOT衣装」惊喜换装首秀，达成罕见的「2D动画构想 → 3D万人实体降临」跨媒介闭环。",
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "competing_reading": "需警惕倒果为因：该套服装诞生于2025年5月MV制作期（Layer 4），2026年2月实体化为REBOOT 3D舞台服属于事后跨媒介逆向吸收，而非2025年初专辑策划阶段预埋的商业蓝图。"
+    },
+    {
+      "id": "MS-16",
+      "title": "破晓纯白拉开窗帘（Y=232.1）→ 樱花湖畔相拥 → 04:24.6 白转品红荧光棒与「六本木方面」列车",
+      "timecode": "03:46.6–03:59.5 / 04:24.6 / 04:27.5",
+      "source_frame_rel": "local_media/mv_contact_sheets/hd_frames/34_penlight_after_t264.6.png",
+      "crop_box": [
+        720,
+        380,
+        1680,
+        860
+      ],
+      "paired_frame_rel": "local_media/mv_contact_sheets/hd_frames/45_train_roppongi_2675_t267.5.png",
+      "paired_crop_box": [
+        560,
+        80,
+        1360,
+        680
+      ],
+      "pixel_evidence": "终局四重视觉收束：① 03:46.6（curtain_05→curtain_07）P1双手拉开青蓝私室窗帘，画面爆白至全片最高亮度峰值Y=232.1；② 03:59.5（30_embrace_sakura_t239.5.png）樱花湖畔薄雾拂晓中P1与P3含泪相拥和解；③ 04:24.6（34_penlight_after_t264.6.png）暗黑空间内P1右手握住横卧发光白棒瞬间点亮为璀璨品红/紫红（#D84CE8，在04:24.3尚为纯白、0.3秒后瞬间变色并映染米白衣袖！）；④ 04:27.5（45_train_roppongi_2675_t267.5.png）列车自左向右疾驰驶离，车窗上方LED清晰标示「六本木方面 / for Roppongi」。",
+      "lyric_audio_sync": "拉开窗帘与樱花相拥横跨Final Chorus尾段直至207.1s（MV 04:02）620ms真空与「不完全だから」裸唱；荧光棒白转品红与六本木列车处于音乐主体222.4s（MV 04:17.3）D major (♭VI)未解决截断之后的纯电影拟音尾声（Phase 4）。",
+      "symbolic_reading": "音乐以未解决的D大调♭VI和弦悬置，影像却以「拉开蓝帘→拥抱低谷自己→点亮新色荧光棒→列车驶向六本木都心」给出前行姿态：不是消灭不完全，而是带着过去的自己重新出发。",
+      "fact_grade": "S",
+      "intent_grade": "A",
+      "competing_reading": "音乐尾奏D major(♭VI)的悬停感与MV樱花拥抱的治愈感构成微妙张力：正如Group M部分观众所指出，MV尾声的极致唯美救赎感反而比纯音频原曲柔和许多，令受众情绪从音频期的锋利自省转向集体起立鼓掌的史诗释放。"
+    }
+  ],
+  "star_eye_arc": [
+    {
+      "stage": 1,
+      "id": "EYE-01",
+      "persona": "P1 现代私服成人星街",
+      "state_label": "无星麻木态（星瞳彻底熄灭）",
+      "timecode": "00:37.0",
+      "exact_sec": 37.0,
+      "source_frame_rel": "local_media/mv_contact_sheets/hd_frames/06_platform_adult_t037.0.png",
+      "crop_box": [
+        840,
+        280,
+        1100,
+        430
+      ],
+      "star_geometry": "无星（灰蓝黯淡平直虹膜，半垂疲惫上睑）",
+      "pixel_verification": "1080p原生裁切[840,280,1100,430]铁证：双目仅存单调暗 slate-blue 虹膜底色与极弱白点高光，完全不存在星街标志性金色星芒；全片仅现代成人P1在00:36–02:37经历此无星态（亦可与02:37.00 m_03.png超近特写互证）。"
+    },
+    {
+      "stage": 2,
+      "id": "EYE-02",
+      "persona": "P3 私室卫衣苦挣期星街",
+      "state_label": "低谷未熄态（含泪仍耀五芒金星）",
+      "timecode": "01:19.34",
+      "exact_sec": 79.335,
+      "source_frame_rel": "local_media/mv_deep/sketch_eyes/sk_10.png",
+      "crop_box": [
+        840,
+        480,
+        1260,
+        740
+      ],
+      "star_geometry": "五芒金星（亮米金色5角星，非误传四角星！）",
+      "pixel_verification": "【重要1:1像素新发现】sk_10.png（t=79.335s）裁切[840,480,1260,740]证实：伏臂痛哭的P3外眼角挂着晶莹泪珠、面颊泛起羞愤斜线红晕，其深蓝紫虹膜左上象限赫然闪耀一枚清晰的五芒星（5个尖角分明），下方伴温暖金橙反光——证明处于地下试镜落选低谷的P3从未丢失梦想火种！"
+    },
+    {
+      "stage": 3,
+      "id": "EYE-03",
+      "persona": "P2 过去学生吉他星街",
+      "state_label": "初心炽明态（180°倒转翻盖机带五芒金星）",
+      "timecode": "01:59.0",
+      "exact_sec": 119.0,
+      "source_frame_rel": "local_media/mv_contact_sheets/hd_frames/14_past_closeup_t119.0.png",
+      "crop_box": [
+        680,
+        340,
+        1240,
+        720
+      ],
+      "star_geometry": "双目五芒金星（明亮对称5角星+明黄下虹膜月牙）",
+      "pixel_verification": "14_past_closeup_t119.0.png裁切[680,340,1240,720]清晰证实：在秋日银杏金光下手持粉色翻盖机的学生P2，左右双瞳左上象限均清晰绘制锐利明亮的米金色五芒星，通透无一丝倦意，代表尚未向现实低头的原点初心。"
+    },
+    {
+      "stage": 4,
+      "id": "EYE-04",
+      "persona": "P3 / 跨时空自我觉醒特写",
+      "state_label": "泪中重燃态（极微距五芒金星与极光青辉）",
+      "timecode": "03:13.25",
+      "exact_sec": 193.253,
+      "source_frame_rel": "local_media/mv_deep/key_moments/reignite_05.png",
+      "crop_box": [
+        440,
+        60,
+        1560,
+        980
+      ],
+      "star_geometry": "巨幅五芒金星（呼应十年信内星空画中心五芒超新星）",
+      "pixel_verification": "reignite_05.png（t=193.253s，另见reignite_02.png t=191.752s超近起始）裁切[440,60,1560,980]展示安野将人最高精度眼部特写：深靛紫瞳孔左上悬挂饱满锐利的五芒金星（与2秒后03:15展开的十年信星空画中央五芒星完全同构！），顶部浮现一抹极光青绿反光，下眼睑满溢透明晶莹泪滴，标志星火重新贯通。"
+    },
+    {
+      "stage": 5,
+      "id": "EYE-05",
+      "persona": "P4 舞台偶像星街（高瀬丸衣装）",
+      "state_label": "舞台炽亮态（双手框目直视镜头）",
+      "timecode": "03:37.2",
+      "exact_sec": 217.2,
+      "source_frame_rel": "local_media/mv_contact_sheets/hd_frames/27_stage_frame_hands_t217.2.png",
+      "crop_box": [
+        440,
+        300,
+        1480,
+        680
+      ],
+      "star_geometry": "双目炽亮五芒金星 + 光学RGB色差高光",
+      "pixel_verification": "27_stage_frame_hands_t217.2.png裁切[440,300,1480,680]呈现最终副歌最高潮：P4以双手指尖构筑取景框直刺镜头，双瞳内五芒金星与下部月牙光斑全功率发光，边缘叠加佐久間悠也/伊藤誠将摄影组打造的鲜明红青光学色差（Chromatic Aberration），爆发极致舞台凝视张力。"
+    },
+    {
+      "stage": 6,
+      "id": "EYE-06",
+      "persona": "P3 暗室仰望破晓（双瞳映照 P1）",
+      "state_label": "他者即星态（双瞳完整彩色倒映窗前 P1 面容）",
+      "timecode": "03:49.34",
+      "exact_sec": 229.337,
+      "source_frame_rel": "local_media/mv_deep/key_moments/curtain_16.png",
+      "crop_box": [
+        420,
+        200,
+        1540,
+        740
+      ],
+      "star_geometry": "以「现代P1完整彩色半身像」取代传统星芒符号",
+      "pixel_verification": "【突破性新像素发现】curtain_16.png（t=229.337s）1:1微距裁切[420,200,1540,740]彻底刷新此前“仅映剪影轮廓”的粗略描述：P3被纯白晨光照亮的泪眼双瞳之中，清晰细绘出站在窗前亮光中的现代P1完整彩色面容、标志性蓝发侧丸子头、微张温柔神情与米白立领衬衫！此刻「未来的自己」本人，直接化作了照亮过去双眼的那颗星。"
+    },
+    {
+      "stage": 7,
+      "id": "EYE-07",
+      "persona": "P1 重返站台之现代星街",
+      "state_label": "永久复归态（双目复燃五芒金星并含笑启程）",
+      "timecode": "04:14.84",
+      "exact_sec": 254.835,
+      "source_frame_rel": "local_media/mv_deep/key_moments/return_06.png",
+      "crop_box": [
+        540,
+        400,
+        1280,
+        720
+      ],
+      "star_geometry": "双目永久复归五芒金星（对称锐利5角星）",
+      "pixel_verification": "return_06.png（t=254.835s，较return_01/04的凛然抿唇进一步展开为自信微笑）裁切[540,400,1280,720]给出全片眼部叙事最终闭环：重立同一座T-38光が岳地下站台（背景橙色列车接近灯亮起），此前00:37黯淡无星的现代P1双眼中，两颗锐利明亮的五芒金星已永久复归，呼应SUISEI ARCHIVES展厅ENTRANCE「人脸识别令观者眼中宿星」之物理装置。"
+    }
+  ],
+  "metamorphosis_frames": [
+    {
+      "stage": 1,
+      "id": "META-01",
+      "name_zh": "蛰伏：锈铁栏上的银杏叶蓑虫茧（ミノムシ）",
+      "hold_frame_range": "m_04.png – m_09.png (6 frames, ~0.25s)",
+      "best_frame_rel": "local_media/mv_deep/meta24fps/m_06.png",
+      "exact_timecode": "02:37.13",
+      "exact_sec": 157.125,
+      "crop_box": [
+        520,
+        130,
+        940,
+        690
+      ],
+      "laplacian_sharpness": 9.84,
+      "pixel_evidence": "漆皮剥落生锈的公园白漆铁栅栏间，悬挂一只裹满金黄枯叶（与光が丘银杏色系同源）与暗褐小枝的纺锤形蓑虫茧，背景为浅景深秋日操场。",
+      "symbolic_role": "阶段一「包裹与蛰伏」——既具象化被封闭于青蓝私室、用硬壳保护脆弱自我的停滞期，亦悄然呼应《新星目録》上一曲Track 10《繭と心》。"
+    },
+    {
+      "stage": 2,
+      "id": "META-02",
+      "name_zh": "脱壳：金黄银杏叶背的空心蝉蜕（蝉の抜け殻）",
+      "hold_frame_range": "m_10.png – m_15.png (6 frames, ~0.25s)",
+      "best_frame_rel": "local_media/mv_deep/meta24fps/m_12.png",
+      "exact_timecode": "02:37.38",
+      "exact_sec": 157.376,
+      "crop_box": [
+        920,
+        260,
+        1540,
+        780
+      ],
+      "laplacian_sharpness": 31.4,
+      "pixel_evidence": "逆光透亮的金黄银杏扇形叶片背面，紧抓着一枚完整却空洞的琥珀橘褐色蝉蜕，腹节纹理与前足钩爪纤毫毕现，背景阳光穿枝洒落散景。",
+      "symbolic_role": "阶段二「蜕皮与告别旧壳」——挣脱过往躯壳必然伴随空壳残留与阵痛，隐喻主体开始与停滞的旧自我剥离。"
+    },
+    {
+      "stage": 3,
+      "id": "META-03",
+      "name_zh": "羽化：橙黄秋英花上的残翅凤蝶（欠けた羽のアゲハチョウ）",
+      "hold_frame_range": "m_16.png – m_21.png (6 frames, ~0.25s)",
+      "best_frame_rel": "local_media/mv_deep/meta24fps/m_19.png",
+      "exact_timecode": "02:37.63",
+      "exact_sec": 157.626,
+      "crop_box": [
+        700,
+        280,
+        1280,
+        780
+      ],
+      "laplacian_sharpness": 26.8,
+      "pixel_evidence": "一只黑白条纹、下翼泛靛蓝与橘斑的柑橘凤蝶轻落于橙黄色黄花秋英（キバナコスモス）花蕊之上；最关键微距铁证在于其左翼外缘被撕缺一大块不规则半圆豁口，成为肉眼确凿的「残翅」。",
+      "symbolic_role": "阶段三「带伤飞翔的不完全成虫」——拒绝廉价的“破茧即完美”鸡汤，直抵《綺麗事》核心哲思：即便羽翼残缺、布满伤痕，依然飞向花朵、继续歌唱（不完全だから）。"
+    }
+  ],
+  "personas_portraits": [
+    {
+      "persona_id": "P1",
+      "name_zh": "现代私服成人星街（現在の私服すいせい）",
+      "time_layer": "现在（2025 现实通勤时间线）",
+      "source_frame_rel": "local_media/mv_contact_sheets/hd_frames/06_platform_adult_t037.0.png",
+      "crop_box": [
+        640,
+        150,
+        1320,
+        1080
+      ],
+      "restored_frame_rel": "local_media/mv_deep/key_moments/return_06.png",
+      "restored_crop_box": [
+        280,
+        0,
+        1520,
+        1080
+      ],
+      "costume_and_visual_markers": "长卷蓝发半扎侧丸子头、三颗串联银色圆珠垂坠耳饰、米白灯笼袖立领排扣衬衫、高腰炭紫灰长裙、黑色高跟短靴、全面屏现代智能机。",
+      "star_eye_status": "全片唯一经历星瞳熄灭→永久复归弧光的角色（00:37无星 → 04:14.84五芒金星复归）。",
+      "narrative_role": "全片视点承载者：从在T-38终点站沉睡麻木的现代社会人，穿越光が丘街景与自我裂痕，最终拉开私室窗帘拥抱过去、携复归星瞳重返站台启程。"
+    },
+    {
+      "persona_id": "P2",
+      "name_zh": "过去学生吉他星街（過去の学生・ギターすいせい）",
+      "time_layer": "约十年前（青春学生与原点梦想期）",
+      "source_frame_rel": "local_media/mv_contact_sheets/hd_frames/16_phonebooth_glass_t126.0.png",
+      "crop_box": [
+        320,
+        110,
+        1080,
+        1060
+      ],
+      "costume_and_visual_markers": "齐耳蓝短发、胸袋绣有哥特体「H」字校徽的深青绿西装外套、白衬衫配蓝格纹蝴蝶结、深格纹百褶裙、黑袜棕皮鞋；常背黑色吉他盒（03:41极光下怀抱电吉他），使用2010年代粉色翻盖机（ガラケー）。",
+      "star_eye_status": "自始至终保持锐利明亮的双目五芒金星。",
+      "narrative_role": "未向现实妥协的初心引导者：在站台擦肩、于银杏道180°翻转中拨出「ワタシ」跨时空来电、在雨夜玻璃亭微笑注视、最终于03:41极光星空下含笑放手告别。"
+    },
+    {
+      "persona_id": "P3",
+      "name_zh": "私室卫衣苦挣期星街（私室・パーカーのすいせい）",
+      "time_layer": "出道前／个人势低谷与试镜落选葛藤期",
+      "source_frame_rel": "local_media/mv_deep/sketch_eyes/sk_10.png",
+      "crop_box": [
+        360,
+        20,
+        1740,
+        1040
+      ],
+      "wide_frame_rel": "local_media/mv_contact_sheets/hd_frames/11_bedroom_wide_t075.5.png",
+      "costume_and_visual_markers": "披散长卷蓝发（无发髻、无耳饰）、宽大浅灰连帽卫衣配同色运动裤，赤脚坐床（01:15）或戴白耳机独坐PC前（03:45）；身边为「お祈り」拒信、宅录设备、写有「武道館!!」的Maruman素描本与82日元十年信封。",
+      "star_eye_status": "01:19.34痛哭时双瞳仍清晰闪耀五芒金星（梦想未死）；03:49.34拉开窗帘破晓瞬间双瞳完整彩色映出窗前P1面容。",
+      "narrative_role": "孤独苦斗的创作肉身：承载屡战屡败的泪水与深夜独唱，最终在03:59樱花湖畔被现代P1紧紧拥抱，完成跨时空的自我赦免与合流。"
+    },
+    {
+      "persona_id": "P4",
+      "name_zh": "舞台偶像星街（ステージ衣装／高瀬丸デザイン）",
+      "time_layer": "圆梦与未来舞台时空（2025武道馆想象 → 2026 REBOOT 3D实体化）",
+      "source_frame_rel": "local_media/mv_contact_sheets/hd_frames/25_stage_costume_front_t210.5.png",
+      "crop_box": [
+        380,
+        10,
+        1560,
+        1060
+      ],
+      "costume_and_visual_markers": "高丸子头配锯齿黑发箍、金色项圈与双圆盘耳坠、墨绿黑格纹短夹克、左肩粉缎饰金色尖刺星爆胸针、巨大旋转绯红长披风、黑过膝绑带高跟长靴（高瀬丸设计，且已被01:19.04素描本提前预绘！）。",
+      "star_eye_status": "03:37.2双手框目直视镜头时双目五芒金星全功率炽亮（带摄影RGB色差光晕）。",
+      "narrative_role": "梦想具象化的巅峰化身：立于金色十字圆形360°舞台中央被万人荧光棒海洋环绕，并在2026年2月K-Arena横滨《SuperNova: REBOOT》最终副歌作为全新3D衣装突破次元壁降临现实。"
+    },
+    {
+      "persona_id": "P5",
+      "name_zh": "幼年〜个人势 CRT 记忆档案群像（CRT テレビ壁のすいせい）",
+      "time_layer": "幼年启蒙至2018个人势多栖创作全历程",
+      "source_frame_rel": "local_media/mv_contact_sheets/hd_frames/54_crt_back_2465.png",
+      "crop_box": [
+        260,
+        210,
+        1400,
+        1060
+      ],
+      "alt_frame_rel": "local_media/mv_contact_sheets/hd_frames/08_crt_memories_t048.5.png",
+      "costume_and_visual_markers": "仅存在于20+格复古CRT电视墙（00:46–00:51 & 04:04–04:10，由CloverWorks美术班底水彩油画质感手绘）：粉色小学书包、吹口风琴、毛笔书道「夢」、仰望维米尔《戴珍珠耳环的少女》、石膏素描、踩缝纫机与假人模特打版红衣、数位屏手绘VTuber初立绘、视频剪辑、握游戏手柄、舞房对镜练舞、户外慢跑（注：慢跑服仅现于CRT单格，从未现于主线街头）。",
+      "star_eye_status": "远景/背影/局部创作群像，不作眼部特写。",
+      "narrative_role": "个人势全能DIY成长史的视觉档案库：开篇熄灭为雪花屏映出佝偻孤影（00:50），片尾重亮并无缝匹配切回T-38站台花岗岩方砖（04:10），证明过往所有看似零散的绕路与努力从未白费。"
+    }
+  ],
+  "mv_vs_lyrics_counterpoint": {
+    "four_layer_authorship_boundary": [
+      {
+        "layer": "Layer 1：歌词・核心旋律・演唱（星街すいせい，2024创作→2025-01发行）",
+        "verified_scope": "全31行日语歌词、副歌首句「綺麗事を吐くその口が…」鼻歌词曲同生Demo、与TAKU INOUE抛接球续写、9/9独立重唱与声学微表情、2025年春交付加藤誠监督的书面心境自述、MV主标题「綺麗事」亲笔書き文字。",
+        "what_is_NOT_here": "2024歌词本体中完全没有大江户线/光が丘地铁站台、没有五重人格分身、没有82日元十年信封、没有武道馆素描本，也没有樱花湖畔拥抱。"
+      },
+      {
+        "layer": "Layer 2：编曲・和声・实录乐队（TAKU INOUE / 後藤貴徳 / 永山ひろなお / 西浦謙助，2024）",
+        "verified_scope": "120.00 BPM都市放克王道和声（Bmaj7→A♯7→D♯m7）、159–160s单次2/4半小节、後藤貴徳10.5小节半音爬升电吉他独奏（D♯6→E6推弦）、以及拒绝解决回F♯主和弦的Outro悬停终止D major (♭VI)。",
+        "what_is_NOT_here": "不可将2/4半小节与♭VI悬停尾奏归功于星街首次作曲的个人设计，亦不可将编曲张力误读为MV画面预先脚本。"
+      },
+      {
+        "layer": "Layer 3：混音・母带・MV影院音效（吉井雅之 / 柴晃宏 / 八十正太，2024–2025）",
+        "verified_scope": "立体声宽度17倍呼吸（0.010↔0.174）、L18低频窒息剥离、Bridge 7.34s极静深渊、620ms终极静默；以及MV侧零漂移锁相嵌入（+34.933s）、-14.0 LUFS影院级重调、12-600系列车拟音与24.06s -120.0 dB纯静音职员表。",
+        "what_is_NOT_here": "无干声条件下的偶次谐波微增量与207.75s低鸣脉冲属不可剥离区。"
+      },
+      {
+        "layer": "Layer 4：CloverWorks 动画MV视觉转译与展陈策展（加藤誠 / 安野将人 / 高瀬丸 / 林書揚 / 中島和子 / 福島祐一 / PARCO，2025-05）",
+        "verified_scope": "基于星街书面自述进行的彻底跨媒介二次创作：确立T-38光が岳（练马光が丘）郊区空间舞台、设计P1–P5五重分身、以五芒金星瞳构建成长弧线、发明「ガラケー↔ワタシ来电」「82日元十年信」「素描本预绘高瀬丸P4装」「24fps三连蜕变」「樱花湖畔相拥」「六本木方面离站」整套叙事，并反向联动SUISEI ARCHIVES六大展区与2026 REBOOT 3D换装。",
+        "what_is_NOT_here": "全部晚于专辑发售4个月诞生，严禁将其倒果为因地回溯为2024年写词时的原初意图；片中道具手写字（信封/素描本）归属星街本人仅属B/C级推断，CRT记忆画已由官方证实为CloverWorks美术组绘入。"
+      }
+    ],
+    "triadic_tension_comparison": [
+      {
+        "dimension": "核心冲突方向（外向人际失落 vs 内向自我重逢）",
+        "billboard_interview_origin": "【外向人际失落】星街自述幼年居于乡下结识年长网友，上京获得自由后兴冲冲邀约重聚/去游乐园坐过山车，却遭对方以「もう自分も若くないから疲れちゃうし」婉拒——这是「地理延迟 × 无年龄互联网遮蔽代际落差」造成的无反派悲剧（Group D/L），激发其对“人一长大便以年龄为由放弃热情”的存在主义悲凉。",
+        "lyrics_text_structure": "【双刃悬置】全词0次「私」、0次「あの」、7次「ソ（その口/その顔）」对抗2次「コ（こんな声）」，本人明确表态「私自身の綺麗事も嫌いだし、相手が言ってくる綺麗事も嫌いだし」。歌词未锁定「君／その口」究竟是外部旧友、虚伪世人抑或自己，保持高烈度双向自反。",
+        "cloverworks_mv_transcreation": "【内向跨时空自我重逢】加藤誠主动舍弃了“与年长网友错失游乐园”的具象外向他者剧情（全片除开场剪影乘客与警备员外，无任何朋友/他者角色登场！），将全部人际张力压缩折叠进星街一人的五层时间分身（P1×P2×P3×P4×P5）内部，把「向旧友的不甘」改写为「疲惫现代我与热忱过去我、苦挣私室我的跨十年重逢」。"
+      },
+      {
+        "dimension": "情绪质地与终局收束（带锋芒悬停 vs 破晓治愈拥抱）",
+        "billboard_interview_origin": "坦言自作曲仅30%完成度、截稿逼近与不甘认命的倔强（「どれだけ年を重ねてもフレッシュでいたい」），直面自己说“别放弃”同样沦为綺麗事的尖锐悖论。",
+        "lyrics_text_structure": "音乐与词面共同执行「带锋芒的未竟接纳」：L18嘲笑处窒息剥离，L31于620ms全员静默中裸唱「不完全だから」，Outro以全曲最宽声场冲向拒绝解决回主和弦的D major (♭VI)利落截断。",
+        "cloverworks_mv_transcreation": "以03:47纯白拉开窗帘（Y=232.1）→ 03:49双瞳彩色映出P1 → 03:59樱花湖畔含泪紧拥 → 04:14微笑复归金星瞳 → 04:24点亮品红荧光棒构建了高度治愈的电影式救赎闭环；但也正因视觉过于唯美圆满，引发部分听众察觉「MV之美与曲名『綺麗事』的讽刺感产生大脑过载反差」（Group M实证）。"
+      },
+      {
+        "dimension": "2025-05-19 全网诠释大反转机制（Group M 实证对接）",
+        "billboard_interview_origin": "2025年1月Billboard访谈虽已公开，但纯音频期多数路人与轻度听众未读深访，仅凭词面「綺麗事を吐くその口が嫌い」直接作字面解码。",
+        "lyrics_text_structure": "2025年1–5月Topic纯音源期：大量日语母语者将「その口」「君」理解为批判某个虚伪说教的外部讨厌对象或外界压力（Group M 派系A初读实证）。",
+        "cloverworks_mv_transcreation": "2025-05-19 MV首播当日彻底逆转共识（4,249条首播弹幕在4:10达哭泣峰「すいちゃんを救うのはすいちゃんだった！」、4:30转84条/10秒集体虚拟起立鼓掌）：视觉五重分身以压倒性具象力将「その口」全面内化为“对直率过去自我的嫉妒”与“双重綺麗事的时间分裂（学生乐观空话 vs 十年后自我麻痹借口）”，成为当代流行音乐中「动画MV二次作者权强力改写歌词受众主语」的教科书级案例。"
+      },
+      {
+        "dimension": "星街书面自述素材 vs CloverWorks 艺术再创作精确切分",
+        "billboard_interview_origin": "【确证源自星街口头/书面输入（parco_51078.txt）】① 曲意核心（反抗放弃、自省綺麗事）；② 个人势时期绘画、剪辑、唱歌全能DIY背景；③ 屡次落选的挫折心境与武道馆七年宿愿；④ AZKi 1st Live初见满场蓝海荧光棒的震撼记忆；⑤ 亲笔执笔主标题「綺麗事」書き文字。",
+        "lyrics_text_structure": "【文本原生锚点】「色彩滤镜（色とりどりのフィルター）」触发CRT记忆墙意象；「声音无法传达」触发雨夜玻璃电话亭阻隔；「不完全之朝→不完全だから」触发02:37残翅凤蝶与03:47破晓拉帘。",
+        "cloverworks_mv_transcreation": "【确证属于CloverWorks团队艺术发明】① 都营大江户线「T-38 光が岳（東京環状線）」↔「六本木方面」全套光が丘地理剧本与69.47s首尾对称拟音括号；② P1–P5分身结构与「仅现代P1失星→双瞳映人→五芒金星复归」视觉弧光；③ 180°翻转粉色翻盖机↔「ワタシ」来电；④ 82日元「ウメ」邮票+「12-18」消印的「10年後のワタシへ」信封；⑤ 素描本预绘高瀬丸P4格纹绯红披风舞台服；⑥ 24fps蓑虫茧→蝉蜕→残翅凤蝶三连切与21帧冷蓝→暖金泪滴光学叠化。"
+      }
+    ]
+  }
+}

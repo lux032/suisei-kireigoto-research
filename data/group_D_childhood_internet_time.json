@@ -1,0 +1,665 @@
+{
+  "metadata": {
+    "group_id": "Group_D",
+    "group_name_zh": "童年、互联网与时间差研究",
+    "group_name_en": "Childhood, Internet Culture & Asynchronous Time",
+    "project": "星街すいせい《綺麗事》跨学科深度研究计划",
+    "special_feature_anchor": "特别专题／展厅 03《当我终于可以去游乐园的时候》",
+    "generated_at_utc": "2026-12-24",
+    "ethical_compliance": {
+      "no_doxxing_or_private_identity_investigation": true,
+      "no_tracking_or_guessing_real_net_friends": true,
+      "sources_restricted_to_public_interviews_and_academic_literature": true,
+      "no_full_copyrighted_lyrics_reproduction": true
+    },
+    "epistemic_isolation": {
+      "read_other_groups_outputs": false,
+      "note": "Strictly derived from public primary archives in sources/parsed/, verified online public interviews, official MIC statistics, and peer-reviewed academic literature."
+    },
+    "evidence_grading_rubric": {
+      "factual_evidence_grade": {
+        "F1": "Direct verbatim primary interview/official report/official government statistics/original peer-reviewed academic source",
+        "F2": "Cross-verified across multiple independent primary interviews or secondary journalistic documentation of public streams",
+        "F3": "Interdisciplinary theoretical synthesis or structural interpretation built upon F1/F2 foundations"
+      },
+      "creator_intent_grade": {
+        "I1": "Explicit first-person statement by Hoshimachi Suisei directly linking the topic to Kireigoto or her own motivation",
+        "I2": "Longitudinal multi-year consistency across independent public interviews (2020-2026)",
+        "I3": "Interpretive inference derived from lyrics themes, visual context, and public discourse",
+        "N/A": "Macro socio-historical, demographic, or general psychological mechanism not attributable to individual creator intent"
+      }
+    }
+  },
+  "primary_quotes": [
+    {
+      "id": "PQ-D01",
+      "date": "2025-01",
+      "outlet": "Billboard JAPAN",
+      "source_title": "＜インタビュー＞目指すは新時代――ホロライブ所属のバーチャルアイドル、星街すいせいが高らかに歌う“革命”の音楽",
+      "interviewer_or_author": "Takuto Ueda",
+      "url": "https://www.billboard-japan.com/special/detail/4717",
+      "local_archive_path": "sources/parsed/billboard_4717.txt",
+      "quote_ja": "私は昔からインターネットに触れていたんですけど、いろいろなコミュニティがあるじゃないですか。でも、大体の人が都会に住んでいるんですよ。なので、「何かの機会に遊ぼうよ」とか「どこどこに行こうよ」みたいな感じで集まれるんですけど、私は都市部から遠かったので気軽に行けなくて。そこから時が進んで上京したときに「これでやっと自由だぞ」と思って、当時の仲が良かった友達に声をかけたら、「もう自分も若くないから疲れちゃうし」みたいなことを言われてしまって。確かに私が子供の頃にもう大人だった友達なので「そうなるのか」と思いつつ、でも、「人って年齢を重ねるとこうなっちゃうんだ」ってすごく悲しかったんです。",
+      "summary_zh": "星街回顾早年互联网社区中大多数网友居住在都市圈、可随时线下相聚，而自己远离都市无法轻松前往；待多年后上京满怀“终于自由了”的心情邀约当年好友，却遭到对方以“自己也不年轻了会累”为由婉拒。她特别点出“对方在我还是孩子时就已经是大人了”，理性上虽能理解，但仍为“人随着年龄增长就会变成这样”感到极度悲伤。",
+      "themes": [
+        "double_temporal_asynchrony",
+        "age_flattened_online_space",
+        "spatial_agency_gap",
+        "jokyo_tokyo_migration",
+        "kireigoto_origin"
+      ],
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I1",
+      "analytical_significance": "核心决定性语料。其中「確かに私が子供の頃にもう大人だった友達なので」一句揭示了不仅存在地方与都市的地理时间差，更存在被互联网无年龄平面所遮蔽的隐性代际/生命阶段落差。"
+    },
+    {
+      "id": "PQ-D02",
+      "date": "2025-01",
+      "outlet": "Billboard JAPAN",
+      "source_title": "＜インタビュー＞目指すは新時代――ホロライブ所属のバーチャルアイドル、星街すいせいが高らかに歌う“革命”の音楽",
+      "interviewer_or_author": "Takuto Ueda",
+      "url": "https://www.billboard-japan.com/special/detail/4717",
+      "local_archive_path": "sources/parsed/billboard_4717.txt",
+      "quote_ja": "そういう諦めの言葉を聞いたときに毎回、自分はこうならないようにしようといつも思っていたんです。どれだけ年を重ねてもフレッシュでいたい、好きな服を着てかっこつけていたいし、遊園地に行ってジェットコースターでわーってやりたい。いつまでも童心を持っていたいと思う。なので、いつも配信でも「諦めるな」みたいなことを言っているんですけど、その言葉も綺麗事ではあるなと思っていて。私自身の綺麗事も嫌いだし、相手が言ってくる綺麗事も嫌いだし、だから私、とりあえず歌いますっていう。",
+      "summary_zh": "面对因年龄而生的放弃话术，星街自誓无论几岁都要保持新鲜感、穿喜欢的衣服耍帅、去游乐园坐云霄飞车放声大叫、永葆童心；但同时反身承认自己常说的“不要放弃”同样是綺麗事，既讨厌他人的漂亮话也讨厌自己的漂亮话，所以选择先唱歌。",
+      "themes": [
+        "amusement_park_paradox",
+        "sustaining_freshness",
+        "childlike_heart_doshin",
+        "reflexive_self_critique",
+        "kireigoto_dialectic"
+      ],
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I1",
+      "analytical_significance": "《当我终于可以去游乐园的时候》专题的直接语料原点，并呈现了《綺麗事》超越单向说教的反身性伦理结构。"
+    },
+    {
+      "id": "PQ-D03",
+      "date": "2025-06-19",
+      "outlet": "池袋 PARCO (SUISEI ARCHIVES 特集)",
+      "source_title": "Interview 星街すいせい｜展覧会「SUISEI ARCHIVES」",
+      "interviewer_or_author": "Jin Sugiyama",
+      "url": "https://ikebukuro.parco.jp/feature/detail/?id=51078",
+      "local_archive_path": "sources/parsed/parco_51078.txt",
+      "quote_ja": "インターネットの世界があったから、今の自分があるんだな、とは思っています。私は本当に小さい頃からインターネットに触れてきたんですけど、インターネットって、普段は一般人と言われるような方たちが活躍できる場所になっていたり、クリエイティブを世界中に発信できる場所になっていたりするじゃないですか。私自身、自分が見てきたそういう人たちに憧れて、「自分もやってみたい！」と思ったことが、活動をはじめるきっかけになりました。私はもともと田舎出身で、周りには本当に人が少なくて。何をやったとしても、そもそも見てくれる人があまりいないような環境で過ごしていたんです。でも、インターネットを開けばたくさんの人が見てくれる舞台があって、そこでは本当に色んな人たちが活動をしていて。それってすごいな、面白いなって、その頃からずっと思っていました。",
+      "summary_zh": "星街明确表示正因为有互联网世界才有今天的自己。她出身地方（田舎），周围人烟稀少、做什么都几乎没人看，而打开互联网便有无数观众注视的舞台和各路普通人创作者的活跃身影，这直接点燃了她“我也想试试”的创作起点。",
+      "themes": [
+        "rural_origin_inaka",
+        "internet_as_alternative_stage",
+        "networked_publics",
+        "ugc_inspiration"
+      ],
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I1",
+      "analytical_significance": "与 Billboard 专访形成完美结构互补：PARCO 解释了互联网对地方少年的“空间解放”，Billboard 揭示了这一解放延伸到物理现实时遭遇的“时间错位”。"
+    },
+    {
+      "id": "PQ-D04",
+      "date": "2025-06-19",
+      "outlet": "池袋 PARCO (SUISEI ARCHIVES 特集)",
+      "source_title": "Interview 星街すいせい｜展覧会「SUISEI ARCHIVES」",
+      "interviewer_or_author": "Jin Sugiyama",
+      "url": "https://ikebukuro.parco.jp/feature/detail/?id=51078",
+      "local_archive_path": "sources/parsed/parco_51078.txt",
+      "quote_ja": "ネットミュージックとか、それこそボーカロイドとかも、当時からすごく聴いていて。実際、その頃から聴いていた方たちに、今自分の楽曲をお願いしたりしているので、そこから憧れがはじまったんだと思います。ひとりのアーティストさんが音楽だけでなく色んなことをやるということも、今では普通になっていますけど、当時インターネットで活躍していた方々を見たことで、「あれもこれも出来る人ってすごいな。私もやりたいな！」と思ったのかもしれません。",
+      "summary_zh": "早年大量聆听网络音乐与 Vocaloid，目睹当时活跃于网络的全能型个人创作者，激发了她“什么都想尝试着自己做”的多面手创作欲，如今更向当年仰慕的创作者邀歌。",
+      "themes": [
+        "vocaloid_roots",
+        "multi_disciplinary_creator",
+        "temporal_full_circle"
+      ],
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I1",
+      "analytical_significance": "展示延迟实现的正向维度：当年隔屏仰望的网路音乐人，在多年后成为合作对象。"
+    },
+    {
+      "id": "PQ-D05",
+      "date": "2025-06-19",
+      "outlet": "池袋 PARCO (SUISEI ARCHIVES 特集)",
+      "source_title": "Interview 星街すいせい｜展覧会「SUISEI ARCHIVES」",
+      "interviewer_or_author": "Jin Sugiyama",
+      "url": "https://ikebukuro.parco.jp/feature/detail/?id=51078",
+      "local_archive_path": "sources/parsed/parco_51078.txt",
+      "quote_ja": "常々言っているのは、「活動を自分のためにやる」ということですね。私の場合、たとえば音楽も、「誰かのために」つくっているわけではなくて、まずは「自分が楽しいから」「自分がこれを表現したいから」という心を大切にしてクリエイティブに向かっています。",
+      "summary_zh": "星街强调其一贯美学信念是“为自己而活动”，创作首先锚定在“自己觉得开心”“自己想要表达”，避免单纯迎合外界而迷失本心。",
+      "themes": [
+        "intrinsic_motivation",
+        "anti_hedonic_adaptation",
+        "creative_autonomy"
+      ],
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I1",
+      "analytical_significance": "解释为何她能在商业化与高压日程下抵御工具化异化与兴趣衰减。"
+    },
+    {
+      "id": "PQ-D06",
+      "date": "2024-12-30",
+      "outlet": "PASH! PLUS",
+      "source_title": "【ホロライブ】星街すいせいライブツアー千秋楽！ 福岡サンパレスに煌めいた彗星、そして超新星を目指す「Hoshimachi Suisei Live Tour 2024 “Spectra of Nova”」ライブレポート",
+      "interviewer_or_author": "たまごまご",
+      "url": "https://www.pashplus.jp/report/382898/",
+      "local_archive_path": "sources/parsed/pashplus_382898.txt",
+      "quote_ja": "諦めるな、といっても綺麗事かな。綺麗事言いたくないけど、でも諦めてほしくない。綺麗事を吐くその口が嫌いだから、歌を歌います、という曲になっています",
+      "summary_zh": "2024年12月28日福冈巡演千秋乐首次披露《綺麗事》时的现场自解：明知喊“不要放弃”或许也是漂亮话，不想说漂亮话却仍不愿人放弃，讨厌吐出漂亮话的那张嘴所以唱歌。",
+      "themes": [
+        "kireigoto_premiere_mc",
+        "reflexive_self_critique",
+        "anti_resignation"
+      ],
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I1",
+      "analytical_significance": "与 Billboard 专访形成跨媒介（舞台即兴 MC vs 深度文字专访）的双重互证。"
+    },
+    {
+      "id": "PQ-D07",
+      "date": "2023-01-28",
+      "outlet": "Real Sound",
+      "source_title": "星街すいせい「負の感情は音楽にぶつける」（星街すいせい、音楽の力で刷新する“VTuber”への先入観 第2页）",
+      "interviewer_or_author": "Real Sound編集部",
+      "url": "https://realsound.jp/2023/01/post-1244353_2.html",
+      "local_archive_path": null,
+      "quote_ja": "ルーツかー。お父さんがビートルズ（The Beatles）好きで、お母さんはMaroon 5とかを聴いていたので、その影響で小さい頃は洋楽を主に聴いていましたね。邦楽では宇多田ヒカルさんが多かったかな。で、小学生から中学生にかけてニコニコ動画にハマり、ボーカロイドをたくさん聴くようになった期間を経ての今、っていう感じですかね（笑）。……はい。ネットミュージックは自分から好きになったものでしたからね。それはやっぱり自分にとってのルーツかもしれないです。",
+      "summary_zh": "童年受父母影响常听 Beatles、Maroon 5 与宇多田光，而从小学到中学开始沉迷ニコニコ動画与大量 Vocaloid 歌曲；网络音乐是她“自己主动喜欢上”的文化世界与真正根基。",
+      "themes": [
+        "niconico_childhood",
+        "vocaloid_roots",
+        "autonomous_taste_formation"
+      ],
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I2",
+      "analytical_significance": "精确锚定了她进入ニコニコ動画／ボカロ生态的生命阶段（小学至中学）与主体自觉性。"
+    },
+    {
+      "id": "PQ-D08",
+      "date": "2022-04-19",
+      "outlet": "PANORA",
+      "source_title": "星街すいせい・VTuber Fes Japan特別インタビュー 「自分も楽しみつつ、お客さんにも楽しんでもらえたら」",
+      "interviewer_or_author": "PANORA編集部",
+      "url": "https://panora.tokyo/archives/46869",
+      "local_archive_path": null,
+      "quote_ja": "私、ニコニコ動画が大好きないわゆる「ニコ厨」だったので（笑）。前から超会議にすごく出たかったんです。昔から観ていたパーティー的なものに、自分が出演者として参加できると分かって、とてもうれしくなりました。",
+      "summary_zh": "星街自称曾是非常热爱ニコニコ動画的「ニコ厨」，一直非常想登上ニコニコ超会議，得知能以出演者身份参与从小透过屏幕观看的派对盛会时欣喜若狂。",
+      "themes": [
+        "nicochu_identity",
+        "niconico_chokaigi",
+        "delayed_fulfillment_positive_closure"
+      ],
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I2",
+      "analytical_significance": "与 Billboard 网友故事构成绝佳对照：同样是童年隔屏仰望的都市亚文化祭典，公共舞台（超会議）实现了正向闭环，而私人跨龄友情则因生命阶段错位而离散。"
+    },
+    {
+      "id": "PQ-D09",
+      "date": "2020-07-17",
+      "outlet": "超！アニメディア",
+      "source_title": "アイドルになる夢を叶えるためにVTuberとなった星街すいせい、目標としているのは「『アイドルマスター』シリーズのアイドル全員」【インタビュー】",
+      "interviewer_or_author": "超！アニメディア編集部",
+      "url": "https://cho-animedia.jp/article/2020/07/17/18633.html",
+      "local_archive_path": null,
+      "quote_ja": "親が共働きだったので、小さいころからずっとお姉ちゃんとふたりでゲームをやったりアニメを見たりしていました。……『テトリス』は親が買っていて、子どものころからずっと遊んでいました。対戦をするのが好きで、無料でネット対戦ができるPCゲームの『テトリスオンラインポーランド』をめちゃめちゃ遊んでいました。",
+      "summary_zh": "因父母双职工，自幼常与姐姐共同玩游戏、看动画；童年酷爱俄罗斯方块对战，曾在 PC 上疯狂游玩免费网络对战版『テトリスオンラインポーランド』。",
+      "themes": [
+        "childhood_gaming_anime",
+        "online_multiplayer_community",
+        "longterm_passion_continuity"
+      ],
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I2",
+      "analytical_significance": "补充了音乐之外的网络社交维度——跨地域、匿名的免费 PC 网络对战社区进一步印证了她早年高度浸润于无年龄/无地域边界的线上互动。"
+    },
+    {
+      "id": "PQ-D10",
+      "date": "2025-08",
+      "outlet": "Forbes JAPAN (2025年10月号 30 UNDER 30 2025)",
+      "source_title": "星街すいせいが偏見を乗り越えてつかんだ バーチャルアイドルの未来：30UNDER30",
+      "interviewer_or_author": "Forbes JAPAN編集部",
+      "url": "https://forbesjapan.com/articles/detail/81785",
+      "local_archive_path": null,
+      "quote_ja": "もともとアイドルアニメがすごく好きで。特に『アイドルマスター』にハマっていたんです。ステージに立つ職業に就きたくていろんなオーディションを受けてみたのですが、うまくいかなくて。そんなときにキズナアイさんをきっかけに『VTuberという世界があるんだ』と知って。しかもそれが個人でも始められるんだということを知った。そこから準備をして18年3月に個人VTuberとしてデビューしました",
+      "summary_zh": "自述因热爱『アイドルマスター』而参加各类现实舞台试镜却屡屡受挫，通过キズナアイ发现个人也可启动 VTuber 活动，遂于 2018 年 3 月独立出道。",
+      "themes": [
+        "audition_barriers",
+        "internet_bypass_of_gatekeepers",
+        "indie_debut_2018"
+      ],
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I2",
+      "analytical_significance": "揭示互联网不仅是地方青年的观众席，也是绕开传统中心化演艺选拔门坎的自我赋权工具。"
+    },
+    {
+      "id": "PQ-D11",
+      "date": "2024-01-01",
+      "outlet": "Real Sound",
+      "source_title": "星街すいせい、日本の攻略度は「20%くらい」 2024年のさらなる飛躍で誓う“VTuberの認知拡大”（第3页）",
+      "interviewer_or_author": "Real Sound編集部",
+      "url": "https://realsound.jp/2024/01/post-1529638_3.html",
+      "local_archive_path": null,
+      "quote_ja": "謎解きです！　リアル脱出ゲームができる店舗にもめちゃくちゃ遊びに行ってて。1カ月前くらいに予定を入れて、その日はもう1日中、謎を解きまくるっていう（笑）。楽しいですよー。解けたときの達成感が気持ちいいし、解けなかったとしても「くそー、早く次の謎解きしたい！」ってなりますね。負けず嫌いなんで（笑）。家でやれる謎解きキットもあったりするので、「今からウチ来ない？」って（常闇）トワとかに声をかけてやったりすることもあります。",
+      "summary_zh": "星街在繁忙工作间隙仍会提前一个月约好行程，一整天泡在线下真实密室逃脱/解谜店畅玩，并常叫同期/好友常闇トワ来家里一起玩解谜套件。",
+      "themes": [
+        "high_arousal_adult_play",
+        "rebuilt_synchronized_cohort",
+        "hedonic_adaptation_prevention"
+      ],
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I2",
+      "analytical_significance": "印证“游乐园童心宣言”非空谈，同时展现她在成年新同辈社群中重建同步玩伴网络的社会学对照。"
+    },
+    {
+      "id": "PQ-D12",
+      "date": "2025-01-01",
+      "outlet": "Real Sound",
+      "source_title": "星街すいせい「また1億再生してもらえるような曲を作らなきゃ」 「ビビデバ」大ヒットを経て2025年さらなる飛躍を誓う（第3页）",
+      "interviewer_or_author": "Real Sound編集部",
+      "url": "https://realsound.jp/2025/01/post-1888622_3.html",
+      "local_archive_path": null,
+      "quote_ja": "ずっと掲げてきた夢が叶ったとき、私のストーリーがキレイに終わって、燃え尽きてしまうんじゃないかって。だったら武道館という夢は叶えずにいたほうがいいのかもしれないなって。……これで『紅白』まで出れたら夢が一気に叶いすぎてしまうというか、きっと次は何をすればいいんだってなっていたと思います。",
+      "summary_zh": "坦承曾担心追逐七年的武道馆梦想一旦实现便会故事终结、陷入燃尽，甚至一度想过是否不该实现；对当年落选红白反而松了口气，担心梦想一次性实现得太快而失去前路。",
+      "themes": [
+        "wish_metamorphosis_upon_attainment",
+        "burnout_anxiety",
+        "reframing_goal_as_waypoint"
+      ],
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I2",
+      "analytical_significance": "直接揭示“愿望变质”的另一面：不仅是等待期间外界会变，梦想兑现本身也会改变欲望的张力结构。"
+    },
+    {
+      "id": "PQ-D13",
+      "date": "2022-09-20",
+      "outlet": "Real Sound テック",
+      "source_title": "ホロライブ所属のVTuber・星街すいせいが「喉の手術」終了を発表 約1ヶ月半の休養へ",
+      "interviewer_or_author": "リアルサウンドテック編集部",
+      "url": "https://realsound.jp/tech/2022/09/post-1134014.html",
+      "local_archive_path": null,
+      "quote_ja": "私自分が歌ってて楽しいなと思える喉になれば、私はそれでいいかなって思う",
+      "summary_zh": "面对声带结节手术可能改变音色的风险，星街坦言只要能恢复到“自己唱起来觉得开心”的喉咙就足够了（后在 2025-02-01 武道馆 MC 亦回顾曾因喉疾无法享受音乐、一度想放弃活动，最终重夺「歌うの楽しいー!!」）。",
+      "themes": [
+        "passion_crisis_and_recovery",
+        "vocal_surgery_2022",
+        "intrinsic_joy"
+      ],
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I2",
+      "analytical_significance": "证明星街对“保持乐趣”的执着并非未经考验的天真，而是经历过生理挫败与险些退场后的主动选择。"
+    },
+    {
+      "id": "PQ-D14",
+      "date": "2025-01",
+      "outlet": "Billboard JAPAN",
+      "source_title": "＜インタビュー＞目指すは新時代――ホロライブ所属のバーチャルアイドル、星街すいせいが高らかに歌う“革命”の音楽",
+      "interviewer_or_author": "Takuto Ueda",
+      "url": "https://www.billboard-japan.com/special/detail/4717",
+      "local_archive_path": "sources/parsed/billboard_4717.txt",
+      "quote_ja": "私は『電脳コイル』みたいな近未来SFが好きなんですよ。そういう未来が、自分が生きているうちに来たらいいなと思っていて。そのために自分が切り拓けることを頑張っていきたいです。",
+      "summary_zh": "表达对近未来科幻动画『電脳コイル』的热爱，希望虚拟存在融入日常的世界能在“自己有生之年”到来，并愿为此开辟道路。",
+      "themes": [
+        "irreversible_time_urgency",
+        "dennou_coil_sf_vision",
+        "mortal_time_horizon"
+      ],
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I1",
+      "analytical_significance": "「自分が生きているうちに」凸显了创作者对有限生命时间的深层紧迫意识。"
+    },
+    {
+      "id": "PQ-D15",
+      "date": "2026-01-01",
+      "outlet": "Real Sound",
+      "source_title": "星街すいせい「私たちが今、折れないことが本当に大事」 過渡期のVTuberシーンを背負って活動する覚悟（第2页）",
+      "interviewer_or_author": "Real Sound編集部",
+      "url": "https://realsound.jp/2026/01/post-2260772_2.html",
+      "local_archive_path": null,
+      "quote_ja": "常に刺激が欲しいです（笑）。いつでも新しくありたい、新しくなりたい気持ちは強い方だと思います。……物事には時間が解決する部分もたくさんあると思うんですよ。だから、このシーンに身を置いている私たちが折れずに継続していくことが何より大事なことかなって今はすごく思います。「とにかく長く続けることが大事だよ」って、後輩にも言ってますね。",
+      "summary_zh": "武道馆一年后，星街一方面重申“始终渴望刺激、随时想保持崭新”，另一方面提出对时间的辩证认知——文化场域的诸多偏见需要依靠时间与不折的持续存在来化解。",
+      "themes": [
+        "sustaining_freshness",
+        "dialectical_view_of_time",
+        "cultural_persistence"
+      ],
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I2",
+      "analytical_significance": "与 Billboard 专访形成跨年度互证，并揭示她对“时间”的双重态度：在人际上哀悼时间的不可逆离散，在文化史上则把时间转化为持久战的盟友。"
+    }
+  ],
+  "asynchrony_timeline": [
+    {
+      "phase_id": "T0",
+      "phase_label": "地方童年与家庭媒介启蒙",
+      "period_approx": "童年期（小学以前—小学低年级，不涉私人年份推算）",
+      "spatial_state": "地方低密度环境（「田舎出身」「周りには本当に人が少なくて」）",
+      "digital_state": "双职工家庭中与姐姐看动画、玩主机游戏，受父母洋乐与宇多田光熏陶",
+      "asynchrony_mechanism": "物理空间观众极度稀缺，自我表达缺乏现实反馈场域",
+      "source_quote_ids": ["PQ-D03", "PQ-D07", "PQ-D09"],
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I2"
+    },
+    {
+      "phase_id": "T1",
+      "phase_label": "无年龄平面与拟似同期网络社交",
+      "period_approx": "小学至中学及青少年期（2000s后期—2010s ニコニコ／ボカロ黄金生态）",
+      "spatial_state": "仍被物理距离与未成年权限绑定在地方（「都市部から遠かったので気軽に行けなくて」）",
+      "digital_state": "深度沉迷ニコニコ動画（「ニコ厨」）、ボーカロイド、网络对战『テトリスオンラインポーランド』与多元在线兴趣社群",
+      "asynchrony_mechanism": "第一层显性错位（无法赴都市线下聚会）与第二层隐性错位（屏幕抹平年龄差，与当时已成年的都市网友平等同屏互动）同时埋下伏笔",
+      "source_quote_ids": ["PQ-D01", "PQ-D03", "PQ-D04", "PQ-D07", "PQ-D08", "PQ-D09"],
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I1"
+    },
+    {
+      "phase_id": "T2",
+      "phase_label": "现实试镜受挫与互联网个人势突围",
+      "period_approx": "2018-03-22 至 2019-12-01",
+      "spatial_state": "通过网络绕开传统中心化演艺试镜门坎，随后于 2019 年 5 月加入イノナカミュージック、12 月转籍ホロライブ本体",
+      "digital_state": "2018-03-22 个人势出道（自绘、自剪、自制 Live2D），首支自我介绍立下武道馆梦想",
+      "asynchrony_mechanism": "互联网赋予低门槛能动性（agency），开始实质缩小“梦想”与“舞台”的地理和制度落差",
+      "source_quote_ids": ["PQ-D04", "PQ-D10"],
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I2"
+    },
+    {
+      "phase_id": "T3",
+      "phase_label": "上京后的自由阈值与双层时间差引爆",
+      "period_approx": "上京后（具体私人搬迁年份未公开亦不推算）",
+      "spatial_state": "物理抵达东京都市圈，获得行动与经济自主权（「これでやっと自由だぞ」）",
+      "digital_state": "试图将早年线上同屏友情转译为线下物理共在",
+      "asynchrony_mechanism": "物理延迟终于清零，但隐性代际/生命阶段落差瞬间显影：当年已成年的网友步入下一生命阶段并因精力消耗婉拒（「もう自分も若くないから疲れちゃうし」），触发强烈存在主义悲伤与自我警醒",
+      "source_quote_ids": ["PQ-D01", "PQ-D02"],
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I1"
+    },
+    {
+      "phase_id": "T4",
+      "phase_label": "正向闭环、声带危机与同步同辈网络重建",
+      "period_approx": "2022-04 至 2024-04",
+      "spatial_state": "以一线虚拟歌手身份活跃于首都圈及大型线下场馆，并在新同辈社群（常闇トワ、不知火建设等）中重建高唤醒线下娱乐（密室逃脱/解谜）",
+      "digital_state": "2022-04 登上童年仰望的ニコニコ超会議（正向闭环）；2022-09 声带手术与“一度失去音乐乐趣”危机；2023-01 THE FIRST TAKE 破圈",
+      "asynchrony_mechanism": "体验了愿望延迟实现的两种分化（公共舞台可圆梦 vs 生理耗竭亦会威胁自身乐趣），最终以“为了自己开心”重新夺回内在动机",
+      "source_quote_ids": ["PQ-D05", "PQ-D08", "PQ-D11", "PQ-D13"],
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I2"
+    },
+    {
+      "phase_id": "T5",
+      "phase_label": "《綺麗事》诞生、武道馆通过点化与时间辩证成熟",
+      "period_approx": "2024-12-28 至 2026-01",
+      "spatial_state": "2024-12-28 福冈首演《綺麗事》；2025-01-22 发行『新星目録』；2025-02-01 日本武道馆“SuperNova”；2025-05-19 CloverWorks MV 公开与池袋/名古屋 PARCO 展",
+      "digital_state": "首次包办作词作曲将多年时间错位与反放弃反思凝练为《綺麗事》，以“不完美的行动”回应双向綺麗事",
+      "asynchrony_mechanism": "完成从修复性怀旧向反思性怀旧与当下行动的升华，成功将 7 年终极梦想重塑为「通過点」，形成“在个体生命上紧迫前行、在文化场域上长期坚守”的成熟时间观",
+      "source_quote_ids": ["PQ-D02", "PQ-D06", "PQ-D12", "PQ-D14", "PQ-D15"],
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I1"
+    }
+  ],
+  "japan_internet_urban_context": {
+    "niconico_ugc_ecosystem": {
+      "concept": "擬似同期型アーキテクチャ (Pseudo-synchronous Architecture)",
+      "author_citation": "濱野智史 (2008). 『アーキテクチャの生態系――情報環境はいかに設計されてきたか』. NTT出版 (ISBN: 978-4757102453).",
+      "mechanism": "Comment-overlay timelines convert physically scattered, temporally asynchronous viewers into a shared subjective 'here-and-now' festival, obscuring real-world spatial distance and age gaps.",
+      "factual_evidence_grade": "F1"
+    },
+    "tokyo_unipolar_concentration": {
+      "official_source_2024": {
+        "title": "総務省統計局「住民基本台帳人口移動報告 2024年（令和6年）結果」",
+        "published_date": "2025-01-31",
+        "url": "https://www.stat.go.jp/data/idou/2024np/jissu/youyaku/index.html",
+        "tokyo_metro_net_inflow": 135843,
+        "tokyo_prefecture_net_inflow": 79285,
+        "consecutive_years_net_inflow": 29,
+        "peak_age_cohort_20_24_metro": 86908
+      },
+      "official_source_2025": {
+        "title": "総務省統計局「住民基本台帳人口移動報告 2025年（令和7年）結果」",
+        "published_date": "2026-02-03",
+        "url": "https://www.stat.go.jp/data/idou/2025np/jissu/youyaku/index.html",
+        "tokyo_metro_net_inflow": 123534,
+        "tokyo_metro_japanese_net_inflow": 112738,
+        "tokyo_prefecture_net_inflow": 65219,
+        "consecutive_years_net_inflow": 30,
+        "peak_age_cohort_20_24_tokyo_prefecture": 57263,
+        "peak_age_cohort_share_approx_pct": 87.8
+      },
+      "sociological_implication": "Japan's spatial structure institutionalizes a strict age-gated mobility threshold (18-24 university/career jokyo): rural digital natives access Tokyo-centered subcultures instantaneously online during childhood, yet cannot physically join offline hubs until young adulthood.",
+      "factual_evidence_grade": "F1"
+    }
+  },
+  "sociopsych_concepts": [
+    {
+      "id": "SC-01",
+      "concept_en": "Life Course Theory: Timing of Lives, Linked Lives & Social Clock",
+      "concept_zh": "生命历程理论（生命时机、联结的生命）与社会时钟",
+      "discipline": "生命历程社会学 / 发展心理学",
+      "key_scholars_and_citations": [
+        "Elder, G. H., Jr. (1994). Time, human agency, and social change: Perspectives on the life course. Social Psychology Quarterly, 57(1), 4-15.",
+        "Bengtson, V. L., Elder, G. H., Jr., & Putney, N. M. (2005). The lifecourse perspective on ageing: Linked lives, timing, and history. In M. L. Johnson (Ed.), The Cambridge Handbook of Age and Ageing (pp. 493-509). Cambridge University Press.",
+        "Neugarten, B. L., Moore, J. W., & Lowe, J. C. (1965). Age norms, age constraints, and adult socialization. American Journal of Sociology, 70(6), 710-717.",
+        "Neugarten, B. L. (1979). Time, age, and the life cycle. American Journal of Psychiatry, 136(7), 887-894."
+      ],
+      "core_mechanism": "个体发展嵌入在相互依存的社会关系（linked lives）与文化预设的年龄时间表（social clock）中；当联结关系的双方处于不同社会时钟刻度时，就会出现结构性异步（timing divergence）。",
+      "application_to_suisei_and_kireigoto": "解释为何星街与童年网友的友情在屏幕内看似同步，却在上京线下转译瞬间因“隐藏相位差”而断裂。",
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I2",
+      "competing_explanation": "人际疏离亦可能由共同兴趣自然转移或通讯频率降低所致，不必全部归因于社会时钟错位。",
+      "falsification_criteria": "若证据表明星街与同龄线下发小在同等条件下出现完全相同比例与性质的“年龄疲惫型拒绝”，则隐性代际相位差的独立贡献将被削弱。"
+    },
+    {
+      "id": "SC-02",
+      "concept_en": "Age-Flattened Online Space, Blurring of Childhood/Adulthood & Hyperpersonal CMC",
+      "concept_zh": "无年龄扁平化网络空间、童成边界模糊与超人际传播",
+      "discipline": "媒介生态学 / 计算机中介传播 (CMC) / 青年网络民族志",
+      "key_scholars_and_citations": [
+        "Meyrowitz, J. (1985). No Sense of Place: The Impact of Electronic Media on Social Behavior. Oxford University Press.",
+        "Walther, J. B. (1996). Computer-mediated communication: Impersonal, interpersonal, and hyperpersonal interaction. Communication Research, 23(1), 3-43.",
+        "Ito, M., et al. (2010). Hanging Out, Messing Around, and Geeking Out: Kids Living and Learning with New Media. MIT Press.",
+        "boyd, d. (2014). It's Complicated: The Social Lives of Networked Teens. Yale University Press."
+      ],
+      "core_mechanism": "低非言语线索与句柄匿名文化消解了传统线下空间的年龄区隔，使地方青少年在“网络公共空间”中以兴趣平等结交跨龄伙伴并形成超人际亲密感，但这种亲密依赖物理身体与年龄线索的悬置。",
+      "application_to_suisei_and_kireigoto": "解释“小学生/中学生星街”与“当时已是成人的都市网友”如何自然建立深厚友情，又为何在去虚拟化重逢时猝不及防地撞上真实年龄墙。",
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I2",
+      "competing_explanation": "部分早年网络社群明确标示年龄层或存在清晰的前后辈秩序，并非所有日本 2000s 社区都完全无年龄化。",
+      "falsification_criteria": "若研究发现星街当年所在社区严格实行年龄分层且她在童年期早已反复切身体验过与对方的精力落差，则“屏幕遮蔽效应”解释力下降。"
+    },
+    {
+      "id": "SC-03",
+      "concept_en": "Social Acceleration, Desynchronization & Resonance",
+      "concept_zh": "社会加速、去同步化与共鸣",
+      "discipline": "时间社会学",
+      "key_scholars_and_citations": [
+        "Rosa, H. (2013). Social Acceleration: A New Theory of Modernity (J. Trejo-Mathys, Trans.). Columbia University Press.",
+        "Rosa, H. (2019). Resonance: A Sociology of Our Relationship to the World (J. C. Wagner, Trans.). Polity Press."
+      ],
+      "core_mechanism": "现代社会节律加速加剧了不同个体生命轨道之间的去同步化；所谓“共鸣”无法靠单方面意志强行购买或支配，需要双方同时处于可被触动与可回应的开放状态。",
+      "application_to_suisei_and_kireigoto": "星街在《綺麗事》中既渴望唤起他人共鸣，又在现实中遭遇对方因疲惫关闭高唤醒通道的失鸣瞬间，最终只能以自身不完美的歌唱继续向世界发出共鸣邀约。",
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I3",
+      "competing_explanation": "也可从更微观的个体沟通期待差异解释，而不必上升至晚期现代性社会加速的宏观框架。",
+      "falsification_criteria": "若在前现代或低速社会中同样高频出现大规模跨龄异地友情的延迟失同步现象，则“现代加速”仅是放大器而非必要条件。"
+    },
+    {
+      "id": "SC-04",
+      "concept_en": "Resource-Time-Energy Asymmetry & Shared Experiential Consumption",
+      "concept_zh": "资源—时间—精力三元悖论与共享体验资本",
+      "discipline": "时间经济学 / 消费心理学",
+      "key_scholars_and_citations": [
+        "Whillans, A. V. (2020). Time Smart: How to Reclaim Your Time and Live a Happier Life. Harvard Business Review Press.",
+        "Aguiar, M., & Hurst, E. (2007). Measuring trends in leisure: The allocation of time over five decades. The Quarterly Journal of Economics, 122(3), 969-1006.",
+        "Van Boven, L., & Gilovich, T. (2003). To do or to have? That is the question. Journal of Personality and Social Psychology, 85(6), 1193-1202."
+      ],
+      "core_mechanism": "人生不同阶段对金钱、自主权限、可支配时间与高唤醒体能的占有极度错位；像游乐园这类强社会联结体验消费，缺了同频同伴与充沛精力，单靠成年后的经济自由无法兑现同等体验效用。",
+      "application_to_suisei_and_kireigoto": "构成“游乐园悖论”的经济学与行为科学骨架：少年时有热望缺车票，成年后有门票却缺当年同频尖叫的同行者。",
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I2",
+      "competing_explanation": "独自游园（solo leisure）在当代日本社会（おひとりさま文化）日益普及，部分个体无需同伴即可获得高度体验效用。",
+      "falsification_criteria": "若星街的失落本质上仅源于无法单独体验云霄飞车而非同伴缺席，则“共享体验资本”权重需下调；但 Billboard 原文明示失落触发点正是“邀约当年好友被拒”。"
+    },
+    {
+      "id": "SC-05",
+      "concept_en": "Regret of Inaction, The Unlived Life, Affective Forecasting & Reflective Nostalgia",
+      "concept_zh": "不行动后悔、未曾活过的人生、预期—体验效用落差与反思性怀旧",
+      "discipline": "社会心理学 / 行为经济学 / 精神分析与文化研究",
+      "key_scholars_and_citations": [
+        "Gilovich, T., & Medvec, V. H. (1995). The experience of regret: What, when, and why. Psychological Review, 102(2), 379-395.",
+        "Phillips, A. (2012). Missing Out: In Praise of the Unlived Life. Hamish Hamilton / Farrar, Straus and Giroux.",
+        "Kahneman, D., Wakker, P. P., & Sarin, R. (1997). Back to Bentham? Explorations of experienced utility. The Quarterly Journal of Economics, 112(2), 375-405.",
+        "Wilson, T. D., & Gilbert, D. T. (2005). Affective forecasting: Knowing what to want. Current Directions in Psychological Science, 14(3), 131-134.",
+        "Boym, S. (2001). The Future of Nostalgia. Basic Books.",
+        "Sedikides, C., Wildschut, T., Arndt, J., & Routledge, C. (2008). Nostalgia: Past, present, and future. Current Directions in Psychological Science, 17(5), 304-307."
+      ],
+      "core_mechanism": "长期错过造成的“不行动遗憾”会构建一条平行幽灵人生，并在漫长等待中借由情感预测的影响偏差不断抬高预期效用；当修复性怀旧（试图复刻旧日同屏狂欢）碰壁，转化为反思性怀旧与当下创作行动才能化解虚无。",
+      "application_to_suisei_and_kireigoto": "解释“これでやっと自由だぞ”为何承载如此沉重的心理落差，以及星街如何把无法复原的遗憾转化为《綺麗事》的艺术生命力。",
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I3",
+      "competing_explanation": "创作动机亦可更多由当下互联网舆论对 VTuber 的偏见（Billboard & KAI-YOU 提及的“洁癖完璧主义/安全圈嘲讽”）激发，网友故事只是众多日常触点之一。",
+      "falsification_criteria": "若未来创作者明确指出网友故事仅是随口举例，而非《綺麗事》情感基底，则该路径在创作因果链中的权重应降级为次要共鸣例证。"
+    },
+    {
+      "id": "SC-06",
+      "concept_en": "Hedonic Adaptation vs. Hedonic Adaptation Prevention (HAP) Model",
+      "concept_zh": "享乐适应与享乐适应预防模型（新鲜感保持）",
+      "discipline": "积极心理学 / 享乐心理学",
+      "key_scholars_and_citations": [
+        "Frederick, S., & Loewenstein, G. (1999). Hedonic adaptation. In D. Kahneman, E. Diener, & N. Schwarz (Eds.), Well-being: The Foundations of Hedonic Psychology (pp. 302-329). Russell Sage Foundation.",
+        "Sheldon, K. M., & Lyubomirsky, S. (2012). The challenge of staying happier: Testing the Hedonic Adaptation Prevention model. Personality and Social Psychology Bulletin, 38(5), 670-680."
+      ],
+      "core_mechanism": "重复刺激会引发享乐跑步机式衰减；只有通过持续引入多样性/新奇刺激（variety）与维持内在珍视（appreciation），才能延缓快乐钝化与目标燃尽。",
+      "application_to_suisei_and_kireigoto": "精准对应星街“どれだけ年を重ねてもフレッシュでいたい”“常に刺激が欲しい”“活動を自分のためにやる”以及将武道馆从终极终点重构为“通過点”的系统性实践。",
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I2",
+      "competing_explanation": "高频率追逐新鲜感与刺激也可能源于高特质感觉寻求（sensation seeking）或高度竞争的娱乐产业对持续话题性的外部倒逼。",
+      "falsification_criteria": "若长周期观察发现其高刺激偏好并未缓解职业倦怠，反而加速了周期性耗竭，则需修正 HAP 模型在高压演艺职业中的适用边界。"
+    },
+    {
+      "id": "SC-07",
+      "concept_en": "Socioemotional Selectivity Theory (SST)",
+      "concept_zh": "社会情绪选择理论（批判性平衡核心支柱）",
+      "discipline": "毕生发展心理学",
+      "key_scholars_and_citations": [
+        "Carstensen, L. L., Isaacowitz, D. M., & Charles, S. T. (1999). Taking time seriously: A theory of socioemotional selectivity. American Psychologist, 54(3), 165-181.",
+        "Carstensen, L. L. (2006). The influence of a sense of time on human development. Science, 312(5782), 1913-1915."
+      ],
+      "core_mechanism": "随年龄增长与主观剩余时间视野收缩，人类动机会从青年期的新奇探索/知识获取自然适应性地转向情绪调节优化、精力保存与低摩擦深度关系。",
+      "application_to_suisei_and_kireigoto": "为“不再想坐云霄飞车的成年网友”提供公正的科学辩护：拒绝高唤醒活动往往是自然生命阶段演替与诚实边界管理，而非“堕落”或“失去童心”。",
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "N/A",
+      "competing_explanation": "个体拒绝新体验有时确实并非出于成熟的情绪选择，而是源于抑郁、职业耗竭（burnout）、习得性无助或社会羞耻感（《綺麗事》歌词批判的“潔癖な思考”与“諦めを塗り重ねる”）。",
+      "falsification_criteria": "实证上需区分“主动选择低唤醒幸福的适应性转向”与“因习得性无助/畏惧失败导致的被动退缩”——两者外在行为相同，但主观幸福感与自主感截然相反。"
+    }
+  ],
+  "critical_balance_analysis": {
+    "central_question": "当成年人不再想去游乐园坐云霄飞车时，究竟是“失去了童心与热望”，还是“转移到了另一种成熟形态的快乐”？",
+    "defense_of_natural_life_stage_transition": {
+      "argument": "依据 Carstensen 社会情绪选择理论（SST）及生理恢复客观规律，当年在星街童年时就已成年的网友，多年后拒绝高能耗线下活动很可能属于高度适应性的精力分配与情绪优先选择，是诚实的边界维护，而非虚伪的放弃借口。",
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "N/A"
+    },
+    "affective_spectrum_migration": {
+      "from_mode": "高唤醒正向情绪（High-Arousal Positive Affect：云霄飞车、通宵狂欢、即兴社交、强烈刺激）",
+      "to_mode": "低唤醒正向情绪（Low-Arousal Positive Affect：静谧独处、深度稳定关系、可掌控的日常专注与安稳丰盈）",
+      "key_distinction": "真正需要警惕的不是“快乐从高唤醒迁徙到低唤醒”，而是出于畏惧失败、害怕丢脸或自我设限而将真实的渴望压抑并粉饰为“算了吧”。"
+    },
+    "creator_positionality_reflection": {
+      "observation": "星街すいせい作为处于上升期的顶级虚拟歌手与先锋艺人，其职业激励结构、同辈圈层与资源条件天然奖励“新鲜感、高唤醒舞台与永葆青春冲劲”，这与普通上班族成年人的日常时间/体能约束存在位置差异。",
+      "kireigoto_self_deconstruction": "《綺麗事》的艺术高度恰恰在于星街本人完成了自我拆解——她坦承自己高喊「諦めるな」同样是綺麗事（PQ-D02, PQ-D06），因而没有把个人偏好凌驾为审判他人的道德标尺，而是收束为自我警醒与不完美的歌唱行动。",
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I1"
+    }
+  },
+  "amusement_park_paradox": {
+    "exhibition_hall_target": "展厅 03《当我终于可以去游乐园的时候》",
+    "definition_zh": "在都市单极化与匿名网络文化交织的当代成长史中，个体历经多年终于补齐地理自由与经济门票，却在抵达游乐园门口时发现：昔日隔屏相约的跨龄同伴已步入另一生命阶段而离席，连愿望本身也已在漫长等待中发生变质。",
+    "anchor_quotes": ["PQ-D01", "PQ-D02", "PQ-D03", "PQ-D08", "PQ-D11", "PQ-D12"],
+    "three_way_mismatch_matrix": [
+      {
+        "stage": "童年／少年期（地方）",
+        "passion_and_arousal": "极高（隔屏仰望、强烈向往）",
+        "money_and_mobility": "极低（远离都市、未成年受限）",
+        "synchronized_companions": "屏幕内“拟似同期”幻觉饱满，线下物理缺席"
+      },
+      {
+        "stage": "上京重逢瞬间（青年初期）",
+        "passion_and_arousal": "高（积蓄多年的「これでやっと自由だぞ」）",
+        "money_and_mobility": "补齐（物理抵达东京、经济自主）",
+        "synchronized_companions": "断裂（当年已成年的旧友已进入精力收束期）"
+      },
+      {
+        "stage": "成熟转化期（《綺麗事》之后）",
+        "passion_and_arousal": "自觉维系（「フレッシュでいたい」+ 承认不完美）",
+        "money_and_mobility": "稳固（通过自主排期与职业平台主动创造体验）",
+        "synchronized_companions": "分化与重建（体谅离席的旧友；在同频新社群重建玩伴；把梦想重塑为通过点）"
+      }
+    ],
+    "four_act_curatorial_arc": [
+      {
+        "act": 1,
+        "title": "第一幕：屏幕里的永昼游乐园",
+        "core_theme": "地方的“观众缺席”与ニコニコ／网络社区的“拟似同期＋无年龄平面”",
+        "key_evidence": ["PQ-D03", "PQ-D07", "PQ-D09", "濱野智史 2008", "Meyrowitz 1985", "Walther 1996"]
+      },
+      {
+        "act": 2,
+        "title": "第二幕：被推迟的入场券",
+        "core_theme": "日本东京一极集中（连续30年净迁入、20–24岁占绝对主体）构成的制度化上京时间闸门",
+        "key_evidence": ["総務省 2024/2025 人口移动报告", "PQ-D01", "PQ-D08"]
+      },
+      {
+        "act": 3,
+        "title": "第三幕：门口的空位",
+        "core_theme": "Billboard 原文隐线「私が子供の頃にもう大人だった友達」引爆的双层时间差与三元资源错位",
+        "key_evidence": ["PQ-D01", "Elder 1994", "Neugarten 1979", "Kahneman et al. 1997", "Phillips 2012"]
+      },
+      {
+        "act": 4,
+        "title": "第四幕：仍然买票，但不再说教",
+        "core_theme": "高唤醒童心与低唤醒成熟的双向体谅，《綺麗事》的自我拆解与不完美歌唱",
+        "key_evidence": ["PQ-D02", "PQ-D06", "PQ-D11", "PQ-D12", "Carstensen 2006", "Boym 2001", "Sheldon & Lyubomirsky 2012"]
+      }
+    ],
+    "audience_reflection_prompts": [
+      "有没有一个地方或一场约定，等你终于攒够车票、钱与自由时，陪你约定的人已经不在那个季节了？",
+      "当你不再想坐云霄飞车时，是因为你真诚地找到了更安静成熟的快乐，还是因为害怕显得幼稚而提前给自己涂上了放弃的『綺麗事』？"
+    ],
+    "curatorial_ethics_guardrail": "展厅严禁对星街现实籍贯、实际年龄或任何现实网友身份作出猜测或具象化描绘；所有空间叙事须保持为“一代东亚网络原住民的普遍时间结构”。"
+  },
+  "key_conclusions_evidence_matrix": [
+    {
+      "id": "D-1",
+      "conclusion": "星街的早年互联网经验构成其“地方观众缺席”的替代性舞台与多面手创作启蒙。",
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I1",
+      "competing_explanation": "回溯性自我叙事连贯化美化（retrospective coherence bias）。",
+      "falsification_condition": "若公开史料证明其创作启蒙主要来自地方线下社团或专门艺术训练而非线上 UGC 生态。"
+    },
+    {
+      "id": "D-2",
+      "conclusion": "Billboard 网友故事的核心震源是“空间—权限滞后”叠加“匿名网络遮蔽的隐性代际差”。",
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I1",
+      "competing_explanation": "线上关系向线下转译时普遍存在的人际衰减，非仅限于代际相位差。",
+      "falsification_condition": "若后续访谈澄清该事件中多数受邀者实为同龄人且拒绝主因与年龄精力无关。"
+    },
+    {
+      "id": "D-3",
+      "conclusion": "“童年隔屏围观—成年上京散场”是 2000s–2020s 日本拟似同期网络文化与东京一极集中交汇的集体结构体验。",
+      "factual_evidence_grade": "F1/F3",
+      "creator_intent_grade": "N/A",
+      "competing_explanation": "地方中核城市存在独立亚文化圈，且近年 VR/远程社交部分缓解了地理隔绝。",
+      "falsification_condition": "若大样本代际调查表明地方青年上京时的社群错位感与都市出身者无显著差异。"
+    },
+    {
+      "id": "D-4",
+      "conclusion": "星街 2020–2026 对“童心／新鲜感／高唤醒娱乐”的坚持构成自觉的反享乐适应实践，但亦曾经历声带危机引发的乐趣丧失与主动重夺。",
+      "factual_evidence_grade": "F1",
+      "creator_intent_grade": "I2",
+      "competing_explanation": "演艺公共人设维护效应与高经验开放性/感觉寻求的先天人格特质基线。",
+      "falsification_condition": "若后续公开证词表明其相关宣言仅属舞台修辞，私下长期倾向低唤醒回避型生活。"
+    },
+    {
+      "id": "D-5",
+      "conclusion": "拒绝游乐园未必是失去童心，而可能是 Carstensen SST 揭示的时间视野收缩与快乐形态迁徙；《綺麗事》通过反身承认自身话语亦是綺麗事避免了单向道德说教。",
+      "factual_evidence_grade": "F1/F3",
+      "creator_intent_grade": "I1/I3",
+      "competing_explanation": "在大众传播语境下，反放弃叙事客观上仍可能被部分听众接收为反衰老焦虑规训。",
+      "falsification_condition": "若创作者在后续解说中明确否定反身自省维度，将作品单向界定为批判懒惰的训诫。"
+    }
+  ]
+}

@@ -1,0 +1,1562 @@
+{
+  "meta": {
+    "group": "Group M: Global Listener & Community Reception Archaeology",
+    "subject": "星街すいせい《綺麗事》(Kireigoto)",
+    "generated_by": "scripts/group_M_comments_mining.py",
+    "corpus_scrape_date": "2026-12-24",
+    "epistemic_isolation_verified": true,
+    "privacy_protocol": "All non-public listener usernames and channel IDs are stripped; @mentions in replies redacted to [匿名用户]; verifiable comment_ids and source URLs retained for auditability.",
+    "curated_stories_summary": {
+      "total_anonymized_stories": 36,
+      "low_like_buried_stories_le10": 19,
+      "zero_like_stories": 4,
+      "archetype_coverage": {
+        "1_career_academic_setback": 5,
+        "2_abandoned_dream": 3,
+        "3_adult_age_apathy": 4,
+        "4_veteran_fan": 3,
+        "5_divergent_jp_interpretation": 4,
+        "6_music_anime_practitioner": 3,
+        "7_critical_skeptical_burdened": 5,
+        "8_real_life_action": 5,
+        "9_best_favorite_and_global": 4
+      }
+    }
+  },
+  "corpus_stats": {
+    "video_metadata": {
+      "topic_audio": {
+        "video_id": "1dNw1KeKJxU",
+        "title": "綺麗事",
+        "upload_date": "20250121",
+        "duration_sec": 226,
+        "view_count": 7727273,
+        "like_count": 47706,
+        "total_youtube_comments_reported": 524
+      },
+      "official_mv": {
+        "video_id": "VPhLXeU25KA",
+        "title": "綺麗事 / 星街すいせい(official)",
+        "upload_date": "20250519",
+        "release_timestamp": 1747654206,
+        "duration_sec": 296,
+        "view_count": 10102272,
+        "total_youtube_comments_reported": 6200
+      },
+      "corpus_scrape_date": "2026-12-24"
+    },
+    "deduplication": {
+      "raw_counts": {
+        "topic_top": 300,
+        "mv_top": 600,
+        "mv_new": 300
+      },
+      "raw_total": 1200,
+      "unique_comments": 1056,
+      "duplicates_removed": 144,
+      "source_overlap": {
+        "topic_top": 300,
+        "mv_top": 456,
+        "mv_new+mv_top": 144,
+        "mv_new": 156
+      },
+      "root_vs_reply": {
+        "root": 840,
+        "reply": 216
+      },
+      "lyric_copypaste_comments": 13,
+      "substantive_non_lyric_comments": 1043
+    },
+    "language_distribution": {
+      "deduplicated_all": {
+        "ja": 931,
+        "en": 100,
+        "zh-TW": 9,
+        "emoji_or_symbol": 8,
+        "ko": 3,
+        "id": 2,
+        "ru": 1,
+        "th": 1,
+        "vi": 1
+      },
+      "by_source": {
+        "topic_top": {
+          "ja": 277,
+          "en": 21,
+          "emoji_or_symbol": 2
+        },
+        "mv_top": {
+          "ja": 530,
+          "en": 61,
+          "zh-TW": 4,
+          "emoji_or_symbol": 2,
+          "ru": 1,
+          "id": 1,
+          "th": 1
+        },
+        "mv_new": {
+          "ja": 255,
+          "en": 27,
+          "zh-TW": 7,
+          "emoji_or_symbol": 5,
+          "ko": 3,
+          "id": 2,
+          "vi": 1
+        }
+      },
+      "invisible_international_jp_writers": {
+        "count": 5,
+        "comment_ids": [
+          "UgwQGmPINXj7D-qfKCF4AaABAg",
+          "UgwlKwKFVq7-QMMROEF4AaABAg",
+          "UgxLZXIczoh3XmRh0f54AaABAg",
+          "UgxdOW2-D_J9BC9TgJZ4AaABAg",
+          "Ugydl2kxt_x-OfFVwwJ4AaABAg"
+        ],
+        "note": "Self-identified overseas listeners (Thailand, China, Taiwan, US) writing in Japanese or bilingual DeepL Japanese so Suisei can read them; pure script-based language counts therefore understate international reach."
+      }
+    },
+    "temporal_distribution": {
+      "buckets": {
+        "2025_mv_first_year (2025.05-2025.12)": 409,
+        "2025_topic_first_year (2025.01-2025.12)": 286,
+        "2026_Q2_Q3_anniversary_tail (2026.04-2026.07)": 130,
+        "2026_Q1_budokan_encore_tail (2026.01-2026.03)": 82,
+        "2026_12_10M_milestone_surge (2026.11.25-2026.12.24)": 82,
+        "2026_Q3_Q4_steady_tail (2026.08-2026.11)": 67
+      },
+      "topic_textual_era_cues": {
+        "explicit_pre_mv_or_album_launch_cues": 19,
+        "explicit_post_mv_or_exhibition_return_cues": 7
+      }
+    },
+    "engagement_and_length_stats": {
+      "like_tiers": {
+        "0": 58,
+        "1-5": 450,
+        "6-10": 187,
+        "11-50": 242,
+        "51-200": 74,
+        "201-1000": 37,
+        ">1000": 8
+      },
+      "likes_sum": 50377,
+      "likes_mean": 47.71,
+      "likes_median": 6.0,
+      "likes_p90": 56,
+      "likes_max": 7000,
+      "likes_gini": 0.8668,
+      "top10_comments_like_share": 0.4266,
+      "top50_comments_like_share": 0.7242,
+      "non_lyric_char_len_mean": 60.4,
+      "non_lyric_char_len_median": 31,
+      "long_comments_ge100_non_lyric": 142,
+      "low_like_long_comments_le10_ge100": 64
+    },
+    "thematic_prevalence_non_lyric": {
+      "music_or_anime_craft_perspective": 81,
+      "divergent_lyric_or_mv_hermeneutics": 80,
+      "veteran_fan_history": 67,
+      "career_academic_setback": 44,
+      "declared_best_or_favorite": 30,
+      "abandoned_dream_or_resignation": 23,
+      "real_life_action_or_salvation": 22,
+      "critical_skeptical_or_burdened": 15,
+      "age_adult_apathy_or_origin_story": 14
+    },
+    "motif_prevalence_non_lyric": {
+      "kireigoto_word": 103,
+      "ten_million_celebration": 62,
+      "tenkyuu_ghost_stellar": 41,
+      "hikarigaoka_oedo_train": 41,
+      "budokan": 39,
+      "self_composed_written": 34,
+      "cloverworks_anime": 26,
+      "fukanzen_imperfect": 22,
+      "mental_health_crisis": 22,
+      "exhibition_suisei_archives": 21
+    }
+  },
+  "live_chat_premiere": {
+    "premiere_date": "2025-05-19",
+    "total_jsonl_events": 4339,
+    "text_messages": 4249,
+    "unique_chatters": 2261,
+    "msgs_per_chatter_mean": 1.88,
+    "memberships_joined_or_renewed": 40,
+    "gift_purchases": 2,
+    "gift_redemptions": 6,
+    "duration_covered_sec": 312.1,
+    "language_breakdown": {
+      "emoji_only": 2428,
+      "ja": 1519,
+      "en": 220,
+      "emoji_or_symbol": 76,
+      "ko": 3,
+      "id": 1,
+      "zh-TW": 1,
+      "ru": 1
+    },
+    "top_20_emojis": [
+      {
+        "emoji": ":clapping_hands:",
+        "count": 1829
+      },
+      {
+        "emoji": ":_bikkuriB:",
+        "count": 1337
+      },
+      {
+        "emoji": ":_kao:",
+        "count": 1225
+      },
+      {
+        "emoji": ":_bikkuriY:",
+        "count": 1214
+      },
+      {
+        "emoji": ":comet:",
+        "count": 780
+      },
+      {
+        "emoji": ":face-red-heart-shape:",
+        "count": 541
+      },
+      {
+        "emoji": ":_suisei:",
+        "count": 459
+      },
+      {
+        "emoji": ":face-purple-crying:",
+        "count": 167
+      },
+      {
+        "emoji": ":_hosi:",
+        "count": 141
+      },
+      {
+        "emoji": ":_tensai:",
+        "count": 130
+      },
+      {
+        "emoji": ":_kawaii:",
+        "count": 122
+      },
+      {
+        "emoji": ":eyes-purple-crying:",
+        "count": 88
+      },
+      {
+        "emoji": ":backhand_index_pointing_up:",
+        "count": 76
+      },
+      {
+        "emoji": ":loudly_crying_face:",
+        "count": 71
+      },
+      {
+        "emoji": ":_mic:",
+        "count": 45
+      },
+      {
+        "emoji": "👏🏻",
+        "count": 33
+      },
+      {
+        "emoji": ":light_blue_heart:",
+        "count": 30
+      },
+      {
+        "emoji": ":_suki:",
+        "count": 30
+      },
+      {
+        "emoji": ":red_heart:",
+        "count": 27
+      },
+      {
+        "emoji": ":sparkles:",
+        "count": 27
+      }
+    ],
+    "thematic_keyword_hits": {
+      "すご/凄 (amazing)": 149,
+      "アニメ/作画/映画 (anime/sakuga)": 144,
+      "最高/神/PEAK": 113,
+      "綺麗/キレイ (beautiful)": 97,
+      "かわいい/可愛い/cute": 71,
+      "泣/涙/crying": 55,
+      "かっこいい/カッコいい": 44,
+      "過去/学生/JK/ガラケー (past/JK/flip-phone)": 44,
+      "エモ (emo)": 34,
+      "鳥肌 (goosebumps)": 31,
+      "大江戸線/光が丘/駅 (Oedo/Hikarigaoka)": 24,
+      "武道館/ペンラ (Budokan/penlight)": 24,
+      "ソワレ/Bluerose/星 (Soiree/Bluerose)": 9
+    },
+    "peaks": {
+      "highest_velocity_10s": {
+        "window_sec": "220-230",
+        "window_mmss": "3:40-3:50",
+        "messages": 241,
+        "crying_signals": 26,
+        "clapping_signals": 0
+      },
+      "highest_crying_signal_10s": {
+        "window_sec": "250-260",
+        "window_mmss": "4:10-4:20",
+        "messages": 149,
+        "crying_signals": 28,
+        "clapping_signals": 2
+      },
+      "highest_clapping_signal_10s": {
+        "window_sec": "270-280",
+        "window_mmss": "4:30-4:40",
+        "messages": 153,
+        "crying_signals": 6,
+        "clapping_signals": 84
+      }
+    },
+    "phase_transitions": [
+      {
+        "phase": "1. 首播倒计时与开场爆发 (0:00-0:30)",
+        "avg_msgs_per_10s": 142.0,
+        "signature_reactions": [
+          "たのしみ",
+          "IKZZZZZZZ",
+          "爆音注意！",
+          "きたああああ"
+        ]
+      },
+      {
+        "phase": "2. 大江户线地理秒认与CloverWorks作画震撼 (0:30-1:20)",
+        "avg_msgs_per_10s": 138.8,
+        "signature_reactions": [
+          "大江戸線",
+          "アニメやん！",
+          "表情がいいのよ…",
+          "demn the animation looks so good"
+        ]
+      },
+      {
+        "phase": "3. 学生星街/武道馆/翻盖机意象解码 (1:30-3:10)",
+        "avg_msgs_per_10s": 125.1,
+        "signature_reactions": [
+          "JK街！？",
+          "武道館、！！",
+          "ガラケーとスマホ",
+          "なるほど、過去を見つめてるのか",
+          "ここ胸が締め付けられる、、"
+        ]
+      },
+      {
+        "phase": "4. 鸡皮疙瘩高潮与情绪井喷峰值 (3:20-4:00)",
+        "avg_msgs_per_10s": 169.0,
+        "peak_note": "3:40-3:50 达全场最高流速 241 条/10秒（平时均速约 2 倍），伴随 26 次哭泣信号",
+        "signature_reactions": [
+          "ブルーローズ？",
+          "ソワレ！！",
+          "泣くって",
+          "泣いてる",
+          "すいちゃんの涙は本当に感動する"
+        ]
+      },
+      {
+        "phase": "5. 哭泣平台期→集体虚拟起立鼓掌相变 (4:00-5:12)",
+        "avg_msgs_per_10s": 132.1,
+        "peak_note": "4:10-4:20 哭泣信号峰值 28 次（'すいちゃんを救うのはすいちゃんだった！'）；4:30-4:40 骤转为鼓掌峰值 84 次，全场 :clapping_hands: 累计 1,829 次居首位",
+        "signature_reactions": [
+          "日本武道館思い出した、、",
+          "すいちゃんを救うのはすいちゃんだった！",
+          "８８８８８８８８８８",
+          "ん？雨が降ってきたな…"
+        ]
+      }
+    ],
+    "timeline_10s": [
+      {
+        "window_sec": "0-10",
+        "window_mmss": "0:00-0:10",
+        "messages": 181,
+        "crying_signals": 3,
+        "clapping_signals": 0
+      },
+      {
+        "window_sec": "10-20",
+        "window_mmss": "0:10-0:20",
+        "messages": 122,
+        "crying_signals": 1,
+        "clapping_signals": 1
+      },
+      {
+        "window_sec": "20-30",
+        "window_mmss": "0:20-0:30",
+        "messages": 123,
+        "crying_signals": 0,
+        "clapping_signals": 0
+      },
+      {
+        "window_sec": "30-40",
+        "window_mmss": "0:30-0:40",
+        "messages": 116,
+        "crying_signals": 0,
+        "clapping_signals": 0
+      },
+      {
+        "window_sec": "40-50",
+        "window_mmss": "0:40-0:50",
+        "messages": 146,
+        "crying_signals": 2,
+        "clapping_signals": 1
+      },
+      {
+        "window_sec": "50-60",
+        "window_mmss": "0:50-1:00",
+        "messages": 151,
+        "crying_signals": 0,
+        "clapping_signals": 0
+      },
+      {
+        "window_sec": "60-70",
+        "window_mmss": "1:00-1:10",
+        "messages": 152,
+        "crying_signals": 0,
+        "clapping_signals": 0
+      },
+      {
+        "window_sec": "70-80",
+        "window_mmss": "1:10-1:20",
+        "messages": 129,
+        "crying_signals": 0,
+        "clapping_signals": 0
+      },
+      {
+        "window_sec": "80-90",
+        "window_mmss": "1:20-1:30",
+        "messages": 112,
+        "crying_signals": 0,
+        "clapping_signals": 0
+      },
+      {
+        "window_sec": "90-100",
+        "window_mmss": "1:30-1:40",
+        "messages": 119,
+        "crying_signals": 1,
+        "clapping_signals": 0
+      },
+      {
+        "window_sec": "100-110",
+        "window_mmss": "1:40-1:50",
+        "messages": 133,
+        "crying_signals": 1,
+        "clapping_signals": 0
+      },
+      {
+        "window_sec": "110-120",
+        "window_mmss": "1:50-2:00",
+        "messages": 127,
+        "crying_signals": 2,
+        "clapping_signals": 0
+      },
+      {
+        "window_sec": "120-130",
+        "window_mmss": "2:00-2:10",
+        "messages": 113,
+        "crying_signals": 3,
+        "clapping_signals": 0
+      },
+      {
+        "window_sec": "130-140",
+        "window_mmss": "2:10-2:20",
+        "messages": 122,
+        "crying_signals": 1,
+        "clapping_signals": 0
+      },
+      {
+        "window_sec": "140-150",
+        "window_mmss": "2:20-2:30",
+        "messages": 121,
+        "crying_signals": 0,
+        "clapping_signals": 0
+      },
+      {
+        "window_sec": "150-160",
+        "window_mmss": "2:30-2:40",
+        "messages": 114,
+        "crying_signals": 2,
+        "clapping_signals": 1
+      },
+      {
+        "window_sec": "160-170",
+        "window_mmss": "2:40-2:50",
+        "messages": 129,
+        "crying_signals": 0,
+        "clapping_signals": 0
+      },
+      {
+        "window_sec": "170-180",
+        "window_mmss": "2:50-3:00",
+        "messages": 140,
+        "crying_signals": 1,
+        "clapping_signals": 0
+      },
+      {
+        "window_sec": "180-190",
+        "window_mmss": "3:00-3:10",
+        "messages": 133,
+        "crying_signals": 2,
+        "clapping_signals": 0
+      },
+      {
+        "window_sec": "190-200",
+        "window_mmss": "3:10-3:20",
+        "messages": 136,
+        "crying_signals": 4,
+        "clapping_signals": 0
+      },
+      {
+        "window_sec": "200-210",
+        "window_mmss": "3:20-3:30",
+        "messages": 140,
+        "crying_signals": 6,
+        "clapping_signals": 0
+      },
+      {
+        "window_sec": "210-220",
+        "window_mmss": "3:30-3:40",
+        "messages": 132,
+        "crying_signals": 10,
+        "clapping_signals": 0
+      },
+      {
+        "window_sec": "220-230",
+        "window_mmss": "3:40-3:50",
+        "messages": 241,
+        "crying_signals": 26,
+        "clapping_signals": 0
+      },
+      {
+        "window_sec": "230-240",
+        "window_mmss": "3:50-4:00",
+        "messages": 163,
+        "crying_signals": 11,
+        "clapping_signals": 0
+      },
+      {
+        "window_sec": "240-250",
+        "window_mmss": "4:00-4:10",
+        "messages": 110,
+        "crying_signals": 18,
+        "clapping_signals": 1
+      },
+      {
+        "window_sec": "250-260",
+        "window_mmss": "4:10-4:20",
+        "messages": 149,
+        "crying_signals": 28,
+        "clapping_signals": 2
+      },
+      {
+        "window_sec": "260-270",
+        "window_mmss": "4:20-4:30",
+        "messages": 145,
+        "crying_signals": 26,
+        "clapping_signals": 30
+      },
+      {
+        "window_sec": "270-280",
+        "window_mmss": "4:30-4:40",
+        "messages": 153,
+        "crying_signals": 6,
+        "clapping_signals": 84
+      },
+      {
+        "window_sec": "280-290",
+        "window_mmss": "4:40-4:50",
+        "messages": 118,
+        "crying_signals": 5,
+        "clapping_signals": 75
+      },
+      {
+        "window_sec": "290-300",
+        "window_mmss": "4:50-5:00",
+        "messages": 126,
+        "crying_signals": 2,
+        "clapping_signals": 70
+      },
+      {
+        "window_sec": "300-310",
+        "window_mmss": "5:00-5:10",
+        "messages": 124,
+        "crying_signals": 6,
+        "clapping_signals": 60
+      },
+      {
+        "window_sec": "310-320",
+        "window_mmss": "5:10-5:20",
+        "messages": 29,
+        "crying_signals": 1,
+        "clapping_signals": 11
+      }
+    ]
+  },
+  "anonymized_stories": [
+    {
+      "story_id": "M-01",
+      "anonymized_label": "YT-JP-求职受挫听众 #01 (👍14)",
+      "archetype_category": "1_career_academic_setback",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_top"
+      ],
+      "verifiable_comment_id": "Ugx64Uz4wHYKvRn0Vmt4AaABAg",
+      "like_count": 14,
+      "is_low_like_buried": false,
+      "time_text": "1 year ago",
+      "time_bucket": "2025_mv_first_year (2025.05-2025.12)",
+      "is_reply": false,
+      "language": "ja",
+      "char_length": 140,
+      "verbatim_excerpt": "なんか、すごく刺さるMV。\n就活が始まって、周りは着々と内定をもらってるのに私がもらうのはお祈りばかりで。\nやりたいことも得意な事も不明確で濁って見えてるから自分をうまく引き出せなくて。\n未来が見出せなくて今の足元がすくんでてどうしようもない日々が続いてて。なんか、すごい、…ウン",
+      "chinese_summary": "正处于日本就职活动期，眼看身边同龄人接连拿到内定，自己却只收到一封封委婉拒信（お祈り），连自己想做什么、擅长什么都变得模糊浑浊，陷入脚下发软、看不到未来的无力日常，被 MV 狠狠击中。",
+      "key_lyric_or_mv_anchor": "MV 求职拒信（お祈りメール）与迷茫通勤意象",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-02",
+      "anonymized_label": "YT-JP-大江户线夜归社畜 #02 (👍176)",
+      "archetype_category": "1_career_academic_setback",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_top"
+      ],
+      "verifiable_comment_id": "UgweCQZ8i9lolYY3QF94AaABAg",
+      "like_count": 176,
+      "is_low_like_buried": false,
+      "time_text": "1 year ago",
+      "time_bucket": "2025_mv_first_year (2025.05-2025.12)",
+      "is_reply": false,
+      "language": "ja",
+      "char_length": 88,
+      "verbatim_excerpt": "いま8連勤目の残業帰り23時近くの大江戸線光が丘行に乗りながらこの曲のMV初視聴してる。\n好きな事仕事にしてるのに苦しいなって思ってる帰り道で出会えてありえんくらい泣けてきた…",
+      "chinese_summary": "连续加班第 8 天的深夜近 23 点，正巧乘坐在开往光が丘的大江户线电车上首次点开 MV；明明把喜欢的事做成了工作却依然痛苦不堪，在现实地铁与 MV 画面重叠的归途上泣不成声。",
+      "key_lyric_or_mv_anchor": "MV 开场都营大江户线光が丘行电车",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-03",
+      "anonymized_label": "YT-JP-失眠休职康复者 #03 (👍57)",
+      "archetype_category": "1_career_academic_setback",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_top"
+      ],
+      "verifiable_comment_id": "UgyBLjPWo-eNQVZ46rJ4AaABAg",
+      "like_count": 57,
+      "is_low_like_buried": false,
+      "time_text": "1 year ago",
+      "time_bucket": "2025_mv_first_year (2025.05-2025.12)",
+      "is_reply": false,
+      "language": "ja",
+      "char_length": 383,
+      "verbatim_excerpt": "公開日付近から不眠症を患い休職…半年経った今やっと職場復帰に向けて訓練を行えるまでになりました。\n不眠症になった当初｢なぜ自分が？｣と思っていましたが、この歌と出会い、自分の現在地を素直に認め、休職に踏み切ることが出来ました。\n医師からは｢早く受診を決断してくれて良かった…取り返しがつかないところまで自分を責める人が多いから…｣と言われはっとしました。\n決断していなかったらと思うと今でも怖くなります…\nそれから寝られないまま朝を迎えてもこの歌を聞いて｢朝なんだ｣と自分の頭に認識させていました。\nおかげ様で毎朝の習慣となり、以前と変わらない毎日に向けての準備をすることが出来るまで回復しました。\n時間はかかると思いますが、完全に元通りになっても毎朝この歌を聞かせていただこうと思っています。\nすいせいさん｢元に戻りたい｣という些細な願いを叶えてくれてありがとう…",
+      "chinese_summary": "在 MV 公开前后罹患失眠症并被迫休职。起初反复自责「为什么是我」，是这首歌让他坦然面对现状并及时就医休职（医生庆幸其未拖到不可挽回）；此后每个失眠到天亮的早晨都靠听这首歌提醒大脑「天亮了」，半年后终于迈向复职训练。",
+      "key_lyric_or_mv_anchor": "「不完全な朝」与承认当下处境的勇气",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-04",
+      "anonymized_label": "YT-JP-落榜鼓手考生 #04 (👍506)",
+      "archetype_category": "1_career_academic_setback",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_top"
+      ],
+      "verifiable_comment_id": "UgxjT5zho0oXAZ2h6AB4AaABAg",
+      "like_count": 506,
+      "is_low_like_buried": false,
+      "time_text": "11 months ago (edited)",
+      "time_bucket": "2026_Q1_budokan_encore_tail (2026.01-2026.03)",
+      "is_reply": false,
+      "language": "ja",
+      "char_length": 281,
+      "verbatim_excerpt": "この曲が公開されてから約8ヶ月。\n色々辛いことあったけど、この曲のおかげで乗り越えられました。\n今後もずっと聞かせていただきます。\nあらためて、この曲を生み出したすいちゃんに感謝を。\n\n明日、第一志望の入試です。\n行ってきます。\n\n追記\n応援してくれた方々、本当にありがとうございました。\n結論から言うと不合格となりましたが、全力は出し切ったので後悔は特にないです。\nこのコメントが本人に読まれることはないと思うけど、それでも人生救われました。本当に感謝です。\nいつか、ドラマーとして、すいちゃんに歌ってもらえるような曲を作ります。\n待ってろよ、星街すいせい！！",
+      "chinese_summary": "在第一志愿入学考试前夜留言致谢，考后专门回来编辑追加结果：虽遗憾不合格，但因拼尽全力而无悔，并立下誓言将来要以鼓手身份为星街写出能让她演唱的曲子——呈现了“不以成功为唯一结局”的真实成长弧光。",
+      "key_lyric_or_mv_anchor": "公开后 8 个月陪伴备考 → 坦然面对落榜",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-05",
+      "anonymized_label": "YT-JP-低赞近期职场创伤 #05 (👍2)",
+      "archetype_category": "1_career_academic_setback",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_new"
+      ],
+      "verifiable_comment_id": "UgxGVe_fcQUjLUuZf2l4AaABAg",
+      "like_count": 2,
+      "is_low_like_buried": true,
+      "time_text": "1 month ago",
+      "time_bucket": "2026_Q3_Q4_steady_tail (2026.08-2026.11)",
+      "is_reply": false,
+      "language": "ja",
+      "char_length": 36,
+      "verbatim_excerpt": "仕事でやらかし、転職先にまで響いて内心ボロボロでしたが、少し救われました",
+      "chinese_summary": "2026 年末仅获 2 赞的短评：在原职场犯下失误并波及跳槽后的新工作，内心已支离破碎，但在这首歌里获得了些许救赎。同为低赞的还有另一位反复短期离职的听众（UgyVLphTl-Qotxqwq694AaABAg，👍2）。",
+      "key_lyric_or_mv_anchor": "2026 年末长尾期职场受挫后的微小喘息",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-06",
+      "anonymized_label": "YT-EN-低赞随波逐流者 #06 (👍4)",
+      "archetype_category": "2_abandoned_dream",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_top"
+      ],
+      "verifiable_comment_id": "UgxiX48o9kCn_vvlYZJ4AaABAg",
+      "like_count": 4,
+      "is_low_like_buried": true,
+      "time_text": "1 year ago",
+      "time_bucket": "2025_mv_first_year (2025.05-2025.12)",
+      "is_reply": false,
+      "language": "en",
+      "char_length": 174,
+      "verbatim_excerpt": "It's heart warming to see younger people or people in general not giving up...as a person that given up and go with the flow of society it's a very precious thing to see...❤❤",
+      "chinese_summary": "英语圈仅 4 赞的低调留言：坦承自己早已放弃梦想、选择随社会大流生活，但看到年轻人或星街依然不肯放弃，依然觉得这是一件无比珍贵而温暖的事——展现“已放弃者”并非必然排斥此曲，而是将其视作替自己守望火种的窗口。",
+      "key_lyric_or_mv_anchor": "跨语境的旁观式欣慰（不强行鸡血）",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-07",
+      "anonymized_label": "YT-JP-十年放弃者重燃 #07 (👍96)",
+      "archetype_category": "2_abandoned_dream",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_top"
+      ],
+      "verifiable_comment_id": "UgyH9qpnVbJQbWsU5Q14AaABAg",
+      "like_count": 96,
+      "is_low_like_buried": false,
+      "time_text": "11 months ago",
+      "time_bucket": "2026_Q1_budokan_encore_tail (2026.01-2026.03)",
+      "is_reply": false,
+      "language": "ja",
+      "char_length": 117,
+      "verbatim_excerpt": "このコメントが貴方に届くことはないと思いますが、全て諦めている人間でした。けど、この曲を聞いて10年ぶりに心を揺さぶられました。もう一度、人生に向き合ってみようと思います。まだ自分は変われる。そう信じてみます。ありがとうございました。",
+      "chinese_summary": "自述曾是一个对一切都彻底放弃的人，却在听见《綺麗事》后时隔十年再次感到内心剧烈震动，决定试着再一次正视人生、相信自己还能改变。",
+      "key_lyric_or_mv_anchor": "沉寂十年后首次被撼动的重新面对",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-08",
+      "anonymized_label": "YT-JP-低赞放弃V梦中学生 #08 (👍1)",
+      "archetype_category": "2_abandoned_dream",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_new"
+      ],
+      "verifiable_comment_id": "Ugxps3H6PLutPujExoJ4AaABAg.AVFR_am7WjjAX1RQOFiK29",
+      "like_count": 1,
+      "is_low_like_buried": true,
+      "time_text": "7 months ago",
+      "time_bucket": "2026_Q2_Q3_anniversary_tail (2026.04-2026.07)",
+      "is_reply": true,
+      "language": "ja",
+      "char_length": 176,
+      "verbatim_excerpt": "いまさら失礼します\n私もあなたと少し似ていたので\nVにハマってからVTuberになりたかったのですが、なろうと思えば簡単になれるものではないことをすいちゃんに教えてもらいました。\nもう中学生なのに、将来どうしようかを決められていないです。\nもうVTuberになることはほぼ諦めたけれど、あなたには頑張って欲しい！(私が言えることじゃなくてごめんなさい)",
+      "chinese_summary": "仅 1 赞的回复层珍贵样本：一名初中生在给另一位准初中生（Ugxps3H6PLutPujExoJ4AaABAg，👍7）的回复中坦言，星街让自己看清 VTuber 绝非轻易能当上，自己已几乎放弃这个梦想且尚未决定未来方向，但真心祝愿对方坚持下去。",
+      "key_lyric_or_mv_anchor": "看清努力门槛后主动止步并托付他人",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-09",
+      "anonymized_label": "YT-JP-Topic早期年龄解缚者 #09 (👍216)",
+      "archetype_category": "3_adult_age_apathy",
+      "platform": "YouTube",
+      "source_streams": [
+        "topic_top"
+      ],
+      "verifiable_comment_id": "UgwNF13fwKDh3R2a8YB4AaABAg",
+      "like_count": 216,
+      "is_low_like_buried": false,
+      "time_text": "1 year ago (edited)",
+      "time_bucket": "2025_topic_first_year (2025.01-2025.12)",
+      "is_reply": false,
+      "language": "ja",
+      "char_length": 120,
+      "verbatim_excerpt": "すいちゃんの綺麗事の話を聞いて最近自分の年齢を気にしたり、口ぐせになったり、推し活に後ろめたさを感じていた時もあったのですが気持ちが楽になり、もう色々気にするのをやめました。この曲を聴いて軽やかに動いていこうと思います。ありがとうすいちゃん",
+      "chinese_summary": "2025 年 Topic 音源早期高共鸣评论：听完星街讲述《綺麗事》背后的故事（对应友人说“已经不年轻会累”的游乐园/年龄之痛），原本开始在意年龄、动辄把年纪挂在嘴边、连“推活”都怀有愧疚感的成年听众如释重负，决定不再自我设限。",
+      "key_lyric_or_mv_anchor": "星街关于「綺麗事」与年龄/友人谈话的创作幕后",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-10",
+      "anonymized_label": "YT-JP-30代自认脆弱听众 #10 (👍45)",
+      "archetype_category": "3_adult_age_apathy",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_top"
+      ],
+      "verifiable_comment_id": "UgwlzrOBhC62-AHLPqp4AaABAg",
+      "like_count": 45,
+      "is_low_like_buried": false,
+      "time_text": "1 year ago",
+      "time_bucket": "2025_mv_first_year (2025.05-2025.12)",
+      "is_reply": false,
+      "language": "ja",
+      "char_length": 67,
+      "verbatim_excerpt": "きっとすいちゃんの歌を聴いているのは若い子が多いんだろうけど30代の私にもしっかり刺さってる\nいくつになっても自分自身を認めるのは怖い",
+      "chinese_summary": "明知星街的听众大多是年轻人，但 30 多岁的自己依然被深深刺中，一针见血道出成年人的隐痛：“无论活到多少岁，承认和接纳自己本身依然是件可怕的事。”",
+      "key_lyric_or_mv_anchor": "跨代际共鸣：无论几岁都害怕接纳自己",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-11",
+      "anonymized_label": "YT-JP-被工作磨钝的社会人 #11 (👍112)",
+      "archetype_category": "3_adult_age_apathy",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_top"
+      ],
+      "verifiable_comment_id": "UgwUlC7QP2lScSwWKNd4AaABAg",
+      "like_count": 112,
+      "is_low_like_buried": false,
+      "time_text": "1 year ago",
+      "time_bucket": "2025_mv_first_year (2025.05-2025.12)",
+      "is_reply": false,
+      "language": "ja",
+      "char_length": 169,
+      "verbatim_excerpt": "社会人になって日々の仕事に忙殺されV自体追うことも少なくなりました。そんな中、友人に誘われた展覧会で初めてこの歌を聴きました。学生の頃大好きだったあの歌声でした。初めてすいちゃんの歌を聴いた衝撃を思い出しました。ただ、あの頃と違ってずっと前に進み続けているんだなと…\nこの歌で勇気を貰いました、過去の自分に胸を張れるように日々を過ごします",
+      "chinese_summary": "步入社会后被繁重工作吞没，早已渐渐淡出 VTuber 圈。受朋友邀约在个展首次听到这首歌，瞬间唤起学生时代初听星街歌声的震撼，惊觉唯有她始终在向前奔跑，由此重拾勇气，愿活成能让过去的自己挺胸骄傲的大人。",
+      "key_lyric_or_mv_anchor": "SUISEI ARCHIVES 个展重逢与学生时代记忆",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-12",
+      "anonymized_label": "YT-JP-低赞长文“共情星街友人”者 #12 (👍6)",
+      "archetype_category": "3_adult_age_apathy",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_top"
+      ],
+      "verifiable_comment_id": "UgyVHXFRATtuvd46w6Z4AaABAg",
+      "like_count": 6,
+      "is_low_like_buried": true,
+      "time_text": "1 year ago",
+      "time_bucket": "2025_mv_first_year (2025.05-2025.12)",
+      "is_reply": false,
+      "language": "ja",
+      "char_length": 265,
+      "verbatim_excerpt": "MVやすいちゃんの配信、曲を何度も聴いて少し時間をかけて振り返ってみたよ。\n\n自分もすいちゃんのお友達みたいに諦めた事柄があった。\nでもすいちゃんが、自分は諦めないって話してくれたこと、そしてたったの十数年だけど自分が色々と悩み苦しんできたことが今、新しく就いた仕事に繋がってるって思えて、受け入れることが出来たこと。\n\nすいちゃんからたくさん前に進む力をもらった。だからすいちゃんを見習って前を向いて進むよ。例えそれが「綺麗事」だとしても、何もしないよりずっといいって思えたから。\nありがとう。これからもずっとずっと応援するね。",
+      "chinese_summary": "仅 6 赞却极富深度的长评：反常地没有单纯代入星街，而是先将自己代入了星街口中那位放弃梦想的“朋友”；经过反复聆听与沉淀，终于接纳过去十余年的苦恼与绕路其实连结着如今的新工作——“哪怕那是漂亮话（綺麗事），也比什么都不做好得多。”",
+      "key_lyric_or_mv_anchor": "「すいちゃんのお友達みたいに諦めた事柄」",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-13",
+      "anonymized_label": "YT-JP-六年《天球》老粉画师 #13 (👍13)",
+      "archetype_category": "4_veteran_fan",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_top"
+      ],
+      "verifiable_comment_id": "UgzdLh1lYw52da_KuJR4AaABAg.AIJ0Myq_G25AIKQzkmRKrE",
+      "like_count": 13,
+      "is_low_like_buried": false,
+      "time_text": "1 year ago",
+      "time_bucket": "2025_mv_first_year (2025.05-2025.12)",
+      "is_reply": true,
+      "language": "ja",
+      "char_length": 397,
+      "verbatim_excerpt": "素晴らしいコメント、共感致しました。\n\n私はこのMVを見て最初に思ったことは、すいちゃんもただ1人の完璧でもなんでもないただの人なんだなと思いました。\n\n私は、6年前のすいちゃんの歌、天球を聞いて人生救われました。\n高校卒業してすぐに重度の鬱病を患いましたが、この歌を聴いて、命を断つことをやめて、夢を追ってます。ぐちゃぐちゃで、スタートが遅いですが、絵に関する仕事についています。夢はまだまだ先で、すいちゃんの言っていた、「夢を必ず叶わない」が胸に響いています。\nけど、だからって諦める理由にしてはいけないと心に刻んでます。\n\nだからこの歌の映像のように、過去の自分に、生きていてくれてありがとうと言いたいです。\n歪で醜くても、不完全だからこそ進む道があることを教えてくれたすいちゃんのように、これからも頑張りたいと思います。\n\nそして、これからも永遠に、すいちゃんを応援し続けたいと思います",
+      "chinese_summary": "高中毕业罹患重度抑郁，6 年前被《天球》拉回人间并开始追梦，如今虽起步晚、走得跌跌撞撞，已从事绘画相关工作。看到《綺麗事》MV 后发现星街也只是不完美的普通人，铭记“梦想未必成真，但绝不能因此作为放弃的理由”，向过去的自己道谢活了下来。",
+      "key_lyric_or_mv_anchor": "《天球、彗星は夜を跨いで》→《綺麗事》六年精神谱系",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-14",
+      "anonymized_label": "YT-TH-Comet期泰国老粉（日文撰写） #14 (👍61)",
+      "archetype_category": "4_veteran_fan",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_top"
+      ],
+      "verifiable_comment_id": "UgwQGmPINXj7D-qfKCF4AaABAg",
+      "like_count": 61,
+      "is_low_like_buried": false,
+      "time_text": "1 year ago",
+      "time_bucket": "2025_mv_first_year (2025.05-2025.12)",
+      "is_reply": false,
+      "language": "ja",
+      "char_length": 324,
+      "verbatim_excerpt": "このメッセージがあなたに届くかどうか分かりませんが、どうしても伝えたいことがあります。\n私はタイ人で、ずっと前からすいちゃんのファンです。\n\n初めて「Comet」を聴いた日から、すいちゃんのことを知って、たくさんのストーリーを追いかけるようになり、日に日にもっと好きになっていきました。\n今、私の家族は経済的にとても厳しい状況にあります。その他にもいろいろな悩みがあって、心が折れそうになることもあります。\n\nでも、すいちゃんの音楽を聴くと、不思議と元気が出てきて、「もう一度がんばってみよう」と思えるんです。\nあの時すいちゃんが諦めなかったこと、本当にありがとうございます。\n\nすいちゃんの曲は全部聴いています。\nこれからもずっと応援しています！",
+      "chinese_summary": "特意用日文书写的泰国老粉：从个人势首支原创曲《comet》起一路追随星街的所有故事。此刻家庭正陷入严峻的经济困境与多重烦恼，几近心碎时仍从星街的音乐里汲取“再试一次”的力量，感谢她当年没有放弃。",
+      "key_lyric_or_mv_anchor": "个人势出道曲《comet》以来跨越国界的长期陪伴",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-15",
+      "anonymized_label": "YT-JP-低赞2026年末编年史老粉 #15 (👍2)",
+      "archetype_category": "4_veteran_fan",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_top",
+        "mv_new"
+      ],
+      "verifiable_comment_id": "UgyyWTcVJbJIaWYCS254AaABAg",
+      "like_count": 2,
+      "is_low_like_buried": true,
+      "time_text": "7 days ago (edited)",
+      "time_bucket": "2026_12_10M_milestone_surge (2026.11.25-2026.12.24)",
+      "is_reply": false,
+      "language": "ja",
+      "char_length": 279,
+      "verbatim_excerpt": "1000万回再生おめでとーーーー！！！！\n\n僕がすいちゃんの曲の中でも群を抜いて好きな曲で、それが1000万回も再生されるのは喜びであり、一ファンながら誇らしい。\n\nこの曲が投稿されたのは去年の1月で、もう二年経とうとしている。この約二年間のすいちゃんの歩みを振り返るとどうだろうか。新星目録のリリースや武道館でのライブ、Supernovaやアリーナツアー。さらにはエコーズでのメジャーデビューやWMEとの契約等その軌跡は目覚ましいものであろう。私達星詠みは、これまでも。そしてこれからも、この一人の少女を追いかけて行こうではないか。\n\n2026/12/17",
+      "chinese_summary": "写于 2026 年 12 月 17 日破千万再生当日、仅 2 赞的长评：作为压倒性最爱此曲的老粉，细数自 2025 年 1 月专辑发售近两年来星街走过的《新星目録》、武道馆、SuperNova、体育馆巡演、主流出道与 WME 签约，见证《綺麗事》如何从个人自白成长为职业里程碑注脚。",
+      "key_lyric_or_mv_anchor": "2026/12/17 MV 破 1000 万再生节点回顾两年轨迹",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-16",
+      "anonymized_label": "YT-JP-Topic早期“创伤封印说”解读 #16 (👍19)",
+      "archetype_category": "5_divergent_jp_interpretation",
+      "platform": "YouTube",
+      "source_streams": [
+        "topic_top"
+      ],
+      "verifiable_comment_id": "UgzUbjeDmkCV-S7T4aF4AaABAg",
+      "like_count": 19,
+      "is_low_like_buried": false,
+      "time_text": "1 year ago",
+      "time_bucket": "2025_topic_first_year (2025.01-2025.12)",
+      "is_reply": false,
+      "language": "ja",
+      "char_length": 129,
+      "verbatim_excerpt": "昔、綺麗事だけを並べられて「無理」とか、「諦めろ」とか言われた人が、今は自分の心に「綺麗事」を並べて、色々封印してるんじゃないの？\n誰も苦しめたくないから、自分の気持ちに蓋をして、自分だけで苦しもうとしとるって聴こえてくる気がするのは俺の心が捻じ曲がってる？",
+      "chinese_summary": "MV 尚未公开的早期 Topic 评论，提出极具洞察的另类解读：曾被别人用漂亮话劝说“不行/放弃吧”的人，如今反过来在自己心底堆砌“綺麗事”将真心封印——只因不想连累任何人，宁可把盖子扣死、独自承受痛苦。",
+      "key_lyric_or_mv_anchor": "无 MV 阶段的纯文本逆向心理投射",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-17",
+      "anonymized_label": "YT-JP-“嫉妒过去的自己”反转解读 #17 (👍326)",
+      "archetype_category": "5_divergent_jp_interpretation",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_top"
+      ],
+      "verifiable_comment_id": "UgxLdT4pydyEUUvG5JJ4AaABAg",
+      "like_count": 326,
+      "is_low_like_buried": false,
+      "time_text": "1 year ago",
+      "time_bucket": "2025_mv_first_year (2025.05-2025.12)",
+      "is_reply": false,
+      "language": "ja",
+      "char_length": 106,
+      "verbatim_excerpt": "この曲って「気にいらない誰かを批判してるのかなぁ？」って勘違いしてたんだけど\nMV見て始めて分かったんだけど「ストレートな物言いの過去の自分に対する妬み」だったんだな\n映像って理解度を一気に進められるから、助かる",
+      "chinese_summary": "代表了日语母语者在 MV 发布前后的典型语义翻转：原本一直以为歌词是在抨击某个讨厌的外部他人，看完 MV 才惊觉竟是对“说话直率无畏的过去的自己”怀有的嫉妒与刺痛。",
+      "key_lyric_or_mv_anchor": "MV 公开引发的「他者批判 → 自我嫉妒」诠释大反转",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-18",
+      "anonymized_label": "YT-JP-“双重綺麗事”时间分裂说 #18 (👍14)",
+      "archetype_category": "5_divergent_jp_interpretation",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_top"
+      ],
+      "verifiable_comment_id": "Ugxhz3f6KacCfho1XUV4AaABAg",
+      "like_count": 14,
+      "is_low_like_buried": false,
+      "time_text": "1 year ago",
+      "time_bucket": "2025_mv_first_year (2025.05-2025.12)",
+      "is_reply": false,
+      "language": "ja",
+      "char_length": 100,
+      "verbatim_excerpt": "学生のすいちゃんは、理想を追い求める楽観的な意味での「綺麗事」を言っていて、\n10年後のすいちゃんは、厳しい現実を知って辛い気持ちを紛らわす、今の自分を正当化する意味での「綺麗事」を言っている気がした",
+      "chinese_summary": "精妙拆解“綺麗事”一词在 MV 两个星街身上的异质含义：学生星街口中的綺麗事是“追逐理想的乐观空话”，而十年后星街口中的綺麗事则是“看透残酷现实后用来麻痹痛苦、自我合理化的借口”。",
+      "key_lyric_or_mv_anchor": "同一词汇在不同人生阶段的语义反转",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-19",
+      "anonymized_label": "YT-JP-低赞“嘴唇占领隐喻”解读 #19 (👍5)",
+      "archetype_category": "5_divergent_jp_interpretation",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_top"
+      ],
+      "verifiable_comment_id": "UgxxbEH42yy86g2tnpB4AaABAg",
+      "like_count": 5,
+      "is_low_like_buried": true,
+      "time_text": "11 months ago (edited)",
+      "time_bucket": "2026_Q1_budokan_encore_tail (2026.01-2026.03)",
+      "is_reply": false,
+      "language": "ja",
+      "char_length": 98,
+      "verbatim_excerpt": "1:40 ｢綺麗事を吐くその口が 嫌いだから歌を歌うんだ｣って歌詞の中には歌っていれば綺麗事を言う口が無くなるから歌っていようって意味も込められるのではないかなと久しぶりに聞きに戻ってふと感じた。",
+      "chinese_summary": "仅 5 赞的精微语言直觉：提出“因为只要一直在唱歌，那张嘴就没有空隙再去吐出漂亮话了，所以才要一直唱下去”——将“唱歌”理解为物理性地抢占口腔通道以抵御虚伪言辞的抗争行为。",
+      "key_lyric_or_mv_anchor": "1:40「綺麗事を吐くその口が 嫌いだから歌を歌うんだ」",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-20",
+      "anonymized_label": "YT-JP-创意行业完美主义者 #20 (👍990)",
+      "archetype_category": "6_music_anime_practitioner",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_top"
+      ],
+      "verifiable_comment_id": "UgzdLh1lYw52da_KuJR4AaABAg",
+      "like_count": 990,
+      "is_low_like_buried": false,
+      "time_text": "1 year ago (edited)",
+      "time_bucket": "2025_mv_first_year (2025.05-2025.12)",
+      "is_reply": false,
+      "language": "ja",
+      "char_length": 495,
+      "verbatim_excerpt": "少しずれていたらすいません。\n\n勝手に、すいちゃんっておそらく完璧主義なんだろうなと思ってるんですが。\n\nずっと自分もクリエイター系の仕事をしてきて、\n良いと思えるものができても、自分の中では、\nいやもっとこうできるな。　と欲張ったり葛藤したりすることがあります。\nこの曲で\n「こんな声だって 伝わらなくて\nもっと完璧な 言葉を紡ぎたくて\nずっと欲張って きっと間違えて\nそれでも歌おう 不完全だから」\nと紡いでるすいちゃんの歌詞に\n共感してしまい、泣いてしまった自分がいました。\nそうだよな。完璧じゃなくてもいい。間違っていたって自分を嫌ってもいい。\nそれが自分なんだ。突き進んでもいいんだと思えました。\n\n僕はStella Stellaあたりから密かにすいちゃんを追っています。\nライブ行ったりとかがっつりファンをしているわけではないですが、新譜が出る度に聴いたり、時々配信をのぞいたりしてる程度です。\nそれでも、武道館ライブするまでに至ったすいちゃんの道のりは素晴らしいなと、心から思います。\n\nこれからも不完全でもいいから、すいちゃんらしく、己の道を突き進んで欲しいなと思います！！",
+      "chinese_summary": "长期从事创意类工作的专业人士，自述哪怕做出了外人称赞的作品，内心仍会贪心地纠结“还能改得更好”。听到《綺麗事》尾段后瞬间共情落泪，将其视为创作者与自身完美主义和解的宣言（该楼衍生出大量心理互助回复）。",
+      "key_lyric_or_mv_anchor": "「ずっと欲張って きっと間違えて それでも歌おう 不完全だから」",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-21",
+      "anonymized_label": "YT-JP-低赞立志超越的作曲家志愿生 #21 (👍2)",
+      "archetype_category": "6_music_anime_practitioner",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_top",
+        "mv_new"
+      ],
+      "verifiable_comment_id": "UgwbuxECy8M4E7E4orZ4AaABAg",
+      "like_count": 2,
+      "is_low_like_buried": true,
+      "time_text": "2 weeks ago",
+      "time_bucket": "2026_12_10M_milestone_surge (2026.11.25-2026.12.24)",
+      "is_reply": false,
+      "language": "ja",
+      "char_length": 145,
+      "verbatim_excerpt": "この曲とMVを個展で見たとき、すいちゃんは本当にすごい努力で積み上げた実力があることが伝わってきて、作曲家を目指している自分の無力さに気づいて涙が止まらなかった。今になってやっと言える。私はあなたを超える。そのために実力もなにもかもつけてくる。私の覚悟を見ててください。未来で会いましょう。",
+      "chinese_summary": "2026 年 12 月仅 2 赞的震撼短文：立志成为作曲家的听众在个展看完 MV 后，被星街靠努力堆叠出的实力击溃，痛感自身无力而泪流不止；沉淀至今终于说出宣言：“我会超越你。为此我会练就全部实力。我们在未来相见。”",
+      "key_lyric_or_mv_anchor": "个展观影后创作者同行的无力感与宣战",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-22",
+      "anonymized_label": "YT-JP-0赞独立音乐人致已故师父书 #22 (👍0)",
+      "archetype_category": "6_music_anime_practitioner",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_new"
+      ],
+      "verifiable_comment_id": "UgzPwMuRVRtRL3tC-RR4AaABAg",
+      "like_count": 0,
+      "is_low_like_buried": true,
+      "time_text": "4 months ago (edited)",
+      "time_bucket": "2026_Q3_Q4_steady_tail (2026.08-2026.11)",
+      "is_reply": false,
+      "language": "ja",
+      "char_length": 217,
+      "verbatim_excerpt": "GONGON師匠とMV撮った地元の公園がすいちゃんのMVに登場するなんて、、、、、GONGON師匠！天国のPCでYOUTUBEでアクセスしてみてくれよ！！ほら光ヶ丘だよ！！\n俺もそっちに早めに行くことになりそうだから、そっち行ったら一緒に音楽またやろうな！Stellar Stellarって俺の大好きな素敵な曲があるんだ！それにソワレとかStarry jetとか、もちろんこの曲も一緒にカバーしよう！\nすいちゃん、本当にありがとうね。",
+      "chinese_summary": "全语料最令人心碎的 0 赞埋没评论：一名曾与已故日本朋克/摇滚音乐人“GONGON 师父”在光が丘当地公园拍摄 MV 的音乐人，意外在星街 MV 中认出故地，隔空呼唤天国里的师父看 YouTube，并平静地写下“我也快要早一步去那边了，到那边再一起做音乐、一起翻唱《Stellar Stellar》和这首歌吧”。",
+      "key_lyric_or_mv_anchor": "光が丘公园实景取景地与独立乐队记忆",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-23",
+      "anonymized_label": "YT-RU-低赞俄语音乐直评批评 #23 (👍2)",
+      "archetype_category": "7_critical_skeptical_burdened",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_top"
+      ],
+      "verifiable_comment_id": "UgzdLh1lYw52da_KuJR4AaABAg.AIJ0Myq_G25AJ6xtq5BrTt",
+      "like_count": 2,
+      "is_low_like_buried": true,
+      "time_text": "1 year ago",
+      "time_bucket": "2025_mv_first_year (2025.05-2025.12)",
+      "is_reply": true,
+      "language": "ru",
+      "char_length": 128,
+      "verbatim_excerpt": "я почти тоже самое написал, что это песня обычная и ей нужно стараться больше, и я уверен что Суй-чан может лучше петь в будущем",
+      "chinese_summary": "回复高赞楼层的俄语听众仅获 2 赞，直言不讳给出反主流评价：“我之前几乎写了同样的话——这首歌很普通（обычная），她还需要更努力，而且我相信星街未来可以唱得更好。”在清一色“神曲”赞美中提供了稀缺的冷静审美批评。",
+      "key_lyric_or_mv_anchor": "打破粉丝滤镜的客观音乐性保留评价",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-24",
+      "anonymized_label": "YT-JP-0赞Topic早期“作曲vs编曲”质疑 #24 (👍0)",
+      "archetype_category": "7_critical_skeptical_burdened",
+      "platform": "YouTube",
+      "source_streams": [
+        "topic_top"
+      ],
+      "verifiable_comment_id": "Ugw1371ArXYqhvi7suR4AaABAg.ADapEDh2jDDAHJFkEnnUCy",
+      "like_count": 0,
+      "is_low_like_buried": true,
+      "time_text": "1 year ago",
+      "time_bucket": "2025_topic_first_year (2025.01-2025.12)",
+      "is_reply": true,
+      "language": "ja",
+      "char_length": 59,
+      "verbatim_excerpt": "実は作曲って鼻歌レベルでよ作曲になる。。\nこの場合は編曲が素晴らしい\nもちろん作詞本人なのはさらに素晴らしいことです。",
+      "chinese_summary": "在 Topic 评论区针对“初作曲水平太高”的 0 赞现实主义回复：冷静指出“其实作曲哪怕哼唱（鼻歌）级别也能算作曲……这首真正厉害的是编曲（TAKU INOUE），当然本人作词也很了不起”，精准触及偶像“首次作曲”光环背后的专业分工争议。",
+      "key_lyric_or_mv_anchor": "针对「首次自作曲天才」粉丝叙事的业内泼冷水",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-25",
+      "anonymized_label": "YT-EN-低赞反煽情犬儒批评 #25 (👍1)",
+      "archetype_category": "7_critical_skeptical_burdened",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_new"
+      ],
+      "verifiable_comment_id": "UgwT0SBjjVIYEuDELQ14AaABAg",
+      "like_count": 1,
+      "is_low_like_buried": true,
+      "time_text": "3 months ago",
+      "time_bucket": "2026_Q3_Q4_steady_tail (2026.08-2026.11)",
+      "is_reply": false,
+      "language": "en",
+      "char_length": 27,
+      "verbatim_excerpt": "sob bait always get thy $$$",
+      "chinese_summary": "英语最新评论区仅 1 赞的刺耳冷评：“卖惨催泪戏码永远能赚到大钱（sob bait always get thy $$$）。”尖锐折射出部分非粉或反感偶像叙事的观众将自传式挫折 MV 视为情绪消费与变现套路的怀疑态度。",
+      "key_lyric_or_mv_anchor": "对苦情励志商业叙事的警惕与反感",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-26",
+      "anonymized_label": "YT-JP-低赞Topic受挫告别危机帖 #26 (👍4)",
+      "archetype_category": "7_critical_skeptical_burdened",
+      "platform": "YouTube",
+      "source_streams": [
+        "topic_top"
+      ],
+      "verifiable_comment_id": "UgxqgQNGevbs6expMkJ4AaABAg",
+      "like_count": 4,
+      "is_low_like_buried": true,
+      "time_text": "1 year ago",
+      "time_bucket": "2025_topic_first_year (2025.01-2025.12)",
+      "is_reply": false,
+      "language": "ja",
+      "char_length": 86,
+      "verbatim_excerpt": "今の自分じゃすいちゃんのように目標に向かって生きて行くことが出来ないなと思いました(T^T)\nすいちゃんの歌にはいつも元気づけられました！ありがとうございます！\nさようなら",
+      "chinese_summary": "揭示励志歌最沉重的暗面：这位听众因觉得“现在的自己无法像星街那样朝着目标活下去”而留下“谢谢、再见（さようなら）”。下方仅 3 赞的陌生听众回复（UgxqgQNGevbs6expMkJ4AaABAg.AQRByHzi4UFAQU-N3uvl7d）极为清醒地自省：“劝别人别死很容易，只因说这话的人此刻很轻松……虽然我这番话本身就是綺麗事，但还是请你拼命活下去。”",
+      "key_lyric_or_mv_anchor": "励志叙事的心理反噬与回复层「这才是綺麗事」反思",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-27",
+      "anonymized_label": "YT-JP-0赞“自觉不配观看”愧疚考生 #27 (👍0)",
+      "archetype_category": "7_critical_skeptical_burdened",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_top"
+      ],
+      "verifiable_comment_id": "Ugzik2Jtc3ZNcwtQRbB4AaABAg",
+      "like_count": 0,
+      "is_low_like_buried": true,
+      "time_text": "1 year ago",
+      "time_bucket": "2025_mv_first_year (2025.05-2025.12)",
+      "is_reply": false,
+      "language": "ja",
+      "char_length": 275,
+      "verbatim_excerpt": "この歌は聴いたことがあったし、mvが出たのも知っていたけどずっと見れないでいた、なぜなら努力もしてない奴がはたして見てもいいのかとずっと思っていたから。受験を控えていてずっとなんとなくやろうと思っても逃げてた、他人に虚勢や見栄を張って自分を騙し続けてずっとモヤモヤしてから人から何か言われても結局は自分のせいだからと言い返すこともできないそんな自分がすいちゃんが努力したからこそ今輝いているのを見てなんか涙が溢れました。この歌は自分に勇気をくれた、だから頑張る、こんな奴のこと知らなくていい、ただ星の様にふと見上げた時に輝いている星であってください。",
+      "chinese_summary": "0 赞的 275 字长自白：明知 MV 已出却迟迟不敢观看，只因内心觉得“连努力都没做过的家伙有资格看吗”。面临升学考试却靠虚势与虚荣自欺欺人，直到终于鼓起勇气点开后泣不成声并决定重新面对——真实展现了高强度努力叙事对低自尊者的双重效应（先刺痛回避，后转化为勇气）。",
+      "key_lyric_or_mv_anchor": "因逃避努力而不敢点开 MV 的心理门槛",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-28",
+      "anonymized_label": "YT-JP-头号热评蛰居族赴面试 #28 (👍7000)",
+      "archetype_category": "8_real_life_action",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_top"
+      ],
+      "verifiable_comment_id": "UgxbDUK8CaL8a1qlxjZ4AaABAg",
+      "like_count": 7000,
+      "is_low_like_buried": false,
+      "time_text": "1 year ago",
+      "time_bucket": "2025_mv_first_year (2025.05-2025.12)",
+      "is_reply": false,
+      "language": "ja",
+      "char_length": 86,
+      "verbatim_excerpt": "ずっと引きこもりだったけどこの歌聴きながら電車に乗って面接に行ってきました。結果はどうであれ自分にとってはとても大きい一歩でした。これからもずっと聴き続けます。ありがとう。",
+      "chinese_summary": "全 MV 点赞第一（7,000👍）的标志性记忆：长期蛰居（引きこもり）的听众边听《綺麗事》边搭电车去参加了面试，无论成败都是迈出人生巨大一步；下方陌生人高赞回复“不敢轻率说加油，但愿你的努力有回报”构成温柔的去说教互助社群。",
+      "key_lyric_or_mv_anchor": "MV 乘车场景直接转化为现实行动仪式",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-29",
+      "anonymized_label": "YT-JP-低赞重返教室的不登校生 #29 (👍10)",
+      "archetype_category": "8_real_life_action",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_top"
+      ],
+      "verifiable_comment_id": "UgxZ2b1wdnfY3Jnke8x4AaABAg",
+      "like_count": 10,
+      "is_low_like_buried": true,
+      "time_text": "1 year ago (edited)",
+      "time_bucket": "2025_mv_first_year (2025.05-2025.12)",
+      "is_reply": false,
+      "language": "ja",
+      "char_length": 217,
+      "verbatim_excerpt": "私はずっと不登校でした。\nだけど、この曲に出会って、\n少しずつ学校に行く勇気が出てきて、学校に行ってみました。\n最初は教室に入るのがとても怖かったです。\nだけど入ってみると、みんなが優しく笑顔で迎えてくれてとても嬉しかったです‼︎\n今では学校がとても楽しいです！私はこの曲に出会って良かったなと思います。\nこんな自分を変えてくれた星街すいせいさんはとても素敵ですごいと思います！\nこれからもたくさん聞きます‼︎\nありがとうございました",
+      "chinese_summary": "恰好卡在 10 赞的真实校园转变：长期不登校（拒学）的学生听完此曲后一点点攒起勇气尝试返校，起初推开教室门无比恐惧，却收获了同学们的温柔笑容，如今觉得上学非常开心。",
+      "key_lyric_or_mv_anchor": "从长期拒学到迈进教室的真实改变",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-30",
+      "anonymized_label": "YT-EN-三千字疫情崩塌重建长诗 #30 (👍94)",
+      "archetype_category": "8_real_life_action",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_top"
+      ],
+      "verifiable_comment_id": "UgxxFYL2_yurHHddZbZ4AaABAg",
+      "like_count": 94,
+      "is_low_like_buried": false,
+      "time_text": "1 year ago",
+      "time_bucket": "2025_mv_first_year (2025.05-2025.12)",
+      "is_reply": false,
+      "language": "en",
+      "char_length": 3055,
+      "verbatim_excerpt": "This song and the MV hits me like a truck, maybe I see it differenty than its original message but I can totally recognize myself.\n\nRight before covid I was following my dream which I worked really hard for, really gave my all, I did everything I think was right, the results were here, but then suddenly everything collapsed. Someone where I worked mentally crushed me, some close friend betrayed me, my relation with my familly became complicated and covid paralyzed my dream in a instant. I was not realizing how deep I actually fell, I couldn't think about my future, it would just hurt me, couldn't even apply to job as it was awaking my trauma, couldn't see my friends because it reminds me of the good time that have disappeared, even a picture would pierce my heart. Only negativity was in my mind, I was jealous of other people happiness and was criticizing evertything...\n\nThe worst was that I felt alone, not that people didn't care but I was trying to silent my pain, because i felt like exposing myself would be even more hurtful. I was lying to my friends and familly saying \"everything is fine\", \"it's normal, things will work out soon\" and tried to avoid them as much as I can to avoid these painful discussions. I know what I had to do, I needed to force myself to confront reality but I couldn't so I kept stacking \"layers of giving up\" on my head. In the end I  was just denying reality spending my days playing game or watching shows\n\nThese faces at 1:15 and 2:36 are faces I have done countless times\n\nEverything was really foggy, for me, but in january 2021, by pure serendipity, I saw a video of a certain comet winning the mario kart tournament 😅, I didn't know that it would have changed my life, but \"I won ?!!!\" The way she said it resonated with me, I was wondering why, then I saw clips of how much work she put in it, and that's the same feeling I got when before covid I had amazing results from my hard work. That's the day she become my oshi, like when I saw all her past experiences, and how she grows today, she became an example of determination, and sheer will. And also, a source of light in the dark world I surrounded myself\n\nOf course I couldn't get up easily, but using her journey as en example, allowed me to slowly get back on track, I started to see some friends, discussed about my issues, start doing other activities, work a bit here and there, and decided to restart applying. Things were slow as first, even really frustrating at times but three years later I can proudly said that my dream is back on track and that I will still give my all so I can pursuit it as long as possible. I was really happy to afford myself a SPWN ticket for her budokan live, it was like my reward for my efforts\n\nI know it's a really long text that may not have this place here and that will probably get lost in the many YT comments but I really wanted to share my experience and hope people can find the will to go towards their future even in darker times.\n\n:_suu::_iii::_tya::_nnn::_bikkuri::_kyoumo::_kawaii::_bikkuriB:",
+      "chinese_summary": "全语料最长（3,055 字符）的英语人生史诗：疫情前夕惨遭职场霸凌、挚友背叛、家庭裂痕与疫情封锁四重摧毁，连投简历都会触发创伤，只能对亲友撒谎“一切都好”（英语版綺麗事）、不断“叠涂放弃”（layers of giving up）。2021 年偶然刷到星街马车大赛夺冠背后付出的努力后被点亮，历经三年缓慢爬出泥潭、重拾梦想，最终买下武道馆 SPWN 直播票作为给自己的奖赏。",
+      "key_lyric_or_mv_anchor": "1:15 / 2:36 绝望表情与「stacking layers of giving up」",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-31",
+      "anonymized_label": "YT-EN-低赞前蛰居族加入美国海军 #31 (👍6)",
+      "archetype_category": "8_real_life_action",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_top",
+        "mv_new"
+      ],
+      "verifiable_comment_id": "Ugzmg9IkYNedJ7TLgmt4AaABAg",
+      "like_count": 6,
+      "is_low_like_buried": true,
+      "time_text": "5 months ago",
+      "time_bucket": "2026_Q2_Q3_anniversary_tail (2026.04-2026.07)",
+      "is_reply": false,
+      "language": "en",
+      "char_length": 133,
+      "verbatim_excerpt": "i was a shut in long before and this song really helped me tried taking risk now i have a career i can proudly mention on. USNAVY⚓️⚓️",
+      "chinese_summary": "英语区仅 6 赞却极具反差张力的真实见证：曾长期封闭在家（shut in），因这首歌鼓起勇气冒险改变，如今拥有了一份能自豪提及的职业——美国海军（USNAVY）。",
+      "key_lyric_or_mv_anchor": "跨太平洋的“走出房间”行动催化剂",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-32",
+      "anonymized_label": "YT-JP-低赞母亲住院悔悟长评 #32 (👍2)",
+      "archetype_category": "8_real_life_action",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_new"
+      ],
+      "verifiable_comment_id": "Ugx4-O4op7fB68qmvkt4AaABAg",
+      "like_count": 2,
+      "is_low_like_buried": true,
+      "time_text": "4 weeks ago",
+      "time_bucket": "2026_12_10M_milestone_surge (2026.11.25-2026.12.24)",
+      "is_reply": false,
+      "language": "ja",
+      "char_length": 284,
+      "verbatim_excerpt": "母が病気になり入院してしまいましたいつも通りのことがいつも通りではなくなってしまうことがあるとは思ってなかったからとてもショックを受けましたいつものように「おかえり」がない玄関。\n母に上辺事な「綺麗事」ばかり言ってしまったことをとても悔やんでいます。\nでもこの曲を聴いて自分にできることがないかと考えることも多くなりました。\nもう戻ってこないかもしれないと考えてしまうと泣いてしまう夜もあった。\nゆっくりでいいだからまた「おかえり」といってほしい\nもういっかい手作りのお弁当をたべて。もういっかい手をとって、ありがとうと「綺麗事」にしかならないけれどまた笑顔が見たい。",
+      "chinese_summary": "2026 年 11 月末仅 2 赞、却最催泪的 284 字长评：母亲突发疾病住院，玄关不再有习以为常的“欢迎回来”。听众痛悔过去总对母亲敷衍客套的“綺麗事”，听完此曲开始思考自己还能为母亲做什么，祈愿还能再吃一次手作便当、牵起母亲的手道谢。",
+      "key_lyric_or_mv_anchor": "「綺麗事」从职场梦想延伸至亲情日常",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-33",
+      "anonymized_label": "YT-EN-Topic早期称冠胜过《Bibbidiba》 #33 (👍48)",
+      "archetype_category": "9_best_favorite_and_global",
+      "platform": "YouTube",
+      "source_streams": [
+        "topic_top"
+      ],
+      "verifiable_comment_id": "UgyAMOrdtu62SDktap14AaABAg",
+      "like_count": 48,
+      "is_low_like_buried": false,
+      "time_text": "1 year ago",
+      "time_bucket": "2025_topic_first_year (2025.01-2025.12)",
+      "is_reply": false,
+      "language": "en",
+      "char_length": 272,
+      "verbatim_excerpt": "this is the best song in the album! before release..Ik ppl will think that Bibbidiba will obviously be the best but imo kireigoto overshadow every song in the album even bibbidiba and moonlight..this is one of the best song she made by far and has that Tenkyuu vibe to it!",
+      "chinese_summary": "2025 年 Topic 早期英语乐迷评价：指出发片前人人都以为亿级热单《Bibbidiba》会是专辑最佳，但《綺麗事》凭借近似《天球》的灵魂质感彻底盖过了《Bibbidiba》与《Moonlight》，堪称星街迄今最佳杰作之一。",
+      "key_lyric_or_mv_anchor": "超越热单《ビビデバ》与《ムーンライト》的《天球》血脉",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-34",
+      "anonymized_label": "YT-JP-0赞333字“不完全哲学”深度长评 #34 (👍0)",
+      "archetype_category": "9_best_favorite_and_global",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_new"
+      ],
+      "verifiable_comment_id": "UgzlsT0O-wE8DgykRkl4AaABAg",
+      "like_count": 0,
+      "is_low_like_buried": true,
+      "time_text": "9 months ago",
+      "time_bucket": "2026_Q1_budokan_encore_tail (2026.01-2026.03)",
+      "is_reply": false,
+      "language": "ja",
+      "char_length": 333,
+      "verbatim_excerpt": "800万再生おめでとうございます！\n〈なぜ歌い続けるのか〉という問いに対しての答えが『不完全だから』という答えで来たのが初見時は意外だったけど、確かになと納得するものでした。多くの活躍を続けているけれど、未だに歌聴く前からNOを示す方もかなりな数いるし、すいちゃんの意思や言葉の意味とは裏腹の行動を取るファンも見るから、配信や歌で伝えようとしてることが伝わってないなと感じることも多いです。それ故に『不完全だから』という回答はシンプルでいて、とても深いなと思います。そんなこの曲を聴くと、今の自分にモヤモヤしているならすいちゃんのように挑戦するべきだなと強く背中を押され日々を頑張れます。ありがとうございます。素敵な楽曲を作り、歌っている姿が美しくかっこいいです！！",
+      "chinese_summary": "0 赞却堪比乐评专栏的 333 字长评：初听对“为何继续歌唱”的答案竟是“因为不完全”感到意外，继而恍然大悟——即便成就斐然，世上仍有大量未听先拒的偏见者，甚至连粉丝中也有违背她本意行事的人；正因传达永远存在缺口，“不完全”才构成继续唱下去最简洁而深邃的理由。",
+      "key_lyric_or_mv_anchor": "〈为什么继续歌唱〉→『不完全だから』的终极回答",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-35",
+      "anonymized_label": "YT-TW-低赞Threads“脆”引流台湾学生 #35 (👍4)",
+      "archetype_category": "9_best_favorite_and_global",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_new"
+      ],
+      "verifiable_comment_id": "UgzZut5BT1toCuD4AR14AaABAg",
+      "like_count": 4,
+      "is_low_like_buried": true,
+      "time_text": "2 months ago",
+      "time_bucket": "2026_Q3_Q4_steady_tail (2026.08-2026.11)",
+      "is_reply": false,
+      "language": "zh-TW",
+      "char_length": 143,
+      "verbatim_excerpt": "我是從脆來的，看到大佬的文後就儲存了，等到了上片當天我因為段考準備所以沒有準時收聽，隔天我就特地找出來聽，聽完後我非常慶幸自己聽得懂日語，這真的使我感動了很久，同樣身為星詠み\n，我對這首歌的意境也是感受很深，非常開心有人能把這種對推的愛寫出來，也拜託大佬之後持續創造出這種感動人心的作品",
+      "chinese_summary": "仅 4 赞的台湾听众珍贵民族志切片：从台湾年轻人高频使用的 Threads（“脆”）刷到同好长文后收藏，因准备段考错过首发，考后特地找来细听，并由衷庆幸自己听得懂日语，能不经转译直接被这首歌的意境长久打动。",
+      "key_lyric_or_mv_anchor": "台湾 Threads 社群长文传播链 + 日语直读红利",
+      "evidence_grade": "A (verified primary JSON record)"
+    },
+    {
+      "story_id": "M-36",
+      "anonymized_label": "YT-KR-低赞韩语“人生最爱曲破千万” #36 (👍6)",
+      "archetype_category": "9_best_favorite_and_global",
+      "platform": "YouTube",
+      "source_streams": [
+        "mv_new"
+      ],
+      "verifiable_comment_id": "UgzwGUlkBVEt2GDkQuR4AaABAg",
+      "like_count": 6,
+      "is_low_like_buried": true,
+      "time_text": "7 days ago",
+      "time_bucket": "2026_12_10M_milestone_surge (2026.11.25-2026.12.24)",
+      "is_reply": false,
+      "language": "ko",
+      "char_length": 30,
+      "verbatim_excerpt": "내가 젤 좋아하는 노래가 1000만 조회수!!!!!!!",
+      "chinese_summary": "仅 6 赞的韩语听众于 2026 年 12 月破千万节点欢呼：“我最喜欢的歌终于 1000 万播放了！！！！！！！”与同期的台湾武道馆再演观众（UgxViJcY4WWoOpG8J2t4AaABAg，👍0）共同拼出东亚长尾生态。",
+      "key_lyric_or_mv_anchor": "2026 年 12 月千万再生跨国狂欢",
+      "evidence_grade": "A (verified primary JSON record)"
+    }
+  ],
+  "interpretive_divergence_map": {
+    "evidence_grade": "A (verbatim comment clusters) + B (hermeneutic taxonomy)",
+    "pre_vs_post_mv_inversion": {
+      "summary": "2025.01-05 仅靠音频与歌词文本（Topic 期），相当比例日语母语者将「綺麗事を吐くその口」「君」理解为对外部虚伪说教者或旁观者的愤怒批判；2025.05.19 CloverWorks MV 公开后，伴随“学生星街 vs 受挫星街 vs 舞台星街”的分身叙事，社群发生显著的诠释大反转，普遍将其重构为跨越时间轴的自我对话与对过去坦率自我的嫉妒/愧疚。",
+      "verifiable_comment_ids": [
+        "UgxLdT4pydyEUUvG5JJ4AaABAg",
+        "UgzfMUoAMzFyf-ZUQux4AaABAg",
+        "UgyQ_UaQtt0ZEfb7Gq14AaABAg",
+        "UgwjcjXQmkviDXy1rQx4AaABAg"
+      ]
+    },
+    "six_native_japanese_schools": [
+      {
+        "school": "A. 外部批判 → 自我嫉妒反转派",
+        "core_reading": "从厌恶无责任鼓励者，转向意识到自己正在嫉妒那个直言不讳、尚敢做梦的过去自我。",
+        "verifiable_comment_ids": [
+          "UgxLdT4pydyEUUvG5JJ4AaABAg",
+          "UgyQ_UaQtt0ZEfb7Gq14AaABAg"
+        ]
+      },
+      {
+        "school": "B. 双重「綺麗事」时间分裂派",
+        "core_reading": "学生星街说的是乐观理想主义的綺麗事，十年后的星街说的是面对残酷现实、用来麻痹自我与合理化放弃的綺麗事（亦与星街本人 Billboard/KAI-YOU 访谈中的“放弃的綺麗事 vs 别放弃的綺麗事”双义结构呼应）。",
+        "verifiable_comment_ids": [
+          "Ugxhz3f6KacCfho1XUV4AaABAg",
+          "UgwNF13fwKDh3R2a8YB4AaABAg"
+        ]
+      },
+      {
+        "school": "C. 创伤内化与自我封印派（Topic 早期独有）",
+        "core_reading": "曾被他人用漂亮话劝退的人，反过来用綺麗事把真心锁死，宁愿独自吞下痛苦也不愿牵连他人。",
+        "verifiable_comment_ids": [
+          "UgzUbjeDmkCV-S7T4aF4AaABAg"
+        ]
+      },
+      {
+        "school": "D. 口腔物理占领隐喻派",
+        "core_reading": "「綺麗事を吐くその口が嫌いだから歌を歌うんだ」= 只要强迫这张嘴不停歌唱，就没有空间再吐出虚伪的漂亮话。",
+        "verifiable_comment_ids": [
+          "UgxxbEH42yy86g2tnpB4AaABAg",
+          "Ugze2bLF1Dp_zB2i90Z4AaABAg"
+        ]
+      },
+      {
+        "school": "E. 语义翻转（綺麗事=本音/自我誓言）与语音歧义派",
+        "core_reading": "将綺麗事反转为藏在心底的本音或支撑自己备考的誓言（如「絶対に警察官になる」）；亦有听众捕捉到 2:02「生きてたいのか」刻意唱得近乎「生きていたいんだ」的双重听感。",
+        "verifiable_comment_ids": [
+          "Ugyi5nm1rtcIj92hu-t4AaABAg",
+          "Ugz5HxvDjBTh9DNfwK94AaABAg",
+          "UgyB0R1vL6JIUlw7acF4AaABAg"
+        ]
+      },
+      {
+        "school": "F. MV 关键细节多义争论（电话亭口型与应援棒四色）",
+        "core_reading": "电话亭中学生星街的唇语存在尖锐分歧：一方解读为残酷的「無理だよ」（不可能，代表自我怀疑拟人化），另一方解读为天真的「今私は楽しく歌えてますか？」（现在我开心唱着歌吗？）。应援棒四色（蓝→红→白/浅蓝→紫/粉）亦分出四派：历代 Solo Live 主题色派、理想(蓝)+绝望(红)=当下(紫)色彩炼金派、Hololive 同期个人演唱会时序派、以及0赞的“商业搭档色”反浪漫解读。",
+        "verifiable_comment_ids": [
+          "UgxI-Hc4QDtb8ACdQJV4AaABAg",
+          "UgyhxtfoEhgOZiKlhGF4AaABAg",
+          "UgzHYUAYUgAMXYye6Up4AaABAg",
+          "Ugyf2bbUvsDbvfMvIup4AaABAg",
+          "Ugz2xWMTy2gTqb_vz4d4AaABAg",
+          "UgzHYUAYUgAMXYye6Up4AaABAg.AIIy6XeqQneAdJqZ8UvdZr",
+          "UgwXLyjCEirxJSC2L594AaABAg"
+        ]
+      }
+    ]
+  },
+  "cross_cultural_matrix": {
+    "evidence_grade": "A (corpus/web observations) + B/C (cross-cultural synthesis)",
+    "regions": [
+      {
+        "region": "日本母语圈 (Japan)",
+        "corpus_share_youtube": "931/1056 (88.16%)；剔除 5 条自述使用翻译机的海外粉丝后净日本语境约 87.7%",
+        "live_chat_share": "1,519/4,249 总弹幕（占非纯表情文字弹幕 83.4%，占可辨语种文字弹幕 87.0%）",
+        "kireigoto_semantic_frame": "深度嵌入“本音与建前”“潔癖な思考”“年相応（符合年龄的体面）”社会规训；母语者敏锐感知「綺麗（美）」+「事（化为讽刺与否定）」的构词反讽（UgxMUNmcKpHc9PWyVf14AaABAg，👍1800），并能直接消费 Billboard/KAI-YOU/ROCKIN'ON JAPAN 访谈及 SUISEI ARCHIVES 个展形成的副文本闭环。",
+        "mv_anchor_resonance": "极高地理与制度共鸣：首播 0:40 秒即有人认出「大江戸線」，听众精确辨识新 12-600 型电机声、光が丘公园银杏道与夏天之云公园电话亭（纠正网文误标）、光が丘→两国的地铁终电与武道馆方向隐喻、以及日本应届生集体创伤「お祈りメール」（求职委婉拒信）和翻盖机（ガラケー）时代记忆。",
+        "generational_profile": "中学生（霸凌/不登校/考学/梦想被嘲笑）→ 20 代新社会人（就职拒信/8连勤加班/休职失眠）→ 30 代以上（对“游乐园/年龄借口”与“推活愧疚感”产生强烈解放感）。",
+        "dominant_platforms": [
+          "YouTube",
+          "note.com 深度长评考察",
+          "X",
+          "SUISEI ARCHIVES 线下个展",
+          "Billboard JAPAN / KAI-YOU / ROCKIN'ON JAPAN"
+        ]
+      },
+      {
+        "region": "英语圈 (English Sphere)",
+        "corpus_share_youtube": "100/1056 (9.47%)；外加至少 2 条美/英听众以 DeepL 日文/双语留言",
+        "live_chat_share": "220/4,249 总弹幕（占非纯表情文字弹幕 12.1%，占可辨语种文字弹幕 12.6%）",
+        "kireigoto_semantic_frame": "主要依赖英译 “Pretty Words / Pretty Lies / Platitudes / Empty Idealism”。**核心译损**：英语单义词很难同时承载日语「綺麗事」的双向自反结构——既指外界或长辈“放弃吧/认清现实”的体面借口，又指“别放弃/追梦吧”的空洞鸡汤，且“潔癖な思考”译为 mindset demanding perfection 时，丢失了日语中“唯恐沾染泥污/怕出丑而留在安全区”的洁癖身体感。不过，也有听众通过“saying everything is fine”（UgxxFYL2_yurHHddZbZ4AaABAg）与“stacking layers of giving up”完成了精准的跨文化情感转译。",
+        "mv_anchor_resonance": "高度聚焦 CloverWorks “anime royalty / movie-tier animation” 视觉品质与“这是不是新番动画？”的破圈惊讶（如 UgwgMxOe9xDQNDczMkF4AaABAg、Ugxu3eP21leuBSnc9eZ4AaABAg）；部分观众能通过 Reddit 科普追溯大江户线与光が丘，但对“お祈りメール”求职文化与日本翻盖机代际符号的直觉冲击弱于日语母语者。**显著信息壁垒**：2026 年中期出现多条投诉“英文字幕消失/请修复字幕”（UgxFUsH6Kb7Ub0ZhZ-94AaABAg、Ugz9tqiL2aVEgsq7T1R4AaABAg）以及靠 ChatGPT 总结日文评论区来理解 MV 隐喻的求助（Ugw_81M3MHB3-aZqKAh4AaABAg）。",
+        "generational_profile": "疫情后职业/学业受创的青年与年轻职场人（如 3,055 字长评、前蛰居族入伍海军、机器人国际赛参赛者），以及纯音乐/动画路人粉。",
+        "dominant_platforms": [
+          "YouTube",
+          "Reddit (r/Hololive, r/HoloStatistics, r/anime)",
+          "Hololive Fan Wiki"
+        ]
+      },
+      {
+        "region": "台湾与华语圈 (Taiwan & Sinophone Sphere)",
+        "corpus_share_youtube": "9/1056 (0.85%) 为纯繁中脚本（含 1 条完整繁中歌词翻译与 1 条 Threads 引流学生长评），外加中国大陆与台湾听众用翻译机日文留言（UgxLZXIczoh3XmRh0f54AaABAg、Ugydl2kxt_x-OfFVwwJ4AaABAg）",
+        "live_chat_share": "1 条显性中文俚语（'神中神'）及混合语码（'Get ready for a 聖地巡禮'），另有大量华语观众以日语汉字/表情符号融入实时弹幕",
+        "kireigoto_semantic_frame": "中文将「綺麗事」普遍译为“漂亮话 / 冠冕堂皇的话 / 场面话”（如 YouTube 评论 Ugwkmem4yRC3rm4JD354AaABAg 与巴哈姆特译者 Fir 的高传阅译本），在汉字文化圈具备极低的语义损耗——直接对接华语日常语境中的“虚有其表的美好”“画大饼”“说得好听却不敢面对现实”，以及台湾/华语青年面对升学段考、职场内卷、被嘲笑梦想时的“不甘心”与“自我和解”。台湾评论者特别强调“庆幸听得懂日语”（UgzZut5BT1toCuD4AR14AaABAg），说明台港核心圈存在高日语能力与二次创作传布链。",
+        "mv_anchor_resonance": "对东亚东方式学业压力、父母期待、校园梦想受嘲（Ugydl2kxt_x-OfFVwwJ4AaABAg）及日本武道馆实地朝圣（UgxViJcY4WWoOpG8J2t4AaABAg 飞赴武道馆再演）产生高度同步的现场共鸣。",
+        "generational_profile": "高/中学生段考族与大学生为主，兼具赴日追线下演唱会的年轻职场星咏み。",
+        "dominant_platforms": [
+          "台湾 Threads（“脆”）",
+          "巴哈姆特创作大厅/哈啦区",
+          "YouTube 中文翻译与评论区",
+          "Bilibili / 音乐歌词站（marumaru-x 等）"
+        ]
+      },
+      {
+        "region": "其他多语种圈（韩/泰/俄/印尼/越）",
+        "corpus_share_youtube": "8/1056 (0.76%)：韩 3、印尼 2、俄 1、泰 1、越 1（另含 1 位用日文书写的泰国老粉）",
+        "live_chat_share": "韩 3、印尼 1、俄 1、西语（'Buenisimo!!!'）等零星即时声景",
+        "kireigoto_semantic_frame": "呈现去语境化但情绪高度直觉的接受光谱：泰语听众（UgyXqLBJrkyLqF1con54AaABAg）与韩语听众（UgzwGUlkBVEt2GDkQuR4AaABAg）将其作为纯粹的情感陪伴与“人生最爱曲”；越南语听众惊叹动画水准以为要出番剧（UgyDuZqfUfAXSGI69FF4AaABAg）；俄语听众（UgzdLh1lYw52da_KuJR4AaABAg.AIJ0Myq_G25AJ6xtq5BrTt）则脱离偶像励志滤镜，直接给出“曲子普通、唱功还能更进一步”的冷静审评。",
+        "mv_anchor_resonance": "依赖声线爆发力与视觉叙事超越语言障碍（亦印证英语听众 UgygTg0ygkkvXbFD1Vd4AaABAg 所言“哪怕听不懂日语，也能听见文字背后那个人的痛与决心”）。",
+        "generational_profile": "高度分散的全球青年动漫与 J-Pop 听众。",
+        "dominant_platforms": [
+          "YouTube"
+        ]
+      }
+    ]
+  },
+  "external_sources": [
+    {
+      "platform": "note.com (日本)",
+      "title": "星街すいせいが見つけた歌い続ける意味-綺麗事考察-",
+      "author_public": "えんでぃー",
+      "url": "https://note.com/endy_v_music/n/n2b23a5cf9888",
+      "key_contribution": "拆解「綺麗事」作为“放弃的体面借口”与“别放弃的理想激励”双重矛盾结构，剖析副歌为何以歌唱升华矛盾。",
+      "evidence_grade": "A (direct URL verified via search_web)"
+    },
+    {
+      "platform": "note.com (日本)",
+      "title": "星街すいせい『綺麗事』MV考察",
+      "author_public": "麻。",
+      "url": "https://note.com/asamitsu_v/n/n9f8e5f29910d",
+      "key_contribution": "细读 CloverWorks MV 中学生时代、求职拒信（お祈りメール）、人生分歧点与过去自我对峙的叙事时间轴。",
+      "evidence_grade": "A (direct URL verified via search_web)"
+    },
+    {
+      "platform": "note.com (日本)",
+      "title": "【Vtuber楽曲】全力\"深読み\"考察 第2回 『綺麗事/星街すいせい』；「綺麗なままで生きていたいのか」星街すいせい『綺麗事』への解釈；『だって僕は』は、『綺麗事』の女の子へのアンサーでもある",
+      "author_public": "しゃむしぇ / Kmtk(カマタケ) / ReiRain",
+      "url": "https://note.com (retrieved via search_web grounded index)",
+      "key_contribution": "呈现日本深度乐迷群将《綺麗事》放入《新星目録》与后续巡演曲目脉络中进行互文精读的考察文化。",
+      "evidence_grade": "B (verified via search_web summary & grounded citations)"
+    },
+    {
+      "platform": "Billboard JAPAN / KAI-YOU (日本音乐媒体)",
+      "title": "星街すいせい 3rd Album『新星目録』インタビュー・レビュー（綺麗事制作背景）",
+      "author_public": "Billboard JAPAN / KAI-YOU 编辑部",
+      "url": "https://www.billboard-japan.com / https://kai-you.net (retrieved via search_web grounded index)",
+      "key_contribution": "记录星街上京后联系旧友遭对方以“もう自分も若くないから疲れちゃうし”回应、以及“永远想保有童心去游乐园坐过山车”的真实创作原点，同时界定本曲以 Funk/Rock 表达对洁癖式完美主义的愤怒与自省。",
+      "evidence_grade": "A (corroborated across Billboard JAPAN, KAI-YOU, and listener comments)"
+    },
+    {
+      "platform": "CloverWorks 官网 (日本)",
+      "title": "星街すいせい『綺麗事』Official MV 制作クレジット",
+      "author_public": "CloverWorks",
+      "url": "https://cloverworks.co.jp (retrieved via search_web grounded index)",
+      "key_contribution": "确认动画制作 CloverWorks、监督/分镜/演出加藤诚、人设/作监安野将人，以及乐手阵容 TAKU INOUE、后藤贵德、永山ひろなお、西浦谦助。",
+      "evidence_grade": "A (official studio credit verified)"
+    },
+    {
+      "platform": "Reddit (r/Hololive, r/HoloStatistics, r/anime)",
+      "title": "Kireigoto MV discussion, Shinsei Mokuroku album reception, Oedo Line / Hikarigaoka pilgrimage & view milestone threads",
+      "author_public": "Reddit community threads",
+      "url": "https://www.reddit.com/r/Hololive/ (retrieved via search_web grounded index)",
+      "key_contribution": "记录英语圈对 CloverWorks 制作规格（'anime royalty'）、1M/5M/10M 播放里程碑、光が丘圣地考据的讨论，以及对《新星目録》专辑层面的温和批评（已发单曲占比偏高、整体凝聚力不及前作《Specter》）。",
+      "evidence_grade": "B (verified via search_web grounded citations)"
+    },
+    {
+      "platform": "巴哈姆特 (台湾)",
+      "title": "【歌詞中文翻譯】綺麗事【星街すいせい / 新星目録】",
+      "author_public": "Fir 等创作大厅译者",
+      "url": "https://home.gamer.com.tw (retrieved via search_web grounded index)",
+      "key_contribution": "确立台湾华语圈以“漂亮话/冠冕堂皇”转译「綺麗事」的经典释义基准，并推动“不完美者的应援歌”共识传播。",
+      "evidence_grade": "B (verified via search_web grounded citations)"
+    },
+    {
+      "platform": "检索覆盖边界透明披露（Indexed Gaps）",
+      "title": "PTT (C_Chat / Vtuber) 与西方主流乐评站 (Pitchfork / Metacritic) 检索结果",
+      "author_public": "N/A",
+      "url": "N/A",
+      "key_contribution": "经实测检索，PTT 站内与 Pitchfork/Metacritic 未索引到关于《綺麗事》的直接长评条目；西方数据库（RYM/AOTY）对虚拟歌手专辑收录极为有限。本研究不对此类未命中平台进行脑补或杜撰。",
+      "evidence_grade": "A (empirical negative search record)"
+    }
+  ],
+  "sampling_bias_and_limits": [
+    "1. 粉丝自选择偏差（Fan Self-Selection Bias）：YouTube 官方频道与 Topic 音源评论天然聚集高度认同星街的听众，主动点开并留言的沉默反对者极少，因此语料的情感基调显著正向，不可视作大众随机民调。",
+    "2. 算法可见度马太效应（Visibility Concentration, Gini = 0.8668）：前 10 条高赞热评（占去重语料 0.95%）吸走了 42.66% 的总点赞，前 50 条（4.73%）占 72.42%。若仅看热门排序，会系统性遮蔽 64 条点赞 ≤10 却长达 ≥100 字的深层个体记忆，以及几乎全部 0–2 赞的怀疑/批评声音。",
+    "3. 相对时间粒度限制（Relative Timestamp Coarsening）：YouTube API/抓取返回 `_time_text` 在超过 12 个月后统一归并为 `'1 year ago'`，因此 2025.01–2025.12 的细分月份需结合音源来源（Topic 2025-01-21 vs MV 2025-05-19）及文本事件锚点（武道馆、个展、等待 MV）辅助分层。",
+    "4. 脚本语种统计低估海外受众（Invisible International Listeners）：至少 5 位自述来自泰国、中国大陆、台湾、美国的听众刻意使用翻译机日文留言以期被星街读懂，另有大量华语/英语观众在首播聊天室仅发纯表情符号（占弹幕 57.1%），导致纯字符语种统计必然高估日本本土占比。",
+    "5. 外部匿名社区与反面舆论的抓取边界：部分匿名板（5ch/PTT）和私密群组中的尖锐批评难以被公开搜索引擎完整留存，因此本研究将本地 YouTube 低赞回复中的真实批评/危机样本作为核心反面实证，而非依赖泛化的二手总结。"
+  ]
+}

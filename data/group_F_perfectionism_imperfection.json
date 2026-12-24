@@ -1,0 +1,745 @@
+{
+  "metadata": {
+    "group_id": "group_F",
+    "group_name_zh": "完美主义与不完美专项研究",
+    "group_name_en": "Perfectionism, Imperfection & Psychological Frameworks",
+    "target_work": {
+      "title": "綺麗事",
+      "artist": "星街すいせい",
+      "album": "新星目録 (Track 11)",
+      "release_date": "2025-01-22",
+      "first_live_date": "2024-12-28",
+      "budokan_live_date": "2025-02-01",
+      "mv_release_date": "2025-05-19"
+    },
+    "primary_exhibition_hall": "展厅 07「十分之三的作品」",
+    "ethical_red_line": {
+      "non_clinical_rule": "严禁对星街すいせい本人进行任何形式的临床心理学诊断（不贴 OCD、抑郁、焦虑症或临床人格障碍等病理标签）。心理学理论仅用于解释文本抒情机制、普遍人类创作心理与公开自述现象。",
+      "analytical_strata": [
+        "textual_lyrical_persona",
+        "public_creator_self_report",
+        "universal_creative_psychology_mechanisms"
+      ],
+      "lyric_copyright_compliance": "严禁全文转载受保护歌词，仅引用 L01-L31 短语与行号索引。"
+    },
+    "epistemic_isolation_verified": true,
+    "primary_sources": [
+      "sources/parsed/billboard_4717.txt",
+      "sources/parsed/parco_51078.txt",
+      "sources/parsed/pashplus_382898.txt",
+      "sources/parsed/prtimes_budokan.txt",
+      "sources/parsed/topic_1dNw1KeKJxU_meta.json",
+      "sources/parsed/mv_VPhLXeU25KA_meta.json",
+      "local_media/utanet_366918_verified.txt"
+    ],
+    "dual_track_rubric": {
+      "evidence_levels": {
+        "E1": "事实证据级（一手文本/歌词行号/元数据可逐字核验）",
+        "E2": "创作者自述意图级（公开访谈/MC 明确自述，含回忆与媒介折射）",
+        "E3": "理论机制推论级（同行评审心理学理论与文本/历程的机制映射）",
+        "E4": "反身批判与外推级（必然性与偶然性辨析、策展转译）"
+      },
+      "confidence_levels": [
+        "High",
+        "Medium-High",
+        "Medium",
+        "Low-Bounded"
+      ]
+    }
+  },
+  "paradox_loop": {
+    "model_name_zh": "完美主义—失语—歌唱动力学双相模型",
+    "model_name_en": "Perfectionism-Aphasia-Song Dual-Phase Dynamics Model",
+    "summary": "前半曲（L01-L21）构成自锁式完美主义表达瘫痪闭环；终段（L24-L31）在保留高标准与贪婪（L27-L28）的前提下，通过将不完全从被动坠落的定语（L16-L17）改写为歌唱的因果前提（L30-L31），解耦适应性追求与非适应性苛责，夺回发声权。",
+    "nodes": [
+      {
+        "id": "N1",
+        "phase": "closed_loop",
+        "label_zh": "真实渴求与反漂亮话起点",
+        "label_en": "Desire for Authenticity & Rejection of Platitudes",
+        "lyric_anchors": [
+          { "line": "L01", "excerpt": "綺麗事を吐くその口が…苦しめる" },
+          { "line": "L10", "excerpt": "嫌いだから歌を歌うんだ" },
+          { "line": "L18", "excerpt": "本音も言えない日常" },
+          { "line": "L21", "excerpt": "「本当」が見えなくなってしまうんだ" }
+        ],
+        "interview_anchor": "Billboard 访谈：因旧友以年纪大了推脱而深感悲伤；既讨厌他人认命的綺麗事，也意识到自己劝人「諦めるな」同样是綺麗事。",
+        "mechanism": "拒斥以成熟为名的放弃与虚饰，执着寻找不被污染的本音与真实。",
+        "evidence_level": "E1+E2",
+        "confidence": "High"
+      },
+      {
+        "id": "N2",
+        "phase": "closed_loop",
+        "label_zh": "补偿性完美主义升级",
+        "label_en": "Compensatory Perfectionistic Escalation",
+        "lyric_anchors": [
+          { "line": "L12", "excerpt": "こんな声だって伝わらなくて" },
+          { "line": "L13", "excerpt": "もっと完璧な言葉を紡ぎたくて" },
+          { "line": "L14", "excerpt": "ずっと欲張って" }
+        ],
+        "interview_anchor": "Billboard 访谈：初次作曲脑中构想大量宏大曲风，试图从零开始写和弦与编曲（打ち込み），对自身首作输出设定极高理想参照。",
+        "mechanism": "因担忧普通声音无法穿透麻木或退化为廉价漂亮话，试图用绝对无瑕的语言标准来自证真诚。",
+        "evidence_level": "E1+E3",
+        "confidence": "High"
+      },
+      {
+        "id": "N3",
+        "phase": "closed_loop",
+        "label_zh": "洁癖思维与自我审查束缚",
+        "label_en": "Moral-Cognitive Fastidiousness & Self-Surveillance",
+        "lyric_anchors": [
+          { "line": "L05", "excerpt": "散々恨んだ狡猾さが" },
+          { "line": "L06", "excerpt": "今、自分なりの生き方なのに" },
+          { "line": "L07", "excerpt": "潔癖な思考に縛られたままで" },
+          { "line": "L20", "excerpt": "虚勢を張る衝動で隠して 綺麗なままで生きてたいのか" }
+        ],
+        "interview_anchor": "Billboard 访谈：坦承「私自身の綺麗事も嫌い」，对自我言行是否存在虚伪保持高强度道德内省。",
+        "mechanism": "零容错的「潔癖」标准令人无法接纳现实生存必需的狡黠与瑕疵，反而为了维持「綺麗なまま」催生出虚势伪装。",
+        "evidence_level": "E1+E3",
+        "confidence": "High"
+      },
+      {
+        "id": "N4",
+        "phase": "closed_loop",
+        "label_zh": "表达瘫痪、伪装与痛苦递增",
+        "label_en": "Expressive Paralysis, Camouflage & Escalating Pain",
+        "lyric_anchors": [
+          { "line": "L04", "excerpt": "カラーフィルターの奥で笑ってる" },
+          { "line": "L08", "excerpt": "強がるくせに唇を噛む" },
+          { "line": "L09", "excerpt": "分かってない素振りをしてばかり" },
+          { "line": "L18", "excerpt": "「理想なんて」と嘲け笑う声" },
+          { "line": "L19", "excerpt": "言い返す言葉も選べずに ただ増していく痛み" }
+        ],
+        "interview_anchor": "Billboard/PARCO 访谈：2nd 专辑时期因难以启动而「重い腰を上げられなかった」，3rd 专辑初期面对空白编曲台卡壳超期。",
+        "mechanism": "外部嘲讽与内部严苛词句审查叠加，导致「选不出反驳之词」的失语瘫痪与反应端情绪压抑，内在痛苦持续叠加。",
+        "evidence_level": "E1+E3",
+        "confidence": "High"
+      },
+      {
+        "id": "N5",
+        "phase": "closed_loop",
+        "label_zh": "必然犯错与周期性坠落",
+        "label_en": "Inevitable Error & Cyclical Collapse",
+        "lyric_anchors": [
+          { "line": "L15", "excerpt": "きっと間違えて" },
+          { "line": "L16", "excerpt": "今日も転げ落ちる" },
+          { "line": "L17", "excerpt": "不完全な朝" }
+        ],
+        "interview_anchor": "PARCO 访谈：完稿后依旧「全然自信がなくて」，陷入「もっと上手くできそうだけど…」的反复纠结。",
+        "mechanism": "完美主义把必然发生的人类失误（L15）等同于滚落失败（L16），副词「今日も」标志每日重启的自我苛责闭环。",
+        "evidence_level": "E1+E3",
+        "confidence": "High"
+      },
+      {
+        "id": "N6",
+        "phase": "breakout_spiral",
+        "label_zh": "破局开关：公开承认不完全作为歌唱的合法性前提",
+        "label_en": "Breakout Switch: Declaring Imperfection as the Causal Ground of Song",
+        "lyric_anchors": [
+          { "line": "L25", "excerpt": "君の事を苦しめる" },
+          { "line": "L27", "excerpt": "もっと完璧な言葉を紡ぎたくて" },
+          { "line": "L28", "excerpt": "ずっと欲張って" },
+          { "line": "L29", "excerpt": "きっと間違えて" },
+          { "line": "L30", "excerpt": "それでも歌おう" },
+          { "line": "L31", "excerpt": "不完全だから" }
+        ],
+        "interview_anchor": "Billboard/PARCO 访谈：放下宏大预设以鼻歌起步，接受「今の最大値はこれかな」完成交付，同时保留「もっと頑張りたい」「またやってみたい」的成长冲动。",
+        "mechanism": "保留高追求（L27-L28）并承认必错（L29），但用让步意志「それでも歌おう」与因果倒装「不完全だから」切断失误对发声权的剥夺，借公开脆弱瓦解漂亮话的伪善指控。",
+        "evidence_level": "E1+E2+E3",
+        "confidence": "High"
+      }
+    ],
+    "edges": [
+      { "from": "N1", "to": "N2", "type": "escalation", "label": "怕真实变质为漂亮话→提高语言完美度门槛" },
+      { "from": "N2", "to": "N3", "type": "rigidity", "label": "形式完美需求硬化为道德认知洁癖" },
+      { "from": "N3", "to": "N4", "type": "paralysis", "label": "内部零容错审查 + 外部嘲讽→选不出话而失语" },
+      { "from": "N4", "to": "N5", "type": "collapse", "label": "压抑与强撑遇上人类有限性→每日滚落" },
+      { "from": "N5", "to": "N2", "type": "vicious_feedback", "label": "闭环回流：失败耻感刺激更严苛的自我要求或更深的伪装" },
+      { "from": "N5", "to": "N6", "type": "metacognitive_breakout", "label": "破局跃迁：切断「犯错＝失去发声资格」等式" },
+      { "from": "N6", "to": "N1", "type": "open_spiral", "label": "以非完美之身重获表达真实的伦理正当性" }
+    ],
+    "chorus_mutation_comparison": [
+      {
+        "dimension": "情感对象与人称",
+        "chorus_1": "L11「僕の事を曇らせる」（独白式阴霾）",
+        "finale": "L25「君の事を苦しめる」（呼应 L01，转向主体间伦理关切）",
+        "shift_type": "pronoun_and_verb_expansion"
+      },
+      {
+        "dimension": "对完美语言与野心的追求",
+        "chorus_1": "L13「もっと完璧な言葉を紡ぎたくて」/ L14「ずっと欲張って」",
+        "finale": "L27「もっと完璧な言葉を紡ぎたくて」/ L28「ずっと欲張って」",
+        "shift_type": "preserved_strivings"
+      },
+      {
+        "dimension": "对犯错的预期",
+        "chorus_1": "L15「きっと間違えて」",
+        "finale": "L29「きっと間違えて」",
+        "shift_type": "preserved_finitude"
+      },
+      {
+        "dimension": "行动后果",
+        "chorus_1": "L16「今日も転げ落ちる」（被动重复坠落）",
+        "finale": "L30「それでも歌おう」（让步性主动意志）",
+        "shift_type": "agency_reversal"
+      },
+      {
+        "dimension": "不完全的语法功能",
+        "chorus_1": "L17「不完全な朝」（静态修饰语，定格败局）",
+        "finale": "L31「不完全だから」（因果助词，合法化行动动力）",
+        "shift_type": "causal_inversion"
+      }
+    ],
+    "central_question_assessment": {
+      "question": "她是否只能通过公开承认表达本身的不完美（L30-L31），才能打破完美主义导致的表达瘫痪，重新拿回发声的权利？",
+      "internal_textual_verdict": "在《綺麗事》内部逻辑中，这是唯一同时避开「等待完美而失语」「伪装无瑕而成漂亮话」「放弃理想沦为犬儒」三重死胡同的出口。",
+      "competing_explanations": [
+        "媒介转译分担论：发声权回归同样依赖从日常说教口语（口/言葉）转向审美音乐媒介（歌，L10），并非单靠 L31 的观念声明。",
+        "策略性脆弱修辞论：公开承认不完全在传播上也兼具降低道德审视门槛的功能，需结合 L27-L28 保留的高追求来排除“借不完美逃避责任”的可能。"
+      ],
+      "falsification_conditions": [
+        "若后续一手资料证明 L30-L31 仅为适配末句韵律的即兴填词、无意与 L16-L17 形成结构对照，则创作者有意图层级须降权（但文本客观语法反转效应保持有效）。"
+      ],
+      "evidence_level": "E3+E4",
+      "confidence": "Medium-High"
+    }
+  },
+  "psych_frameworks": [
+    {
+      "id": "PF01",
+      "name_zh": "多维完美主义与卓越主义区分模型",
+      "name_en": "Multidimensional Perfectionism & Model of Excellencism and Perfectionism (MEP)",
+      "citations": [
+        {
+          "authors": "Hewitt, P. L., & Flett, G. L.",
+          "year": 1991,
+          "title": "Perfectionism in the self and social contexts: Conceptualization, assessment, and association with psychopathology",
+          "journal": "Journal of Personality and Social Psychology",
+          "volume": "60",
+          "issue": "3",
+          "pages": "456-470"
+        },
+        {
+          "authors": "Frost, R. O., Marten, P. A., Lahart, C., & Rosenblate, R.",
+          "year": 1990,
+          "title": "The dimensions of perfectionism",
+          "journal": "Cognitive Therapy and Research",
+          "volume": "14",
+          "issue": "5",
+          "pages": "449-468",
+          "doi": "10.1007/BF01172967"
+        },
+        {
+          "authors": "Stoeber, J., & Otto, K.",
+          "year": 2006,
+          "title": "Positive conceptions of perfectionism: Approaches, evidence, challenges",
+          "journal": "Personality and Social Psychology Review",
+          "volume": "10",
+          "issue": "4",
+          "pages": "295-319"
+        },
+        {
+          "authors": "Flett, G. L., Blankstein, K. R., Hewitt, P. L., & Koledin, S.",
+          "year": 1992,
+          "title": "Components of perfectionism and procrastination in college students",
+          "journal": "Social Behavior and Personality: An International Journal",
+          "volume": "20",
+          "issue": "2",
+          "pages": "85-94"
+        },
+        {
+          "authors": "Goulet-Pelletier, J.-C., Gaudreau, P., & Cousineau, D.",
+          "year": 2022,
+          "title": "Is perfectionism a killer of creative thinking? A test of the model of excellencism and perfectionism",
+          "journal": "British Journal of Psychology",
+          "volume": "113",
+          "issue": "1",
+          "pages": "176-207",
+          "doi": "10.1111/bjop.12530"
+        }
+      ],
+      "constructs": [
+        "Self-Oriented Perfectionism (SOP)",
+        "Socially Prescribed Perfectionism (SPP)",
+        "Concern over Mistakes (CM)",
+        "Doubts about Actions (DA)",
+        "Personal Standards / Perfectionistic Strivings",
+        "Perfectionistic Concerns",
+        "Excellencism vs. Perfectionism in Creativity"
+      ],
+      "lyric_mappings": [
+        { "construct": "SOP / Perfectionistic Strivings", "lines": ["L13", "L14", "L27", "L28"], "excerpt": "もっと完璧な言葉を紡ぎたくて / ずっと欲張って" },
+        { "construct": "SPP", "lines": ["L04", "L18", "L20"], "excerpt": "カラーフィルターの奥 / 嘲け笑う声 / 綺麗なままで生きてたいのか" },
+        { "construct": "Concern over Mistakes (CM)", "lines": ["L07", "L15", "L16"], "excerpt": "潔癖な思考に縛られたままで / きっと間違えて / 今日も転げ落ちる" },
+        { "construct": "Doubts about Actions (DA)", "lines": ["L19"], "excerpt": "言い返す言葉も選べずに" },
+        { "construct": "Strivings-Concerns Decoupling", "lines": ["L27", "L28", "L29", "L30", "L31"], "excerpt": "保留欲求与犯错，转为それでも歌おう・不完全だから" }
+      ],
+      "interview_mappings": [
+        { "source": "billboard_4717.txt", "detail": "2nd 专辑时期「重い腰を上げられなかった」（完美主义启动拖延）；3rd 专辑初期想写宏大风格与自行打ち込み却卡死，放弃预设「テーマとかそっちのけで」改用鼻歌后才突破（MEP 模型）。" },
+        { "source": "parco_51078.txt", "detail": "完稿后仍「全然自信がなくて」「もっと上手くできそうだけど…」（DA），同时保持「またやってみたい」「頑張りたい！」（Strivings）。" },
+        { "source": "billboard_4717.txt", "detail": "面对外界对 VTuber「ボタン一つで踊れたり、歌えたりするんでしょ」的刻板审视环境（SPP 社会背景）。" }
+      ],
+      "mechanism_summary": "区分了驱使精进的高标准（Strivings/Excellencism）与诱发瘫痪拖延的错误恐惧/行动怀疑（Concerns）；《綺麗事》在文本与实际创作中均完成了从僵化完美主义向迭代卓越主义的解耦。",
+      "non_clinical_disclaimer": "此处多维完美主义维度仅用于刻画文本张力与普遍创作心理，绝不作为临床人格测评或病理诊断依据。",
+      "evidence_level": "E1+E2+E3",
+      "confidence": "High",
+      "competing_explanations": [
+        "2nd 专辑未能作曲与 3rd 专辑超期亦受高密度商业活动排期的客观物理时间制约。"
+      ],
+      "falsification_conditions": [
+        "若一手排期记录证实其两次延期纯属零物理空闲、不存在心理启动阻力，则 Flett (1992) 拖延映射权重需下调。"
+      ]
+    },
+    {
+      "id": "PF02",
+      "name_zh": "自我差距理论",
+      "name_en": "Self-Discrepancy Theory",
+      "citations": [
+        {
+          "authors": "Higgins, E. T.",
+          "year": 1987,
+          "title": "Self-discrepancy: A theory relating self and affect",
+          "journal": "Psychological Review",
+          "volume": "94",
+          "issue": "3",
+          "pages": "319-340",
+          "doi": "10.1037/0033-295X.94.3.319"
+        }
+      ],
+      "constructs": [
+        "Actual Self",
+        "Ideal Self (Dejection-related affect)",
+        "Ought Self (Agitation-related affect)",
+        "Own vs. Other Standpoint"
+      ],
+      "lyric_mappings": [
+        { "construct": "Actual vs. Ideal -> Dejection", "lines": ["L11", "L12", "L13", "L16", "L17"], "excerpt": "僕の事を曇らせる / こんな声だって伝わらなくて / 転げ落ちる・不完全な朝" },
+        { "construct": "Actual vs. Ought -> Agitation", "lines": ["L05", "L06", "L07", "L08", "L19", "L20"], "excerpt": "狡猾さ＝生き方 vs 潔癖な思考 / 唇を噛む / 増していく痛み / 綺麗なまま" }
+      ],
+      "interview_mappings": [
+        { "source": "billboard_4717.txt", "detail": "Ideal 差距：宏大曲风想象 vs 30% 初作实操，以及听闻旧友认老时的深切失落（すごく悲しかった）。" },
+        { "source": "parco_51078.txt", "detail": "Ought 差距：面对「3rd 必须写入原创曲」的自我承诺与外部截稿催促（「まだですか？？」），陷入「葛藤しながら」的焦灼。" }
+      ],
+      "mechanism_summary": "揭示《綺麗事》同时受困于“能力未达理想”的沮丧（Actual-Ideal）与“生存狡猾/自说漂亮话违背洁癖准则”的道德焦灼（Actual-Ought），解释了为何仅靠提升技巧无法单独化解全曲痛感。",
+      "non_clinical_disclaimer": "Higgins 的沮丧/焦灼情绪族指普遍情感体验分化，不指向临床抑郁或焦虑障碍。",
+      "evidence_level": "E1+E2+E3",
+      "confidence": "High",
+      "competing_explanations": [
+        "歌词痛苦亦可归结为单一理想受挫模型，未必在创作意识中显性区分为 Ideal 与 Ought 两套准则。"
+      ],
+      "falsification_conditions": [
+        "若歌词缺乏道德义务语义词群（潔癖、狡猾、綺麗なまま、綺麗事），则 Actual-Ought 通道将被证伪。"
+      ]
+    },
+    {
+      "id": "PF03",
+      "name_zh": "自我效能感理论",
+      "name_en": "Self-Efficacy Theory",
+      "citations": [
+        {
+          "authors": "Bandura, A.",
+          "year": 1977,
+          "title": "Self-efficacy: Toward a unifying theory of behavioral change",
+          "journal": "Psychological Review",
+          "volume": "84",
+          "issue": "2",
+          "pages": "191-215"
+        },
+        {
+          "authors": "Bandura, A.",
+          "year": 1997,
+          "title": "Self-efficacy: The exercise of control",
+          "publisher": "W. H. Freeman (New York)"
+        }
+      ],
+      "constructs": [
+        "Domain- & Task-Specific Self-Efficacy",
+        "Enactive Mastery Experiences",
+        "Vicarious Experiences",
+        "Verbal Persuasion / Social Scaffolding",
+        "Physiological and Affective States"
+      ],
+      "lyric_mappings": [
+        { "construct": "Low Expressive Efficacy", "lines": ["L12", "L19"], "excerpt": "こんな声だって伝わらなくて / 言い返す言葉も選べずに" },
+        { "construct": "Reclaimed Action Agency", "lines": ["L30", "L31"], "excerpt": "それでも歌おう / 不完全だから" }
+      ],
+      "interview_mappings": [
+        { "source": "billboard_4717.txt", "detail": "舞台歌唱高效能（巡演历练后 CDJ 自信控场）vs 作曲低任务效能（不会和弦与打ち込み、自评 30%）。" },
+        { "source": "parco_51078.txt", "detail": "完整覆盖四大来源：早年网音全能创作者（替代经验）→ 初试卡壳焦灼（情绪唤醒）→ TAKU INOUE 协作与展覧会好评（社会脚手架与言语说服）→ 实际成曲学到大量经验并想再战（亲历掌握经验）。" }
+      ],
+      "mechanism_summary": "精准解释“顶级唱将为何在首次作曲时全然没有自信”的领域特异性剪刀差，并完整刻画了她如何借助外部协作与首次完整交付重建作曲效能感。",
+      "non_clinical_disclaimer": "任务自我效能感是情境可变的认知信念，而非固定自我价值或低自尊特质。",
+      "evidence_level": "E1+E2+E3",
+      "confidence": "High",
+      "competing_explanations": [
+        "访谈中表述「全然自信がない」亦可能包含日本媒体语境下的跨界新人自谦策略。"
+      ],
+      "falsification_conditions": [
+        "若星街在后续职业生涯中因本次体验长期回避再作曲，则“亲历掌握经验成功抬升作曲效能感”的推论将被证伪。"
+      ]
+    },
+    {
+      "id": "PF04",
+      "name_zh": "认知失调与自我一致性理论",
+      "name_en": "Cognitive Dissonance & Self-Consistency Theory",
+      "citations": [
+        {
+          "authors": "Festinger, L.",
+          "year": 1957,
+          "title": "A theory of cognitive dissonance",
+          "publisher": "Stanford University Press (Stanford, CA)"
+        },
+        {
+          "authors": "Aronson, E.",
+          "year": 1969,
+          "title": "The theory of cognitive dissonance: A current perspective",
+          "book": "Advances in Experimental Social Psychology (L. Berkowitz, Ed.)",
+          "volume": "4",
+          "pages": "1-34",
+          "publisher": "Academic Press (New York)"
+        }
+      ],
+      "constructs": [
+        "Cognitive Inconsistency",
+        "Self-Consistency Threat (Aronson)",
+        "Dissonance Reduction via Behavioral Channel Shift & Consonant Meta-Cognition"
+      ],
+      "lyric_mappings": [
+        { "construct": "Dissonance Pair A (Purity vs. Cunning)", "lines": ["L05", "L06", "L07"], "excerpt": "散々恨んだ狡猾さが / 今、自分なりの生き方なのに / 潔癖な思考" },
+        { "construct": "Dissonance Pair B & Channel Shift", "lines": ["L10", "L24", "L30", "L31"], "excerpt": "綺麗事を吐くその口が嫌いだから歌を歌うんだ / 不完全だから" }
+      ],
+      "interview_mappings": [
+        { "source": "billboard_4717.txt", "detail": "「いつも配信でも『諦めるな』みたいなことを言っているんですけど、その言葉も綺麗事ではあるなと思っていて。私自身の綺麗事も嫌いだし…だから私、とりあえず歌いますっていう。」" },
+        { "source": "pashplus_382898.txt", "detail": "福冈首披露 MC 独立重申：「諦めるな、といっても綺麗事かな。綺麗事言いたくないけど、でも諦めてほしくない。」" }
+      ],
+      "mechanism_summary": "“痛恨漂亮话却也在说漂亮话”直接威胁诚实自我概念（Aronson）；歌曲拒绝犬儒投降（L21）与虚势否认（L20），选择自我揭露并将行为从口头说教转道至歌唱，辅以“正因不完全”的协调性元认知。",
+      "non_clinical_disclaimer": "认知失调是普遍人类社会认知机制，不涉及心理异常判断。",
+      "evidence_level": "E1+E2+E3",
+      "confidence": "High",
+      "competing_explanations": [
+        "「嫌いだから歌う」亦可部分视为日系摇滚/网音抒情中常见的反讽修辞句式。"
+      ],
+      "falsification_conditions": [
+        "若缺乏公开访谈中“自认也在说漂亮话”的明确自述，则文本反讽难以直接归因于自我一致性失调（但两份独立一手记录已支持该机制）。"
+      ]
+    },
+    {
+      "id": "PF05",
+      "name_zh": "自我接纳、自我同情与改进动机理论",
+      "name_en": "Self-Acceptance, Self-Compassion & Self-Improvement Motivation",
+      "citations": [
+        {
+          "authors": "Rogers, C. R.",
+          "year": 1961,
+          "title": "On becoming a person: A therapist's view of psychotherapy",
+          "publisher": "Houghton Mifflin (Boston, MA)"
+        },
+        {
+          "authors": "Neff, K. D.",
+          "year": 2003,
+          "title": "Self-compassion: An alternative conceptualization of a healthy attitude toward oneself",
+          "journal": "Self and Identity",
+          "volume": "2",
+          "issue": "2",
+          "pages": "85-101"
+        },
+        {
+          "authors": "Breines, J. G., & Chen, S.",
+          "year": 2012,
+          "title": "Self-compassion increases self-improvement motivation",
+          "journal": "Personality and Social Psychology Bulletin",
+          "volume": "38",
+          "issue": "9",
+          "pages": "1133-1143"
+        }
+      ],
+      "constructs": [
+        "Curious Paradox of Change (Rogers)",
+        "Mindfulness vs. Over-Identification (Neff)",
+        "Common Humanity vs. Isolation (Neff)",
+        "Self-Kindness vs. Self-Judgment (Partial/Dialectical Check)",
+        "Self-Improvement Motivation vs. Complacency (Breines & Chen)"
+      ],
+      "lyric_mappings": [
+        { "construct": "Paradox of Change / Functional Unbinding", "lines": ["L30", "L31"], "excerpt": "それでも歌おう / 不完全だから" },
+        { "construct": "Non-Complacent Striving", "lines": ["L27", "L28"], "excerpt": "もっと完璧な言葉を紡ぎたくて / ずっと欲張って" },
+        { "construct": "Shift Toward Shared Humanity", "lines": ["L11", "L25"], "excerpt": "僕の事を曇らせる → 君の事を苦しめる" }
+      ],
+      "interview_mappings": [
+        { "source": "parco_51078.txt", "detail": "承认「今の最大値はこれかな」止住内耗，随即转化为「またやってみたい」「頑張りたい！」；在 hololive 多元伙伴中照见并接纳自我特质（私はこうなんだな）。" },
+        { "source": "billboard_4717.txt", "detail": "坦然自评 30% 后未陷入自满或放弃，反而大量收藏参考曲目（ブックマークしまくっています），印证 Breines & Chen (2012)。" }
+      ],
+      "mechanism_summary": "精准辨析 L30-L31 并非温情无条件的自我安抚（仍保留锐利自我审视），而是「动态抗争中的功能性自我松绑」：通过停止与现状僵持来释放改变与继续成长的能量。",
+      "non_clinical_disclaimer": "人本与自我同情框架在此仅用于区分“功能性自我松绑”与“盲目妥协”，不构成心理治疗推断。",
+      "evidence_level": "E1+E2+E3",
+      "confidence": "Medium-High",
+      "competing_explanations": [
+        "「不完全だから歌おう」亦可能呈现“有条件接纳”特征——只有持续歌唱行动，不完全才被自己原谅。"
+      ],
+      "falsification_conditions": [
+        "若创作者在承认 30% 后表现出长期停滞或满足现状（放弃后续作曲学习），则 Breines & Chen 改进动机映射将被削弱。"
+      ]
+    },
+    {
+      "id": "PF06",
+      "name_zh": "自我决定理论与创造力动机框架",
+      "name_en": "Self-Determination Theory (SDT) & Componential Creativity Motivation",
+      "citations": [
+        {
+          "authors": "Deci, E. L., & Ryan, R. M.",
+          "year": 1985,
+          "title": "Intrinsic motivation and self-determination in human behavior",
+          "publisher": "Plenum Press (New York)"
+        },
+        {
+          "authors": "Ryan, R. M., & Deci, E. L.",
+          "year": 2000,
+          "title": "Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being",
+          "journal": "American Psychologist",
+          "volume": "55",
+          "issue": "1",
+          "pages": "68-78",
+          "doi": "10.1037/0003-066X.55.1.68"
+        },
+        {
+          "authors": "Amabile, T. M.",
+          "year": 1996,
+          "title": "Creativity in context: Update to the social psychology of creativity",
+          "publisher": "Westview Press (Boulder, CO)"
+        }
+      ],
+      "constructs": [
+        "Intrinsic Motivation",
+        "Autonomy, Competence, Relatedness",
+        "Introjected & External Regulation vs. Autonomous Regulation",
+        "Controlling Evaluation vs. Synergistic Extrinsic Constraints (Amabile)"
+      ],
+      "lyric_mappings": [
+        { "construct": "Controlled / External Image Pressure", "lines": ["L04", "L20"], "excerpt": "カラーフィルターの奥で笑ってる / 虚勢を張る衝動で隠して" },
+        { "construct": "Autonomous Volition", "lines": ["L10", "L24", "L30"], "excerpt": "歌を歌うんだ / それでも歌おう" }
+      ],
+      "interview_mappings": [
+        { "source": "parco_51078.txt", "detail": "明确提出美学信条「活動を自分のためにやる」——拒绝仅因「誰かのために」导致创作失真，锚定「自分が楽しいから」「自分がこれを表現したいから」的内在自主性。" },
+        { "source": "billboard_4717.txt", "detail": "钟爱「定型文のstoryteller micは渡しちゃ駄目」（自主性）；同时展示截稿期与 TAKU INOUE 协作如何作为协同外在约束激活而非摧毁内在创作意愿。" }
+      ],
+      "mechanism_summary": "解释了星街为何以「为自己而活动」抵御外部评价导致的内摄异化，以及外部专辑截稿期如何在强内在兴趣基础上发挥协同推进作用。",
+      "non_clinical_disclaimer": "SDT 用于分析创作动机与环境支持结构，不构成人格独立性临床评判。",
+      "evidence_level": "E1+E2+E3",
+      "confidence": "High",
+      "competing_explanations": [
+        "商业专辑与武道馆档期的硬性工业时间表本质上仍具强控制性，事后轻松叙述可能淡化了当时外压的负面体验。"
+      ],
+      "falsification_conditions": [
+        "若后续制作表明外部商业考评显著削弱其创作乐趣或导致其被迫转向公式化讨好，则协同约束模型需修正。"
+      ]
+    },
+    {
+      "id": "PF07",
+      "name_zh": "情绪调节过程模型（表达抑制与认知重评）",
+      "name_en": "Process Model of Emotion Regulation (Expressive Suppression vs. Cognitive Reappraisal)",
+      "citations": [
+        {
+          "authors": "Gross, J. J.",
+          "year": 1998,
+          "title": "The emerging field of emotion regulation: An integrative review",
+          "journal": "Review of General Psychology",
+          "volume": "2",
+          "issue": "3",
+          "pages": "271-299"
+        }
+      ],
+      "constructs": [
+        "Response-Focused Expressive Suppression",
+        "Affective Cost of Suppression",
+        "Antecedent-Focused Cognitive Reappraisal"
+      ],
+      "lyric_mappings": [
+        { "construct": "Expressive Suppression & Rising Cost", "lines": ["L04", "L08", "L09", "L18", "L19"], "excerpt": "強がるくせに唇を噛む / 分かってない素振り / 本音も言えない…ただ増していく痛み" },
+        { "construct": "Cognitive Reappraisal of Imperfection", "lines": ["L30", "L31"], "excerpt": "将「不完全」从羞耻坠落重评为歌唱理由" }
+      ],
+      "interview_mappings": [
+        { "source": "billboard_4717.txt", "detail": "日常面对社会对 VTuber 的误解或旧友放弃言语时，不选择沉默迎合，而通过创作与大规模活动将真实情绪外化。" }
+      ],
+      "mechanism_summary": "解释了 L08-L09 的强撑伪装与 L19 失语为何非但无法止痛、反而让痛苦持续加剧，并说明终章如何以认知重评替代反应端表达抑制。",
+      "non_clinical_disclaimer": "表达抑制属日常情绪调节策略，人人皆会使用，不具病理意味。",
+      "evidence_level": "E1+E3",
+      "confidence": "Medium-High",
+      "competing_explanations": [
+        "L08-L09 亦契合日本社会「建前与本音」的常规礼貌/防卫互动文化规范。"
+      ],
+      "falsification_conditions": [
+        "文化规范解释与情绪调节模型呈互补而非排斥关系；若文本并未呈现抑制与痛苦递增的因果链（L19 已明确呈现），则该机制削弱。"
+      ]
+    }
+  ],
+  "thirty_percent_analysis": {
+    "hall_target": "展厅 07「十分之三的作品」",
+    "primary_quotes": [
+      {
+        "source": "billboard_4717.txt",
+        "date_context": "2025-01 3rd 专辑《新星目録》发行期",
+        "quote_ja": "イメージはめちゃくちゃ膨らんでますし、自分的にはもっと頑張りたいと思っています。今回は30%くらいの出来だと思っていて。最近は良いなと思った楽曲をブックマークしまくっています。",
+        "key_signal": "30% 自评紧邻「もっと頑張りたい」与疯狂收藏参考曲目——指向动态成长基线，而非终点。"
+      },
+      {
+        "source": "parco_51078.txt",
+        "date_context": "2025-06-19 展覧会「SUISEI ARCHIVES」专访",
+        "quote_ja": "実は、完成してからも全然自信がなくて、「もっと上手くできそうだけど、アルバム収録の期限もあるし、ここまでか……」「でも、今の最大値はこれかな」と葛藤しながら生み出した楽曲でもあって。",
+        "key_signal": "在时间与能力边界下确认当下局部最大值（今の最大値），打破无限拖延。"
+      },
+      {
+        "source": "parco_51078.txt",
+        "date_context": "2025-06-19 展覧会「SUISEI ARCHIVES」专访",
+        "quote_ja": "やり方も分からないし、コード進行も分からないし、どうしよう……って。……「まだですか？？」とお尻を叩かれてようやく最初にひねり出したのが、サビのワンフレーズ（「綺麗事を吐くその口が嫌いだから歌を歌うんだ」）でした。……「またやってみたい」と考えたりしています。「頑張りたい！」と思っています！",
+        "key_signal": "低任务效能 + 截稿倒逼 → 鼻歌突破 + 协作补全 → 亲历学习后激发再创作动力。"
+      },
+      {
+        "source": "billboard_4717.txt",
+        "date_context": "2025-01 同篇 Billboard 专访末尾（关键交叉对照）",
+        "quote_ja": "同じようなことを別のところでも訊かれたんですけど、たしか39%と答えた気がします。まだ39%です。",
+        "key_signal": "在即将登上武道馆的历史节点，同样将 7 年 VTuber 破圈征途评为「39%」，证明其一贯以未来宏大愿景作分母的成长校准习惯。"
+      }
+    ],
+    "psychological_mechanisms": [
+      {
+        "id": "M1",
+        "title": "高审美参照系 × 初学工艺落差（Taste-Skill Gap）",
+        "explanation": "常年与顶级音乐人合作，其“100%”标尺对标独立掌握和弦、DAW 编曲的成熟作者；首作实际由鼻歌钩子起步并高度依赖 TAKU INOUE 编曲，故 30% 在个人工艺自主度上是冷静写实的估值。"
+      },
+      {
+        "id": "M2",
+        "title": "截稿期约束下的局部最大化（Bounded Satisficing）",
+        "explanation": "外部发片期限迫使她从无限求优（2nd 专辑期的拖延瘫痪）转向接受当前时间与技能边界内的最优解（今の最大値はこれかな）。"
+      },
+      {
+        "id": "M3",
+        "title": "跨任务一致的成长视野校准（30% vs. 39% 同构）",
+        "explanation": "无论首次作曲（30%）还是 7 年事业目标（39%），均体现“以长远潜力为分母、当下永远是通過点”的动态校准方式，而非失败主义自贬。"
+      },
+      {
+        "id": "M4",
+        "title": "媒介谦逊规范与预期缓冲（竞争性社会机制）",
+        "explanation": "在专业音乐媒体前对跨界初作保持低姿态自评，既符合日本文化谦逊惯例，也有效降低专业乐评与大众对新人作曲的苛刻先入预期。"
+      }
+    ],
+    "reflexive_critique": {
+      "isomorphism_thesis": "自评 30% 的初次作曲与歌咏「不完全だから歌おう」的歌词主题呈现出强烈的形式与意义同构，极易被解读为“残缺即圆满”的哲学宿命。",
+      "contingency_antithesis_points": [
+        {
+          "point": "题材与体裁的制作史偶然性",
+          "evidence": "Billboard 访谈明确说明，她原本构想的是舞曲或《天球》式摇滚，因 DAW 受挫与截稿期倒逼才「テーマとかそっちのけで」抓住最先浮现的哼唱乐句。若早一年掌握编曲技能，首作可能完全是另一主题。"
+        },
+        {
+          "point": "“30% 自评”与“顶级工业成品”的本体错位",
+          "evidence": "公开发行版经 TAKU INOUE 编曲演奏、专业乐手录奏、Aobadai 混音、TEMAS 母带处理、CloverWorks 剧场级 MV 与武道馆 8 人铜管加持，绝非“30% 粗糙半成品”。30% 仅衡量她主观的个人作曲自主度，不可混淆为成品残缺度。"
+        },
+        {
+          "point": "反对将 30% 静态神圣化的创作者反证",
+          "evidence": "星街在同一语境下连呼「もっと頑張りたい」「またやってみたい」「頑張りたい！」并疯狂收藏参考曲。过度美化 30% 的哲学神圣性，恰恰违背了她渴望迈向 60%、100% 的真实创作意志（亦呼应 L28 ずっと欲張って）。"
+        },
+        {
+          "point": "事后叙事连贯性偏差（Retrospective Teleological Projection）",
+          "evidence": "受众在专辑、武道馆、专访与 MV 全部汇合后回溯解读，极易将时间压力的巧合事后编织为先验的哲学设计。"
+        }
+      ],
+      "dialectical_synthesis": {
+        "core_conclusion": "拒绝“宿命神话论”与“纯巧合虚无论”两个极端。在剥除神圣滤镜后，真实且非偶然的深层同构存在两处：（1）截稿压力剥离炫技预设后，直觉层自然浮现的是她多年真实咀嚼的「反漂亮话」情绪基线；（2）她这一次没有像 2nd 专辑那样因不完美而扣留作品，而是鼓起勇气交付「今の最大値」，这一行为本身恰恰是对 L30-L31「不完全だから歌おう」的现实践行。",
+        "one_line_formula": "不是「满足于 30% 的不完美」，而是「拒绝因只有 30% 而沉默，先交付 30% 再冲向 100%」。"
+      }
+    },
+    "exhibition_hall_07_curatorial_anchors": {
+      "core_proposition": "十分之三不是残缺的终点碑，而是打破完美主义失语的起跑线。",
+      "avoid_traps": [
+        "严禁暗示星街本人患有临床完美主义或焦虑障碍。",
+        "严禁将「30%」浪漫化为“写得不够好反而更高级”的反智残缺美学。",
+        "严禁忽视 TAKU INOUE 等专业制作团队对正式版高完成度的决定性贡献。"
+      ],
+      "key_data_cards": [
+        { "label": "初作曲自评", "value": "30%", "source": "Billboard JAPAN (2025-01)", "note": "紧跟「もっと頑張りたい」与参考曲收藏" },
+        { "label": "VTuber 革命进度自评", "value": "39%", "source": "Billboard JAPAN (2025-01)", "note": "同篇访谈武道馆前夕的成长刻度对照" },
+        { "label": "完稿心理锚点", "value": "今の最大値はこれかな", "source": "PARCO SUISEI ARCHIVES (2025-06-19)", "note": "截稿期下从无限苛求转为当下局部最优" },
+        { "label": "公开发行传播基线", "value": "Topic 772万 + MV 1010万+", "source": "YouTube 元数据 (2026-12-24 归档)", "note": "反证「30%」是个人工艺自评而非半成品质量" }
+      ],
+      "visual_metaphor_suggestions": [
+        "双进度条对照仪：30%（作曲初尝试）与 39%（虚拟破圈征途）并列，标出右侧尚未填满的 70%/61% 开放增长箭头。",
+        "副歌语法翻转灯箱：L16-L17「転げ落ちる / 不完全な朝」与 L30-L31「それでも歌おう / 不完全だから」动态切换，保持 L27-L29 常亮不变。"
+      ]
+    },
+    "evidence_level": "E1+E2+E4",
+    "confidence": "High",
+    "falsification_conditions": [
+      "若未来有证据表明星街从企划第一天起便刻意以“制造 30% 残缺作品”作为先锋概念艺术装置，则“制作史偶然性”反题将被证伪（当前 Billboard/PARCO 原文已明确否定此假说）。"
+    ]
+  },
+  "lexical_anchors_perfectionism": [
+    { "term": "綺麗事", "lines": ["L01", "L10", "L22", "L23", "L24"], "role": "全曲核心靶心：既指他人认命的敷衍，也反指自己劝人别放弃时的自我嫌恶" },
+    { "term": "狡猾さ", "lines": ["L05"], "role": "与「潔癖」构成认知失调 A：曾经痛恨却已成自身活法" },
+    { "term": "潔癖", "lines": ["L07"], "role": "道德与认知零容错束缚（Concern over Mistakes / Actual-Ought 焦灼核心词）" },
+    { "term": "完璧", "lines": ["L13", "L27"], "role": "补偿性语言追求，在终段被有意保留以示不降标准" },
+    { "term": "欲張って", "lines": ["L14", "L28"], "role": "适应性高追求/野心（Perfectionistic Strivings），前后贯穿未放弃" },
+    { "term": "間違えて", "lines": ["L15", "L29"], "role": "人类有限性与必然误差，在副歌 1 通向坠落、在终段通向歌唱" },
+    { "term": "不完全", "lines": ["L17", "L31"], "role": "核心翻转词：从静态修饰语「不完全な朝」升维为因果前提「不完全だから」" },
+    { "term": "本音 / 本当", "lines": ["L18", "L21"], "role": "被表达瘫痪与层层放弃遮蔽的真实内核" },
+    { "term": "綺麗なまま / 虚勢", "lines": ["L20"], "role": "戳破洁癖的自我反噬：执着保持干干净净反倒生出虚张声势" },
+    { "term": "それでも", "lines": ["L30"], "role": "让步转折支点，承接必然犯错并启动主动意志形「歌おう」" }
+  ],
+  "claim_verification_ledger": [
+    {
+      "claim_id": "C1",
+      "statement": "歌词构建了五节点完美主义表达瘫痪闭环，并在 L30-L31 通过让步意志与因果反转打破闭环。",
+      "evidence_level": "E1+E3",
+      "confidence": "High",
+      "competing_explanation": "标准 J-POP 副歌由抑转扬的修辞套路。",
+      "falsification_condition": "若逐字文本不存在 L14-L17 与 L28-L31 的精准语法变异（已被核对本排除）。"
+    },
+    {
+      "claim_id": "C2",
+      "statement": "终段保留 L27-L28 证明破局机制是「追求」与「苛责」的解耦（Stoeber & Otto, 2006），而非放弃高标准。",
+      "evidence_level": "E1+E3",
+      "confidence": "High",
+      "competing_explanation": "副歌旋律重复导致的歌词复用。",
+      "falsification_condition": "若作者证实 L27-L28 为纯旋律复用而无语义考量，则创作者意图级降权，但文本客观效应不变。"
+    },
+    {
+      "claim_id": "C3",
+      "statement": "歌曲同时叠加 Higgins (1987) 的 Actual-Ideal 沮丧与 Actual-Ought 道德焦灼双差距。",
+      "evidence_level": "E1+E2+E3",
+      "confidence": "High",
+      "competing_explanation": "单一挫折情绪模型即可解释部分痛感。",
+      "falsification_condition": "若文本不含道德规范类自我指南词汇（已被 L05-L07/L20 证伪）。"
+    },
+    {
+      "claim_id": "C4",
+      "statement": "「30%」「全然自信がない」源于跨界作曲领域的低任务自我效能感与高审美参照系落差（Bandura）。",
+      "evidence_level": "E1+E2+E3",
+      "confidence": "High",
+      "competing_explanation": "日本演艺访谈文化谦逊与预期管理话术。",
+      "falsification_condition": "若星街同期在其强项歌唱舞台域也表现为同等低效能（已被 Billboard CDJ 采访证伪）。"
+    },
+    {
+      "claim_id": "C5",
+      "statement": "「活動を自分のためにやる」捍卫了 SDT 自主性，截稿期与协作则发挥了 Amabile 式协同外在约束功能。",
+      "evidence_level": "E1+E2+E3",
+      "confidence": "Medium-High",
+      "competing_explanation": "商业发片排期的硬性控制压力，事后以幽默口吻平滑回忆。",
+      "falsification_condition": "若外部商业截稿期导致其丧失后续作曲内在兴趣。"
+    },
+    {
+      "claim_id": "C6",
+      "statement": "L30-L31 属「动态抗争中的功能性自我松绑」，而非温情自我安抚或躺平妥协，呼应 Breines & Chen (2012) 的改进动机机制。",
+      "evidence_level": "E1+E2+E3",
+      "confidence": "Medium-High",
+      "competing_explanation": "有条件的自我接纳（必须持续歌唱才配自我原谅）。",
+      "falsification_condition": "若创作者因接纳 30% 而停止后续学习或陷入长期停笔（已被访谈证伪）。"
+    },
+    {
+      "claim_id": "C7",
+      "statement": "30% 与「不完全」同构包含显著制作史偶然性与事后投射风险，真实非偶然内核在于打破完美主义拖延、交付当下最大值的行动同构。",
+      "evidence_level": "E1+E2+E4",
+      "confidence": "High",
+      "competing_explanation": "宿命论残缺美学观或完全无关的纯巧合观。",
+      "falsification_condition": "若证实曲目最初即按“30% 概念艺术”精密设计（已被 Billboard/PARCO 证伪）。"
+    }
+  ]
+}

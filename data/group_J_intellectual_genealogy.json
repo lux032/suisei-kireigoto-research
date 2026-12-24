@@ -1,0 +1,2825 @@
+{
+  "metadata": {
+    "project": "星街すいせい《綺麗事》跨学科深度研究计划",
+    "group": "Group J：跨作品思想谱系（Cross-Work Intellectual Genealogy 2018–2026）",
+    "generated_date": "2026-12-24",
+    "corpus_size": 29,
+    "time_span": "2018-11-22 to 2026-12-09",
+    "copyright_compliance": "严格遵守版权规范：未全文转载任何受保护歌词，仅保留核验必需之极短关键词句及公开访谈引证。",
+    "epistemic_dual_track_rubric": {
+      "S": "一手官方/原始档案（唱片公司与官网署名、YouTube官方元数据、本地归档完整专访与演出官方报告、Uta-Net核验底本）",
+      "A": "经交叉核验的权威音乐媒体报道与专访（音乐ナタリー、Billboard JAPAN、リスアニ！、Real Sound、BARKS、OTOTOY）",
+      "B": "立足核验短句、署名层级与演出曲序的跨作品比较推论",
+      "C": "结构化阐释编码（12主题0–5强度矩阵及四大假说解释力评分；明确声明为分析工具而非物理测量）",
+      "D": "不可观测边界标注（如共作词内部逐句分工、外部词曲背后未公开的私人心理动机）"
+    },
+    "factual_corrections_log": [
+      "纠偏1（曲名与作词）：2024年11月曲目官方正式标题为《AWAKE》，非《AWAKENING》；其作词为草野華余子，Giga & TeddyLoid负责作曲与编曲（纠正部分二手报道将词曲编全归于Giga & TeddyLoid的错误）。",
+      "纠偏2（专辑归属）：《3時12分》(2021-07-14)收录于TAKU INOUE的《ALIENS EP》(2021-12-22)，并未收录于星街1st专辑《Still Still Stellar》。",
+      "纠偏3（作词归属）：《Stellar Stellar》官方确认为星街すいせい单独作词（TAKU INOUE作编曲）；MGO《SOS》《Allegro》《夜を待つよ》及2026《だって僕は》确认为星街与TAKU INOUE共同作词；《Highway》《Midnight Mission》为TAKU INOUE单独作词。",
+      "纠偏4（被遗漏的自词作品）：发掘并补全2nd专辑《デビュタントボール》(2023-01-25)与3rd专辑《ザイオン》(2023-11-07)两首星街单独作词曲，改写2021–2025自词空白假象。",
+      "纠偏5（发行日期分层）：精确区分《綺麗事》(2024-12-28福冈首唱 / 2025-01-22专辑音源 / 2025-05-19 CloverWorks MV)与《Orbital Period》(2025-02-01武道馆首唱 / 2025-02-02 MV / 2025-02-03数字配信)。",
+      "纠偏6（‘白昼’意象与声画逆向对位核验｜Round 1 纠错记录）：展厅10副题‘再到白昼’对应的2026《だって僕は》在歌词文本与MV视觉叙事间构成严密的声画逆向对位——①歌词原文未字面出现‘白昼/真昼’，而是按「午后→黄昏→入夜」推进（『始まりはそうだ こんな午後で』→『滲んだ夕暮れ』→『もう少しで夜』），同时以『綺麗な言葉じゃ足りないこと』字面直连《綺麗事》；②涌元トモタカ执导的MV视觉叙事则严格反向展开：暗色星桌(00:05)→落日云海(00:30)→凌晨3点失眠卧室与深蓝星夜(00:31–00:36)→满月星夜与银河列车(00:54–02:39)→黎明破晓→白昼晴空与巨星朝阳同辉(03:20)。已更正初稿误将歌词时间线投射为MV画面顺序之误述。"
+    ],
+    "round1_remediation_note": "ERR-01 (P0) 已修复：彻底区分《だって僕は》歌词文本（午後→夕暮→夜）与涌元トモタカ MV 视觉叙事（00:05 暗色星桌→00:31 凌晨3点卧室与星夜→00:54–02:39 满月银河列车→黎明破晓→03:20 白昼晴空与巨星朝阳同辉）之声画逆向对位，并同步校准展厅 10 策展文案。"
+  },
+  "themes_catalog": [
+    {
+      "id": "desire_to_be_seen",
+      "zh": "渴望被看见",
+      "en": "Desire to Be Seen",
+      "definition_zh": "对存在感、目光注视、突破‘屏幕/虚拟偏见’而被当作真实个体看见与听见的迫切诉求（0=无，5=全曲核心母题）。"
+    },
+    {
+      "id": "anger_and_rebellion",
+      "zh": "愤怒与反抗",
+      "en": "Anger & Rebellion",
+      "definition_zh": "对恶意、刻板印象、模板规训、放弃论调或命运不公的愤怒、尖锐对抗与颠覆姿态。"
+    },
+    {
+      "id": "self_proof",
+      "zh": "自我证明",
+      "en": "Self-Proof",
+      "definition_zh": "以实力、行动与自主意志证明自身价值，拒绝被动等待拯救的主体性宣言。"
+    },
+    {
+      "id": "pursuit_of_perfection",
+      "zh": "对完美的追求",
+      "en": "Pursuit of Perfection",
+      "definition_zh": "对高标准、光彩夺目、不跌倒、不露弱点或‘更完美的言辞/表现’的执念及其带来的张力。"
+    },
+    {
+      "id": "loneliness",
+      "zh": "孤独",
+      "en": "Loneliness",
+      "definition_zh": "身处长夜、高处、屏幕彼端或人群喧嚣中的孤立感、空虚感与无人理解之痛。"
+    },
+    {
+      "id": "idealism",
+      "zh": "理想",
+      "en": "Idealism",
+      "definition_zh": "对遥远星辰、梦之舞台、童心、新世界或高远目标（如moonshot）的向往与坚持。"
+    },
+    {
+      "id": "compromise",
+      "zh": "妥协",
+      "en": "Compromise (Tension / Confrontation)",
+      "definition_zh": "文本中对‘妥协、认命、现实让步、委屈求全或借口体面’这一议题的正面聚焦强度（涵盖对抗妥协与承认现实边界；高分表示‘妥协/不妥协’是核心冲突，而非表示屈服）。"
+    },
+    {
+      "id": "dissatisfaction_with_world",
+      "zh": "对世界的不满",
+      "en": "Dissatisfaction with the World",
+      "definition_zh": "对平庸日常、同调压力、社会偏见、虚伪言辞或既定规则的批判、厌倦与疏离。"
+    },
+    {
+      "id": "encouragement_to_others",
+      "zh": "对他人的鼓励",
+      "en": "Encouragement to Others",
+      "definition_zh": "向听众/‘你’递出援手、照亮黑夜、共赴夜会或鼓舞他人跨出一步的利他/共鸣维度。"
+    },
+    {
+      "id": "self_acceptance",
+      "zh": "自我接纳",
+      "en": "Self-Acceptance",
+      "definition_zh": "接纳自身的不完美、伤痕、弱点、过去笨拙的自己，以及从‘必须完美’转向‘正因不完全才如此’的和解程度。"
+    },
+    {
+      "id": "conviction_in_future",
+      "zh": "对未来的确信",
+      "en": "Conviction in the Future",
+      "definition_zh": "对明天、新舞台、未开之时代或持续前行轨迹的笃定信念与前瞻姿态。"
+    },
+    {
+      "id": "reason_to_keep_singing",
+      "zh": "继续歌唱的理由",
+      "en": "Reason to Keep Singing",
+      "definition_zh": "文本直接围绕‘为何发声/为何站上舞台/为何在质疑或挫败后仍继续歌唱’进行元叙事自问与作答的强度。"
+    }
+  ],
+  "authorship_tiers": [
+    {
+      "tier": "Tier 1",
+      "name_zh": "星街本人词曲全包（完全词曲主权）",
+      "name_en": "Full Solo Lyrics & Composition Sovereignty",
+      "count": 1,
+      "works": [
+        "綺麗事 (2025)"
+      ],
+      "methodological_status_zh": "全生涯（2018–2026）唯一标本，具有最高的个人思想直述权重。但一手访谈(billboard_4717.txt / parco_51078.txt)揭示其并非封闭独白，而是由星街先哼出副歌核心一句、再交由TAKU INOUE编配伴奏并反复‘投接球(キャッチボール/二人三脚)’扩写而成，体现‘语义主权独有 + 音乐形态协同’的双重属性。",
+      "evidence_grade": "S"
+    },
+    {
+      "tier": "Tier 2a",
+      "name_zh": "星街本人独立作词（独立语义主权）",
+      "name_en": "Solo Lyrical Sovereignty",
+      "count": 5,
+      "works": [
+        "NEXT COLOR PLANET (2020)",
+        "GHOST (2021)",
+        "Stellar Stellar (2021)",
+        "デビュタントボール (2023)",
+        "ザイオン (2023)"
+      ],
+      "methodological_status_zh": "最可靠的‘星街个人思想纵向骨架’。将其单独抽离即可看到一条无需依赖任何外部词人的连续自白线索：从希望宣誓(2020)→存在怒吼(2021-04)→星辰自我赋权(2021-09)→舞会空虚(2023-01)→伪装坚强与正义反思(2023-11)→反身拆解漂亮话与接纳不完全(2025-01)。其中《ザイオン》虽为游戏联动，但歌词仍高度内化个人体验。",
+      "evidence_grade": "S"
+    },
+    {
+      "tier": "Tier 2b",
+      "name_zh": "星街与TAKU INOUE联合填词（协商式双人语义主权）",
+      "name_en": "Co-Authored Lyrical Sovereignty (with TAKU INOUE)",
+      "count": 4,
+      "works": [
+        "SOS (2022)",
+        "Allegro (2022)",
+        "夜を待つよ (2023)",
+        "だって僕は (2026)"
+      ],
+      "methodological_status_zh": "真实反映星街参与度极高的共识文本（如《SOS》提出武器‘アレグロ’、《だって僕は》亲自定题并回应《Stellar Stellar》），但在缺乏原始分句手稿时，不可在D级臆测中将每一句措辞都机械归因于星街单方面执笔，必须视为‘星街 × TAKU INOUE对话场’的共同结晶。",
+      "evidence_grade": "S (credits) / D (line-level attribution boundary)"
+    },
+    {
+      "tier": "Tier 3",
+      "name_zh": "外部词曲委约（策展人作者性梯度：High / Mid / Low）",
+      "name_en": "External Lyricist Commissions (Curatorial Authorship Gradient)",
+      "count": 19,
+      "subtiers": {
+        "Tier 3-High (强指令/强策展，4首)": [
+          "みちづれ (2023)",
+          "先駆者 (2023)",
+          "AWAKE (2024)",
+          "Orbital Period (2025)"
+        ],
+        "Tier 3-Mid (常规委约/人格折射，12首)": [
+          "comet (2018)",
+          "天球、彗星は夜を跨いで (2019)",
+          "駆けろ (2021)",
+          "3時12分 (2021)",
+          "TEMPLATE (2022)",
+          "Highway (2022)",
+          "灼熱にて純情(wii-wii-woo) (2022)",
+          "ソワレ (2022)",
+          "Midnight Mission (2023)",
+          "ビビデバ (2024)",
+          "ムーンライト (2024)",
+          "ゾンビゾンビゾンビ (2026)"
+        ],
+        "Tier 3-Low (高度放权/商业动画联动，3首)": [
+          "ビーナスバグ (2025)",
+          "もうどうなってもいいや (2025)",
+          "月に向かって撃て (2026)"
+        ]
+      },
+      "methodological_status_zh": "方法论核心警示：若将外部词作（尤其是Tier 3-Low如川谷絵音‘わりとお任せ’的《ビーナスバグ》或商业动画OP/ED）与Tier 1/2自词混为一谈，会落入‘传记谬误(Biographical Fallacy)’，把顶级词人对‘星街公共符号’的二次诠释误认为星街私人哲学进化。相反，通过区分策展控制度，可精准捕捉星街作为‘艺术总监/策展人’的品味与战略意志（如向Giga/TeddyLoid指定强悍女性主题、拍板以《先駆者》取代《ビビデバ》开篇、要求《ビーナスバグ》全实拍MV）。",
+      "evidence_grade": "S (primary interview evidence) / B (methodological framework)"
+    }
+  ],
+  "works": [
+    {
+      "id": "w01_comet",
+      "order": 1,
+      "title": "comet",
+      "title_reading_or_en": "comet",
+      "year": 2018,
+      "era": "2018-2021_origin_and_breakthrough",
+      "first_public_date": "2018-11-22",
+      "release_dates_detail": {
+        "mv_youtube": "2018-11-22",
+        "digital_single": "2021-06-26 (Bluerose / comet)",
+        "album": "2021-09-29 (Still Still Stellar M8)"
+      },
+      "project_or_album": "1st Original / Still Still Stellar",
+      "artist_credit": "星街すいせい",
+      "credits": {
+        "lyrics": [
+          "*Luna"
+        ],
+        "composition": [
+          "*Luna"
+        ],
+        "arrangement": [
+          "*Luna"
+        ],
+        "notable_credits": "MV映像制作由个人势时期的星街すいせい本人独立完成；2025年武道馆演出TAKU INOUE Remix版"
+      },
+      "authorship_tier": "Tier 3",
+      "authorship_subtier": "Tier 3-Mid",
+      "curatorial_control_level": "medium_high_self_produced_indie",
+      "taku_inoue_dyad": false,
+      "evidence_grade_credits": "S",
+      "evidence_grade_interpretation": "B",
+      "verified_short_anchors": [
+        "个人势时代首支原创曲，将微小彗星化为满天星光的偶像起点誓言",
+        "武道馆官方报告(prtimes_budokan.txt)确认其为2018年个人势起点象征，并在安可片尾引发全场大合唱"
+      ],
+      "thematic_summary_zh": "个人势起点的纯真偶像宣誓：以微光彗星自喻，怀抱强烈的被看见渴望与星辰理想，面向观众发出最初的歌唱约定。",
+      "theme_scores": {
+        "desire_to_be_seen": 5,
+        "anger_and_rebellion": 0,
+        "self_proof": 3,
+        "pursuit_of_perfection": 2,
+        "loneliness": 2,
+        "idealism": 5,
+        "compromise": 0,
+        "dissatisfaction_with_world": 0,
+        "encouragement_to_others": 3,
+        "self_acceptance": 2,
+        "conviction_in_future": 4,
+        "reason_to_keep_singing": 3
+      },
+      "primary_sources": [
+        "Still Still Stellar official tracklist (booth.pm / wikipedia)",
+        "prtimes_budokan.txt"
+      ]
+    },
+    {
+      "id": "w02_tenkyuu",
+      "order": 2,
+      "title": "天球、彗星は夜を跨いで",
+      "title_reading_or_en": "Tenkyuu, Suisei wa Yoru wo Mataide",
+      "year": 2019,
+      "era": "2018-2021_origin_and_breakthrough",
+      "first_public_date": "2019-03-22",
+      "release_dates_detail": {
+        "mv_youtube": "2019-03-22",
+        "digital_single": "2021-07-09 (駆けろ / 天球、彗星は夜を跨いで)",
+        "album": "2021-09-29 (Still Still Stellar M3)"
+      },
+      "project_or_album": "2nd Original / Still Still Stellar",
+      "artist_credit": "星街すいせい",
+      "credits": {
+        "lyrics": [
+          "キタニタツヤ"
+        ],
+        "composition": [
+          "キタニタツヤ"
+        ],
+        "arrangement": [
+          "キタニタツヤ"
+        ],
+        "notable_credits": "一周年纪念曲，个人势背水一战投入储蓄推广的转折作"
+      },
+      "authorship_tier": "Tier 3",
+      "authorship_subtier": "Tier 3-Mid",
+      "curatorial_control_level": "medium_commission_high_biographical_resonance",
+      "taku_inoue_dyad": false,
+      "evidence_grade_credits": "S",
+      "evidence_grade_interpretation": "B",
+      "verified_short_anchors": [
+        "短句核验：『誰もいない夜の空』『誰の悲しみだろう？』『いつかまた会えるなんて言えなかった』(pashplus_382898.txt)",
+        "本人回忆曾以‘若这首不火就隐退’的背水一战心态推出；Billboard 4717访谈提及创作《綺麗事》初期构想曾考虑过‘像天球一样的摇滚’"
+      ],
+      "thematic_summary_zh": "在无人夜空中划过的孤独彗星与告别焦虑；由キタニタツヤ执笔，却因星街个人势濒临放弃的生死境遇而获得强烈自传投射，奠定其暗色另类摇滚暗线。",
+      "theme_scores": {
+        "desire_to_be_seen": 4,
+        "anger_and_rebellion": 1,
+        "self_proof": 2,
+        "pursuit_of_perfection": 1,
+        "loneliness": 5,
+        "idealism": 4,
+        "compromise": 2,
+        "dissatisfaction_with_world": 2,
+        "encouragement_to_others": 3,
+        "self_acceptance": 1,
+        "conviction_in_future": 2,
+        "reason_to_keep_singing": 3
+      },
+      "primary_sources": [
+        "Still Still Stellar official tracklist",
+        "pashplus_382898.txt",
+        "billboard_4717.txt"
+      ]
+    },
+    {
+      "id": "w03_next_color_planet",
+      "order": 3,
+      "title": "NEXT COLOR PLANET",
+      "title_reading_or_en": "NEXT COLOR PLANET",
+      "year": 2020,
+      "era": "2018-2021_origin_and_breakthrough",
+      "first_public_date": "2020-03-22",
+      "release_dates_detail": {
+        "mv_youtube": "2020-03-22",
+        "digital_single": "2020-03-22",
+        "album": "2021-09-29 (Still Still Stellar M2)"
+      },
+      "project_or_album": "3rd Original / Still Still Stellar",
+      "artist_credit": "星街すいせい",
+      "credits": {
+        "lyrics": [
+          "星街すいせい"
+        ],
+        "composition": [
+          "酒井拓也 (Arte Refact)"
+        ],
+        "arrangement": [
+          "酒井拓也 (Arte Refact)"
+        ],
+        "notable_credits": "星街すいせい首支正式独立作词的个人原创单曲"
+      },
+      "authorship_tier": "Tier 2",
+      "authorship_subtier": "Tier 2a (Solo Lyrics)",
+      "curatorial_control_level": "high_solo_lyricist",
+      "taku_inoue_dyad": false,
+      "evidence_grade_credits": "S",
+      "evidence_grade_interpretation": "B",
+      "verified_short_anchors": [
+        "星街首次独立执笔作词，确立‘与星咏み共绘色彩、迈向下一颗星辰舞台’的明亮偶像宣言",
+        "prtimes_budokan.txt与pashplus_382898.txt均将其记录为偶像色彩最鲜明的代表合唱曲"
+      ],
+      "thematic_summary_zh": "星街词作主权的明亮起点：转籍hololive本体后的首支自词曲，满载高纯度理想主义、对未来的笃定确信与和粉丝共同奔赴大舞台的约定。",
+      "theme_scores": {
+        "desire_to_be_seen": 4,
+        "anger_and_rebellion": 0,
+        "self_proof": 3,
+        "pursuit_of_perfection": 3,
+        "loneliness": 1,
+        "idealism": 5,
+        "compromise": 0,
+        "dissatisfaction_with_world": 0,
+        "encouragement_to_others": 4,
+        "self_acceptance": 3,
+        "conviction_in_future": 5,
+        "reason_to_keep_singing": 4
+      },
+      "primary_sources": [
+        "Still Still Stellar official tracklist (booth.pm)",
+        "pashplus_382898.txt",
+        "prtimes_budokan.txt"
+      ]
+    },
+    {
+      "id": "w04_ghost",
+      "order": 4,
+      "title": "GHOST",
+      "title_reading_or_en": "GHOST",
+      "year": 2021,
+      "era": "2018-2021_origin_and_breakthrough",
+      "first_public_date": "2021-04-13",
+      "release_dates_detail": {
+        "mv_youtube": "2021-04-13 (SPACE for Virtual GHOST)",
+        "digital_single": "2021-04-14",
+        "album": "2021-09-29 (Still Still Stellar M4)"
+      },
+      "project_or_album": "Still Still Stellar",
+      "artist_credit": "星街すいせい",
+      "credits": {
+        "lyrics": [
+          "星街すいせい"
+        ],
+        "composition": [
+          "佐藤厚仁 (Dream Monster)"
+        ],
+        "arrangement": [
+          "佐藤厚仁 (Dream Monster)"
+        ],
+        "notable_credits": "三周年自词曲，后直接衍生2nd专辑《Specter》概念"
+      },
+      "authorship_tier": "Tier 2",
+      "authorship_subtier": "Tier 2a (Solo Lyrics)",
+      "curatorial_control_level": "high_solo_lyricist",
+      "taku_inoue_dyad": false,
+      "evidence_grade_credits": "S",
+      "evidence_grade_interpretation": "B",
+      "verified_short_anchors": [
+        "短句核验：『見えないの僕が 僕のこの声が聞こえてる？』",
+        "本人称其为‘憎恨这世上一切的歌(この世のすべてを憎んだ曲)’；pashplus_382898.txt载2024福冈公演将《綺麗事》与《GHOST》背靠背连唱"
+      ],
+      "thematic_summary_zh": "挑战H1三部曲时间线的头号反例！早在《Stellar Stellar》发布前五个月，星街已亲自执笔撕碎闪亮偶像表象，发出虚拟存在‘不被当作活生生的人看见’的撕裂怒吼与存在证明。",
+      "theme_scores": {
+        "desire_to_be_seen": 5,
+        "anger_and_rebellion": 5,
+        "self_proof": 4,
+        "pursuit_of_perfection": 2,
+        "loneliness": 5,
+        "idealism": 2,
+        "compromise": 3,
+        "dissatisfaction_with_world": 5,
+        "encouragement_to_others": 1,
+        "self_acceptance": 1,
+        "conviction_in_future": 2,
+        "reason_to_keep_singing": 5
+      },
+      "primary_sources": [
+        "Still Still Stellar official tracklist",
+        "billboard_4717.txt",
+        "pashplus_382898.txt",
+        "Billboard Specter interview"
+      ]
+    },
+    {
+      "id": "w05_kakero",
+      "order": 5,
+      "title": "駆けろ",
+      "title_reading_or_en": "Kakero",
+      "year": 2021,
+      "era": "2018-2021_origin_and_breakthrough",
+      "first_public_date": "2021-07-09",
+      "release_dates_detail": {
+        "digital_single": "2021-07-09 (駆けろ / 天球、彗星は夜を跨いで)",
+        "album": "2021-09-29 (Still Still Stellar M12)"
+      },
+      "project_or_album": "Still Still Stellar",
+      "artist_credit": "星街すいせい",
+      "credits": {
+        "lyrics": [
+          "みきとP"
+        ],
+        "composition": [
+          "みきとP"
+        ],
+        "arrangement": [
+          "みきとP"
+        ],
+        "notable_credits": "1st专辑压轴曲，2024巡演全三场固定开场曲"
+      },
+      "authorship_tier": "Tier 3",
+      "authorship_subtier": "Tier 3-Mid",
+      "curatorial_control_level": "medium_commission",
+      "taku_inoue_dyad": false,
+      "evidence_grade_credits": "S",
+      "evidence_grade_interpretation": "B",
+      "verified_short_anchors": [
+        "短句核验：『雨上がりのこの世界が眩しいから もう帰らない 振り返らない』",
+        "みきとP以青春疾走摇滚描绘跨越空白与雨季、永不回头的奔跑姿态"
+      ],
+      "thematic_summary_zh": "在《GHOST》的暗涌后仅三个月推出的明朗疾走摇滚，以‘雨后不再回头’的青春奔跑姿态回应迷茫与时代变动，展现2021年同期多声道情绪并存。",
+      "theme_scores": {
+        "desire_to_be_seen": 3,
+        "anger_and_rebellion": 1,
+        "self_proof": 4,
+        "pursuit_of_perfection": 2,
+        "loneliness": 2,
+        "idealism": 4,
+        "compromise": 1,
+        "dissatisfaction_with_world": 1,
+        "encouragement_to_others": 4,
+        "self_acceptance": 3,
+        "conviction_in_future": 5,
+        "reason_to_keep_singing": 3
+      },
+      "primary_sources": [
+        "Still Still Stellar official tracklist",
+        "ototoy.jp",
+        "pashplus_382898.txt"
+      ]
+    },
+    {
+      "id": "w06_3ji12fun",
+      "order": 6,
+      "title": "3時12分",
+      "title_reading_or_en": "3:12 (Sanji Juunifun)",
+      "year": 2021,
+      "era": "2018-2021_origin_and_breakthrough",
+      "first_public_date": "2021-07-14",
+      "release_dates_detail": {
+        "digital_single": "2021-07-14 (VIA / TOY'S FACTORY)",
+        "ep": "2021-12-22 (TAKU INOUE 'ALIENS EP' — 注意：未收录于 Still Still Stellar!)"
+      },
+      "project_or_album": "TAKU INOUE & 星街すいせい / ALIENS EP",
+      "artist_credit": "TAKU INOUE & 星街すいせい",
+      "credits": {
+        "lyrics": [
+          "TAKU INOUE"
+        ],
+        "composition": [
+          "TAKU INOUE"
+        ],
+        "arrangement": [
+          "TAKU INOUE"
+        ],
+        "notable_credits": "Guitar Solo: 後藤貴徳（与2025年《綺麗事》为同一吉他独奏乐手！）"
+      },
+      "authorship_tier": "Tier 3",
+      "authorship_subtier": "Tier 3-Mid",
+      "curatorial_control_level": "medium_featured_vocalist_dyad_origin",
+      "taku_inoue_dyad": true,
+      "evidence_grade_credits": "S",
+      "evidence_grade_interpretation": "B",
+      "verified_short_anchors": [
+        "短句核验：『こないでこないで次の朝よ / 踊っていたいよ僕ら死ぬまで』",
+        "natalie.mu访谈：TAKU INOUE疫情期‘俱乐部赞歌’，星街将其投射为‘想开Live却无法让观众入场的焦灼’"
+      ],
+      "thematic_summary_zh": "‘星街 × TAKU INOUE’双人谱系的原点：以深夜3时12分的俱乐部舞池为非日常庇护所，祈求‘下一个早晨不要到来’，奠定该二人组长达五年的‘夜与朝’意象对话起点。",
+      "theme_scores": {
+        "desire_to_be_seen": 2,
+        "anger_and_rebellion": 1,
+        "self_proof": 1,
+        "pursuit_of_perfection": 0,
+        "loneliness": 3,
+        "idealism": 3,
+        "compromise": 2,
+        "dissatisfaction_with_world": 3,
+        "encouragement_to_others": 2,
+        "self_acceptance": 2,
+        "conviction_in_future": 2,
+        "reason_to_keep_singing": 3
+      },
+      "primary_sources": [
+        "TAKU INOUE official YouTube / VIA",
+        "natalie.mu 3時12分 interview",
+        "mv_VPhLXeU25KA_meta.json (Guitar Solo match)"
+      ]
+    },
+    {
+      "id": "w07_stellar_stellar",
+      "order": 7,
+      "title": "Stellar Stellar",
+      "title_reading_or_en": "Stellar Stellar",
+      "year": 2021,
+      "era": "2018-2021_origin_and_breakthrough",
+      "first_public_date": "2021-09-29",
+      "release_dates_detail": {
+        "album": "2021-09-29 (Still Still Stellar M1)",
+        "mv_youtube": "2021-10-08",
+        "tft": "2023-01-20 (THE FIRST TAKE — VTuber史上首次)"
+      },
+      "project_or_album": "Still Still Stellar (Lead Track)",
+      "artist_credit": "星街すいせい",
+      "credits": {
+        "lyrics": [
+          "星街すいせい"
+        ],
+        "composition": [
+          "TAKU INOUE"
+        ],
+        "arrangement": [
+          "TAKU INOUE"
+        ],
+        "notable_credits": "官方署名确认为星街すいせい单独作词（注意纠偏部分二手网文误标为共作）"
+      },
+      "authorship_tier": "Tier 2",
+      "authorship_subtier": "Tier 2a (Solo Lyrics)",
+      "curatorial_control_level": "high_solo_lyricist",
+      "taku_inoue_dyad": true,
+      "evidence_grade_credits": "S",
+      "evidence_grade_interpretation": "B",
+      "verified_short_anchors": [
+        "短句核验：『だって僕は星だから』『待ってるシンデレラじゃないさ』『本当に大切なものは目に見えないみたいなんだ』",
+        "引用《小王子》哲思，主动将自己定义为‘去拯救夜里哭泣之人的王子而非等待拯救的灰姑娘’"
+      ],
+      "thematic_summary_zh": "星街自词代表作与H1‘正题’锚点：但文本内部已包含现实主义清醒（拒绝童话等待），在承认孤独与不可见之物的前提下，以强烈主体意志宣告‘因为我是星辰’并伸手照亮他人。",
+      "theme_scores": {
+        "desire_to_be_seen": 4,
+        "anger_and_rebellion": 2,
+        "self_proof": 5,
+        "pursuit_of_perfection": 3,
+        "loneliness": 3,
+        "idealism": 5,
+        "compromise": 1,
+        "dissatisfaction_with_world": 2,
+        "encouragement_to_others": 5,
+        "self_acceptance": 4,
+        "conviction_in_future": 5,
+        "reason_to_keep_singing": 5
+      },
+      "primary_sources": [
+        "Still Still Stellar official tracklist (booth.pm)",
+        "Official YouTube description",
+        "natalie.mu",
+        "pashplus_382898.txt"
+      ]
+    },
+    {
+      "id": "w08_template",
+      "order": 8,
+      "title": "TEMPLATE",
+      "title_reading_or_en": "TEMPLATE",
+      "year": 2022,
+      "era": "2022-2023_specter_and_mgo",
+      "first_public_date": "2022-04-01",
+      "release_dates_detail": {
+        "digital_single": "2022-04-01 (TEMPLATE / Wicked feat. Mori Calliope)",
+        "mv_youtube": "2022-04-01",
+        "album": "2023-01-25 (Specter M2)"
+      },
+      "project_or_album": "Specter",
+      "artist_credit": "星街すいせい",
+      "credits": {
+        "lyrics": [
+          "キタニタツヤ"
+        ],
+        "composition": [
+          "キタニタツヤ"
+        ],
+        "arrangement": [
+          "キタニタツヤ"
+        ],
+        "notable_credits": "继《天球》后キタニタツヤ二度操刀；2024《AWAKE》歌词再度回响‘テンプレート/定型文’母题"
+      },
+      "authorship_tier": "Tier 3",
+      "authorship_subtier": "Tier 3-Mid",
+      "curatorial_control_level": "medium_high_conceptual_alignment",
+      "taku_inoue_dyad": false,
+      "evidence_grade_credits": "S",
+      "evidence_grade_interpretation": "B",
+      "verified_short_anchors": [
+        "直指网络匿名恶意与外界强加的‘理想偶像模板’，拒绝让他人裁决自己人生的对错",
+        "成为2022—2023年《Specter》‘ギラギラ/愤怒’时期的关键先声"
+      ],
+      "thematic_summary_zh": "早在《綺麗事》问世近三年前，已由キタニタツヤ精准剖开‘模板化完美形象’与匿名恶意对表达者的窒息压迫，构成H2挑战H1的重要反例。",
+      "theme_scores": {
+        "desire_to_be_seen": 3,
+        "anger_and_rebellion": 5,
+        "self_proof": 4,
+        "pursuit_of_perfection": 3,
+        "loneliness": 3,
+        "idealism": 1,
+        "compromise": 4,
+        "dissatisfaction_with_world": 5,
+        "encouragement_to_others": 1,
+        "self_acceptance": 2,
+        "conviction_in_future": 2,
+        "reason_to_keep_singing": 3
+      },
+      "primary_sources": [
+        "Specter official tracklist (lisani.jp / hololivepro.com)",
+        "uta-net.com"
+      ]
+    },
+    {
+      "id": "w09_mgo_sos",
+      "order": 9,
+      "title": "SOS",
+      "title_reading_or_en": "SOS",
+      "year": 2022,
+      "era": "2022-2023_specter_and_mgo",
+      "first_public_date": "2022-04-13",
+      "release_dates_detail": {
+        "digital_single": "2022-04-13",
+        "mv_youtube": "2022-04-13",
+        "album": "2022-07-27 (Overture M2)"
+      },
+      "project_or_album": "Midnight Grand Orchestra / Overture",
+      "artist_credit": "Midnight Grand Orchestra",
+      "credits": {
+        "lyrics": [
+          "星街すいせい",
+          "TAKU INOUE"
+        ],
+        "composition": [
+          "TAKU INOUE"
+        ],
+        "arrangement": [
+          "TAKU INOUE"
+        ],
+        "notable_credits": "MGO出道首单；星街在共作中赋予‘アレグロ’作为虚构武器的关键设定"
+      },
+      "authorship_tier": "Tier 2",
+      "authorship_subtier": "Tier 2b (Co-Lyrics with TAKU INOUE)",
+      "curatorial_control_level": "high_co_lyricist_unit",
+      "taku_inoue_dyad": true,
+      "evidence_grade_credits": "S",
+      "evidence_grade_interpretation": "B",
+      "verified_short_anchors": [
+        "短句核验：『声が聞こえてる向こうから』『波に飲まれるな 声を出せ』『さあ、歌っていけ』",
+        "星街提出‘アレグロ大概是这个世界的武器，很帅！’由此锚定MGO太空歌剧世界观"
+      ],
+      "thematic_summary_zh": "MGO太空歌剧启航：将《Stellar Stellar》的‘星辰救赎’转译为星际求救信号与英雄出击，强化‘不被浪潮吞没、发出声音歌唱’的行动主义。",
+      "theme_scores": {
+        "desire_to_be_seen": 3,
+        "anger_and_rebellion": 3,
+        "self_proof": 4,
+        "pursuit_of_perfection": 2,
+        "loneliness": 2,
+        "idealism": 4,
+        "compromise": 0,
+        "dissatisfaction_with_world": 2,
+        "encouragement_to_others": 4,
+        "self_acceptance": 2,
+        "conviction_in_future": 4,
+        "reason_to_keep_singing": 4
+      },
+      "primary_sources": [
+        "uta-net.com",
+        "Official YouTube (gjQugctqXt0)",
+        "kai-you.net MGO interview"
+      ]
+    },
+    {
+      "id": "w10_mgo_highway",
+      "order": 10,
+      "title": "Highway",
+      "title_reading_or_en": "Highway",
+      "year": 2022,
+      "era": "2022-2023_specter_and_mgo",
+      "first_public_date": "2022-07-13",
+      "release_dates_detail": {
+        "digital_single": "2022-07-13",
+        "album": "2022-07-27 (Overture M7)"
+      },
+      "project_or_album": "Midnight Grand Orchestra / Overture",
+      "artist_credit": "Midnight Grand Orchestra",
+      "credits": {
+        "lyrics": [
+          "TAKU INOUE"
+        ],
+        "composition": [
+          "TAKU INOUE"
+        ],
+        "arrangement": [
+          "TAKU INOUE"
+        ],
+        "notable_credits": "Overture终曲；TAKU INOUE独立作词"
+      },
+      "authorship_tier": "Tier 3",
+      "authorship_subtier": "Tier 3-Mid",
+      "curatorial_control_level": "medium_unit_vocalist",
+      "taku_inoue_dyad": true,
+      "evidence_grade_credits": "S",
+      "evidence_grade_interpretation": "B",
+      "verified_short_anchors": [
+        "短句核验：『僕らは夜を巻き戻すスピードで』『ハロー 僕は消えるよ次の朝に』",
+        "延续《3時12分》对‘次日清晨’的诀别母题：黎明即消逝"
+      ],
+      "thematic_summary_zh": "TAKU INOUE执笔的刹那夜间疾驰：以倒卷黑夜的速度驶向终局，宣告‘我将在次日清晨消失’，是二人组中‘黎明=消散’旧范式的浪漫顶峰。",
+      "theme_scores": {
+        "desire_to_be_seen": 2,
+        "anger_and_rebellion": 1,
+        "self_proof": 2,
+        "pursuit_of_perfection": 1,
+        "loneliness": 4,
+        "idealism": 3,
+        "compromise": 2,
+        "dissatisfaction_with_world": 1,
+        "encouragement_to_others": 2,
+        "self_acceptance": 2,
+        "conviction_in_future": 2,
+        "reason_to_keep_singing": 2
+      },
+      "primary_sources": [
+        "uta-net.com",
+        "oricon.co.jp",
+        "TOY'S FACTORY Overture credits"
+      ]
+    },
+    {
+      "id": "w11_mgo_allegro",
+      "order": 11,
+      "title": "Allegro",
+      "title_reading_or_en": "Allegro",
+      "year": 2022,
+      "era": "2022-2023_specter_and_mgo",
+      "first_public_date": "2022-07-27",
+      "release_dates_detail": {
+        "album": "2022-07-27 (Overture M3)",
+        "mv_youtube": "2022-07-27"
+      },
+      "project_or_album": "Midnight Grand Orchestra / Overture",
+      "artist_credit": "Midnight Grand Orchestra",
+      "credits": {
+        "lyrics": [
+          "星街すいせい",
+          "TAKU INOUE"
+        ],
+        "composition": [
+          "TAKU INOUE"
+        ],
+        "arrangement": [
+          "TAKU INOUE"
+        ],
+        "notable_credits": "注意：经核验uta-net/utaten/官方MV均署名为星街すいせい・TAKU INOUE共作词"
+      },
+      "authorship_tier": "Tier 2",
+      "authorship_subtier": "Tier 2b (Co-Lyrics with TAKU INOUE)",
+      "curatorial_control_level": "high_co_lyricist_unit",
+      "taku_inoue_dyad": true,
+      "evidence_grade_credits": "S",
+      "evidence_grade_interpretation": "B",
+      "verified_short_anchors": [
+        "短句核验：『真空さえ揺らして響かせるそんな音楽を』『(The) show must go on』『打ち鳴らせ今日も万全で』",
+        "与《SOS》构成MGO高扬行动双壁，展现近乎万无一失(万全)的演出美学"
+      ],
+      "thematic_summary_zh": "以音乐速度记号与武器双关的鼓打贝斯宣言：强调‘演出必须继续’与‘以万全之姿击响音乐’，代表星街完美主义演出美学在科幻舞台上的极致释放。",
+      "theme_scores": {
+        "desire_to_be_seen": 3,
+        "anger_and_rebellion": 2,
+        "self_proof": 4,
+        "pursuit_of_perfection": 4,
+        "loneliness": 1,
+        "idealism": 4,
+        "compromise": 0,
+        "dissatisfaction_with_world": 1,
+        "encouragement_to_others": 3,
+        "self_acceptance": 2,
+        "conviction_in_future": 5,
+        "reason_to_keep_singing": 4
+      },
+      "primary_sources": [
+        "uta-net.com",
+        "utaten.com",
+        "TOY'S FACTORY YouTube"
+      ]
+    },
+    {
+      "id": "w12_shakunetsu",
+      "order": 12,
+      "title": "灼熱にて純情(wii-wii-woo)",
+      "title_reading_or_en": "Shakunetsu nite Junjou (wii-wii-woo)",
+      "year": 2022,
+      "era": "2022-2023_specter_and_mgo",
+      "first_public_date": "2022-11-04",
+      "release_dates_detail": {
+        "mv_youtube": "2022-11-04 (声带手术休养复归Live后首播)",
+        "digital_single": "2022-11-05",
+        "album": "2023-01-25 (Specter M1)"
+      },
+      "project_or_album": "Specter (Opening Track)",
+      "artist_credit": "星街すいせい",
+      "credits": {
+        "lyrics": [
+          "田淵智也"
+        ],
+        "composition": [
+          "田淵智也"
+        ],
+        "arrangement": [
+          "堀江晶太"
+        ],
+        "notable_credits": "声带手术休养复归首单，以烈火姿态开启《Specter》"
+      },
+      "authorship_tier": "Tier 3",
+      "authorship_subtier": "Tier 3-Mid",
+      "curatorial_control_level": "medium_high_comeback_statement",
+      "taku_inoue_dyad": false,
+      "evidence_grade_credits": "S",
+      "evidence_grade_interpretation": "B",
+      "verified_short_anchors": [
+        "短句核验：『冷淡冷徹な独裁？ No way 必要な毒』",
+        "声带手术复归之际发表，将‘纯情’改写为不惧刺痛与毒性的最高沸点冲锋"
+      ],
+      "thematic_summary_zh": "声带手术复归后的高燃宣告：田淵智也以尖锐‘毒’与‘灼热纯情’重写偶像清纯定义，拒绝温吞迎合，确立《Specter》‘ギラギラ’的攻击性基调。",
+      "theme_scores": {
+        "desire_to_be_seen": 3,
+        "anger_and_rebellion": 5,
+        "self_proof": 5,
+        "pursuit_of_perfection": 3,
+        "loneliness": 1,
+        "idealism": 3,
+        "compromise": 3,
+        "dissatisfaction_with_world": 4,
+        "encouragement_to_others": 2,
+        "self_acceptance": 2,
+        "conviction_in_future": 4,
+        "reason_to_keep_singing": 4
+      },
+      "primary_sources": [
+        "Specter official tracklist (lisani.jp)",
+        "Official YouTube",
+        "pashplus_382898.txt"
+      ]
+    },
+    {
+      "id": "w13_soiree",
+      "order": 13,
+      "title": "ソワレ",
+      "title_reading_or_en": "Soirée",
+      "year": 2022,
+      "era": "2022-2023_specter_and_mgo",
+      "first_public_date": "2022-12-19",
+      "release_dates_detail": {
+        "digital_single": "2022-12-19 (12-18 24:00)",
+        "album": "2023-01-25 (Specter M10)",
+        "mv_youtube": "2023-08-25"
+      },
+      "project_or_album": "Specter",
+      "artist_credit": "星街すいせい",
+      "credits": {
+        "lyrics": [
+          "ナナホシ管弦楽団"
+        ],
+        "composition": [
+          "岩見陸"
+        ],
+        "arrangement": [
+          "ナナホシ管弦楽団"
+        ],
+        "notable_credits": "注：岩見陸为ナナホシ管弦楽団本名；2025武道馆双安可大合唱压轴曲"
+      },
+      "authorship_tier": "Tier 3",
+      "authorship_subtier": "Tier 3-Mid",
+      "curatorial_control_level": "medium_commission",
+      "taku_inoue_dyad": false,
+      "evidence_grade_credits": "S",
+      "evidence_grade_interpretation": "B",
+      "verified_short_anchors": [
+        "短句核验：『寝息を立てる太陽の目を盗んで 大脱走さ』『一晩じゃ語り尽くせない悲劇も…喜劇になってゆく』",
+        "pashplus_382898.txt与prtimes_budokan.txt均将其记录为全场多幸感爆发的合唱高潮曲（纠正将其误读为单纯暗黑曲的二手印象）"
+      ],
+      "thematic_summary_zh": "暗黑专辑《Specter》中的耀眼反差光束：借‘趁太阳睡着大逃亡’的夜会欢腾，把日常悲剧彻夜聊成喜剧，证明即便在最郁结的《Specter》周期，欢快利他声道依然并行不悖。",
+      "theme_scores": {
+        "desire_to_be_seen": 2,
+        "anger_and_rebellion": 2,
+        "self_proof": 2,
+        "pursuit_of_perfection": 1,
+        "loneliness": 2,
+        "idealism": 4,
+        "compromise": 1,
+        "dissatisfaction_with_world": 3,
+        "encouragement_to_others": 5,
+        "self_acceptance": 3,
+        "conviction_in_future": 4,
+        "reason_to_keep_singing": 3
+      },
+      "primary_sources": [
+        "Specter official tracklist (lisani.jp)",
+        "utaten.com",
+        "pashplus_382898.txt",
+        "prtimes_budokan.txt"
+      ]
+    },
+    {
+      "id": "w14_michizure",
+      "order": 14,
+      "title": "みちづれ",
+      "title_reading_or_en": "Michizure",
+      "year": 2023,
+      "era": "2022-2023_specter_and_mgo",
+      "first_public_date": "2023-01-25",
+      "release_dates_detail": {
+        "album": "2023-01-25 (Specter M3)",
+        "tft": "2023-02-01 (THE FIRST TAKE公開; 02-22音源配信)",
+        "mv_youtube": "2023-03-22"
+      },
+      "project_or_album": "Specter (Lead Track)",
+      "artist_credit": "星街すいせい",
+      "credits": {
+        "lyrics": [
+          "Ayase"
+        ],
+        "composition": [
+          "Ayase"
+        ],
+        "arrangement": [
+          "Ayase"
+        ],
+        "notable_credits": "Billboard对谈证实星街明确向Ayase委约‘携带着活动苦恼一同前行的百鬼夜行领队曲’"
+      },
+      "authorship_tier": "Tier 3",
+      "authorship_subtier": "Tier 3-High",
+      "curatorial_control_level": "high_curatorial_brief",
+      "taku_inoue_dyad": false,
+      "evidence_grade_credits": "S",
+      "evidence_grade_interpretation": "B",
+      "verified_short_anchors": [
+        "Billboard JAPAN星街×Ayase对谈：明确委约创作‘将活动者的苦恼与孤独一并带走(道連れ)’的《Specter》核心曲",
+        "与《GHOST》形成一脉相承的‘百鬼夜行’情绪升华"
+      ],
+      "thematic_summary_zh": "强策展委约的典范：虽由Ayase全词曲，但严格依照星街‘将平时直播无法吐露的苦恼与怒火化作音乐’的命题生成，以‘拉你做道伴穿越黑夜’建立创作者与听众的共犯契约。",
+      "theme_scores": {
+        "desire_to_be_seen": 3,
+        "anger_and_rebellion": 4,
+        "self_proof": 4,
+        "pursuit_of_perfection": 2,
+        "loneliness": 5,
+        "idealism": 3,
+        "compromise": 3,
+        "dissatisfaction_with_world": 4,
+        "encouragement_to_others": 4,
+        "self_acceptance": 3,
+        "conviction_in_future": 3,
+        "reason_to_keep_singing": 5
+      },
+      "primary_sources": [
+        "Specter official tracklist (lisani.jp)",
+        "Billboard JAPAN Suisei x Ayase interview",
+        "billboard_4717.txt"
+      ]
+    },
+    {
+      "id": "w15_debutante_ball",
+      "order": 15,
+      "title": "デビュタントボール",
+      "title_reading_or_en": "Debutante Ball",
+      "year": 2023,
+      "era": "2022-2023_specter_and_mgo",
+      "first_public_date": "2023-01-25",
+      "release_dates_detail": {
+        "album": "2023-01-25 (Specter M7)"
+      },
+      "project_or_album": "Specter",
+      "artist_credit": "星街すいせい",
+      "credits": {
+        "lyrics": [
+          "星街すいせい"
+        ],
+        "composition": [
+          "にお"
+        ],
+        "arrangement": [
+          "にお"
+        ],
+        "notable_credits": "常被外部谱系遗漏的星街单独作词曲！2nd专辑唯一由星街独立作词之作"
+      },
+      "authorship_tier": "Tier 2",
+      "authorship_subtier": "Tier 2a (Solo Lyrics)",
+      "curatorial_control_level": "high_solo_lyricist",
+      "taku_inoue_dyad": false,
+      "evidence_grade_credits": "S",
+      "evidence_grade_interpretation": "B",
+      "verified_short_anchors": [
+        "短句核验：『埋まらないような心』『からっぽの手のひら』",
+        "以‘少女首次踏入正式舞会’为隐喻，直面华丽舞台背后的空洞与难以填满的渴望"
+      ],
+      "thematic_summary_zh": "被简化三部曲叙事忽视的关键自词中间环：星街在2023年初亲笔剖白‘华丽社交舞会与空虚掌心’的落差，延续灰姑娘/舞会意象并预示2025《綺麗事》对光鲜表象的反思。",
+      "theme_scores": {
+        "desire_to_be_seen": 4,
+        "anger_and_rebellion": 1,
+        "self_proof": 2,
+        "pursuit_of_perfection": 3,
+        "loneliness": 5,
+        "idealism": 3,
+        "compromise": 3,
+        "dissatisfaction_with_world": 3,
+        "encouragement_to_others": 1,
+        "self_acceptance": 2,
+        "conviction_in_future": 2,
+        "reason_to_keep_singing": 2
+      },
+      "primary_sources": [
+        "Specter official tracklist (lisani.jp / hololivepro.com)",
+        "uta-net.com",
+        "awa.fm"
+      ]
+    },
+    {
+      "id": "w16_senkusha",
+      "order": 16,
+      "title": "先駆者",
+      "title_reading_or_en": "Senkusha (Pioneer)",
+      "year": 2023,
+      "era": "2022-2023_specter_and_mgo",
+      "first_public_date": "2023-01-29",
+      "release_dates_detail": {
+        "live_premiere": "2023-01-28 (2nd Solo Live 'Shout in Crisis')",
+        "digital_single": "2023-01-29",
+        "album": "2025-01-22 (新星目録 M1 — 经星街本人拍板取代《ビビデバ》出任专辑开篇)"
+      },
+      "project_or_album": "Standalone Single / 新星目録 (M1)",
+      "artist_credit": "星街すいせい",
+      "credits": {
+        "lyrics": [
+          "山内総一郎"
+        ],
+        "composition": [
+          "山内総一郎"
+        ],
+        "arrangement": [
+          "山内総一郎"
+        ],
+        "notable_credits": "フジファブリック山内総一郎词曲编；发表时间仅晚于《Specter》4天，却成为2年后3rd专辑的开篇宣言"
+      },
+      "authorship_tier": "Tier 3",
+      "authorship_subtier": "Tier 3-High",
+      "curatorial_control_level": "high_curatorial_sequencing",
+      "taku_inoue_dyad": false,
+      "evidence_grade_credits": "S",
+      "evidence_grade_interpretation": "B",
+      "verified_short_anchors": [
+        "短句核验：『絶えない傷でもギリギリが良い』『本当の敵も味方も己って』",
+        "billboard_4717.txt：星街明言最初拟以爆曲《ビビデバ》开篇，但为直白传达‘革命’概念而选定《先駆者》居首"
+      ],
+      "thematic_summary_zh": "强力冲击阶段论的时间坐标：在暗郁《Specter》发售仅四天后便高呼‘开拓未开时代’，两年后更被星街策展为《新星目録》M1，展现‘开拓者高昂声道’的跨周期持续性。",
+      "theme_scores": {
+        "desire_to_be_seen": 3,
+        "anger_and_rebellion": 4,
+        "self_proof": 5,
+        "pursuit_of_perfection": 2,
+        "loneliness": 2,
+        "idealism": 5,
+        "compromise": 2,
+        "dissatisfaction_with_world": 2,
+        "encouragement_to_others": 4,
+        "self_acceptance": 3,
+        "conviction_in_future": 5,
+        "reason_to_keep_singing": 4
+      },
+      "primary_sources": [
+        "hololivepro.com 新星目録 tracklist",
+        "billboard_4717.txt",
+        "prtimes_budokan.txt"
+      ]
+    },
+    {
+      "id": "w17_mgo_yoru_wo_matsuyo",
+      "order": 17,
+      "title": "夜を待つよ",
+      "title_reading_or_en": "Yoru wo Matsu yo (Waiting for the Night)",
+      "year": 2023,
+      "era": "2022-2023_specter_and_mgo",
+      "first_public_date": "2023-09-08",
+      "release_dates_detail": {
+        "digital_single": "2023-09-08",
+        "album": "2023-12-13 (Starpeggio M8)"
+      },
+      "project_or_album": "Midnight Grand Orchestra / Starpeggio",
+      "artist_credit": "Midnight Grand Orchestra",
+      "credits": {
+        "lyrics": [
+          "TAKU INOUE",
+          "星街すいせい"
+        ],
+        "composition": [
+          "TAKU INOUE"
+        ],
+        "arrangement": [
+          "TAKU INOUE"
+        ],
+        "notable_credits": "uta-net与官方YouTube明确署名为TAKU INOUE・星街すいせい共作词"
+      },
+      "authorship_tier": "Tier 2",
+      "authorship_subtier": "Tier 2b (Co-Lyrics with TAKU INOUE)",
+      "curatorial_control_level": "high_co_lyricist_unit",
+      "taku_inoue_dyad": true,
+      "evidence_grade_credits": "S",
+      "evidence_grade_interpretation": "B",
+      "verified_short_anchors": [
+        "短句核验：『君ははっきりきっぱり歌ってる / 明けない夜はそんなものはないよと』『ぼくはやっぱりさっぱりわかんない / ただひたすらに夜を待つよ』",
+        "Starpeggio访谈明确提及‘相对于前作王道英雄的反英雄(ダークヒーロー)感与对不合理现实的怒火’"
+      ],
+      "thematic_summary_zh": "H3共振谱系与反H1的关键铁证！早在2023年9月，星街与TAKU INOUE已在共作词中直接反讽‘没有不会天亮的黑夜’这一典型日式‘漂亮话(綺麗事)’，转而执拗守候黑夜。",
+      "theme_scores": {
+        "desire_to_be_seen": 2,
+        "anger_and_rebellion": 4,
+        "self_proof": 2,
+        "pursuit_of_perfection": 1,
+        "loneliness": 4,
+        "idealism": 2,
+        "compromise": 3,
+        "dissatisfaction_with_world": 5,
+        "encouragement_to_others": 1,
+        "self_acceptance": 2,
+        "conviction_in_future": 2,
+        "reason_to_keep_singing": 3
+      },
+      "primary_sources": [
+        "uta-net.com",
+        "Official YouTube",
+        "kai-you.net / lisani.jp Starpeggio interviews"
+      ]
+    },
+    {
+      "id": "w18_mgo_midnight_mission",
+      "order": 18,
+      "title": "Midnight Mission",
+      "title_reading_or_en": "Midnight Mission",
+      "year": 2023,
+      "era": "2022-2023_specter_and_mgo",
+      "first_public_date": "2023-10-25",
+      "release_dates_detail": {
+        "digital_single": "2023-10-25",
+        "album": "2023-12-13 (Starpeggio M3)"
+      },
+      "project_or_album": "Midnight Grand Orchestra / Starpeggio",
+      "artist_credit": "Midnight Grand Orchestra",
+      "credits": {
+        "lyrics": [
+          "TAKU INOUE"
+        ],
+        "composition": [
+          "TAKU INOUE"
+        ],
+        "arrangement": [
+          "TAKU INOUE"
+        ],
+        "notable_credits": "TAKU INOUE独立词曲编，谍战/潜入行动题材"
+      },
+      "authorship_tier": "Tier 3",
+      "authorship_subtier": "Tier 3-Mid",
+      "curatorial_control_level": "medium_unit_vocalist",
+      "taku_inoue_dyad": true,
+      "evidence_grade_credits": "S",
+      "evidence_grade_interpretation": "B",
+      "verified_short_anchors": [
+        "短句核验：『今宵の雑踏はまるでプログレみたいなビートで舞ってる』，融入‘オールイン/スナイパー’等谍战意象",
+        "展现TAKU INOUE全权主导的角色扮演/世界观剧场面向，提醒勿将MGO虚构叙事直接等同星街自传"
+      ],
+      "thematic_summary_zh": "TAKU INOUE独词构建的赛博谍战剧场：在不利局势中笑着孤注一掷，彰显星街嗓音对强悍反英雄角色的高度适配，同时清晰划定‘虚构角色演出’与‘个人思想自白’的方法论边界。",
+      "theme_scores": {
+        "desire_to_be_seen": 1,
+        "anger_and_rebellion": 4,
+        "self_proof": 4,
+        "pursuit_of_perfection": 3,
+        "loneliness": 1,
+        "idealism": 2,
+        "compromise": 1,
+        "dissatisfaction_with_world": 3,
+        "encouragement_to_others": 1,
+        "self_acceptance": 2,
+        "conviction_in_future": 4,
+        "reason_to_keep_singing": 1
+      },
+      "primary_sources": [
+        "Official YouTube",
+        "kkbox / utaten.com",
+        "Starpeggio official credits"
+      ]
+    },
+    {
+      "id": "w19_xion",
+      "order": 19,
+      "title": "ザイオン",
+      "title_reading_or_en": "XION",
+      "year": 2023,
+      "era": "2022-2023_specter_and_mgo",
+      "first_public_date": "2023-11-05",
+      "release_dates_detail": {
+        "mv_youtube": "2023-11-05",
+        "digital_single": "2023-11-07",
+        "album": "2025-01-22 (新星目録 M9)"
+      },
+      "project_or_album": "Aster Tatariqus Tie-in / 新星目録 (M9)",
+      "artist_credit": "星街すいせい",
+      "credits": {
+        "lyrics": [
+          "星街すいせい"
+        ],
+        "composition": [
+          "下村陽子"
+        ],
+        "arrangement": [
+          "堀江晶太"
+        ],
+        "notable_credits": "星街单独作词！2025武道馆持贞德式旗帜献唱"
+      },
+      "authorship_tier": "Tier 2",
+      "authorship_subtier": "Tier 2a (Solo Lyrics)",
+      "curatorial_control_level": "high_solo_lyricist_with_game_tiein",
+      "taku_inoue_dyad": false,
+      "evidence_grade_credits": "S",
+      "evidence_grade_interpretation": "B",
+      "verified_short_anchors": [
+        "短句核验：『転ばないように生きて ひた隠しにした弱さ』『振り翳す正義の数だけ心があることを知らずに』『強くあろうと演じてきた日々』",
+        "早于《綺麗事》14个月，星街已亲笔质问‘扮演坚强、掩藏弱点、高举正义’的代价"
+      ],
+      "thematic_summary_zh": "最具杀伤力的自词反例之一！虽为游戏联动，但星街亲自填词直击‘为了不跌倒而死藏弱点’与‘挥舞正义却忽视人心复杂’的道德反思——《綺麗事》对完美主义与单向说教的解构其实在2023年11月已悄然成型。",
+      "theme_scores": {
+        "desire_to_be_seen": 2,
+        "anger_and_rebellion": 3,
+        "self_proof": 4,
+        "pursuit_of_perfection": 5,
+        "loneliness": 4,
+        "idealism": 4,
+        "compromise": 4,
+        "dissatisfaction_with_world": 3,
+        "encouragement_to_others": 2,
+        "self_acceptance": 3,
+        "conviction_in_future": 3,
+        "reason_to_keep_singing": 3
+      },
+      "primary_sources": [
+        "hololivepro.com 新星目録 tracklist",
+        "uta-net.com",
+        "j-lyric.net",
+        "prtimes_budokan.txt"
+      ]
+    },
+    {
+      "id": "w20_bibbidiba",
+      "order": 20,
+      "title": "ビビデバ",
+      "title_reading_or_en": "BIBBIDIBA",
+      "year": 2024,
+      "era": "2024-2025_shinsei_and_budokan",
+      "first_public_date": "2024-03-22",
+      "release_dates_detail": {
+        "mv_youtube": "2024-03-22",
+        "digital_single": "2024-03-23",
+        "cd_single": "2024-08-07",
+        "album": "2025-01-22 (新星目録 M2)"
+      },
+      "project_or_album": "新星目録 (M2)",
+      "artist_credit": "星街すいせい",
+      "credits": {
+        "lyrics": [
+          "ツミキ"
+        ],
+        "composition": [
+          "ツミキ"
+        ],
+        "arrangement": [
+          "ツミキ"
+        ],
+        "notable_credits": "流媒体与YouTube破亿现象级出圈代表作；实拍+动画融合打破二三次元壁垒"
+      },
+      "authorship_tier": "Tier 3",
+      "authorship_subtier": "Tier 3-Mid",
+      "curatorial_control_level": "medium_high_persona_resonance",
+      "taku_inoue_dyad": false,
+      "evidence_grade_credits": "S",
+      "evidence_grade_interpretation": "B",
+      "verified_short_anchors": [
+        "承接《Stellar Stellar》‘不等待拯救的灰姑娘’意象，转为轻快戏谑、由自己施放魔法的流行狂欢",
+        "billboard_4717.txt：星街指出3rd专辑‘革命’概念正是从《ビビデバ》前后开始凝聚成型"
+      ],
+      "thematic_summary_zh": "破亿级流行狂欢与自立宣言：将灰姑娘童话改造为都市实景穿行的自信派对，代表2024—2025年星街对外最广为人知的‘轻盈强势流行声道’。",
+      "theme_scores": {
+        "desire_to_be_seen": 4,
+        "anger_and_rebellion": 3,
+        "self_proof": 5,
+        "pursuit_of_perfection": 3,
+        "loneliness": 1,
+        "idealism": 4,
+        "compromise": 1,
+        "dissatisfaction_with_world": 2,
+        "encouragement_to_others": 4,
+        "self_acceptance": 4,
+        "conviction_in_future": 5,
+        "reason_to_keep_singing": 3
+      },
+      "primary_sources": [
+        "hololivepro.com 新星目録 tracklist",
+        "billboard_4717.txt",
+        "parco_51078.txt",
+        "prtimes_budokan.txt"
+      ]
+    },
+    {
+      "id": "w21_moonlight",
+      "order": 21,
+      "title": "ムーンライト",
+      "title_reading_or_en": "Moonlight",
+      "year": 2024,
+      "era": "2024-2025_shinsei_and_budokan",
+      "first_public_date": "2024-09-30",
+      "release_dates_detail": {
+        "mv_youtube": "2024-09-30",
+        "digital_single": "2024-10-01",
+        "album": "2025-01-22 (新星目録 M6)"
+      },
+      "project_or_album": "新星目録 (M6)",
+      "artist_credit": "星街すいせい",
+      "credits": {
+        "lyrics": [
+          "なとり"
+        ],
+        "composition": [
+          "なとり"
+        ],
+        "arrangement": [
+          "なとり"
+        ],
+        "notable_credits": "なとり首次提供曲（2026年10月再度合作《ゾンビゾンビゾンビ》）"
+      },
+      "authorship_tier": "Tier 3",
+      "authorship_subtier": "Tier 3-Mid",
+      "curatorial_control_level": "medium_commission",
+      "taku_inoue_dyad": false,
+      "evidence_grade_credits": "S",
+      "evidence_grade_interpretation": "B",
+      "verified_short_anchors": [
+        "短句核验：『一等星になって街をハイジャックしようぜ』『月で待ち合わせ』",
+        "prtimes_budokan.txt记录武道馆坐于长椅轻柔演绎，呈现都市夜晚的松弛与亲密共犯感"
+      ],
+      "thematic_summary_zh": "高压冲刺中的松弛夜色声道：なとり以慵懒都市R&B/流行质感冲淡‘革命/呐喊’的紧绷感，在《ビビデバ》与《AWAKE》之间打开柔和亲密的夜间呼吸空间。",
+      "theme_scores": {
+        "desire_to_be_seen": 2,
+        "anger_and_rebellion": 1,
+        "self_proof": 2,
+        "pursuit_of_perfection": 1,
+        "loneliness": 3,
+        "idealism": 3,
+        "compromise": 1,
+        "dissatisfaction_with_world": 1,
+        "encouragement_to_others": 3,
+        "self_acceptance": 3,
+        "conviction_in_future": 3,
+        "reason_to_keep_singing": 2
+      },
+      "primary_sources": [
+        "hololivepro.com 新星目録 tracklist",
+        "uta-net.com",
+        "prtimes_budokan.txt"
+      ]
+    },
+    {
+      "id": "w22_awake",
+      "order": 22,
+      "title": "AWAKE",
+      "title_reading_or_en": "AWAKE (纠偏：官方曲名非 AWAKENING)",
+      "year": 2024,
+      "era": "2024-2025_shinsei_and_budokan",
+      "first_public_date": "2024-11-14",
+      "release_dates_detail": {
+        "mv_youtube": "2024-11-14 (埼玉超级竞技场巡演首日同步公开)",
+        "digital_single": "2024-11-15 (11-14 24:00)",
+        "album": "2025-01-22 (新星目録 M3)"
+      },
+      "project_or_album": "新星目録 (M3 / Conceptual Core)",
+      "artist_credit": "星街すいせい",
+      "credits": {
+        "lyrics": [
+          "草野華余子"
+        ],
+        "composition": [
+          "Giga",
+          "TeddyLoid"
+        ],
+        "arrangement": [
+          "Giga",
+          "TeddyLoid"
+        ],
+        "notable_credits": "双重事实纠偏：①官方曲名为 AWAKE 而非 AWAKENING；②作词者为草野華余子，非Giga & TeddyLoid！"
+      },
+      "authorship_tier": "Tier 3",
+      "authorship_subtier": "Tier 3-High",
+      "curatorial_control_level": "high_explicit_director_brief",
+      "taku_inoue_dyad": false,
+      "evidence_grade_credits": "S",
+      "evidence_grade_interpretation": "B",
+      "verified_short_anchors": [
+        "短句核验：『革命の狼煙は…変化を恐れない覚悟さ』『定型文のstoryteller micは渡しちゃ駄目』『モニター越しの輝きじゃつまんない』(billboard_4717.txt & prtimes_budokan.txt)",
+        "billboard_4717.txt：星街明确向制作方下单‘强调强大女性的攻击性曲目’，并点名最爱‘绝不把麦克风交给套话讲述者’一句"
+      ],
+      "thematic_summary_zh": "《新星目録》‘革命’核弹与强策展作者性的教科书级样本：外部词曲却高度贯彻星街‘强悍女性/拒绝定型文/冲破显示器界限’的明确指令，与仅两月后同专辑的《綺麗事》形成鲜明双声道对照。",
+      "theme_scores": {
+        "desire_to_be_seen": 5,
+        "anger_and_rebellion": 5,
+        "self_proof": 5,
+        "pursuit_of_perfection": 3,
+        "loneliness": 1,
+        "idealism": 5,
+        "compromise": 3,
+        "dissatisfaction_with_world": 4,
+        "encouragement_to_others": 3,
+        "self_acceptance": 3,
+        "conviction_in_future": 5,
+        "reason_to_keep_singing": 4
+      },
+      "primary_sources": [
+        "hololivepro.com 新星目録 tracklist",
+        "billboard_4717.txt",
+        "prtimes_budokan.txt"
+      ]
+    },
+    {
+      "id": "w23_venus_bug",
+      "order": 23,
+      "title": "ビーナスバグ",
+      "title_reading_or_en": "Venus Bug",
+      "year": 2025,
+      "era": "2024-2025_shinsei_and_budokan",
+      "first_public_date": "2025-01-22",
+      "release_dates_detail": {
+        "album": "2025-01-22 (新星目録 M4)",
+        "mv_youtube": "2025-01-22 (全篇实拍MV)"
+      },
+      "project_or_album": "新星目録 (M4)",
+      "artist_credit": "星街すいせい",
+      "credits": {
+        "lyrics": [
+          "川谷絵音"
+        ],
+        "composition": [
+          "川谷絵音"
+        ],
+        "arrangement": [
+          "川谷絵音"
+        ],
+        "notable_credits": "billboard_4717.txt证实歌词几乎完全交由川谷絵音自由诠释(‘わりとお任せ’)，但全篇实拍MV系星街主动要求"
+      },
+      "authorship_tier": "Tier 3",
+      "authorship_subtier": "Tier 3-Low",
+      "curatorial_control_level": "low_lyrics_delegated_high_mv_concept",
+      "taku_inoue_dyad": false,
+      "evidence_grade_credits": "S",
+      "evidence_grade_interpretation": "B",
+      "verified_short_anchors": [
+        "短句核验：『渋谷5時』『私、今誰かになれそうな気がしたの』(billboard_4717.txt)",
+        "billboard_4717.txt：星街坦言2023年12月开会后几乎放手让川谷按自己方式解读星街，并希望从‘星’转向‘街(都市)’意象"
+      ],
+      "thematic_summary_zh": "区分‘作者自传’与‘外部创作者折射’的关键方法论对照样本：川谷絵音以都市黎明涩谷与‘维纳斯的Bug’旁观解构星街符号，而星街通过要求全篇实拍MV将其纳入‘渗透三次元’战略。",
+      "theme_scores": {
+        "desire_to_be_seen": 3,
+        "anger_and_rebellion": 3,
+        "self_proof": 4,
+        "pursuit_of_perfection": 2,
+        "loneliness": 2,
+        "idealism": 3,
+        "compromise": 2,
+        "dissatisfaction_with_world": 3,
+        "encouragement_to_others": 1,
+        "self_acceptance": 3,
+        "conviction_in_future": 3,
+        "reason_to_keep_singing": 2
+      },
+      "primary_sources": [
+        "hololivepro.com 新星目録 tracklist",
+        "billboard_4717.txt",
+        "prtimes_budokan.txt"
+      ]
+    },
+    {
+      "id": "w24_kireigoto",
+      "order": 24,
+      "title": "綺麗事",
+      "title_reading_or_en": "Kireigoto (Pretty Words / Platitudes)",
+      "year": 2025,
+      "era": "2024-2025_shinsei_and_budokan",
+      "first_public_date": "2024-12-28",
+      "release_dates_detail": {
+        "live_premiere": "2024-12-28 (福岡サンパレス Spectra of Nova 千秋楽)",
+        "album": "2025-01-22 (新星目録 M11 — 正式音源发行)",
+        "mv_youtube": "2025-05-19 (CloverWorks 动画MV，导演加藤誠，手写字: 星街すいせい)"
+      },
+      "project_or_album": "新星目録 (M11 Closing Track)",
+      "artist_credit": "星街すいせい",
+      "credits": {
+        "lyrics": [
+          "星街すいせい"
+        ],
+        "composition": [
+          "星街すいせい"
+        ],
+        "arrangement": [
+          "TAKU INOUE"
+        ],
+        "notable_credits": "2018—2026全曲库唯一星街词曲全包作品！编曲/吉他/贝斯: TAKU INOUE，吉他独奏: 後藤貴徳(同3時12分)，钢琴: 永山ひろなお(同MGO)"
+      },
+      "authorship_tier": "Tier 1",
+      "authorship_subtier": "Tier 1 (Full Lyrics + Composition Sovereignty — UNIQUE)",
+      "curatorial_control_level": "maximum_solo_songwriter_with_taku_inoue_catchball",
+      "taku_inoue_dyad": true,
+      "evidence_grade_credits": "S",
+      "evidence_grade_interpretation": "B",
+      "verified_short_anchors": [
+        "短句核验(utanet_366918_verified.txt)：『綺麗事を吐くその口が嫌いだから歌を歌うんだ』『潔癖な思考に縛られたままで』『もっと完璧な言葉を紡ぎたくて』『不完全な朝』『それでも歌おう 不完全だから』",
+        "billboard_4717.txt：源自上京后听闻年长友人以‘不再年轻会累’为由放弃玩乐的失落，继而反身厌恶自己直播里常说的‘别放弃’同样是漂亮话；以鼻歌哼出副歌首句交由TAKU INOUE来回打磨完成，自评‘只有30分’",
+        "parco_51078.txt：确认与TAKU INOUE‘二人三脚’作曲，并在完成时依然充满不安与自我怀疑"
+      ],
+      "thematic_summary_zh": "星街唯一词曲全包之作，也是全谱系反身性最高峰：并非宏大哲学预设，而是从日常‘放弃论调’与自我‘别放弃说教’的双重反感中逼出的剥皮自白——在‘洁癖思维/完美言辞渴求’与‘不完全的早晨’的跌落间，首次将‘正因不完全才继续歌唱’确立为新的发声理由。",
+      "theme_scores": {
+        "desire_to_be_seen": 3,
+        "anger_and_rebellion": 4,
+        "self_proof": 3,
+        "pursuit_of_perfection": 5,
+        "loneliness": 4,
+        "idealism": 4,
+        "compromise": 5,
+        "dissatisfaction_with_world": 5,
+        "encouragement_to_others": 3,
+        "self_acceptance": 4,
+        "conviction_in_future": 3,
+        "reason_to_keep_singing": 5
+      },
+      "primary_sources": [
+        "topic_1dNw1KeKJxU_meta.json",
+        "mv_VPhLXeU25KA_meta.json",
+        "local_media/utanet_366918_verified.txt",
+        "billboard_4717.txt",
+        "parco_51078.txt",
+        "pashplus_382898.txt",
+        "prtimes_budokan.txt"
+      ]
+    },
+    {
+      "id": "w25_orbital_period",
+      "order": 25,
+      "title": "Orbital Period",
+      "title_reading_or_en": "Orbital Period",
+      "year": 2025,
+      "era": "2024-2025_shinsei_and_budokan",
+      "first_public_date": "2025-02-01",
+      "release_dates_detail": {
+        "live_premiere": "2025-02-01 (日本武道馆 Live 'SuperNova' 惊喜首唱)",
+        "mv_youtube": "2025-02-02",
+        "digital_single": "2025-02-03"
+      },
+      "project_or_album": "Budokan SuperNova Commemorative Single",
+      "artist_credit": "星街すいせい",
+      "credits": {
+        "lyrics": [
+          "古川本舗"
+        ],
+        "composition": [
+          "古川本舗"
+        ],
+        "arrangement": [
+          "古川本舗",
+          "和音正人"
+        ],
+        "notable_credits": "武道馆首唱落泪；MC坦言曾因声带问题不再享受音乐、一度想隐退，却因怕支持者难过而坚持歌唱"
+      },
+      "authorship_tier": "Tier 3",
+      "authorship_subtier": "Tier 3-High",
+      "curatorial_control_level": "high_biographical_milestone_commission",
+      "taku_inoue_dyad": false,
+      "evidence_grade_credits": "S",
+      "evidence_grade_interpretation": "B",
+      "verified_short_anchors": [
+        "短句核验(prtimes_budokan.txt / j-lyric.net)：『ねぇ、本当は今もまだ、震えているんだよ』『どうか声よ枯れないで』『嗚呼、僕は、この景色を只、信じて良かった』",
+        "与四个月后PARCO访谈(parco_51078.txt)‘活动是为了自己而非为了别人’形成极具张力的同步并置"
+      ],
+      "thematic_summary_zh": "《綺麗事》发售仅12天后登场的武道馆泪光抒情曲：剥去一切强势武装，赤裸呈现舞台后的颤抖、失声恐惧与对观众掌声的深切感恩，将武道馆定义为公转轨道上的‘通过点’，强力印证H4多声道并存。",
+      "theme_scores": {
+        "desire_to_be_seen": 3,
+        "anger_and_rebellion": 0,
+        "self_proof": 2,
+        "pursuit_of_perfection": 2,
+        "loneliness": 3,
+        "idealism": 4,
+        "compromise": 2,
+        "dissatisfaction_with_world": 0,
+        "encouragement_to_others": 4,
+        "self_acceptance": 5,
+        "conviction_in_future": 5,
+        "reason_to_keep_singing": 5
+      },
+      "primary_sources": [
+        "hololivepro.com",
+        "prtimes_budokan.txt",
+        "parco_51078.txt",
+        "j-lyric.net"
+      ]
+    },
+    {
+      "id": "w26_moudounattemoiiya",
+      "order": 26,
+      "title": "もうどうなってもいいや",
+      "title_reading_or_en": "Mou Dou Nattemo Ii ya",
+      "year": 2025,
+      "era": "2024-2025_shinsei_and_budokan",
+      "first_public_date": "2025-02-02",
+      "release_dates_detail": {
+        "digital_movie_edit": "2025-02-02 (Movie edition)",
+        "digital_full": "2025-04-10 (Full size)",
+        "cd_single": "2025-12-24 (通常盘) / 2026-03-25 (完全生产限定盘)"
+      },
+      "project_or_album": "Mobile Suit Gundam GQuuuuuuX Tie-in Single",
+      "artist_credit": "星街すいせい",
+      "credits": {
+        "lyrics": [
+          "辻村有記"
+        ],
+        "composition": [
+          "辻村有記",
+          "板井直樹"
+        ],
+        "arrangement": [
+          "板井直樹",
+          "辻村有記"
+        ],
+        "notable_credits": "高达《GQuuuuuuX》剧场先行版插曲 & TV版ED；典型商业动画委约对照样本"
+      },
+      "authorship_tier": "Tier 3",
+      "authorship_subtier": "Tier 3-Low",
+      "curatorial_control_level": "low_commercial_anime_tiein",
+      "taku_inoue_dyad": false,
+      "evidence_grade_credits": "S",
+      "evidence_grade_interpretation": "B",
+      "verified_short_anchors": [
+        "《机动战士高达 GQuuuuuuX》联动曲，与《綺麗事》MV宣传期(2025春)完全重叠",
+        "体现商业主流拓展线与个人自白线的平行运转"
+      ],
+      "thematic_summary_zh": "2025年春季与《綺麗事》MV同步运转的国民级动画联动曲：以破罐破摔般的疾走爽快感服务高达作品语境，为方法论提供‘商业配乐声道不可直接等同个人哲学演变’的清晰对照。",
+      "theme_scores": {
+        "desire_to_be_seen": 1,
+        "anger_and_rebellion": 3,
+        "self_proof": 2,
+        "pursuit_of_perfection": 0,
+        "loneliness": 2,
+        "idealism": 2,
+        "compromise": 2,
+        "dissatisfaction_with_world": 3,
+        "encouragement_to_others": 2,
+        "self_acceptance": 2,
+        "conviction_in_future": 3,
+        "reason_to_keep_singing": 1
+      },
+      "primary_sources": [
+        "hololivepro.com",
+        "gundam-official.com",
+        "prtimes_budokan.txt"
+      ]
+    },
+    {
+      "id": "w27_tsuki_ni_mukatte_ute",
+      "order": 27,
+      "title": "月に向かって撃て",
+      "title_reading_or_en": "Tsuki ni Mukatte Ute (Shoot for the Moon)",
+      "year": 2026,
+      "era": "2026_independent_and_major_debut",
+      "first_public_date": "2026-01-07",
+      "release_dates_detail": {
+        "digital_single": "2026-01-07",
+        "cd_single": "2026-01-28 (4th CD Single, hololive RECORDS; 收录 comet TAKU INOUE Remix)"
+      },
+      "project_or_album": "TV Anime '真夜中ハートチューン' OP / 4th CD Single",
+      "artist_credit": "星街すいせい",
+      "credits": {
+        "lyrics": [
+          "ナナホシ管弦楽団"
+        ],
+        "composition": [
+          "岩見陸"
+        ],
+        "arrangement": [
+          "ナナホシ管弦楽団"
+        ],
+        "notable_credits": "继《ソワレ》后再与ナナホシ管弦楽団/岩見陸合作；单曲C/W收录《comet -TAKU INOUE Remix-》"
+      },
+      "authorship_tier": "Tier 3",
+      "authorship_subtier": "Tier 3-Low",
+      "curatorial_control_level": "low_medium_anime_tiein_endorsement",
+      "taku_inoue_dyad": false,
+      "evidence_grade_credits": "S",
+      "evidence_grade_interpretation": "B",
+      "verified_short_anchors": [
+        "短句核验：『不可能も可能性だ』，意指Moonshot（向看似不可能的高远目标射箭）",
+        "星街官方评论：‘希望能为包括恋爱在内、正在向某件事发起挑战的人们推一把的歌曲’"
+      ],
+      "thematic_summary_zh": "《綺麗事》之后仅一年却重返直球热血应援轨道：以‘不可能也是可能性’高歌向月球射击的理想主义，直接反驳‘星街在《綺麗事》之后便永远告别直球理想主义’的线性误判。",
+      "theme_scores": {
+        "desire_to_be_seen": 2,
+        "anger_and_rebellion": 2,
+        "self_proof": 3,
+        "pursuit_of_perfection": 1,
+        "loneliness": 1,
+        "idealism": 5,
+        "compromise": 1,
+        "dissatisfaction_with_world": 1,
+        "encouragement_to_others": 5,
+        "self_acceptance": 2,
+        "conviction_in_future": 5,
+        "reason_to_keep_singing": 3
+      },
+      "primary_sources": [
+        "mayochu-anime.com",
+        "Official YouTube",
+        "wikipedia.org",
+        "billboard_4717.txt (discography sidebar)"
+      ]
+    },
+    {
+      "id": "w28_zombie_zombie_zombie",
+      "order": 28,
+      "title": "ゾンビゾンビゾンビ",
+      "title_reading_or_en": "Zombie Zombie Zombie",
+      "year": 2026,
+      "era": "2026_independent_and_major_debut",
+      "first_public_date": "2026-10-24",
+      "release_dates_detail": {
+        "digital_single": "2026-10-24"
+      },
+      "project_or_album": "Standalone Digital Single (Post-Studio STELLAR)",
+      "artist_credit": "星街すいせい",
+      "credits": {
+        "lyrics": [
+          "なとり"
+        ],
+        "composition": [
+          "なとり"
+        ],
+        "arrangement": [
+          "なとり"
+        ],
+        "notable_credits": "Guitar: TAKU INOUE（跨团队音乐生态持续串联）；Bass: 西月麗音"
+      },
+      "authorship_tier": "Tier 3",
+      "authorship_subtier": "Tier 3-Mid",
+      "curatorial_control_level": "medium_commission",
+      "taku_inoue_dyad": false,
+      "evidence_grade_credits": "S",
+      "evidence_grade_interpretation": "B",
+      "verified_short_anchors": [
+        "なとり官方寄语(barks.jp)：‘你拥有只属于你自己的选项，绝不要把那份珍贵的选择权拱手让给夺走它之物’",
+        "以‘僵尸’戏谑隐喻停止思考、顺从同调压力的现代日常，TAKU INOUE参与吉他演奏"
+      ],
+      "thematic_summary_zh": "主流出道前夜的荒诞流行讽刺：なとり以僵尸舞曲嘲弄盲从与放弃选择权的现代人，呼应《TEMPLATE》《綺麗事》的反同调母题，却以轻松戏谑的流行形态呈现。",
+      "theme_scores": {
+        "desire_to_be_seen": 2,
+        "anger_and_rebellion": 4,
+        "self_proof": 3,
+        "pursuit_of_perfection": 1,
+        "loneliness": 2,
+        "idealism": 2,
+        "compromise": 4,
+        "dissatisfaction_with_world": 5,
+        "encouragement_to_others": 3,
+        "self_acceptance": 2,
+        "conviction_in_future": 3,
+        "reason_to_keep_singing": 2
+      },
+      "primary_sources": [
+        "ototoy.jp",
+        "barks.jp",
+        "Official YouTube credits"
+      ]
+    },
+    {
+      "id": "w29_datte_boku_wa",
+      "order": 29,
+      "title": "だって僕は",
+      "title_reading_or_en": "Datte Boku wa (Because I Am...)",
+      "year": 2026,
+      "era": "2026_independent_and_major_debut",
+      "first_public_date": "2026-12-09",
+      "release_dates_detail": {
+        "digital_single": "2026-12-09",
+        "cd_single": "2026-12-09 (Sony Music Echoes 主流出道首单)",
+        "mv_youtube": "2026-12-09 21:00 (导演: 涌元トモタカ)"
+      },
+      "project_or_album": "Major Debut 1st Single (Sony Music Echoes / Studio STELLAR)",
+      "artist_credit": "星街すいせい",
+      "credits": {
+        "lyrics": [
+          "星街すいせい",
+          "TAKU INOUE"
+        ],
+        "composition": [
+          "TAKU INOUE"
+        ],
+        "arrangement": [
+          "TAKU INOUE"
+        ],
+        "notable_credits": "2026年3月设立个人事务所Studio STELLAR后的主流出道第一弹；官方定位《Stellar Stellar》回应曲，标题由星街本人命名"
+      },
+      "authorship_tier": "Tier 2",
+      "authorship_subtier": "Tier 2b (Co-Lyrics with TAKU INOUE)",
+      "curatorial_control_level": "high_co_lyricist_title_conceiver",
+      "taku_inoue_dyad": true,
+      "evidence_grade_credits": "S",
+      "evidence_grade_interpretation": "B",
+      "verified_short_anchors": [
+        "短句核验(uta-net.com / lyriha.com)：『始まりはそうだ こんな午後で』『滲んだ夕暮れ…もう少しで夜』『綺麗な言葉じゃ足りないこと』『月並みな正解よりも 僕だけの「らしい」答えを』",
+        "实证声画对位纠偏（Round 1 纠错记录）：歌词原文未字面出现‘白昼/真昼’，按『こんな午後で→滲んだ夕暮れ→もう少しで夜』由午后入夜；涌元トモタカ MV 视觉叙事则严格反向——00:05 暗色星桌→00:30 落日云海→00:31–00:36 凌晨3点卧室与星夜→00:54–02:39 满月银河列车→黎明破晓→03:20 白昼晴空与巨星朝阳同辉，形成‘歌词入夜 × 画面破晓入白昼’的声画逆向对位；歌词并以『綺麗な言葉じゃ足りないこと』字面呼应《綺麗事》！"
+      ],
+      "thematic_summary_zh": "《Stellar Stellar》的官方回应曲与TAKU INOUE双人谱系的新里程碑：以‘歌词由午后入夜（こんな午後で→滲んだ夕暮れ→もう少しで夜）× 涌元トモタカMV由深夜星桌与凌晨3点星夜、满月银河列车破晓抵临03:20白昼晴空与巨星朝阳同辉’的声画逆向对位收束昼夜长弧，显性吸纳《綺麗事》对‘漂亮话’的质疑（‘漂亮话是不够的’）与对‘陈词滥调的标准答案’的拒绝，转而在自我接纳与持续追寻中确认‘只属于我的答案’。",
+      "theme_scores": {
+        "desire_to_be_seen": 3,
+        "anger_and_rebellion": 2,
+        "self_proof": 4,
+        "pursuit_of_perfection": 2,
+        "loneliness": 3,
+        "idealism": 4,
+        "compromise": 3,
+        "dissatisfaction_with_world": 2,
+        "encouragement_to_others": 4,
+        "self_acceptance": 5,
+        "conviction_in_future": 5,
+        "reason_to_keep_singing": 5
+      },
+      "primary_sources": [
+        "hoshimachi-suisei-fc.jp",
+        "natalie.mu",
+        "uta-net.com",
+        "cdjournal.com",
+        "barks.jp",
+        "ototoy.jp",
+        "billboard_4717.txt (related discography)"
+      ]
+    }
+  ],
+  "computed_analytics": {
+    "note_zh": "以下统计均由脚本直接基于 works[] 中29首作品的C级12主题编码自动计算，确保报告正文与JSON完全一致。",
+    "by_era": {
+      "2018-2021_origin_and_breakthrough": {
+        "label_zh": "2018–2021 起点与突破期 (7首)",
+        "count": 7,
+        "work_ids": [
+          "w01_comet",
+          "w02_tenkyuu",
+          "w03_next_color_planet",
+          "w04_ghost",
+          "w05_kakero",
+          "w06_3ji12fun",
+          "w07_stellar_stellar"
+        ],
+        "mean_theme_scores": {
+          "desire_to_be_seen": 3.86,
+          "anger_and_rebellion": 1.43,
+          "self_proof": 3.14,
+          "pursuit_of_perfection": 1.86,
+          "loneliness": 3.0,
+          "idealism": 4.0,
+          "compromise": 1.29,
+          "dissatisfaction_with_world": 1.86,
+          "encouragement_to_others": 3.14,
+          "self_acceptance": 2.29,
+          "conviction_in_future": 3.57,
+          "reason_to_keep_singing": 3.71
+        },
+        "pstdev_theme_scores": {
+          "desire_to_be_seen": 0.99,
+          "anger_and_rebellion": 1.59,
+          "self_proof": 1.25,
+          "pursuit_of_perfection": 0.99,
+          "loneliness": 1.41,
+          "idealism": 1.07,
+          "compromise": 1.03,
+          "dissatisfaction_with_world": 1.64,
+          "encouragement_to_others": 1.25,
+          "self_acceptance": 1.03,
+          "conviction_in_future": 1.4,
+          "reason_to_keep_singing": 0.88
+        }
+      },
+      "2022-2023_specter_and_mgo": {
+        "label_zh": "2022–2023 Specter愤怒与MGO并行期 (12首)",
+        "count": 12,
+        "work_ids": [
+          "w08_template",
+          "w09_mgo_sos",
+          "w10_mgo_highway",
+          "w11_mgo_allegro",
+          "w12_shakunetsu",
+          "w13_soiree",
+          "w14_michizure",
+          "w15_debutante_ball",
+          "w16_senkusha",
+          "w17_mgo_yoru_wo_matsuyo",
+          "w18_mgo_midnight_mission",
+          "w19_xion"
+        ],
+        "mean_theme_scores": {
+          "desire_to_be_seen": 2.58,
+          "anger_and_rebellion": 3.17,
+          "self_proof": 3.5,
+          "pursuit_of_perfection": 2.5,
+          "loneliness": 2.83,
+          "idealism": 3.17,
+          "compromise": 2.17,
+          "dissatisfaction_with_world": 3.0,
+          "encouragement_to_others": 2.5,
+          "self_acceptance": 2.33,
+          "conviction_in_future": 3.33,
+          "reason_to_keep_singing": 3.17
+        },
+        "pstdev_theme_scores": {
+          "desire_to_be_seen": 0.76,
+          "anger_and_rebellion": 1.34,
+          "self_proof": 1.12,
+          "pursuit_of_perfection": 1.19,
+          "loneliness": 1.46,
+          "idealism": 1.07,
+          "compromise": 1.34,
+          "dissatisfaction_with_world": 1.29,
+          "encouragement_to_others": 1.38,
+          "self_acceptance": 0.47,
+          "conviction_in_future": 1.11,
+          "reason_to_keep_singing": 1.07
+        }
+      },
+      "2024-2025_shinsei_and_budokan": {
+        "label_zh": "2024–2025 新星目録与武道馆期 (7首)",
+        "count": 7,
+        "work_ids": [
+          "w20_bibbidiba",
+          "w21_moonlight",
+          "w22_awake",
+          "w23_venus_bug",
+          "w24_kireigoto",
+          "w25_orbital_period",
+          "w26_moudounattemoiiya"
+        ],
+        "mean_theme_scores": {
+          "desire_to_be_seen": 3.0,
+          "anger_and_rebellion": 2.71,
+          "self_proof": 3.29,
+          "pursuit_of_perfection": 2.29,
+          "loneliness": 2.29,
+          "idealism": 3.57,
+          "compromise": 2.29,
+          "dissatisfaction_with_world": 2.57,
+          "encouragement_to_others": 2.86,
+          "self_acceptance": 3.43,
+          "conviction_in_future": 3.86,
+          "reason_to_keep_singing": 3.14
+        },
+        "pstdev_theme_scores": {
+          "desire_to_be_seen": 1.2,
+          "anger_and_rebellion": 1.58,
+          "self_proof": 1.28,
+          "pursuit_of_perfection": 1.48,
+          "loneliness": 1.03,
+          "idealism": 0.9,
+          "compromise": 1.28,
+          "dissatisfaction_with_world": 1.59,
+          "encouragement_to_others": 0.99,
+          "self_acceptance": 0.9,
+          "conviction_in_future": 0.99,
+          "reason_to_keep_singing": 1.46
+        }
+      },
+      "2026_independent_and_major_debut": {
+        "label_zh": "2026 独立事务所与主流出道期 (3首)",
+        "count": 3,
+        "work_ids": [
+          "w27_tsuki_ni_mukatte_ute",
+          "w28_zombie_zombie_zombie",
+          "w29_datte_boku_wa"
+        ],
+        "mean_theme_scores": {
+          "desire_to_be_seen": 2.33,
+          "anger_and_rebellion": 2.67,
+          "self_proof": 3.33,
+          "pursuit_of_perfection": 1.33,
+          "loneliness": 2.0,
+          "idealism": 3.67,
+          "compromise": 2.67,
+          "dissatisfaction_with_world": 2.67,
+          "encouragement_to_others": 4.0,
+          "self_acceptance": 3.0,
+          "conviction_in_future": 4.33,
+          "reason_to_keep_singing": 3.33
+        },
+        "pstdev_theme_scores": {
+          "desire_to_be_seen": 0.47,
+          "anger_and_rebellion": 0.94,
+          "self_proof": 0.47,
+          "pursuit_of_perfection": 0.47,
+          "loneliness": 0.82,
+          "idealism": 1.25,
+          "compromise": 1.25,
+          "dissatisfaction_with_world": 1.7,
+          "encouragement_to_others": 0.82,
+          "self_acceptance": 1.41,
+          "conviction_in_future": 0.94,
+          "reason_to_keep_singing": 1.25
+        }
+      }
+    },
+    "by_authorship_tier": {
+      "Tier 1": {
+        "count": 1,
+        "work_ids": [
+          "w24_kireigoto"
+        ],
+        "titles": [
+          "綺麗事"
+        ],
+        "mean_theme_scores": {
+          "desire_to_be_seen": 3.0,
+          "anger_and_rebellion": 4.0,
+          "self_proof": 3.0,
+          "pursuit_of_perfection": 5.0,
+          "loneliness": 4.0,
+          "idealism": 4.0,
+          "compromise": 5.0,
+          "dissatisfaction_with_world": 5.0,
+          "encouragement_to_others": 3.0,
+          "self_acceptance": 4.0,
+          "conviction_in_future": 3.0,
+          "reason_to_keep_singing": 5.0
+        }
+      },
+      "Tier 2a (Solo Lyrics)": {
+        "count": 5,
+        "work_ids": [
+          "w03_next_color_planet",
+          "w04_ghost",
+          "w07_stellar_stellar",
+          "w15_debutante_ball",
+          "w19_xion"
+        ],
+        "titles": [
+          "NEXT COLOR PLANET",
+          "GHOST",
+          "Stellar Stellar",
+          "デビュタントボール",
+          "ザイオン"
+        ],
+        "mean_theme_scores": {
+          "desire_to_be_seen": 3.8,
+          "anger_and_rebellion": 2.2,
+          "self_proof": 3.6,
+          "pursuit_of_perfection": 3.2,
+          "loneliness": 3.6,
+          "idealism": 3.8,
+          "compromise": 2.2,
+          "dissatisfaction_with_world": 2.6,
+          "encouragement_to_others": 2.6,
+          "self_acceptance": 2.6,
+          "conviction_in_future": 3.4,
+          "reason_to_keep_singing": 3.8
+        }
+      },
+      "Tier 2b (Co-Lyrics)": {
+        "count": 4,
+        "work_ids": [
+          "w09_mgo_sos",
+          "w11_mgo_allegro",
+          "w17_mgo_yoru_wo_matsuyo",
+          "w29_datte_boku_wa"
+        ],
+        "titles": [
+          "SOS",
+          "Allegro",
+          "夜を待つよ",
+          "だって僕は"
+        ],
+        "mean_theme_scores": {
+          "desire_to_be_seen": 2.75,
+          "anger_and_rebellion": 2.75,
+          "self_proof": 3.5,
+          "pursuit_of_perfection": 2.25,
+          "loneliness": 2.5,
+          "idealism": 3.5,
+          "compromise": 1.5,
+          "dissatisfaction_with_world": 2.5,
+          "encouragement_to_others": 3.0,
+          "self_acceptance": 2.75,
+          "conviction_in_future": 4.0,
+          "reason_to_keep_singing": 4.0
+        }
+      },
+      "Tier 1 + Tier 2a (Pure Suisei Lyrics)": {
+        "count": 6,
+        "work_ids": [
+          "w03_next_color_planet",
+          "w04_ghost",
+          "w07_stellar_stellar",
+          "w15_debutante_ball",
+          "w19_xion",
+          "w24_kireigoto"
+        ],
+        "titles": [
+          "NEXT COLOR PLANET",
+          "GHOST",
+          "Stellar Stellar",
+          "デビュタントボール",
+          "ザイオン",
+          "綺麗事"
+        ],
+        "mean_theme_scores": {
+          "desire_to_be_seen": 3.67,
+          "anger_and_rebellion": 2.5,
+          "self_proof": 3.5,
+          "pursuit_of_perfection": 3.5,
+          "loneliness": 3.67,
+          "idealism": 3.83,
+          "compromise": 2.67,
+          "dissatisfaction_with_world": 3.0,
+          "encouragement_to_others": 2.67,
+          "self_acceptance": 2.83,
+          "conviction_in_future": 3.33,
+          "reason_to_keep_singing": 4.0
+        }
+      },
+      "Tier 3-High (Strong Curatorial Brief)": {
+        "count": 4,
+        "work_ids": [
+          "w14_michizure",
+          "w16_senkusha",
+          "w22_awake",
+          "w25_orbital_period"
+        ],
+        "titles": [
+          "みちづれ",
+          "先駆者",
+          "AWAKE",
+          "Orbital Period"
+        ],
+        "mean_theme_scores": {
+          "desire_to_be_seen": 3.5,
+          "anger_and_rebellion": 3.25,
+          "self_proof": 4.0,
+          "pursuit_of_perfection": 2.25,
+          "loneliness": 2.75,
+          "idealism": 4.25,
+          "compromise": 2.5,
+          "dissatisfaction_with_world": 2.5,
+          "encouragement_to_others": 3.75,
+          "self_acceptance": 3.5,
+          "conviction_in_future": 4.5,
+          "reason_to_keep_singing": 4.5
+        }
+      },
+      "Tier 3-Mid (Standard Commission)": {
+        "count": 12,
+        "work_ids": [
+          "w01_comet",
+          "w02_tenkyuu",
+          "w05_kakero",
+          "w06_3ji12fun",
+          "w08_template",
+          "w10_mgo_highway",
+          "w12_shakunetsu",
+          "w13_soiree",
+          "w18_mgo_midnight_mission",
+          "w20_bibbidiba",
+          "w21_moonlight",
+          "w28_zombie_zombie_zombie"
+        ],
+        "titles": [
+          "comet",
+          "天球、彗星は夜を跨いで",
+          "駆けろ",
+          "3時12分",
+          "TEMPLATE",
+          "Highway",
+          "灼熱にて純情(wii-wii-woo)",
+          "ソワレ",
+          "Midnight Mission",
+          "ビビデバ",
+          "ムーンライト",
+          "ゾンビゾンビゾンビ"
+        ],
+        "mean_theme_scores": {
+          "desire_to_be_seen": 2.75,
+          "anger_and_rebellion": 2.33,
+          "self_proof": 3.08,
+          "pursuit_of_perfection": 1.75,
+          "loneliness": 2.42,
+          "idealism": 3.17,
+          "compromise": 1.83,
+          "dissatisfaction_with_world": 2.5,
+          "encouragement_to_others": 2.75,
+          "self_acceptance": 2.33,
+          "conviction_in_future": 3.33,
+          "reason_to_keep_singing": 2.67
+        }
+      },
+      "Tier 3-Low (Delegated / Tie-in)": {
+        "count": 3,
+        "work_ids": [
+          "w23_venus_bug",
+          "w26_moudounattemoiiya",
+          "w27_tsuki_ni_mukatte_ute"
+        ],
+        "titles": [
+          "ビーナスバグ",
+          "もうどうなってもいいや",
+          "月に向かって撃て"
+        ],
+        "mean_theme_scores": {
+          "desire_to_be_seen": 2.0,
+          "anger_and_rebellion": 2.67,
+          "self_proof": 3.0,
+          "pursuit_of_perfection": 1.0,
+          "loneliness": 1.67,
+          "idealism": 3.33,
+          "compromise": 1.67,
+          "dissatisfaction_with_world": 2.33,
+          "encouragement_to_others": 2.67,
+          "self_acceptance": 2.33,
+          "conviction_in_future": 3.67,
+          "reason_to_keep_singing": 2.0
+        }
+      },
+      "Tier 3 All (External Lyrics)": {
+        "count": 19,
+        "work_ids": [
+          "w01_comet",
+          "w02_tenkyuu",
+          "w05_kakero",
+          "w06_3ji12fun",
+          "w08_template",
+          "w10_mgo_highway",
+          "w12_shakunetsu",
+          "w13_soiree",
+          "w14_michizure",
+          "w16_senkusha",
+          "w18_mgo_midnight_mission",
+          "w20_bibbidiba",
+          "w21_moonlight",
+          "w22_awake",
+          "w23_venus_bug",
+          "w25_orbital_period",
+          "w26_moudounattemoiiya",
+          "w27_tsuki_ni_mukatte_ute",
+          "w28_zombie_zombie_zombie"
+        ],
+        "titles": [
+          "comet",
+          "天球、彗星は夜を跨いで",
+          "駆けろ",
+          "3時12分",
+          "TEMPLATE",
+          "Highway",
+          "灼熱にて純情(wii-wii-woo)",
+          "ソワレ",
+          "みちづれ",
+          "先駆者",
+          "Midnight Mission",
+          "ビビデバ",
+          "ムーンライト",
+          "AWAKE",
+          "ビーナスバグ",
+          "Orbital Period",
+          "もうどうなってもいいや",
+          "月に向かって撃て",
+          "ゾンビゾンビゾンビ"
+        ],
+        "mean_theme_scores": {
+          "desire_to_be_seen": 2.79,
+          "anger_and_rebellion": 2.58,
+          "self_proof": 3.26,
+          "pursuit_of_perfection": 1.74,
+          "loneliness": 2.37,
+          "idealism": 3.42,
+          "compromise": 1.95,
+          "dissatisfaction_with_world": 2.47,
+          "encouragement_to_others": 2.95,
+          "self_acceptance": 2.58,
+          "conviction_in_future": 3.63,
+          "reason_to_keep_singing": 2.95
+        }
+      }
+    },
+    "taku_inoue_dyad_summary": {
+      "count": 9,
+      "work_ids": [
+        "w06_3ji12fun",
+        "w07_stellar_stellar",
+        "w09_mgo_sos",
+        "w10_mgo_highway",
+        "w11_mgo_allegro",
+        "w17_mgo_yoru_wo_matsuyo",
+        "w18_mgo_midnight_mission",
+        "w24_kireigoto",
+        "w29_datte_boku_wa"
+      ],
+      "titles": [
+        "3時12分",
+        "Stellar Stellar",
+        "SOS",
+        "Highway",
+        "Allegro",
+        "夜を待つよ",
+        "Midnight Mission",
+        "綺麗事",
+        "だって僕は"
+      ],
+      "mean_theme_scores": {
+        "desire_to_be_seen": 2.56,
+        "anger_and_rebellion": 2.56,
+        "self_proof": 3.22,
+        "pursuit_of_perfection": 2.33,
+        "loneliness": 2.78,
+        "idealism": 3.44,
+        "compromise": 1.89,
+        "dissatisfaction_with_world": 2.67,
+        "encouragement_to_others": 2.78,
+        "self_acceptance": 2.78,
+        "conviction_in_future": 3.56,
+        "reason_to_keep_singing": 3.56
+      },
+      "night_to_day_lexicon_arc": [
+        {
+          "year": 2021,
+          "title": "3時12分",
+          "motif": "拒斥清晨（こないでこないで次の朝よ）"
+        },
+        {
+          "year": 2021,
+          "title": "Stellar Stellar",
+          "motif": "夜空星辰宣言（だって僕は星だから）"
+        },
+        {
+          "year": 2022,
+          "title": "Highway",
+          "motif": "黎明消逝（僕は消えるよ次の朝に）"
+        },
+        {
+          "year": 2023,
+          "title": "夜を待つよ",
+          "motif": "反讽‘黎明必至’的漂亮话（明けない夜はそんなものはないよと→ただひたすらに夜を待つよ）"
+        },
+        {
+          "year": 2025,
+          "title": "綺麗事",
+          "motif": "跌入不完全的早晨却继续歌唱（不完全な朝→それでも歌おう 不完全だから）"
+        },
+        {
+          "year": 2026,
+          "title": "だって僕は",
+          "motif": "声画逆向对位——歌词由午后入夜（こんな午後で→滲んだ夕暮れ→もう少しで夜）并明言『綺麗な言葉じゃ足りないこと』→『僕だけの「らしい」答え』；涌元トモタカMV视觉则由00:05暗色星桌→00:31凌晨3点星夜→00:54–02:39满月银河列车→黎明破晓→03:20白昼晴空与巨星朝阳同辉（Round 1 纠错记录）"
+        }
+      ]
+    },
+    "self_authored_spine_tier1_tier2": [
+      {
+        "id": "w03_next_color_planet",
+        "title": "NEXT COLOR PLANET",
+        "date": "2020-03-22",
+        "subtier": "Tier 2a (Solo Lyrics)",
+        "taku_inoue_dyad": false,
+        "pursuit_of_perfection": 3,
+        "self_acceptance": 3,
+        "compromise": 0,
+        "reason_to_keep_singing": 4
+      },
+      {
+        "id": "w04_ghost",
+        "title": "GHOST",
+        "date": "2021-04-13",
+        "subtier": "Tier 2a (Solo Lyrics)",
+        "taku_inoue_dyad": false,
+        "pursuit_of_perfection": 2,
+        "self_acceptance": 1,
+        "compromise": 3,
+        "reason_to_keep_singing": 5
+      },
+      {
+        "id": "w07_stellar_stellar",
+        "title": "Stellar Stellar",
+        "date": "2021-09-29",
+        "subtier": "Tier 2a (Solo Lyrics)",
+        "taku_inoue_dyad": true,
+        "pursuit_of_perfection": 3,
+        "self_acceptance": 4,
+        "compromise": 1,
+        "reason_to_keep_singing": 5
+      },
+      {
+        "id": "w09_mgo_sos",
+        "title": "SOS",
+        "date": "2022-04-13",
+        "subtier": "Tier 2b (Co-Lyrics with TAKU INOUE)",
+        "taku_inoue_dyad": true,
+        "pursuit_of_perfection": 2,
+        "self_acceptance": 2,
+        "compromise": 0,
+        "reason_to_keep_singing": 4
+      },
+      {
+        "id": "w11_mgo_allegro",
+        "title": "Allegro",
+        "date": "2022-07-27",
+        "subtier": "Tier 2b (Co-Lyrics with TAKU INOUE)",
+        "taku_inoue_dyad": true,
+        "pursuit_of_perfection": 4,
+        "self_acceptance": 2,
+        "compromise": 0,
+        "reason_to_keep_singing": 4
+      },
+      {
+        "id": "w15_debutante_ball",
+        "title": "デビュタントボール",
+        "date": "2023-01-25",
+        "subtier": "Tier 2a (Solo Lyrics)",
+        "taku_inoue_dyad": false,
+        "pursuit_of_perfection": 3,
+        "self_acceptance": 2,
+        "compromise": 3,
+        "reason_to_keep_singing": 2
+      },
+      {
+        "id": "w17_mgo_yoru_wo_matsuyo",
+        "title": "夜を待つよ",
+        "date": "2023-09-08",
+        "subtier": "Tier 2b (Co-Lyrics with TAKU INOUE)",
+        "taku_inoue_dyad": true,
+        "pursuit_of_perfection": 1,
+        "self_acceptance": 2,
+        "compromise": 3,
+        "reason_to_keep_singing": 3
+      },
+      {
+        "id": "w19_xion",
+        "title": "ザイオン",
+        "date": "2023-11-05",
+        "subtier": "Tier 2a (Solo Lyrics)",
+        "taku_inoue_dyad": false,
+        "pursuit_of_perfection": 5,
+        "self_acceptance": 3,
+        "compromise": 4,
+        "reason_to_keep_singing": 3
+      },
+      {
+        "id": "w24_kireigoto",
+        "title": "綺麗事",
+        "date": "2024-12-28",
+        "subtier": "Tier 1 (Full Lyrics + Composition Sovereignty — UNIQUE)",
+        "taku_inoue_dyad": true,
+        "pursuit_of_perfection": 5,
+        "self_acceptance": 4,
+        "compromise": 5,
+        "reason_to_keep_singing": 5
+      },
+      {
+        "id": "w29_datte_boku_wa",
+        "title": "だって僕は",
+        "date": "2026-12-09",
+        "subtier": "Tier 2b (Co-Lyrics with TAKU INOUE)",
+        "taku_inoue_dyad": true,
+        "pursuit_of_perfection": 2,
+        "self_acceptance": 5,
+        "compromise": 3,
+        "reason_to_keep_singing": 5
+      }
+    ],
+    "intra_window_2024_2025_dispersion_h4": {
+      "window": "2024-03-22 to 2025-04-10 (7 works)",
+      "works": [
+        "ビビデバ",
+        "ムーンライト",
+        "AWAKE",
+        "ビーナスバグ",
+        "綺麗事",
+        "Orbital Period",
+        "もうどうなってもいいや"
+      ],
+      "theme_ranges_and_pstdev": {
+        "desire_to_be_seen": {
+          "min": 1,
+          "max": 5,
+          "range": 4,
+          "pstdev": 1.2
+        },
+        "anger_and_rebellion": {
+          "min": 0,
+          "max": 5,
+          "range": 5,
+          "pstdev": 1.58
+        },
+        "self_proof": {
+          "min": 2,
+          "max": 5,
+          "range": 3,
+          "pstdev": 1.28
+        },
+        "pursuit_of_perfection": {
+          "min": 0,
+          "max": 5,
+          "range": 5,
+          "pstdev": 1.48
+        },
+        "loneliness": {
+          "min": 1,
+          "max": 4,
+          "range": 3,
+          "pstdev": 1.03
+        },
+        "idealism": {
+          "min": 2,
+          "max": 5,
+          "range": 3,
+          "pstdev": 0.9
+        },
+        "compromise": {
+          "min": 1,
+          "max": 5,
+          "range": 4,
+          "pstdev": 1.28
+        },
+        "dissatisfaction_with_world": {
+          "min": 0,
+          "max": 5,
+          "range": 5,
+          "pstdev": 1.59
+        },
+        "encouragement_to_others": {
+          "min": 1,
+          "max": 4,
+          "range": 3,
+          "pstdev": 0.99
+        },
+        "self_acceptance": {
+          "min": 2,
+          "max": 5,
+          "range": 3,
+          "pstdev": 0.9
+        },
+        "conviction_in_future": {
+          "min": 3,
+          "max": 5,
+          "range": 2,
+          "pstdev": 0.99
+        },
+        "reason_to_keep_singing": {
+          "min": 1,
+          "max": 5,
+          "range": 4,
+          "pstdev": 1.46
+        }
+      }
+    },
+    "kireigoto_nearest_and_farthest_neighbors": {
+      "nearest_5": [
+        {
+          "id": "w19_xion",
+          "title": "ザイオン",
+          "year": 2023,
+          "authorship_subtier": "Tier 2a (Solo Lyrics)",
+          "euclidean_distance_12d": 3.74
+        },
+        {
+          "id": "w14_michizure",
+          "title": "みちづれ",
+          "year": 2023,
+          "authorship_subtier": "Tier 3-High",
+          "euclidean_distance_12d": 4.36
+        },
+        {
+          "id": "w08_template",
+          "title": "TEMPLATE",
+          "year": 2022,
+          "authorship_subtier": "Tier 3-Mid",
+          "euclidean_distance_12d": 5.48
+        },
+        {
+          "id": "w12_shakunetsu",
+          "title": "灼熱にて純情(wii-wii-woo)",
+          "year": 2022,
+          "authorship_subtier": "Tier 3-Mid",
+          "euclidean_distance_12d": 5.57
+        },
+        {
+          "id": "w22_awake",
+          "title": "AWAKE",
+          "year": 2024,
+          "authorship_subtier": "Tier 3-High",
+          "euclidean_distance_12d": 5.83
+        }
+      ],
+      "farthest_5": [
+        {
+          "id": "w01_comet",
+          "title": "comet",
+          "year": 2018,
+          "authorship_subtier": "Tier 3-Mid",
+          "euclidean_distance_12d": 9.64
+        },
+        {
+          "id": "w03_next_color_planet",
+          "title": "NEXT COLOR PLANET",
+          "year": 2020,
+          "authorship_subtier": "Tier 2a (Solo Lyrics)",
+          "euclidean_distance_12d": 9.38
+        },
+        {
+          "id": "w27_tsuki_ni_mukatte_ute",
+          "title": "月に向かって撃て",
+          "year": 2026,
+          "authorship_subtier": "Tier 3-Low",
+          "euclidean_distance_12d": 8.89
+        },
+        {
+          "id": "w26_moudounattemoiiya",
+          "title": "もうどうなってもいいや",
+          "year": 2025,
+          "authorship_subtier": "Tier 3-Low",
+          "euclidean_distance_12d": 8.54
+        },
+        {
+          "id": "w21_moonlight",
+          "title": "ムーンライト",
+          "year": 2024,
+          "authorship_subtier": "Tier 3-Mid",
+          "euclidean_distance_12d": 8.43
+        }
+      ]
+    }
+  },
+  "trilogy_vs_alternatives": [
+    {
+      "model_id": "H1",
+      "name_zh": "辩证三部曲模型（正题—反题—合题）",
+      "name_en": "Dialectical Trilogy Model (Thesis–Antithesis–Synthesis)",
+      "core_claim": "将 2021《Stellar Stellar》（自我价值宣言：因为我是星辰）→ 2025《綺麗事》（反身质疑漂亮话、理想主义与完美形象）→ 2026《だって僕は》（穿越质疑后的再确认：漂亮话不够，寻找只属于我的答案）视为一条线性黑格尔式哲学演进三部曲。",
+      "anchor_works": [
+        "Stellar Stellar (2021)",
+        "綺麗事 (2025)",
+        "だって僕は (2026)"
+      ],
+      "supporting_evidence": [
+        "官方定位证据(A级)：《だって僕は》被索尼Echoes与音乐媒体明确定义为《Stellar Stellar》的官方回应曲(アンサーソング)，并由星街亲自命名。",
+        "显性文本回声(S/B级)：《だって僕は》明确出现『綺麗な言葉じゃ足りないこと』与『月並みな正解よりも 僕だけの「らしい」答えを』，构成对《綺麗事》反漂亮话批判的直接吸收与超越。",
+        "昼夜意象推移与声画逆向对位(B级｜Round 1 纠错记录)：从《Stellar Stellar》的星夜 → 《綺麗事》的『不完全な朝』 → 《だって僕は》的‘歌词由午后入夜（こんな午後で→滲んだ夕暮れ→もう少しで夜）× 涌元トモタカMV由深夜星桌(00:05)与凌晨3点星夜(00:31)、满月银河列车(00:54–02:39)破晓抵临03:20白昼晴空与巨星朝阳同辉’，存在清晰的昼夜—光照演进与声画对位轴。"
+      ],
+      "counterexamples": [
+        "反例1（时间倒置）：《GHOST》(2021-04-13，星街独词)早于《Stellar Stellar》五个半月问世，已以‘憎恨世间一切’撕毁闪亮偶像假象，反题早于正题。",
+        "反例2（2022–2023密集前史）：《TEMPLATE》(2022-04)、《デビュタントボール》(2023-01，星街独词)、《夜を待つよ》(2023-09，星街共词，直接反讽‘没有不亮的黑夜’这一漂亮话)、《ザイオン》(2023-11，星街独词，反思扮演坚强与挥舞正义)均早于《綺麗事》14–33个月提出同类质疑。",
+        "反例3（偶然生成史）：billboard_4717.txt证实星街早在2nd专辑时期就想自作曲却拖延未果，创作《綺麗事》时坦言‘把主题抛在脑后(テーマとかそっちのけ)’，是被截稿日倒逼、从上京后对年长友人一句‘老了会累’的私人失落哼出的鼻歌发展而来，绝非预设的哲学第二幕。",
+        "反例4（样本樱桃采摘）：从29+首作品中仅抽取3首，抹平了中间26首作品的剧烈情绪往复与《Specter》整张愤怒专辑。",
+        "反例5（合作者混淆变量）：三曲全部深度绑定TAKU INOUE，H1把特定双人组合的内部互文误归因于孤立的个人单线哲学。"
+      ],
+      "explanatory_power_score_10": 6.5,
+      "blind_spots": "易陷入事后目的论偏误(Teleological Hindsight Bias)与样本选择偏误；低估了2021–2023年自我质疑的连续前史，且无法解释《綺麗事》同期及之后并存的直球理想曲（《先駆者》《月に向かって撃て》）。",
+      "verdict": "部分成立但需严格降维限缩：作为‘策展/叙事捷径’具有极强共鸣力与文本互文证据，但作为‘星街全生涯唯一思想史法则’不成立——必须剥离线性必然性，并入H3双人互文与H4多声道框架中重读。",
+      "evidence_grade": "B/C"
+    },
+    {
+      "model_id": "H2",
+      "name_zh": "商业专辑概念与生涯节点驱动模型",
+      "name_en": "Commercial Album-Concept & Career-Phase Model",
+      "core_claim": "星街作品的基调迁移并非抽象哲学自发辩证，而是高度受制于专辑企划定位与商业生涯跃迁：1st《Still Still Stellar》(キラキラ偶像名片) → 2nd《Specter》(ギラギラ愤怒与暗黑摇滚) → 3rd《新星目録》(爆发/革命与打破三次元壁垒/武道馆) → 2026设立Studio STELLAR并以Sony Music Echoes主流出道（用《Stellar Stellar》回应曲《だって僕は》向主流大众重新自我介绍）。",
+      "anchor_works": [
+        "Still Still Stellar (2021)",
+        "TEMPLATE / 灼熱にて純情 / みちづれ (Specter 2022-2023)",
+        "先駆者 / ビビデバ / AWAKE (新星目録 2024-2025)",
+        "だって僕は (Echoes主流出道 2026)"
+      ],
+      "supporting_evidence": [
+        "一手企划证言(S级，billboard_4717.txt)：星街亲口证实团队内部将三张专辑依次定义为‘キラキラ → ギラギラ → 爆発(革命)’。",
+        "精准解释愤怒前移(B级)：完美解释为何愤怒、反抗与反模板情绪早在2022–2023《Specter》周期便达到峰值（2022–2023期‘愤怒与反抗’均分显著高于2018–2021期），而非等到2025《綺麗事》。",
+        "精准解释主流出道选曲(A/B级)：2026年3月独立设立个人事务所Studio STELLAR、12月登陆索尼Echoes主流出道时，推出代表作《Stellar Stellar》的回应曲具有高度理性的品牌锚定与受众承接逻辑。"
+      ],
+      "counterexamples": [
+        "反例1（自下而上拼装证言）：星街在同一篇billboard_4717.txt中坦承‘其实1st、2nd、3rd都是随心一首首做出来，最后才担心这能统一起来吗，结果居然统一了’，直接削弱‘自上而下严密商业企划决定论’。",
+        "反例2（专辑内部异质性）：‘キラキラ’的1st专辑里塞进了最愤怒的《GHOST》；‘ギラギラ’的2nd专辑里装着最明快多幸的《ソワレ》；‘革命爆发’的3rd专辑竟以最内省、自我怀疑的《綺麗事》收尾。",
+        "反例3（非专辑节点单曲）：武道馆仅12天后发售的《Orbital Period》全然脱离‘革命’强硬口吻，回归泪流满面的脆弱感恩。"
+      ],
+      "explanatory_power_score_10": 7.5,
+      "blind_spots": "容易过度机械化地将音乐表达归结为市场营销周期，低估星街在一首首‘看似随性’创作背后跨越专辑边界的长期人格执念（如‘证明虚拟存在是活生生的人’从2021《GHOST》一直延续到2025《AWAKE》与CDJ舞台）。",
+      "verdict": "极强宏观解释力：成功击碎‘2025年才首次质疑完美/发怒’的H1幻觉，但不能替代文本微观分析与作者主权分层。",
+      "evidence_grade": "S/B/C"
+    },
+    {
+      "model_id": "H3",
+      "name_zh": "合作者—TAKU INOUE 共振谱系模型",
+      "name_en": "Collaborator-Dyad (Suisei × TAKU INOUE) Resonance Model",
+      "core_claim": "H1所谓‘星街个人三部曲’，实质上是‘星街すいせい × TAKU INOUE’这一特定双人创作单元（乃至共享吉他手後藤貴徳、钢琴手永山ひろなお的固定录音乐手家族）在2021–2026五年半间持续展开的内部母题对话：《3時12分》→《Stellar Stellar》→ MGO《SOS》《Highway》《Allegro》《夜を待つよ》《Midnight Mission》→《綺麗事》→《comet Remix》→《だって僕は》。",
+      "anchor_works": [
+        "3時12分 (2021-07)",
+        "Stellar Stellar (2021-09)",
+        "SOS / Highway / Allegro (2022)",
+        "夜を待つよ / Midnight Mission (2023)",
+        "綺麗事 (2025-01)",
+        "だって僕は (2026-12)"
+      ],
+      "supporting_evidence": [
+        "核心母题闭环(S/B级)：唯有在这条8曲双人轴线内部，‘夜与朝’意象构成严密演化链——《3時12分》(别来下一个早晨) →《Highway》(次日清晨我将消失) →《夜を待つよ》(嘲讽‘没有不亮的黑夜’这一漂亮话，执拗等夜) →《綺麗事》(跌入‘不完全的早晨’仍歌唱) →《だって僕は》(在‘这样的午后’启程，承认‘漂亮话不够’)。",
+        "生产流程铁证(S级)：即便在星街唯一独立作词作曲的《綺麗事》中，星街仍是通过将一段鼻歌发给TAKU INOUE、以‘二人三脚/投接球’方式完成(billboard_4717.txt / parco_51078.txt)；且其吉他独奏後藤貴徳与《3時12分》完全重合，钢琴永山ひろなお与MGO《Overture》重合！",
+        "署名结构解释(S级)：《Stellar Stellar》(星街独词+TAKU曲)、《綺麗事》(星街词曲+TAKU编)、《だって僕は》(星街&TAKU共词+TAKU曲编)全员落入该共振圈内。"
+      ],
+      "counterexamples": [
+        "反例1（非TAKU INOUE自词主干）：脱离TAKU INOUE之后，星街与其他作曲家合作的独立作词曲——《NEXT COLOR PLANET》(酒井拓也)、《GHOST》(佐藤厚仁)、《デビュタントボール》(にお)、《ザイオン》(下村陽子/堀江晶太)——同样独立发展出了存在呐喊、华丽空虚、掩藏弱点与反思正义的完整内省脉络！",
+        "反例2（MGO剧场虚构性）：《Midnight Mission》等TAKU INOUE独词MGO曲目高度类型片化，若全盘并入个人思想史同样会失真。"
+      ],
+      "explanatory_power_score_10": 8.5,
+      "blind_spots": "若把星街的思想深化过度归功于TAKU INOUE的催化，会遮蔽星街在《GHOST》《ザイオン》等非TAKU INOUE自词曲中早已展现的独立文学性与强烈主体性。",
+      "verdict": "对H1最强有力的结构性修正模型：证明H1所捕捉的‘三部曲互文感’高度真实，但其真实载体是‘星街主体意识 × TAKU INOUE美学实验室’的共振子谱系，而非孤立个人演进。",
+      "evidence_grade": "S/B/C"
+    },
+    {
+      "model_id": "H4",
+      "name_zh": "非线性摆荡 / 多声道并存模型",
+      "name_en": "Non-Linear Oscillation & Multi-Channel Coexistence Model",
+      "core_claim": "星街すいせい的思想与情感表达绝非单向线性进化，而是长期维持至少四条共时并行声道——①流行狂欢/松弛日常（《ビビデバ》《ムーンライト》《ソワレ》）、②开拓者/强势革命（《先駆者》《AWAKE》《月に向かって撃て》）、③暗黑自省/反漂亮话（《GHOST》《TEMPLATE》《夜を待つよ》《ザイオン》《綺麗事》）、④脆弱感恩/共鸣抒情（《天球》《Orbital Period》）——在同一年度乃至同一场演唱会内剧烈摆荡并存。",
+      "anchor_works": [
+        "2021并存: GHOST ↔ 駆けろ ↔ 3時12分 ↔ Stellar Stellar",
+        "2023并存: みちづれ / デビュタントボール ↔ 先駆者 ↔ 夜を待つよ ↔ ザイオン",
+        "2024-2025并存: ビビデバ ↔ ムーンライト ↔ AWAKE ↔ 綺麗事 ↔ Orbital Period ↔ もうどうなってもいいや",
+        "2026并存: 月に向かって撃て ↔ ゾンビゾンビゾンビ ↔ だって僕は"
+      ],
+      "supporting_evidence": [
+        "量化方差铁证(C级统计)：在2024-03至2025-04短短13个月内（7首作品），‘对世界的不满’(0–5，极差5，总体标准差1.59)、‘愤怒与反抗’(0–5，极差5，总体标准差1.58)、‘对完美的追求’(0–5，极差5，总体标准差1.48)、‘继续歌唱的理由’(1–5，极差4，总体标准差1.46)均呈现横跨全量表的剧烈同期离散；且在12维主题空间中，《綺麗事》距离最远的5首歌里有3首（《ムーンライト》8.43、《もうどうなってもいいや》8.54、《月に向かって撃て》8.89）恰恰出自2024–2026同一时期！",
+        "访谈即时张力(S级)：2025年2月1日武道馆MC落泪告白曾因怕支持者难过而继续歌唱(prtimes_budokan.txt)，仅四个多月后在2025年6月PARCO访谈中坚定重申‘音乐首先是为了自己而非为了别人’(parco_51078.txt)——利他感恩与极强自我中心美学在同一年内并存不悖。",
+        "演出编排证据(S级)：2024福冈千秋乐将《綺麗事》直接夹在《放送室》与《GHOST》之间，紧接着以全开多幸的《ソワレ》和《Stellar Stellar》压轴；pashplus_382898.txt载星街本人巡演刻意凸显‘可爱偶像、热情艺术家、深沉表达者全部都是星街すいせい’。"
+      ],
+      "counterexamples": [
+        "反例1（不可逆的制度与主权跃迁）：纯粹的平铺摆荡无法解释2018个人势→2025词曲全包与武道馆→2026独立事务所与主流出道的不可逆主权扩张。",
+        "反例2（不可逆的语义累积）：《だって僕は》之所以能写出『綺麗な言葉じゃ足りないこと』，是因为《綺麗事》已经把‘漂亮话’问题摊开在台面上——思想虽多声道摆荡，但在自我意识的‘反思基线’上确实发生了不可逆的螺旋增厚。"
+      ],
+      "explanatory_power_score_10": 9.0,
+      "blind_spots": "若走向极端相对主义（认为一切只是随机切换情绪频道），会抹杀2018–2026年间星街在‘创作者主权’与‘从防御性证明走向不完美自洽’上的真实累积变化。",
+      "verdict": "对全曲库经验拟合度最高的基准模型：任何忽略同期多声道并存的线性阶段论都必然失真；最佳解释方案是将H4作为共时基底，叠加H3/Tier1-2a的历时螺旋增厚线。",
+      "evidence_grade": "S/B/C"
+    },
+    {
+      "model_id": "SYNTHESIS",
+      "name_zh": "综合裁决：双轴‘共时多声道 × 历时螺旋增厚’模型",
+      "name_en": "Dual-Axis Synthesis: Synchronic Polyphony × Diachronic Spiral Thickening",
+      "core_claim": "星街すいせい（2018–2026）的思想谱系既不是单线三部曲(H1)，也不是纯商业换皮(H2)或无方向随机摆荡(H4)，而是由两条正交轴共同生成：①横轴（共时多声道，H4+H2）：同一时期按商业联动、专辑策展与情绪切面同步运转多条风格声道；②纵轴（历时螺旋增厚，经H3修正的限定版H1，锚定Tier 1/2自词与TAKU INOUE共振线）：关于‘发声理由与完美执念’的自我反思从防御性呐喊(2021 GHOST/Stellar Stellar) → 揭露空虚与伪装坚强(2023 デビュタントボール/夜を待つよ/ザイオン) → 刀刃向内拆解自身漂亮话并接纳不完全(2025 綺麗事) → 以‘歌词午后入夜 × MV由星夜破晓抵临03:20白昼晴空’的声画对位超越漂亮话、寻找‘只属于我的答案’(2026 だって僕は)的螺旋递进。",
+      "anchor_works": [
+        "Tier 1/2a自词脊柱: NEXT COLOR PLANET → GHOST → Stellar Stellar → デビュタントボール → ザイオン → 綺麗事",
+        "TAKU INOUE昼夜共振轴: 3時12分 → Stellar Stellar → Highway → 夜を待つよ → 綺麗事 → だって僕は",
+        "共时多声道校验群: 2024–2025 (ビビデバ / ムーンライト / AWAKE / 綺麗事 / Orbital Period / もうどうなってもいいや)"
+      ],
+      "supporting_evidence": [
+        "同时兼容全部29首作品的S级署名事实与4份一手访谈/现场记录，无须剔除任何反例。",
+        "量化对比显示：在全29曲中12主题均值呈宽幅振荡，但单独提取Tier 1+2a+2b自词/共词脊柱时，‘自我接纳’从2021《GHOST》(1)→2023《デビュタントボール》(2)/《ザイオン》(3)→2025《綺麗事》(4)→2026《だって僕は》(5)呈现出可检验的阶梯上升，而‘对完美的追求’在《ザイオン》(5)/《綺麗事》(5)触顶后于《だって僕は》(2)显著松弛！"
+      ],
+      "counterexamples": [
+        "需在2026年之后继续接受未来新自作曲（星街在parco_51078.txt与billboard_4717.txt均明言还想继续挑战作曲）的证伪检验；若未来作品重新回到高洁癖完美主义或纯粹逃避夜色，则螺旋方向需修正。"
+      ],
+      "explanatory_power_score_10": 9.3,
+      "blind_spots": "因模型复杂度高于三步曲口号，在面向公众的展陈转化（如展厅10）时需借助视觉分层（主轴线 + 旁支多声道轨道）避免沦为单线简化叙事。",
+      "verdict": "本研究组推荐采用的主导阐释框架，直接支撑展厅10的‘主轴对话 + 多声道对照墙’策展结构。",
+      "evidence_grade": "B/C"
+    }
+  ],
+  "hall_10_exhibition_mapping": {
+    "hall_title": "展厅 10：从星辰到漂亮话，再到白昼",
+    "curatorial_thesis_zh": "打破‘单线三部曲’的舒适童话，呈现双轨空间体验：中轴展示‘星街自词 × TAKU INOUE昼夜共振线’如何从深夜星辰、跌入不完全的早晨，抵达《だって僕は》‘歌词午后入夜 × MV由深夜星夜、满月银河列车破晓驶入03:20白昼晴空与巨星朝阳同辉’的声画逆向对位；两侧同步陈列《GHOST》《TEMPLATE》《ザイオン》《Orbital Period》《ビビデバ》《月に向かって撃て》等‘反例与并行声道墙’，让观展者亲眼看见星街思想史的复调张力与策展作者性梯度。（Round 1 纠错记录：已同步校准《だって僕は》MV昼夜视觉真序）",
+    "recommended_visual_modules": [
+      {
+        "module_id": "M10_1",
+        "title": "三层创作主权星图（Tier 1 / 2a / 2b / 3）",
+        "data_binding": "authorship_tiers + works[].authorship_subtier",
+        "key_takeaway": "一眼区分‘唯一词曲全包(《綺麗事》)’、‘独立自词脊柱(5首)’、‘TAKU共作对话(4首)’与‘策展委约梯度(19首)’。"
+      },
+      {
+        "module_id": "M10_2",
+        "title": "12大思想主题2018–2026纵向热力矩阵",
+        "data_binding": "works[].theme_scores + computed_analytics.by_era",
+        "key_takeaway": "直观显示《Specter》期的愤怒高峰、2024–2025同窗剧烈极差，以及自词脊柱上‘自我接纳’上升与‘完美执念’在《綺麗事》触顶后松弛的轨迹。"
+      },
+      {
+        "module_id": "M10_3",
+        "title": "四大解释模型压力测试擂台（H1 vs H2 vs H3 vs H4）",
+        "data_binding": "trilogy_vs_alternatives[]",
+        "key_takeaway": "把‘三部曲假说’放上证伪台，展示五大反例并引出‘共时多声道 × 历时螺旋增厚’综合裁决。"
+      },
+      {
+        "module_id": "M10_4",
+        "title": "昼夜意象时间轴：从深夜3时12分到不完全的朝，再到声画逆向对位的03:20白昼晴空",
+        "data_binding": "computed_analytics.taku_inoue_dyad_summary.night_to_day_lexicon_arc",
+        "key_takeaway": "精确呈现《3時12分》→《Stellar Stellar》→《Highway》→《夜を待つよ》→《綺麗事》→《だって僕は》的真实文本互文，并以双轨考据旁注牌明确区分《だって僕は》歌词（午後→夕暮→夜）与涌元トモタカMV视觉（00:05暗色星桌→00:31凌晨3点卧室星夜→00:54–02:39满月银河列车→黎明破晓→03:20白昼晴空与巨星朝阳同辉）的声画逆向对位。"
+      }
+    ]
+  }
+}

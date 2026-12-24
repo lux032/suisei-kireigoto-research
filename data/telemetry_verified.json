@@ -1,0 +1,492 @@
+{
+  "captured_at_utc": "2026-12-24T15:32:00Z",
+  "started_at_utc": "2026-12-24T12:18:03Z",
+  "wall_clock_min": 194.0,
+  "total_agents": 25,
+  "gemini_agents": 22,
+  "grok_agents": 3,
+  "totals": {
+    "planner_turns_known": 794,
+    "tool_calls_known": 2002,
+    "uncached_input_tokens_known": 8867363,
+    "cache_read_tokens_known": 149354236,
+    "output_tokens_known": 2675935,
+    "total_tokens_known": 160897534,
+    "net_non_cache_tokens_known": 11543298,
+    "parallel_agent_min_total": 507.4,
+    "unknown_note": "Group X1 (Cursor Grok 4.7) Token/工具数与 Group X2/X3 (Native Grok CLI) 工具调用数未由对应 CLI 导出，汇总栏仅累加真实计量值并标注“+未知”。"
+  },
+  "agents": [
+    {
+      "group": "MAIN",
+      "role": "主控编排、资料归档、总报告、终章长文与十二展厅网站工程",
+      "model": "gemini-4-neon-xhigh (Antigravity)",
+      "layer": "coordinator",
+      "planner_turns": 196,
+      "tool_calls": 410,
+      "input_tokens": 2052291,
+      "cache_read_tokens": 51649155,
+      "output_tokens": 452421,
+      "total_tokens": 54153867,
+      "net_non_cache_tokens": 2504712,
+      "models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "start_utc": "2026-12-24T12:17:48Z",
+      "end_utc": "2026-12-24T15:31:43Z",
+      "active_min": 151.5
+    },
+    {
+      "group": "A",
+      "role": "Group A Creation Archaeology",
+      "model": "gemini-4-neon-xhigh (Antigravity)",
+      "layer": "research",
+      "planner_turns": 34,
+      "tool_calls": 149,
+      "input_tokens": 395754,
+      "cache_read_tokens": 7585251,
+      "output_tokens": 94215,
+      "total_tokens": 8075220,
+      "net_non_cache_tokens": 489969,
+      "models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "start_utc": "2026-12-24T12:26:02Z",
+      "end_utc": "2026-12-24T12:40:52Z",
+      "active_min": 14.8
+    },
+    {
+      "group": "B",
+      "role": "Group B Japanese Linguistics",
+      "model": "gemini-4-neon-xhigh (Antigravity)",
+      "layer": "research",
+      "planner_turns": 24,
+      "tool_calls": 33,
+      "input_tokens": 226281,
+      "cache_read_tokens": 2231933,
+      "output_tokens": 140945,
+      "total_tokens": 2599159,
+      "net_non_cache_tokens": 367226,
+      "models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "start_utc": "2026-12-24T12:26:02Z",
+      "end_utc": "2026-12-24T12:44:31Z",
+      "active_min": 18.5
+    },
+    {
+      "group": "C",
+      "role": "Group C Pronoun Addressee Models",
+      "model": "gemini-4-neon-xhigh (Antigravity)",
+      "layer": "research",
+      "planner_turns": 24,
+      "tool_calls": 57,
+      "input_tokens": 235578,
+      "cache_read_tokens": 2961505,
+      "output_tokens": 122798,
+      "total_tokens": 3319881,
+      "net_non_cache_tokens": 358376,
+      "models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "start_utc": "2026-12-24T12:26:02Z",
+      "end_utc": "2026-12-24T12:44:29Z",
+      "active_min": 18.4
+    },
+    {
+      "group": "D",
+      "role": "Group D Childhood Internet Time",
+      "model": "gemini-4-neon-xhigh (Antigravity)",
+      "layer": "research",
+      "planner_turns": 20,
+      "tool_calls": 74,
+      "input_tokens": 188465,
+      "cache_read_tokens": 1918207,
+      "output_tokens": 70635,
+      "total_tokens": 2177307,
+      "net_non_cache_tokens": 259100,
+      "models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "start_utc": "2026-12-24T12:26:02Z",
+      "end_utc": "2026-12-24T12:36:48Z",
+      "active_min": 10.8
+    },
+    {
+      "group": "E",
+      "role": "Group E Values Archaeology",
+      "model": "gemini-4-neon-xhigh (Antigravity)",
+      "layer": "research",
+      "planner_turns": 38,
+      "tool_calls": 159,
+      "input_tokens": 480433,
+      "cache_read_tokens": 9953971,
+      "output_tokens": 138214,
+      "total_tokens": 10572618,
+      "net_non_cache_tokens": 618647,
+      "models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "start_utc": "2026-12-24T12:27:26Z",
+      "end_utc": "2026-12-24T12:47:06Z",
+      "active_min": 19.7
+    },
+    {
+      "group": "F",
+      "role": "Group F Perfectionism Study",
+      "model": "gemini-4-neon-xhigh (Antigravity)",
+      "layer": "research",
+      "planner_turns": 9,
+      "tool_calls": 31,
+      "input_tokens": 118042,
+      "cache_read_tokens": 538597,
+      "output_tokens": 53560,
+      "total_tokens": 710199,
+      "net_non_cache_tokens": 171602,
+      "models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "start_utc": "2026-12-24T12:27:26Z",
+      "end_utc": "2026-12-24T12:34:38Z",
+      "active_min": 7.2
+    },
+    {
+      "group": "G",
+      "role": "Group G Music Composition DSP",
+      "model": "gemini-4-neon-xhigh (Antigravity)",
+      "layer": "research",
+      "planner_turns": 34,
+      "tool_calls": 56,
+      "input_tokens": 327267,
+      "cache_read_tokens": 5473893,
+      "output_tokens": 152325,
+      "total_tokens": 5953485,
+      "net_non_cache_tokens": 479592,
+      "models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "start_utc": "2026-12-24T12:26:02Z",
+      "end_utc": "2026-12-24T12:46:44Z",
+      "active_min": 20.7
+    },
+    {
+      "group": "H",
+      "role": "Group H Vocal Micro-Acoustics",
+      "model": "gemini-4-neon-xhigh (Antigravity)",
+      "layer": "research",
+      "planner_turns": 49,
+      "tool_calls": 103,
+      "input_tokens": 353982,
+      "cache_read_tokens": 7917851,
+      "output_tokens": 156904,
+      "total_tokens": 8428737,
+      "net_non_cache_tokens": 510886,
+      "models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "start_utc": "2026-12-24T12:26:02Z",
+      "end_utc": "2026-12-24T12:51:55Z",
+      "active_min": 25.9
+    },
+    {
+      "group": "I",
+      "role": "Group I Visual Stage Archaeology",
+      "model": "gemini-4-neon-xhigh (Antigravity)",
+      "layer": "research",
+      "planner_turns": 28,
+      "tool_calls": 109,
+      "input_tokens": 251785,
+      "cache_read_tokens": 3334220,
+      "output_tokens": 98914,
+      "total_tokens": 3684919,
+      "net_non_cache_tokens": 350699,
+      "models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "start_utc": "2026-12-24T12:26:02Z",
+      "end_utc": "2026-12-24T12:43:42Z",
+      "active_min": 17.7
+    },
+    {
+      "group": "J",
+      "role": "Group J Intellectual Genealogy",
+      "model": "gemini-4-neon-xhigh (Antigravity)",
+      "layer": "research",
+      "planner_turns": 19,
+      "tool_calls": 69,
+      "input_tokens": 204958,
+      "cache_read_tokens": 2069779,
+      "output_tokens": 86612,
+      "total_tokens": 2361349,
+      "net_non_cache_tokens": 291570,
+      "models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "start_utc": "2026-12-24T12:27:27Z",
+      "end_utc": "2026-12-24T12:39:14Z",
+      "active_min": 11.8
+    },
+    {
+      "group": "K",
+      "role": "Group K Philosophy Ethics",
+      "model": "gemini-4-neon-xhigh (Antigravity)",
+      "layer": "research",
+      "planner_turns": 18,
+      "tool_calls": 37,
+      "input_tokens": 149443,
+      "cache_read_tokens": 1556822,
+      "output_tokens": 69039,
+      "total_tokens": 1775304,
+      "net_non_cache_tokens": 218482,
+      "models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "start_utc": "2026-12-24T12:27:27Z",
+      "end_utc": "2026-12-24T12:37:14Z",
+      "active_min": 9.8
+    },
+    {
+      "group": "L",
+      "role": "Group L Counter Thesis",
+      "model": "gemini-4-neon-xhigh (Antigravity)",
+      "layer": "research",
+      "planner_turns": 12,
+      "tool_calls": 25,
+      "input_tokens": 114707,
+      "cache_read_tokens": 801958,
+      "output_tokens": 46828,
+      "total_tokens": 963493,
+      "net_non_cache_tokens": 161535,
+      "models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "start_utc": "2026-12-24T12:27:27Z",
+      "end_utc": "2026-12-24T12:34:29Z",
+      "active_min": 7.0
+    },
+    {
+      "group": "M",
+      "role": "Group M Global Reception",
+      "model": "gemini-4-neon-xhigh (Antigravity)",
+      "layer": "research",
+      "planner_turns": 27,
+      "tool_calls": 71,
+      "input_tokens": 334464,
+      "cache_read_tokens": 5197248,
+      "output_tokens": 110275,
+      "total_tokens": 5641987,
+      "net_non_cache_tokens": 444739,
+      "models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "start_utc": "2026-12-24T12:27:27Z",
+      "end_utc": "2026-12-24T12:42:23Z",
+      "active_min": 14.9
+    },
+    {
+      "group": "X1",
+      "role": "Group X1 X/Twitter 考古（Cursor Grok 4.7）",
+      "model": "grok-4.7 @ High (Cursor CLI via Kettu)",
+      "layer": "research",
+      "planner_turns": null,
+      "tool_calls": null,
+      "input_tokens": null,
+      "cache_read_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "net_non_cache_tokens": null,
+      "start_utc": "2026-12-24T12:24:17Z",
+      "end_utc": "2026-12-24T12:35:18Z",
+      "active_min": 11.0,
+      "note": "Cursor CLI 会话未公开导出 Token 与工具调用计数字段，遵循零虚构原则标注为未知。"
+    },
+    {
+      "group": "X2",
+      "role": "Group X2 原生 X/Twitter 深度考古（Native Grok CLI）",
+      "model": "grok-4.7-build @ High (Native Grok CLI)",
+      "layer": "research",
+      "planner_turns": 22,
+      "tool_calls": null,
+      "input_tokens": 291062,
+      "cache_read_tokens": 3674880,
+      "output_tokens": 74072,
+      "reasoning_tokens": 31633,
+      "total_tokens": 4040014,
+      "net_non_cache_tokens": 365134,
+      "start_utc": "2026-12-24T12:49:16Z",
+      "end_utc": "2026-12-24T13:03:43Z",
+      "active_min": 14.4,
+      "note": "精确导出自 Native Grok CLI `grok usage`（工具调用次数未单独拆出，标注未知）。"
+    },
+    {
+      "group": "Z1",
+      "role": "Group Z Round 1 Fact & Methodology Audit",
+      "model": "gemini-4-neon-xhigh (Antigravity)",
+      "layer": "review_or_fix",
+      "planner_turns": 36,
+      "tool_calls": 122,
+      "input_tokens": 651254,
+      "cache_read_tokens": 7701499,
+      "output_tokens": 120213,
+      "total_tokens": 8472966,
+      "net_non_cache_tokens": 771467,
+      "models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "start_utc": "2026-12-24T12:49:47Z",
+      "end_utc": "2026-12-24T13:08:21Z",
+      "active_min": 18.6
+    },
+    {
+      "group": "FIX1",
+      "role": "Round 1 P0-P2 Errata Fixer",
+      "model": "gemini-4-neon-xhigh (Antigravity)",
+      "layer": "review_or_fix",
+      "planner_turns": 29,
+      "tool_calls": 61,
+      "input_tokens": 305641,
+      "cache_read_tokens": 5507343,
+      "output_tokens": 81921,
+      "total_tokens": 5894905,
+      "net_non_cache_tokens": 387562,
+      "models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "start_utc": "2026-12-24T13:09:08Z",
+      "end_utc": "2026-12-24T13:19:20Z",
+      "active_min": 10.2
+    },
+    {
+      "group": "Z2",
+      "role": "Group Z Round 2 Final Review",
+      "model": "gemini-4-neon-xhigh (Antigravity)",
+      "layer": "review_or_fix",
+      "planner_turns": 23,
+      "tool_calls": 43,
+      "input_tokens": 408960,
+      "cache_read_tokens": 5824503,
+      "output_tokens": 112775,
+      "total_tokens": 6346238,
+      "net_non_cache_tokens": 521735,
+      "models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "start_utc": "2026-12-24T13:20:03Z",
+      "end_utc": "2026-12-24T13:35:01Z",
+      "active_min": 15.0
+    },
+    {
+      "group": "LIT_REV",
+      "role": "Independent Literary Quality Reviewer",
+      "model": "gemini-4-neon-xhigh (Antigravity)",
+      "layer": "review_or_fix",
+      "planner_turns": 17,
+      "tool_calls": 19,
+      "input_tokens": 123966,
+      "cache_read_tokens": 1256192,
+      "output_tokens": 39690,
+      "total_tokens": 1419848,
+      "net_non_cache_tokens": 163656,
+      "models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "start_utc": "2026-12-24T13:40:20Z",
+      "end_utc": "2026-12-24T13:46:38Z",
+      "active_min": 6.3
+    },
+    {
+      "group": "VIS_REV",
+      "role": "Independent Visual Design Reviewer",
+      "model": "gemini-4-neon-xhigh (Antigravity)",
+      "layer": "review_or_fix",
+      "planner_turns": 16,
+      "tool_calls": 49,
+      "input_tokens": 173736,
+      "cache_read_tokens": 1652128,
+      "output_tokens": 38570,
+      "total_tokens": 1864434,
+      "net_non_cache_tokens": 212306,
+      "models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "start_utc": "2026-12-24T13:55:41Z",
+      "end_utc": "2026-12-24T14:02:24Z",
+      "active_min": 6.7
+    },
+    {
+      "group": "I2",
+      "role": "Group I2 MV CRT Wall & Cinematography",
+      "model": "gemini-4-neon-xhigh (Antigravity)",
+      "layer": "research",
+      "planner_turns": 48,
+      "tool_calls": 131,
+      "input_tokens": 399880,
+      "cache_read_tokens": 9850226,
+      "output_tokens": 172562,
+      "total_tokens": 10422668,
+      "net_non_cache_tokens": 572442,
+      "models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "start_utc": "2026-12-24T14:27:47Z",
+      "end_utc": "2026-12-24T15:02:20Z",
+      "active_min": 34.5
+    },
+    {
+      "group": "I3",
+      "role": "Group I3 MV Staff, Geography & 1080p Microscope",
+      "model": "gemini-4-neon-xhigh (Antigravity)",
+      "layer": "research",
+      "planner_turns": 24,
+      "tool_calls": 154,
+      "input_tokens": 395530,
+      "cache_read_tokens": 5500985,
+      "output_tokens": 102483,
+      "total_tokens": 5998998,
+      "net_non_cache_tokens": 498013,
+      "models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "start_utc": "2026-12-24T14:27:47Z",
+      "end_utc": "2026-12-24T14:43:54Z",
+      "active_min": 16.1
+    },
+    {
+      "group": "X3",
+      "role": "Group X3 原生 X/Twitter CloverWorks MV 主创与圣地考古（Native Grok CLI）",
+      "model": "grok-4.7-build @ High (Native Grok CLI)",
+      "layer": "research",
+      "planner_turns": 32,
+      "tool_calls": null,
+      "input_tokens": 488066,
+      "cache_read_tokens": 3377280,
+      "output_tokens": 72878,
+      "reasoning_tokens": 47293,
+      "total_tokens": 3938224,
+      "net_non_cache_tokens": 560944,
+      "start_utc": "2026-12-24T14:27:48Z",
+      "end_utc": "2026-12-24T14:45:19Z",
+      "active_min": 16.9,
+      "note": "精确导出自 Native Grok CLI `grok usage`（两轮续跑合计 3m17s + 13m34s = 16.9 min；工具调用次数未单独拆出，标注未知）。"
+    },
+    {
+      "group": "Z3",
+      "role": "Group Z3 MV Addon Adversarial Auditor",
+      "model": "gemini-4-neon-xhigh (Antigravity)",
+      "layer": "review_or_fix",
+      "planner_turns": 15,
+      "tool_calls": 40,
+      "input_tokens": 195818,
+      "cache_read_tokens": 1818810,
+      "output_tokens": 67086,
+      "total_tokens": 2081714,
+      "net_non_cache_tokens": 262904,
+      "models": [
+        "gemini-4-neon-xhigh"
+      ],
+      "start_utc": "2026-12-24T15:03:02Z",
+      "end_utc": "2026-12-24T15:12:02Z",
+      "active_min": 9.0
+    }
+  ]
+}

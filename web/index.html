@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>綺麗事 — 关于一个不愿意成为无聊大人的人</title>
+  <meta name="description" content="星街すいせい《綺麗事》（新星目録 Track 11）跨学科深度研究与十二展厅数字展览：创作考古、日语文字显微镜、叙述对象模型、非重现性微声学、双栏价值辩论、36 条真实听众记忆与终章长文《当我终于可以去游乐园的时候》。">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231b252a'/%3E%3Crect x='0' y='21' width='32' height='4' fill='%238b4b5f'/%3E%3Ctext x='16' y='16' text-anchor='middle' fill='%23eef1f2' font-family='serif' font-size='13'%3E綺%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@300;400;500;600&family=Noto+Serif+SC:wght@400;500;600;700&family=Shippori+Mincho:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至正文</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-shell">
+      <a class="brand-mark" href="#hall-01" aria-label="返回展厅 01">
+        <span class="brand-title">綺麗事</span>
+        <span class="brand-rule" aria-hidden="true"></span>
+        <span class="brand-meta">数字展览 · Project II</span>
+      </a>
+
+      <nav class="hall-nav" id="hall-nav" aria-label="展览目录">
+        <a href="#hall-01">01 漂亮话</a>
+        <a href="#hall-02">02 诞生</a>
+        <a href="#hall-03">03 游乐园</a>
+        <a href="#hall-04">04 文字</a>
+        <a href="#hall-05">05 那张嘴</a>
+        <a href="#hall-mv" class="nav-mv-highlight">MV 考古</a>
+        <a href="#hall-06">06 声音</a>
+        <a href="#hall-07">07 十分之三</a>
+        <a href="#hall-08">08 放弃</a>
+        <a href="#hall-09">09 对读</a>
+        <a href="#hall-10">10 谱系</a>
+        <a href="#hall-11">11 听众</a>
+        <a href="#finale-reading">终章</a>
+        <a href="#hall-12">12 档案</a>
+      </nav>
+
+      <div class="header-right">
+        <a class="prev-project-link" href="https://lux032.github.io/suisei-datte-boku-wa-research/" target="_blank" rel="noopener">
+          <span>Project I · だって僕は</span>
+          <svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+            <path d="M5 11L11 5M6.5 5H11V9.5"/>
+          </svg>
+        </a>
+        <button class="drawer-btn" id="drawer-btn" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="展开全部展厅目录">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M4 7H20M4 12H20M4 17H20"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="progress-rail" aria-hidden="true">
+      <div class="progress-bar" id="scroll-progress"></div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" hidden>
+    <nav class="mobile-nav" aria-label="移动端展厅导航">
+      <a href="#hall-01">01 · 关于那句漂亮话</a>
+      <a href="#hall-02">02 · 一首歌是如何诞生的</a>
+      <a href="#hall-03">03 · 当我终于可以去游乐园的时候</a>
+      <a href="#hall-04">04 · 日语文字显微镜</a>
+      <a href="#hall-05">05 · 那张嘴究竟属于谁</a>
+      <a href="#hall-mv">MV 专馆 · CloverWorks 1080p 逐帧考古</a>
+      <a href="#hall-06">06 · 不完美的声音</a>
+      <a href="#hall-07">07 · 十分之三的作品</a>
+      <a href="#hall-08">08 · 她为什么如此讨厌放弃</a>
+      <a href="#hall-09">09 · 放弃的人有错吗</a>
+      <a href="#hall-10">10 · 从星辰到漂亮话，再到白昼</a>
+      <a href="#hall-11">11 · 听众们的人生</a>
+      <a href="#finale-reading">终章 · 当我终于可以去游乐园的时候</a>
+      <a href="#hall-12">12 · 研究档案馆</a>
+      <a class="mobile-prev" href="https://lux032.github.io/suisei-datte-boku-wa-research/" target="_blank" rel="noopener">前往上一项目：《だって僕は》数字纪念馆 ↗</a>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <!-- 01 — 关于那句漂亮话 -->
+    <section class="hall hall-vestibule" id="hall-01" data-tone="dawn-paper">
+      <div class="vestibule-canvas" aria-hidden="true">
+        <svg viewBox="0 0 1440 760" preserveAspectRatio="xMidYMid slice" class="vestibule-svg">
+          <defs>
+            <linearGradient id="predawnSky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#DDE5E8"/>
+              <stop offset="56%" stop-color="#E7ECEE"/>
+              <stop offset="100%" stop-color="#EEF1F2"/>
+            </linearGradient>
+          </defs>
+          <rect width="1440" height="760" fill="url(#predawnSky)"/>
+          <!-- Subtle architectural station glass mullions & unlit dawn horizon -->
+          <line x1="0" y1="532" x2="1440" y2="532" stroke="#1B252A" stroke-opacity="0.11" stroke-width="1"/>
+          <line x1="0" y1="544" x2="1440" y2="544" stroke="#8B4B5F" stroke-opacity="0.28" stroke-width="1.5"/>
+          <line x1="220" y1="0" x2="220" y2="760" stroke="#1B252A" stroke-opacity="0.055" stroke-width="1"/>
+          <line x1="940" y1="0" x2="940" y2="760" stroke="#1B252A" stroke-opacity="0.065" stroke-width="1"/>
+          <line x1="1220" y1="0" x2="1220" y2="760" stroke="#1B252A" stroke-opacity="0.045" stroke-width="1"/>
+          <!-- Hairline glass crack / dawn ray diagonal -->
+          <line x1="940" y1="0" x2="1260" y2="532" stroke="#A96E3F" stroke-opacity="0.13" stroke-width="1"/>
+          <line x1="946" y1="0" x2="1266" y2="532" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1"/>
+          <!-- Quiet station plate silhouette (T-38) -->
+          <rect x="1038" y="148" width="152" height="58" fill="none" stroke="#1B252A" stroke-opacity="0.13" stroke-width="1"/>
+          <line x1="1038" y1="184" x2="1190" y2="184" stroke="#8B4B5F" stroke-opacity="0.45" stroke-width="2"/>
+          <text x="1114" y="173" text-anchor="middle" fill="#1B252A" fill-opacity="0.28" font-family="Shippori Mincho, serif" font-size="14" letter-spacing="4">光が岳</text>
+          <text x="1114" y="199" text-anchor="middle" fill="#525C5F" fill-opacity="0.34" font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="2">T-38 · 04:56</text>
+        </svg>
+      </div>
+
+      <div class="container vestibule-grid">
+        <div class="vestibule-left">
+          <h1 class="monument-title">
+            <span class="jp-title">綺麗事</span>
+            <span class="zh-subtitle">关于一个不愿意成为无聊大人的人</span>
+          </h1>
+
+          <p class="vestibule-prose">
+            二零二五年初，星街すいせい第一次同时握起词与曲的笔。她本可以写星空、写凯旋、写奔赴武道馆的盛大承诺，却在截稿夜的焦灼里，写下了一首厌恶漂亮话的歌：讨厌别人用“已经不年轻了”替放弃开脱，也讨厌自己脱口而出的“别放弃”听上去同样轻飘。既然说出来的话终究会显得虚伪，不如在尚未完全亮透的清晨里，带着三十分的忐忑，先唱出声来。
+          </p>
+
+          <div class="vestibule-actions">
+            <a class="action-primary" href="#hall-mv">步入 CloverWorks MV 逐帧考古馆</a>
+            <a class="action-secondary" href="#hall-02">从展厅 02 依序游览</a>
+            <a class="action-secondary" href="#finale-reading">直读终章长文《当我终于可以去游乐园的时候》</a>
+          </div>
+        </div>
+
+        <aside class="vestibule-vertical-colophon" aria-label="作品目录铭牌">
+          <div class="vertical-poem" lang="ja">
+            綺麗事を吐くその口が嫌いだから、<br>
+            それでも歌おう、不完全だから。
+          </div>
+          <dl class="quiet-credits">
+            <div><dt>曲名</dt><dd>綺麗事（Kireigoto）</dd></div>
+            <div><dt>收录</dt><dd>3rd Album《新星目録》Track 11 · 2025.01.22</dd></div>
+            <div><dt>词曲</dt><dd>星街すいせい（生涯首次同时作词作曲）</dd></div>
+            <div><dt>编曲</dt><dd>TAKU INOUE · 120 BPM · F♯ Major</dd></div>
+            <div><dt>影像</dt><dd>CloverWorks · 监督 加藤誠 · 2025.05.19</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 02 — 一首歌是如何诞生的 -->
+    <section class="hall hall-paper" id="hall-02" data-tone="dawn-paper">
+      <div class="container">
+        <header class="hall-head">
+          <h2><span class="hall-num">02</span><span class="hall-sep">/</span>一首歌是如何诞生的</h2>
+          <p class="hall-intro">
+            从 2022 年《Specter》时期迟迟未能迈出的第一步，到 2024 年被截稿期逼到墙角后凭直觉哼出的单句副歌，再到与 TAKU INOUE“二人三脚”的往返抛接与青叶台录音室班底实录：逐层还原《綺麗事》的真实发生史，并清晰划定四层作者权归因边界。
+          </p>
+        </header>
+
+        <div class="workflow-band" id="h02-workflow"></div>
+
+        <div class="split-editorial">
+          <div class="editorial-main">
+            <h3 class="subhead">创作与传播年表（2018–2026）</h3>
+            <div class="filter-row" id="h02-phase-filters" role="tablist" aria-label="按阶段筛选年表"></div>
+            <ol class="chronicle-list" id="h02-timeline"></ol>
+          </div>
+
+          <aside class="editorial-rail">
+            <h3 class="subhead">四层全链作者权归因</h3>
+            <p class="rail-note">严格拆离“星街本人词曲”“TAKU 与实录乐队编曲”“混音母带声场”与“发行 4 个月后的 CloverWorks 影像转译”，拒绝神化单一作者。</p>
+            <div class="layer-stack" id="h02-authorship"></div>
+
+            <div class="exhibit-fact-box" id="h02-exhibits"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 — 当我终于可以去游乐园的时候 -->
+    <section class="hall hall-fog" id="hall-03" data-tone="glass-fog">
+      <div class="container">
+        <header class="hall-head">
+          <h2><span class="hall-num">03</span><span class="hall-sep">/</span>当我终于可以去游乐园的时候</h2>
+          <p class="hall-intro">
+            Billboard JAPAN 专访中有一句极易被漏读的从句：「确实，那是在我还是小孩的时候就已经是大人的朋友」。当互联网的匿名屏幕抹平了年龄，而地方到东京的地理距离又把见面推迟了整整半轮青春，她终于抵达目的地的那天，世界已经换了季节。
+          </p>
+        </header>
+
+        <figure class="diagram-frame">
+          <div id="h03-asynchrony-svg" class="svg-canvas" role="img" aria-label="双层时间错位与日本东京圈 20-24 岁上京闸门示意图"></div>
+          <figcaption>
+            图 3.1 · 双层时间错位模型：无年龄网络平面掩盖的代际相位差 × 东京圈 20–24 岁集中迁入闸门（日本总务省 2025 年东京都净迁入中 20–24 岁占约 87.8%，35 岁以上转为净迁出）。
+          </figcaption>
+        </figure>
+
+        <div class="asynchrony-split">
+          <div class="asynchrony-steps" id="h03-steps" role="tablist" aria-label="时间错位六阶段"></div>
+          <article class="asynchrony-detail" id="h03-detail" aria-live="polite"></article>
+        </div>
+
+        <blockquote class="open-question-band" id="h03-open-question"></blockquote>
+      </div>
+    </section>
+
+    <!-- 04 — 日语文字显微镜 -->
+    <section class="hall hall-paper" id="hall-04" data-tone="dawn-paper">
+      <div class="container">
+        <header class="hall-head">
+          <h2><span class="hall-num">04</span><span class="hall-sep">/</span>日语文字显微镜</h2>
+          <p class="hall-intro">
+            立于日语母语语法、音拍（全曲 520 摩拉）、表记与语用现场，不以中文译文替代原文分析。点击下方任意核心词，检视它在整首歌中的位置、日语固有语感、多版中文译法以及翻译过程中极易流失的细微缝隙。
+          </p>
+        </header>
+
+        <div class="phonetic-strip" id="h04-phonetic-strip"></div>
+
+        <div class="microscope-grid">
+          <div class="lexicon-wall" id="h04-lexicon-wall" role="tablist" aria-label="20 个核心日语词汇目录"></div>
+          <article class="lexicon-inspector" id="h04-lexicon-inspector" aria-live="polite"></article>
+        </div>
+
+        <div class="speech-acts-block">
+          <h3 class="subhead">口腔言语行为三元对照：「吐く」→「紡ぐ」→「歌う」</h3>
+          <p class="rail-note">同样经由嘴与声道发声，为什么漂亮话用排泄性的「吐く」，理想语言用脆弱工艺「紡ぐ」，最终却转向超越真伪判决的「歌う」？</p>
+          <div class="triad-columns" id="h04-speech-acts"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 — 那张嘴究竟属于谁 -->
+    <section class="hall hall-fog" id="hall-05" data-tone="glass-fog">
+      <div class="container">
+        <header class="hall-head">
+          <h2><span class="hall-num">05</span><span class="hall-sep">/</span>那张嘴究竟属于谁</h2>
+          <p class="hall-intro">
+            全曲 31 行仅出现 4 次显性人称（<code>君</code>×2、<code>僕</code>×1、<code>自分</code>×1，<code>私</code>=0），却反复使用中称指示词 <code>その口 / その顔</code>（7 次）与近称 <code>こんな声</code>（2 次），远称 <code>あの</code> 一次未现。切换下方七种互相竞争的叙述对象模型，观察同一批诗句如何在不同视域下重写含义，这里没有唯一标准答案。
+          </p>
+        </header>
+
+        <div class="model-switcher" id="h05-model-switcher" role="tablist" aria-label="七大互竞叙述对象模型"></div>
+
+        <div class="addressee-stage">
+          <aside class="model-brief" id="h05-model-brief" aria-live="polite"></aside>
+          <div class="slots-table-wrap" id="h05-slots-list"></div>
+        </div>
+
+        <div class="chorus-hinge-box" id="h05-chorus-hinge"></div>
+      </div>
+    </section>
+
+    <!-- MV 专馆 — CloverWorks 官方 MV 1080p 逐帧考古馆 -->
+    <section class="hall hall-cinema" id="hall-mv" data-tone="cinema">
+      <div class="container">
+        <header class="hall-head">
+          <h2><span class="hall-num">MV</span><span class="hall-sep">/</span>电影化的破晓：CloverWorks 逐帧考古馆</h2>
+          <p class="hall-intro">
+            基于官方 1080p 原片（<code>VPhLXeU25KA</code> · 23.976fps · 7,095 帧 · 4 分 56 秒）全帧取证与原生无损裁切标本。由 <strong>福島祐一</strong> 制片、<strong>加藤誠</strong> 监督、<strong>安野将人</strong> 人设作监、<strong>高瀬丸</strong> 舞台服及 9 位 CloverWorks 本社新卒原画师共同铸就——以下六大实拍策展板块完整呈现 1080p 视觉显微镜、可点击逐格解码的 CRT 记忆电视墙、五芒星瞳七态弧光、24fps 羽化三连切、全片 19 场电影分镜长廊与光が丘空间圣地考据。
+          </p>
+        </header>
+
+        <nav class="mv-subnav" aria-label="MV 考古馆内部跳转">
+          <a href="#mv-microscope">01 · 1080p 视觉显微镜 (16 组)</a>
+          <a href="#mv-crt-wall">02 · 交互式 CRT 记忆电视墙</a>
+          <a href="#mv-eyes-personas">03 · 五层人格、星瞳七态与 24fps 羽化</a>
+          <a href="#mv-storyboard">04 · 296s 电影分镜与匹配剪辑</a>
+          <a href="#mv-staff-geo">05 · 7 卡职员表、9 位原画分工与光が丘地图</a>
+        </nav>
+
+        <!-- 板块 1：1080p 视觉显微镜 -->
+        <div class="mv-module" id="mv-microscope">
+          <div class="mv-mod-head">
+            <h3>1080p 视觉显微镜：16 组关键画面原帧与局部无损微距</h3>
+            <p>所有标本均直接裁切自 1920×1080 官方原片（零 AI 超分、零生成式补帧），可自由切换「全画幅剧照 / 1:1 局部微距裁切 / 对照帧」，对照像素铁证与符号解释边界。</p>
+          </div>
+          <div class="mv-microscope-layout" id="mv-microscope-root"></div>
+        </div>
+
+        <!-- 板块 2：交互式 CRT 记忆电视墙解码器 -->
+        <div class="mv-module" id="mv-crt-wall">
+          <div class="mv-mod-head">
+            <h3>交互式 CRT 记忆电视墙解码器（00:48 序幕暗熄前 ↔ 04:06 终幕重亮）</h3>
+            <p>经 CloverWorks 官方实证，片内 CRT 显示器上的全部记忆插画由本社美术团队亲手绘制。点击画面上任意一格电视热点框，立即放大检视该格 1080p 原帧裁切与星街 2018–2025 生平对应考据。</p>
+          </div>
+          <div class="mv-crt-layout" id="mv-crt-root"></div>
+        </div>
+
+        <!-- 板块 3：五层人格 + 星瞳七态弧光 + 24fps 羽化步进器 -->
+        <div class="mv-module" id="mv-eyes-personas">
+          <div class="mv-mod-head">
+            <h3>五层星街人格（P1–P5）、五芒星瞳七态弧光与 02:37 24fps 羽化三连切</h3>
+            <p>1080p 微距核实：全片 5 处带星瞳孔均为锐利五芒金星；唯一丧失星瞳的是被现实磨蚀的现代私服 P1，而 03:49.34 卫衣 P3 泪眼双瞳中甚至精细彩绘了窗前亮光里的现代 P1 完整面容。</p>
+          </div>
+          <div id="mv-personas-root"></div>
+          <div id="mv-stareyes-root"></div>
+          <div id="mv-metamorphosis-root"></div>
+        </div>
+
+        <!-- 板块 4：296 秒电影分镜长廊与匹配剪辑 -->
+        <div class="mv-module" id="mv-storyboard">
+          <div class="mv-mod-head">
+            <h3>296 秒电影分镜长廊：+34.94s 对称括号结构、色温曲线与同位匹配剪辑</h3>
+            <p>全片以 34.94s 地铁拟音序幕 + 226.46s 零剪辑原曲 + 34.53s 尾声及 24s 数字零静音（-120 dB）职员表精密包裹。点击下方任意胶片场次浏览高清剧照、色彩与切镜量化参数及该场详细镜头记录。</p>
+          </div>
+          <div id="mv-storyboard-root"></div>
+        </div>
+
+        <!-- 板块 5：CloverWorks 7 卡职员表、9 位新卒原画师分工、光が丘圣地与 MV×歌词三元对照 -->
+        <div class="mv-module" id="mv-staff-geo">
+          <div class="mv-mod-head">
+            <h3>CloverWorks 7 卡全职员表、9 位新卒原画逐镜分工、光が丘空间圣地与四层作者权对照</h3>
+            <p>逐帧抄录片尾 7 张职员表卡（51 栏 / 79 位去重个人 / 22 家机构），结合原生 Grok CLI（Group X3）从 <code>@CLW_Sakuga</code> 与主创账号实证回收的 55 条 HTTP 200 一手推文，还原 MV 背后的真实创作群像与现实东京练马空间原型。</p>
+          </div>
+          <div id="mv-staff-geo-root"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 — 不完美的声音（独立暗室聆听氛围） -->
+    <section class="hall hall-darkroom" id="hall-06" data-tone="darkroom">
+      <div class="container">
+        <header class="hall-head">
+          <h2><span class="hall-num">06</span><span class="hall-sep">/</span>不完美的声音</h2>
+          <p class="hall-intro">
+            基于本地授权 48 kHz / 24-bit 双母带波形的非重现性量化可视化（不提供乐谱、MIDI 或替代音源；官方 MV 逐帧取证与 1080p 显微镜已独立升格为上方 <a href="#hall-mv" style="color:var(--dark-gold);">MV 考古专馆</a>）。在严格守住“无干声认识论地平线”的前提下，检视 120.00 BPM 隐藏 2/4 半小节、未解决 D 大调尾奏、9 组零复制粘贴独立重唱、170–180 ms 清音断句与 5 组 9 场确证现场演出。
+          </p>
+        </header>
+
+        <div class="dark-tabs" id="h06-tabs" role="tablist" aria-label="声学与现场分析视图切换">
+          <button type="button" class="dark-tab is-active" data-v06="music" role="tab" aria-selected="true">227s 音乐能量与结构地标</button>
+          <button type="button" class="dark-tab" data-v06="vocal" role="tab" aria-selected="false">31 句人声微表情与两场 DSP 裁决</button>
+          <button type="button" class="dark-tab" data-v06="live" role="tab" aria-selected="false">5 组 9 场现场演出谱系</button>
+        </div>
+
+        <div class="dark-stage" id="h06-stage" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- 07 — 十分之三的作品 -->
+    <section class="hall hall-manuscript" id="hall-07" data-tone="manuscript">
+      <div class="container">
+        <header class="hall-head">
+          <h2><span class="hall-num">07</span><span class="hall-sep">/</span>十分之三的作品</h2>
+          <p class="hall-intro">
+            首次独立作词作曲，却只给自己打出「30% 左右」的完成度分数，坦承完成后也完全没有自信。把这把 30% 的刻度尺放在同篇访谈中「还只有 39%」的七年破圈刻度旁，解剖完美主义如何制造失语闭环，又警惕把截稿期逼出的历史偶然神化为预设的行为艺术。
+          </p>
+        </header>
+
+        <div class="ruler-band" id="h07-ruler"></div>
+
+        <div class="paradox-grid">
+          <div class="paradox-diagram" id="h07-paradox-loop"></div>
+          <div class="contingency-panel" id="h07-contingency"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 — 她为什么如此讨厌放弃 -->
+    <section class="hall hall-paper" id="hall-08" data-tone="dawn-paper">
+      <div class="container">
+        <header class="hall-head">
+          <h2><span class="hall-num">08</span><span class="hall-sep">/</span>她为什么如此讨厌放弃</h2>
+          <p class="hall-intro">
+            回溯 2018 至 2026 年 40 条逐字核验的一手公开语料：从 2019 年订阅两万夜的「再多做一点点」，到 2023 年电台黑板上的「努力未必会有回报」，再到 2026 年末的「平淡无奇的日常之美」。同时并置 8 组真实存在的内在矛盾，拒绝将她塑造成永不动摇的雕像。
+          </p>
+        </header>
+
+        <div class="filter-row" id="h08-period-filters" role="tablist" aria-label="按时期筛选一手发言"></div>
+        <div class="quotes-stream" id="h08-quotes-stream"></div>
+
+        <div class="contradictions-zone">
+          <h3 class="subhead">八组真实内在矛盾（拒绝扁平造神）</h3>
+          <div class="contradictions-list" id="h08-contradictions"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09 — 放弃的人有错吗 -->
+    <section class="hall hall-debate" id="hall-09" data-tone="debate">
+      <div class="container">
+        <header class="hall-head">
+          <h2><span class="hall-num">09</span><span class="hall-sep">/</span>放弃的人有错吗</h2>
+          <p class="hall-intro">
+            站在那些已经努力过十年、背负生活账单、选择体面放手后反而第一次获得平静的普通人一侧。左侧是坚持与反抗的理由，右侧是放弃与转向的理由：不设投票，不判胜负，让两种同样站得住脚的人生观在同一张书桌上正面交锋。
+          </p>
+        </header>
+
+        <div class="debate-selector" id="h09-selector" role="tablist" aria-label="八组双向辩论议题"></div>
+
+        <div class="debate-arena" id="h09-arena" aria-live="polite"></div>
+
+        <div class="debate-afterword" id="h09-limits"></div>
+      </div>
+    </section>
+
+    <!-- 10 — 从星辰到漂亮话，再到白昼 -->
+    <section class="hall hall-paper" id="hall-10" data-tone="dawn-paper">
+      <div class="container">
+        <header class="hall-head">
+          <h2><span class="hall-num">10</span><span class="hall-sep">/</span>从星辰到漂亮话，再到白昼</h2>
+          <p class="hall-intro">
+            横跨 2018《comet》至 2026《だって僕は》共 29 首核心作品（含 Midnight Grand Orchestra），严格区分四级创作主权。这里既呈现 TAKU INOUE × 星街自词的纵向共振脊柱，也毫不留情地展示击穿简单“三部曲假说”的五大反例与共时多声道格局。
+          </p>
+        </header>
+
+        <div class="genealogy-controls" id="h10-controls"></div>
+        <div class="genealogy-stage">
+          <div class="genealogy-svg-wrap" id="h10-svg-wrap"></div>
+          <aside class="genealogy-inspector" id="h10-inspector" aria-live="polite"></aside>
+        </div>
+
+        <div class="models-battle" id="h10-models"></div>
+
+        <div class="project-bridge">
+          <div>
+            <h3>跨越两部独立研究的对话</h3>
+            <p>《だって僕は》（2026-12-09）在歌词中以「綺麗な言葉じゃ足りないこと」直接承接《綺麗事》，并在涌元トモタカ MV 中以“歌词由午后入夜 × 画面由深夜星夜破晓至 03:20 白昼晴空”完成声画逆向对位。</p>
+          </div>
+          <a class="action-primary" href="https://lux032.github.io/suisei-datte-boku-wa-research/" target="_blank" rel="noopener">前往 Project I · 《だって僕は》数字纪念馆 ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11 — 听众们的人生 -->
+    <section class="hall hall-fog" id="hall-11" data-tone="glass-fog">
+      <div class="container">
+        <header class="hall-head">
+          <h2><span class="hall-num">11</span><span class="hall-sep">/</span>听众们的人生</h2>
+          <p class="hall-intro">
+            清洗 1,056 条独立 YouTube 评论与 4,249 条 MV 首播实时弹幕后，我们发现前 10 条热评吸走了 42.66% 的点赞（基尼系数 0.8668），而真正沉重的具象人生大多沉没在 10 赞以下的深水区。以下 36 条记忆全部来自真实可溯源语料，经严格隐私脱敏，并主动保留了批评与反噬的声音。
+          </p>
+        </header>
+
+        <div class="reception-metrics-grid" id="h11-viz"></div>
+        <div class="filter-row" id="h11-filters" role="tablist" aria-label="筛选真实听众记忆"></div>
+        <div class="stories-stream" id="h11-stories"></div>
+      </div>
+    </section>
+
+    <!-- 终章文学长文阅读馆 -->
+    <section class="hall hall-finale" id="finale-reading" data-tone="finale">
+      <div class="container finale-shell">
+        <header class="finale-header" id="finale-header"></header>
+        <nav class="finale-toc" id="finale-toc" aria-label="终章长文小节跳转"></nav>
+        <article class="finale-body" id="finale-body"></article>
+      </div>
+    </section>
+
+    <!-- 12 — 研究档案馆 -->
+    <section class="hall hall-archive" id="hall-12" data-tone="archive">
+      <div class="container">
+        <header class="hall-head">
+          <h2><span class="hall-num">12</span><span class="hall-sep">/</span>研究档案馆</h2>
+          <p class="hall-intro">
+            全部技术指标、五级双轨证据标注、两轮反方终审勘误、10 大初始命题纠偏记录、94 条双引擎 X 核验档案、认识论独立度诚实声明与本地会话日志导出的精确算力账本，统一封存于此，供研究者逐项复核。
+          </p>
+        </header>
+
+        <div class="archive-tabs" id="h12-tabs" role="tablist" aria-label="档案馆分卷">
+          <button type="button" class="archive-tab is-active" data-a12="bedrock" role="tab" aria-selected="true">38 项基石事实</button>
+          <button type="button" class="archive-tab" data-a12="errata" role="tab" aria-selected="false">勘误记录与初始命题纠偏</button>
+          <button type="button" class="archive-tab" data-a12="resolutions" role="tab" aria-selected="false">15 项跨组裁决与争议降级</button>
+          <button type="button" class="archive-tab" data-a12="sources" role="tab" aria-selected="false">一手文献与双库 X 档案</button>
+          <button type="button" class="archive-tab" data-a12="methods" role="tab" aria-selected="false">18 组评分、脚本与独立度声明</button>
+          <button type="button" class="archive-tab" data-a12="credits" role="tab" aria-selected="false">研究团队署名与真实算力总账</button>
+        </div>
+
+        <div class="archive-subbar" id="h12-subbar"></div>
+        <div class="archive-body" id="h12-body" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-title">suisei-kireigoto-research · Project II</p>
+        <p class="footer-note">非营利音乐、文学与文化跨学科研究档案。严守著作权红线，不分发原始音视频文件，不完整转载受保护歌词，仅限公开艺术家身份与公开发表资料。</p>
+      </div>
+      <div class="footer-links">
+        <a href="#hall-01">回到展厅 01</a>
+        <a href="#finale-reading">重读终章长文</a>
+        <a href="https://lux032.github.io/suisei-datte-boku-wa-research/" target="_blank" rel="noopener">Project I · だって僕は ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+{
+  "sessionId": "01a2a873-7318-7950-a0c0-3133f485b55b",
+  "updatedAt": "2026-12-24T14:45:18.358340444+00:00",
+  "session": {
+    "inputTokens": 3865346,
+    "outputTokens": 72878,
+    "cachedReadTokens": 3377280,
+    "cacheCreationTokens": 0,
+    "reasoningTokens": 47293,
+    "totalTokens": 3938224,
+    "modelCalls": 32,
+    "costUsdTicks": 56916720000,
+    "turnCount": 2,
+    "primaryModelId": "grok-4.7-build",
+    "modelUsage": {
+      "grok-4.7-build": {
+        "inputTokens": 3865346,
+        "outputTokens": 72878,
+        "cachedReadTokens": 3377280,
+        "cacheCreationTokens": 0,
+        "reasoningTokens": 47293,
+        "totalTokens": 3938224,
+        "modelCalls": 32,
+        "costUsdTicks": 56916720000
+      }
+    }
+  },
+  "turns": [
+    {
+      "turnNumber": 1,
+      "endedAt": "2026-12-24T14:31:04.028503411+00:00",
+      "inputTokens": 711550,
+      "outputTokens": 17968,
+      "cachedReadTokens": 537088,
+      "cacheCreationTokens": 0,
+      "reasoningTokens": 14664,
+      "totalTokens": 729518,
+      "modelCalls": 3,
+      "costUsdTicks": 26291400000,
+      "turnCount": 1,
+      "primaryModelId": "grok-4.7-build",
+      "modelUsage": {
+        "grok-4.7-build": {
+          "inputTokens": 711550,
+          "outputTokens": 17968,
+          "cachedReadTokens": 537088,
+          "cacheCreationTokens": 0,
+          "reasoningTokens": 14664,
+          "totalTokens": 729518,
+          "modelCalls": 3,
+          "costUsdTicks": 26291400000
+        }
+      }
+    },
+    {
+      "turnNumber": 2,
+      "endedAt": "2026-12-24T14:45:18.358340444+00:00",
+      "inputTokens": 3153796,
+      "outputTokens": 54910,
+      "cachedReadTokens": 2840192,
+      "cacheCreationTokens": 0,
+      "reasoningTokens": 32629,
+      "totalTokens": 3208706,
+      "modelCalls": 29,
+      "costUsdTicks": 30625320000,
+      "turnCount": 1,
+      "primaryModelId": "grok-4.7-build",
+      "modelUsage": {
+        "grok-4.7-build": {
+          "inputTokens": 3153796,
+          "outputTokens": 54910,
+          "cachedReadTokens": 2840192,
+          "cacheCreationTokens": 0,
+          "reasoningTokens": 32629,
+          "totalTokens": 3208706,
+          "modelCalls": 29,
+          "costUsdTicks": 30625320000
+        }
+      }
+    }
+  ]
+}

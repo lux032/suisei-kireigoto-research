@@ -1,0 +1,569 @@
+{
+  "meta": {
+    "group_id": "group_L",
+    "group_name": "反方研究——放弃的人有错吗？",
+    "group_name_en": "Counter-Thesis: Are Those Who Gave Up Wrong?",
+    "project": "星街すいせい《綺麗事》跨学科深度研究计划",
+    "exhibition_target": "展厅 09：放弃的人有错吗（左右双向阅读体验）",
+    "epistemic_stance": "非情绪化杠精、亦非提前为创作者开脱；立足于努力过、疲惫了或主动选择体面放手的普通成年人立场，构建理性、有实证支撑且具人文温度的最强反方论证。",
+    "primary_sources_verified": [
+      "sources/parsed/billboard_4717.txt",
+      "sources/parsed/parco_51078.txt",
+      "sources/parsed/pashplus_382898.txt",
+      "sources/parsed/prtimes_budokan.txt",
+      "local_media/utanet_366918_verified.txt"
+    ],
+    "evidence_tag_legend": {
+      "S": "星街原文实据（歌词 L01–L31 短句引证及一手访谈/官方报道）",
+      "A": "心理学、经济学、发展神经科学、社会学实证研究及官方统计数据",
+      "C": "规范伦理与哲学批判论证"
+    },
+    "confidence_levels": [
+      "高置信度",
+      "中置信度",
+      "规范论证"
+    ]
+  },
+  "core_thesis_statement": {
+    "headline": "放弃的人没有错：在有限生命、结构约束与多元价值之中，识别不可达目标、诚实面对身体与责任边界并体面转向新生活，是一种理性、健康且极具尊严的成熟选择。",
+    "nuance_clause": "肯定普通人“体面放弃权”的同时，并不否认星街すいせい在《綺麗事》中所表达的失落感与创作诚实；真正值得批判的，是将极少数高驱动力突破者的个人伦理，当成衡量所有成年人生命价值的唯一标尺。",
+    "evidence_tags": ["S", "A", "C"],
+    "confidence": "规范论证"
+  },
+  "ordinary_quitter_defense": {
+    "archetype_profile": {
+      "title": "一个无可指责的普通放弃者",
+      "description": "38岁普通成年人：二十多岁曾为梦想持续努力十年但未达市场突破；如今承担房租/房贷、父母照护或育儿开支与每周超50小时谋生劳动；体能与可支配时间显著萎缩；旧梦不再滋养当下反而制造持续自我厌恶。体面放手后，在低强度的日常与家庭陪伴中重获安宁与新生活重心。",
+      "core_question": "如果他就是《綺麗事》试图质问的对象，他究竟做错了什么？"
+    },
+    "pillars": [
+      {
+        "domain": "目标脱离与再投入心理学",
+        "key_claim": "面对不可达目标，主动脱离（Goal Disengagement）并转向新目标（Goal Reengagement）不是意志溃败，而是保护内分泌健康与心理福祉的核心适应机制。",
+        "empirical_anchors": [
+          "Wrosch et al. (2003): 提出目标脱离与目标再投入双过程模型，打破心理学唯坚持论。",
+          "Wrosch et al. (2007): 无法脱离不可达目标会导致昼夜皮质醇分泌异常与更多躯体健康问题；有效脱离能保护生理节律。",
+          "Barlow, Wrosch, & McGrath (2020): 31样本/421效应量元分析证实，目标脱离显著降低负性情绪（r=-0.12），目标再投入显著提升积极情绪（r=0.24），且目标脱离的保护效应随年龄增长显著增强（beta=0.003）；同时区分了健康目标脱离与临床抑郁高危人群的消极退缩（r=0.08）。",
+          "Brandtstädter & Renner (1990) & Heckhausen, Wrosch, & Schulz (2010): 随生命周期机会窗口收窄，从同化型执着追求（TGP/初级控制）转向顺应型灵活调整（FGA/补偿性次级控制）是高阶发展理性。",
+          "Lucas et al. (2015) & Credé et al. (2017): 高坚毅者易陷入代价高昂的盲目坚持（costly perseverance），唯坚毅论过度夸大单一人格特质而遮蔽结构因素。"
+        ],
+        "evidence_type": "A",
+        "confidence": "高置信度"
+      },
+      {
+        "domain": "沉没成本、机会成本与胜者通吃经济学",
+        "key_claim": "因过去投入而拒绝离场属于沉没成本谬误与承诺升级；在回报极端凸性的锦标赛市场中，多数参与者的退出是理性止损，是为了赎回被占用的生命机会成本。",
+        "empirical_anchors": [
+          "Arkes & Blumer (1985): 沉没成本谬误实验证明人类常因无法收回的历史投入而持续错误决策。",
+          "Staw (1976): 承诺升级源于自我辩护，而非未来预期回报。",
+          "Rosen (1981) & Frank & Cook (1995): 超级明星经济学与胜者通吃社会指出，演艺/流媒体/创意市场在结构上呈极端凸性回报，注定极少数人通吃与多数人无法维生。"
+        ],
+        "evidence_type": "A",
+        "confidence": "高置信度"
+      },
+      {
+        "domain": "人生价值多元论哲学",
+        "key_claim": "反驳「諦めたら試合終了」的单一竞赛隐喻：人类之善多元且不可通约，安稳、照料与平凡日常是独立完整的善，不是英雄梦想的失败残次品。",
+        "empirical_anchors": [
+          "Isaiah Berlin (1958/1969): 价值多元论与不可通约之善（incommensurable goods）。",
+          "文本对应 [S]: Billboard 访谈中星街明确将歌曲主题界定为「諦める人間たちに対して、そこで諦めたら試合終了だよっていうような曲」。"
+        ],
+        "evidence_type": "C",
+        "confidence": "规范论证"
+      }
+    ]
+  },
+  "friend_perspective_reconstruction": {
+    "source_ref": "sources/parsed/billboard_4717.txt",
+    "primary_quote_ja": "そこから時が進んで上京したときに「これでやっと自由だぞ」と思って、当時の仲が良かった友達に声をかけたら、「もう自分も若くないから疲れちゃうし」みたいなことを言われてしまって。確かに私が子供の頃にもう大人だった友達なので「そうなるのか」と思いつつ、でも、「人って年齢を重ねるとこうなっちゃうんだ」ってすごく悲しかったんです。",
+    "primary_quote_zh": "随着时间推移，我上京之后心想“这下终于自由啦”，就去招呼当年关系很好的朋友，结果对方说了类似“我也已经不年轻了，会很累的”这样的话。虽然那确实是我在小时候就已经是成年人的朋友，心里想着“原来会变成这样啊”，但还是觉得“人上了年纪就会变成这样啊”，非常难过。",
+    "asymmetric_timeline": {
+      "critical_detail": "「私が子供の頃にもう大人だった友達」（星街还是孩子时对方已是成年人）",
+      "suisei_stage": "脱离地方物理限制刚上京，处于青春独立、迟来补偿心理与高能量职业上升期（『これでやっと自由だぞ』）。",
+      "friend_stage": "大概率已步入 30 岁后半至 40–50 岁中年阶段，长期身处都市日常，面对高强度职场、家庭/照护义务与体力自然回落。",
+      "evidence_type": "S",
+      "confidence": "高置信度"
+    },
+    "friend_inner_world_reconstruction": [
+      {
+        "dimension": "身体与疲劳的诚实边界",
+        "analysis": "日本厚生劳动省《国民健康・栄養調査》显示 30–50 岁男性与 40–60 岁女性睡眠不足 6 小时者超四成；总务省《令和3年社会生活基本調査》显示 30–50 代处于工作/育儿/家务/看护叠加的义务峰值与自由时间低谷；日本リカバリー协会调查亦显示约八成受访者感到疲劳。因此「疲れちゃうし」极大概率是对真实精力余额的诚实汇报，而非敷衍谎言。",
+        "evidence_type": "A",
+        "confidence": "高置信度"
+      },
+      {
+        "dimension": "日语社交中的体面拒辞与边界守护",
+        "analysis": "面对刚上京、活力四射且事业渐起的旧友，直接倾诉中年疲惫过于扫兴，勉强赴约又会透支自己。用轻描淡写的自嘲「もう自分も若くないから疲れちゃうし」既保护了自身精力边界，又顾全了对方颜面，将其直接译读为“虚伪的漂亮话”属于跨生命阶段的语用误读。",
+        "evidence_type": "C",
+        "confidence": "中置信度"
+      },
+      {
+        "dimension": "快乐媒介的自然转向",
+        "analysis": "拒绝高强度外出游玩，并不意味着网友放弃了幸福或变得麻木，而更可能是将稀缺的周末时间留给了补觉、家庭陪伴、低刺激兴趣与情绪休整。",
+        "evidence_type": "A",
+        "confidence": "中置信度"
+      }
+    ],
+    "suisei_perspective_validation": {
+      "analysis": "星街的「すごく悲しかった」同样真实且正当：她苦等多年终于跨越地域障碍抵达向往已久的自由，回头却发现当年约定同游的伙伴已被时间带往另一条河流。这是一种纯粹的存在主义错位之痛。",
+      "evidence_type": "S",
+      "confidence": "高置信度"
+    },
+    "tragedy_without_villains_verdict": {
+      "core_proposition_verified": true,
+      "statement": "星街的“强烈失落”与网友的“疲惫拒绝”完全可以同时为真、同时正当。将其简化为“勇敢追梦者 vs 懦弱放弃者”的二元道德剧会制造不公的假想反派；“两个没有错的人因生命时差而无法同行”的无反派悲剧，远比单一励志叙事更接近真实人生。",
+      "evidence_type": "C",
+      "confidence": "规范论证"
+    }
+  },
+  "five_sharp_critiques": [
+    {
+      "id": "Q1",
+      "title": "价值投射：将极高驱动力与高唤醒人格气质普遍化为人生标尺",
+      "suisei_textual_evidence": [
+        "Billboard [S]: 「私自身かなり気が強いほうなので」「型にはまるのが好きじゃない」「どれだけ年を重ねてもフレッシュでいたい、好きな服を着てかっこつけていたいし、遊園地に行ってジェットコースターでわーってやりたい」",
+        "Billboard [S]: 「別の人が先に立ちましたみたいな感じになるのも違うのかな」「『食え食え、これがバーチャルだ』って無理やりにでも口に詰め込んでいったら」",
+        "PARCO [S]: 「楽しそうなことは、何でもやりたい性分なので」"
+      ],
+      "empirical_research": [
+        "Zuckerman 感觉寻求模型（Sensation Seeking / TAS）与 Steinberg et al. (2008) 双系统发育曲线表明，高刺激偏好既受先天人格差异影响，也随成年期自然下行 [A]。"
+      ],
+      "normative_argument": "将自身偏好的高唤醒、强竞争、高刺激生活方式不自觉地等同于“没有放弃/活得鲜活”，构成对低唤醒、喜静、重稳定型人格的隐性价值贬抑。把气质差异道德化是一种自我中心投射 [C]。",
+      "evidence_tags": ["S", "A", "C"],
+      "confidence": "高置信度文本锚定 + 规范论证"
+    },
+    {
+      "id": "Q2",
+      "title": "资源特权与童心成本：将结构性幸运误认为纯粹的意志胜利",
+      "suisei_textual_evidence": [
+        "PARCO / Billboard / PR TIMES [S]: 创作与发表《綺麗事》时已拥有 YouTube 270 万+订阅、『ビビデバ』破亿播放、武道馆与巡演、PARCO 个展，以及 TAKU INOUE、CloverWorks、hololive 顶级工业与团队托举。",
+        "PARCO [S]: 「活動を自分のためにやる」——个性表达与审美偏好本身直接转化为高额商业回报。"
+      ],
+      "empirical_research": [
+        "Goodin et al. (2008) *Discretionary Time* 指出自由不仅取决于意志，更取决于扣除生存与义务后的可自由支配时间 [A]。",
+        "日本总务省《令和3年社会生活基本調査》显示 30–50 岁在工作、育儿与看护叠加下自由时间严重受挤 [A]。"
+      ],
+      "normative_argument": "星街过往的努力完全真实，但今日维持“自由穿搭、随时去游乐园、绝不世俗妥协”的童心，高度依赖经济充裕度、职业自由度、体力与低照护负担四重特权。当特权隐身于意志叙事之后，普通人因账单与照护而失去童心的现实处境便被轻描淡写为“放弃” [C]。",
+      "evidence_tags": ["S", "A", "C"],
+      "confidence": "高置信度文本锚定 + 规范论证"
+    },
+    {
+      "id": "Q3",
+      "title": "成功者鼓励的隐性暴力：幸存者偏差、功绩社会与次生道德羞耻",
+      "suisei_textual_evidence": [
+        "utanet [S]: L01「綺麗事を吐くその口が　君の事を苦しめるから」、L25「諦めているその顔が君の事を苦しめる」。",
+        "PASH! PLUS [S]: 「これだけ大きなライブツアーをできるレベルまで上り詰めたからこそ、この歌には説得力がある」——媒体明确以成功者身份赋予其道德说服力。",
+        "PR TIMES [S]: 星街自身也曾因喉部不适濒临放弃，但拥有已成型的支持群体与康复机会，并在武道馆后立刻转向「東京ドームを目指しましょう」「今日はゴールではなく通過点」的持续攀升模式。"
+      ],
+      "empirical_research": [
+        "Rosen (1981) & Frank & Cook (1995): 胜者通吃市场与幸存者偏差使 99% 同样拼搏却落败的沉默者失去话语权 [A]。",
+        "Byung-Chul Han (2010)《倦怠社会》: 功绩社会以“你可以/别放弃”驱动自我剥削，制造抑郁与倦怠 [A/C]。",
+        "Michael Sandel (2020)《精英的傲慢》 & Lauren Berlant (2011)《残酷的乐观主义》: 优绩叙事向未能成功者灌注道德羞耻，执着于消耗自身繁荣的梦想成为残酷乐观 [A/C]。"
+      ],
+      "normative_argument": "来自流量顶端的“别放弃”对犹豫者或许是激励，但对已拼尽全力却撞上结构高墙的普通人，可能造成“梦想破灭”之外的次生羞耻——令他们怀疑自己放弃是因为懦弱、自欺或不配 [C]。",
+      "evidence_tags": ["S", "A", "C"],
+      "confidence": "高置信度文本锚定 + 规范论证"
+    },
+    {
+      "id": "Q4",
+      "title": "成长与失去的辩证：不再坐过山车不是变无聊，而是快乐媒介的成熟转向",
+      "suisei_textual_evidence": [
+        "Billboard [S]: 将网友因累拒绝出游视为「人って年齢を重ねるとこうなっちゃうんだ」的悲哀，并以「遊園地に行ってジェットコースターでわーってやりたい」作为鲜活反面参照。",
+        "utanet [S]: L02「同じことばかりの日々に」呈现对重复日常的窒息感。"
+      ],
+      "empirical_research": [
+        "Carstensen et al. (1999, 2006) 社会情绪选择理论（SST）: 随年龄与时间视野变化，成年人理性地将重心从新奇扩张转向有意义的情感联结与情绪平和 [A]。",
+        "Mogilner, Aaker, & Kamvar (2012) *Journal of Consumer Research*: 幸福存在“兴奋型（高唤醒）”与“平静型（低唤醒）”双轨，随年龄与当下聚焦，平静型幸福权重显著上升 [A]。",
+        "Steinberg et al. (2008): 冒险与刺激寻求（TAS）在青春期达峰并在成年期自然下行 [A]。"
+      ],
+      "normative_argument": "某些高刺激爱好的退场不是生命的衰败，而是感官与幸福观的代谢升级——从外源高刺激转向低噪、深沉与日常的满足。用青春期的多巴胺标准贬低成年人的平静，是一种审美与生命观的狭隘 [C]。",
+      "evidence_tags": ["S", "A", "C"],
+      "confidence": "高置信度"
+    },
+    {
+      "id": "Q5",
+      "title": "歌曲自我批判的边界：坦诚反身性与未曾松动的立场天花板",
+      "suisei_textual_evidence": [
+        "反身性证据 [S]: 标题《綺麗事》、Billboard「私自身の綺麗事も嫌いだし」、PASH! PLUS「諦めるな、といっても綺麗事かな」、L05–L07 承认自身吸收了曾痛恨的「狡猾さ」且受困于「潔癖な思考」、L12–L15/L26–L31 承认声音传不到且「きっと間違えて」「不完全だから」。",
+        "立场局限证据 [S]: L11「諦めているその顔が僕の事を曇らせる」到 L01/L25「諦めているその顔が君の事を苦しめる」的主宾越界；L20–L21 将放弃绑定为「虚勢」与遮蔽「本当」；L18 将嘲笑理想的犬儒者与普通疲惫者置于同一批判轴线。"
+      ],
+      "empirical_research": [
+        "传播伦理与话语权力视角：顶级平台放大的情感叙事具有结构性规训力，不因作者附加个人自省免责声明而自动中和 [C]。"
+      ],
+      "normative_argument": "《綺麗事》的自我反身性极其真诚，使它免于“虚伪鸡汤”的指控；但它质疑的只是“我有没有资格说”，从未动摇“放弃等于自我折磨与自欺”的根本定性，也未为“放弃者的平静与尊严”留出半行平等位置 [C]。",
+      "evidence_tags": ["S", "C"],
+      "confidence": "高置信度文本锚定 + 规范论证"
+    }
+  ],
+  "song_self_critique_limits": {
+    "genuine_reflexivity_achievements": [
+      {
+        "aspect": "标题与双向自嘲",
+        "evidence": "标题直指《綺麗事》；Billboard 访谈明言「私自身の綺麗事も嫌いだし、相手が言ってくる綺麗事も嫌いだし」；PASH! PLUS 首演 MC 自承「諦めるな、といっても綺麗事かな」。",
+        "lyric_refs": ["L10", "L24"],
+        "evidence_type": "S"
+      },
+      {
+        "aspect": "解剖自身的洁癖与生存妥协",
+        "evidence": "承认曾痛恨的「狡猾さ」如今已是「自分なりの生き方」，却仍被「潔癖な思考」束缚。",
+        "lyric_refs": ["L05", "L06", "L07"],
+        "evidence_type": "S"
+      },
+      {
+        "aspect": "承认传达无力、贪婪与犯错可能",
+        "evidence": "坦承声音未必能传达、一直贪婪且「きっと間違えて」，最终仅以「不完全だから / それでも歌おう」作为个人发声依据，并在 PARCO 访谈强调「活動を自分のためにやる」。",
+        "lyric_refs": ["L12", "L13", "L14", "L15", "L26", "L27", "L28", "L29", "L30", "L31"],
+        "evidence_type": "S"
+      }
+    ],
+    "structural_limits_and_blindspots": [
+      {
+        "aspect": "单向负面定性：放弃被唯一编码为痛苦与自欺",
+        "analysis": "全词 31 行没有任何空间承认“放弃之后可以迎来真实、松弛与安宁”。放弃只被叙述为虚势遮掩（L20）、令真实消失（L21）及持续折磨自己（L01/L25）。",
+        "lyric_refs": ["L01", "L11", "L20", "L21", "L25"],
+        "evidence_type": "S+C"
+      },
+      {
+        "aspect": "批判对象的滑移与混淆",
+        "analysis": "L18 的靶子是恶意嘲笑他人理想的犬儒声音（「理想なんて」と嘲け笑う声），但全曲情绪与访谈语境将“因疲惫与年龄边界温和退场的普通人”卷入了同一条谴责轴线。",
+        "lyric_refs": ["L18", "L19", "L20", "L21"],
+        "evidence_type": "S+C"
+      },
+      {
+        "aspect": "平台扩音效应超越个人自省免责",
+        "analysis": "作者自承“可能错了/不完美”能证明其诚实，但经由武道馆、270万订阅与顶级 MV 放大后，作品仍客观再生产着“坚持者高于放弃者”的单一情绪秩序。",
+        "lyric_refs": ["L29", "L30", "L31"],
+        "evidence_type": "C"
+      }
+    ],
+    "pronoun_shift_analysis": {
+      "chorus_1": {
+        "line": "L11",
+        "short_quote": "諦めているその顔が僕の事を曇らせる",
+        "meaning": "主位仍停留在“我”的主观情绪受伤——你的放弃让“我”阴郁（对应 Billboard 中星街本人的悲伤）。"
+      },
+      "intro_and_chorus_2": {
+        "lines": ["L01", "L25"],
+        "short_quote": "諦めているその顔が君の事を苦しめる",
+        "meaning": "主宾越界为替“你”下达存在主义判决——断言你的放弃神情正在折磨“你自己”，从而封闭了“你其实已经释然安宁”的解释可能。"
+      }
+    },
+    "overall_assessment": "《綺麗事》的自我反身性走完了“怀疑自身发声完美性”的前半程，使其区别于傲慢的廉价鸡汤；但在“承认放弃者也能拥有正当平静与价值尊严”的后半程戛然而止。"
+  },
+  "debate_pairs": [
+    {
+      "id": "DP-01",
+      "axis_title": "人生隐喻：单场竞赛 vs 多元换场",
+      "question_prompt": "放弃一个追了十年的梦，究竟是“比赛结束”，还是“换了一块更适合自己的球场”？",
+      "left_persist_rebel": {
+        "label": "坚持与反抗的理由",
+        "headline": "在那里放弃，比赛就真的结束了",
+        "argument": "人生许多关键突破就藏在最想退缩的临界点之后。若把退却包装成成熟，人往往会在多年后被“如果当初再撑一下”的幽灵反复追问。把梦想当成必须打满全场的比赛，才能逼出改写命运的爆发力。",
+        "anchor_ref": "Billboard 访谈 [S]：「そこで諦めたら試合終了だよっていうような曲」",
+        "evidence_tag": "S"
+      },
+      "right_quit_pivot": {
+        "label": "放弃与转向的理由",
+        "headline": "谁规定人生只有一块记分牌？",
+        "argument": "体育竞技隐喻暗藏单一价值霸权。依照伯林的价值多元论，安稳生活、照料所爱、平静日常是独立完整的善，而非英雄梦想的残次品。离开一场不再滋养自己的赛道，不是人生终场，而是新生活的开场哨。",
+        "anchor_ref": "Isaiah Berlin 价值多元论与不可通约之善 [C]",
+        "evidence_tag": "C"
+      },
+      "tension_synthesis": "我们究竟是在放弃一场必须赢下的比赛，还是在把人生从“比赛模式”里解救出来？"
+    },
+    {
+      "id": "DP-02",
+      "axis_title": "“綺麗事”的本质：逃避借口 vs 诚实边界",
+      "question_prompt": "一句“我老了、会累的、算了吧”，究竟是自欺欺人的漂亮话，还是对肉身现实的诚实？",
+      "left_persist_rebel": {
+        "label": "坚持与反抗的理由",
+        "headline": "用体面借口遮住痛感，会让人丢掉“真实”",
+        "argument": "人们常常因为害怕再次撞墙受伤，提前用“年纪大了”“现实如此”给自己找台阶下。一次次用虚势把渴望涂抹干净（L20–L21），久而久之连自己内心真正的渴望都再也看不见。",
+        "anchor_ref": "歌词 L20–L21 [S]：「虚勢を張る衝動」「諦めを塗り重ねて『本当』が見えなくなってしまう」",
+        "evidence_tag": "S"
+      },
+      "right_quit_pivot": {
+        "label": "放弃与转向的理由",
+        "headline": "及时脱离不可达目标，是保护身心的理性智慧",
+        "argument": "健康心理学实证（Wrosch et al., 2003, 2007）表明，死磕不可达目标会持续扰乱昼夜皮质醇节律并加重抑郁；诚实承认精力与现实上限、适时撤回承诺，不是懦弱自欺，而是维护内分泌与心理健康的高阶自我调节。",
+        "anchor_ref": "Wrosch et al. (2003, 2007) 目标脱离与皮质醇研究 [A]",
+        "evidence_tag": "A"
+      },
+      "tension_synthesis": "同样一句“算了吧”，外人很难分辨它究竟出自害怕受伤的逃避，还是看清边界后的清醒。"
+    },
+    {
+      "id": "DP-03",
+      "axis_title": "凝视“放弃的脸”：内在折磨 vs 释然安宁",
+      "question_prompt": "放弃梦想之后的表情，一定写满痛苦与不甘吗？",
+      "left_persist_rebel": {
+        "label": "坚持与反抗的理由",
+        "headline": "未曾真正甘心的放弃，会持续从内部折磨自己",
+        "argument": "许多成年人的“看开了”只是嘴硬与咬唇强撑（L08）。那张放弃的神情不仅让仍怀热望的同伴感到阴郁（L11），更因为背离了本心而在日复一日的平淡里持续折磨当事人自己（L01/L25）。",
+        "anchor_ref": "歌词 L01/L08/L11/L25 [S]：「諦めているその顔が君の事を苦しめる」",
+        "evidence_tag": "S"
+      },
+      "right_quit_pivot": {
+        "label": "放弃与转向的理由",
+        "headline": "放手并重新投入新重心后，人脸可以第一次真正松弛",
+        "argument": "Barlow 等人（2020）涵盖 421 个效应量的元分析证明，当目标脱离与新目标再投入协同运作时，个体负性情绪显著下降、积极情绪显著上升（r=0.24），且在年长者身上效益更强。放下刑具般的旧梦后重获的平静，是真实可触的幸福。",
+        "anchor_ref": "Barlow, Wrosch, & McGrath (2020) 元分析 [A]",
+        "evidence_tag": "A"
+      },
+      "tension_synthesis": "当我们替放弃者感到痛苦时，究竟是在共情他的委屈，还是在投射我们自己对妥协的恐惧？"
+    },
+    {
+      "id": "DP-04",
+      "axis_title": "年龄与快乐媒介：永葆童心刺激 vs 转向低噪平静",
+      "question_prompt": "不再想去游乐园坐过山车，意味着一个人“变无聊、变苍老”了吗？",
+      "left_persist_rebel": {
+        "label": "坚持与反抗的理由",
+        "headline": "抵抗社会时钟，几岁都可以穿喜欢的衣服坐过山车",
+        "argument": "社会总急着告诉成年人“什么年纪该做什么事”，把人一点点规训得千篇一律。无论几岁都渴望保持新鲜感（フレッシュ）、穿酷炫衣服、坐过山车大喊，是对抗精神早衰与生活僵化的鲜活生命力。",
+        "anchor_ref": "Billboard 访谈 [S]：「どれだけ年を重ねてもフレッシュでいたい…ジェットコースターでわーってやりたい」",
+        "evidence_tag": "S"
+      },
+      "right_quit_pivot": {
+        "label": "放弃与转向的理由",
+        "headline": "从“兴奋型幸福”转向“平静型幸福”，是成熟的感官进化",
+        "argument": "Carstensen 社会情绪选择理论与 Mogilner 等人（2012）实证揭示，幸福本就分为高唤醒的“兴奋”与低唤醒的“平静”；随年龄增长与冒险需求自然下行（Steinberg, 2008），人们转向深层关系与低噪日常之美，绝非生命萎缩。",
+        "anchor_ref": "Carstensen (1999/2006); Mogilner et al. (2012); Steinberg (2008) [A]",
+        "evidence_tag": "A"
+      },
+      "tension_synthesis": "把二十岁的过山车设为鲜活的唯一标尺，是否也在不知不觉中建立了一种新的“青春时钟”？"
+    },
+    {
+      "id": "DP-05",
+      "axis_title": "概率与坚持：改写命运的孤勇 vs 沉没成本与幸存者偏差",
+      "question_prompt": "七年不放弃终抵武道馆的故事，能否成为劝说所有普通人继续死磕的依据？",
+      "left_persist_rebel": {
+        "label": "坚持与反抗的理由",
+        "headline": "所有打破天花板的奇迹，在成功前看起来都不理智",
+        "argument": "星街在个人势时期的孤立无援与喉部手术的绝望里，如果听从了“算了吧”的理性计算，就绝不会有今天的武道馆。正是近乎贪婪的执着（L14「ずっと欲張って」），才让小概率事件变为现实。",
+        "anchor_ref": "PR TIMES 武道馆官方报告 & 歌词 L14 [S]",
+        "evidence_tag": "S"
+      },
+      "right_quit_pivot": {
+        "label": "放弃与转向的理由",
+        "headline": "胜者通吃市场里，盲目坚持的账单由沉默的 99% 支付",
+        "argument": "Rosen（1981）与 Frank & Cook（1995）揭示演艺与内容行业是极端的锦标赛结构；Arkes & Blumer（1985）与 Lucas 等人（2015）证实，沉没成本谬误与高坚毅常诱发代价高昂的盲目死磕。把幸存者的逆袭普适化，会掩盖无数同样拼命却血本无归的代价。",
+        "anchor_ref": "Rosen (1981); Frank & Cook (1995); Arkes & Blumer (1985); Lucas et al. (2015) [A]",
+        "evidence_tag": "A"
+      },
+      "tension_synthesis": "没有不理智的孤勇就没有突破者，但把极小概率奇迹包装成普适道德，又会让多少普通人透支一生？"
+    },
+    {
+      "id": "DP-06",
+      "axis_title": "鼓励的双面效应：刺破犬儒的火把 vs 制造羞耻的象征暴力",
+      "question_prompt": "站在武道馆顶端唱出“别放弃”，究竟是拉人一把的善意，还是居高临下的压力？",
+      "left_persist_rebel": {
+        "label": "坚持与反抗的理由",
+        "headline": "在嘲笑理想的犬儒世界里，尖锐的呼喊能唤醒麻木",
+        "argument": "现实日常里早已充斥着讥讽「理想なんて」的冷眼（L18），温柔的抚慰有时只会让人更快滑向彻底麻木。一记带着痛感与锋芒的质问，或许正是拉住某个濒临放弃者的最后一双手。",
+        "anchor_ref": "歌词 L18–L19 & PASH! PLUS 福冈首演 MC [S]",
+        "evidence_tag": "S"
+      },
+      "right_quit_pivot": {
+        "label": "放弃与转向的理由",
+        "headline": "在功绩社会里，成功者的“别放弃”会叠加次生道德羞耻",
+        "argument": "韩炳哲（2010）指出当代倦怠源自“你可以”的无限自我剥削；桑德尔（2020）揭示优绩叙事给落败者贴上耻辱标签；贝兰特（2011）警示“残酷的乐观主义”。当顶层幸存者斥责放弃的脸正在折磨你时，拼尽全力仍撞墙的人会被迫背负“我不够努力/我懦弱”的次生罪恶感。",
+        "anchor_ref": "Byung-Chul Han (2010); Michael Sandel (2020); Lauren Berlant (2011) [A/C]",
+        "evidence_tag": "C"
+      },
+      "tension_synthesis": "同一首歌，如何在给仍在奔跑者点亮火把的同时，不灼伤那个已经倒在跑道旁、只想喘口气的普通人？"
+    },
+    {
+      "id": "DP-07",
+      "axis_title": "主体的代价：忠于自我的自由 vs 托举生活与他人的重担",
+      "question_prompt": "拒绝妥协、“为自己而活”，究竟纯粹是意志选择，还是需要昂贵的现实门票？",
+      "left_persist_rebel": {
+        "label": "坚持与反抗的理由",
+        "headline": "若不再为自己的热爱而活，主体就会在迎合中空心化",
+        "argument": "星街反复强调「活動を自分のためにやる」（PARCO），不把人生方向盘交给模板（Billboard）。若一个人事事只为符合社会期待而压抑本心，哪怕换来体面安稳，内心也会陷入「同じことばかりの日々」的虚空（L02）。",
+        "anchor_ref": "PARCO 访谈 [S]：「活動を自分のためにやる」；Billboard 访谈 [S]",
+        "evidence_tag": "S"
+      },
+      "right_quit_pivot": {
+        "label": "放弃与转向的理由",
+        "headline": "童心与任性需要经济、时间与无照护重负的结构托举",
+        "argument": "Goodin 等人（2008）证明可自由支配时间本身是一种分配不均的自由资源；日本官方时间利用调查显示 30–50 代被工作、育儿与看护牢牢锁死。普通人收起棱角、为家人与账单妥协，往往不是灵魂空心化，而是肩负他人生命重量的另一种爱与勇敢。",
+        "anchor_ref": "Goodin et al. (2008) *Discretionary Time* & 日本总务省社会生活基本调查 [A]",
+        "evidence_tag": "A"
+      },
+      "tension_synthesis": "当“忠于自己的梦想”与“托举家人与现实生活”不可兼得时，成全后者难道不也是一种深刻的主体选择？"
+    },
+    {
+      "id": "DP-08",
+      "axis_title": "反思的终点：诚实的自我暴露 vs 平等理解他者的圆满",
+      "question_prompt": "《綺麗事》已经承认“我自己的漂亮话我也讨厌、我也一定会犯错”，这足以化解所有质疑吗？",
+      "left_persist_rebel": {
+        "label": "坚持与反抗的理由",
+        "headline": "艺术不需要四平八稳，坦诚偏执与不完美已是最高诚实",
+        "argument": "星街并没有伪装成居高临下的导师——她把歌命名为《綺麗事》，承认自己受困于洁癖（L07）、声音传不到（L12）、一定会犯错（L15/L29），只凭「不完全だから」继续歌唱（L30–L31）。一首歌本就该忠于创作者真实的痛感，而不必充当面面俱到的教科书。",
+        "anchor_ref": "歌词 L05–L07, L12–L15, L29–L31 & Billboard 访谈 [S]",
+        "evidence_tag": "S"
+      },
+      "right_quit_pivot": {
+        "label": "放弃与转向的理由",
+        "headline": "自省免除了虚伪，但并未填补对“放弃者尊严”的视域盲区",
+        "argument": "承认“我可能错了”固然令人动容，但整首歌从 L01 到 L25 依然将放弃定性为自我折磨与自欺。作为公共文化研究与展厅对话，我们不能因作者的真诚自省就停止追问：文化语境必须同样明确地替那些体面放弃者宣告——你们的平静真实有效，你们没有错。",
+        "anchor_ref": "文本人称滑移分析（L11→L25）与价值多元伦理批判 [S+C]",
+        "evidence_tag": "C"
+      },
+      "tension_synthesis": "创作者有权忠于自己不完美的偏执，而听众与社会同样有权为另一种平静的人生保留完整的尊严。"
+    }
+  ],
+  "academic_references": [
+    {
+      "authors": "Wrosch, C., Scheier, M. F., Miller, G. E., Schulz, R., & Carver, C. S.",
+      "year": 2003,
+      "title": "Adaptive self-regulation of unattainable goals: Goal disengagement, goal reengagement, and subjective well-being",
+      "venue": "Personality and Social Psychology Bulletin, 29(12), 1494–1508",
+      "evidence_type": "A",
+      "relevance": "目标脱离与目标再投入双过程模型奠基论文"
+    },
+    {
+      "authors": "Wrosch, C., Miller, G. E., Scheier, M. F., & Brun de Pontet, S.",
+      "year": 2007,
+      "title": "Giving up on unattainable goals: Benefits for health?",
+      "venue": "Personality and Social Psychology Bulletin, 33(2), 251–265",
+      "evidence_type": "A",
+      "relevance": "证明脱离不可达目标改善昼夜皮质醇节律与身体健康"
+    },
+    {
+      "authors": "Barlow, M. A., Wrosch, C., & McGrath, J. J.",
+      "year": 2020,
+      "title": "Goal adjustment capacities and quality of life: A meta-analytic review",
+      "venue": "Journal of Personality, 88(2), 307–323",
+      "evidence_type": "A",
+      "relevance": "31样本/421效应量元分析，验证目标脱离降低负性情绪、年龄增长强化其保护作用，并区分抑郁高危人群边界"
+    },
+    {
+      "authors": "Brandtstädter, J., & Renner, G.",
+      "year": 1990,
+      "title": "Tenacious goal pursuit and flexible goal adjustment: Explication and age-related analysis of assimilative and accommodative strategies of coping",
+      "venue": "Psychology and Aging, 5(1), 58–67",
+      "evidence_type": "A",
+      "relevance": "同化型执着追求与顺应型灵活调整双过程应对模型"
+    },
+    {
+      "authors": "Heckhausen, J., Wrosch, C., & Schulz, R.",
+      "year": 2010,
+      "title": "A motivational theory of life-span development",
+      "venue": "Psychological Review, 117(1), 32–60",
+      "evidence_type": "A",
+      "relevance": "毕生发展动机理论，说明机会窗口收窄时转向目标脱离的适应理性"
+    },
+    {
+      "authors": "Lucas, G. M., Gratch, J., Cheng, L., & Marsella, S.",
+      "year": 2015,
+      "title": "When the going gets tough: Grit predicts costly perseverance",
+      "venue": "Journal of Research in Personality, 59, 15–22",
+      "evidence_type": "A",
+      "relevance": "实证高坚毅者在亏损情境下反而陷入代价高昂的盲目坚持"
+    },
+    {
+      "authors": "Credé, M., Tynan, M. C., & Harms, P. D.",
+      "year": 2017,
+      "title": "Much ado about grit: A meta-analytic synthesis of the grit literature",
+      "venue": "Journal of Personality and Social Psychology, 113(3), 492–511",
+      "evidence_type": "A",
+      "relevance": "元分析祛魅唯坚毅论"
+    },
+    {
+      "authors": "Arkes, H. R., & Blumer, C.",
+      "year": 1985,
+      "title": "The psychology of sunk cost",
+      "venue": "Organizational Behavior and Human Decision Processes, 35(1), 124–140",
+      "evidence_type": "A",
+      "relevance": "沉没成本谬误经典实验"
+    },
+    {
+      "authors": "Staw, B. M.",
+      "year": 1976,
+      "title": "Knee-deep in the big muddy: A study of escalating commitment to a chosen course of action",
+      "venue": "Organizational Behavior and Human Performance, 16(1), 27–44",
+      "evidence_type": "A",
+      "relevance": "自我辩护驱动的承诺升级机制"
+    },
+    {
+      "authors": "Rosen, S.",
+      "year": 1981,
+      "title": "The economics of superstars",
+      "venue": "The American Economic Review, 71(5), 845–858",
+      "evidence_type": "A",
+      "relevance": "演艺与传媒行业凸性回报机制"
+    },
+    {
+      "authors": "Frank, R. H., & Cook, P. J.",
+      "year": 1995,
+      "title": "The Winner-Take-All Society",
+      "venue": "New York: Free Press",
+      "evidence_type": "A",
+      "relevance": "锦标赛市场结构与过度投入耗损"
+    },
+    {
+      "authors": "Carstensen, L. L., Isaacowitz, D. M., & Charles, S. T.",
+      "year": 1999,
+      "title": "Taking time seriously: A theory of socioemotional selectivity",
+      "venue": "American Psychologist, 54(3), 165–181",
+      "evidence_type": "A",
+      "relevance": "社会情绪选择理论，解释成年期动机向情感意义与平和的自然转向"
+    },
+    {
+      "authors": "Mogilner, C., Aaker, J., & Kamvar, S. D.",
+      "year": 2012,
+      "title": "How happiness affects choice",
+      "venue": "Journal of Consumer Research, 39(2), 429–443",
+      "evidence_type": "A",
+      "relevance": "区分兴奋型幸福与平静型幸福随年龄与时间聚焦的转换"
+    },
+    {
+      "authors": "Steinberg, L., Albert, D., Cauffman, E., Banich, M., Graham, S., & Woolard, J.",
+      "year": 2008,
+      "title": "Age differences in sensation seeking and impulsivity as indexed by behavior and self-report: Evidence for a dual systems model",
+      "venue": "Developmental Psychology, 44(6), 1764–1778",
+      "evidence_type": "A",
+      "relevance": "实证感觉寻求在青春期达峰并在成年期自然下行"
+    },
+    {
+      "authors": "Goodin, R. E., Rice, J. M., Parpo, A., & Eriksson, L.",
+      "year": 2008,
+      "title": "Discretionary Time: A New Measure of Freedom",
+      "venue": "Cambridge University Press",
+      "evidence_type": "A",
+      "relevance": "以可自由支配时间衡量现实自由度与时间贫困"
+    },
+    {
+      "authors": "Han, B.-C.",
+      "year": 2010,
+      "title": "The Burnout Society (Müdigkeitsgesellschaft)",
+      "venue": "Stanford University Press (2015 English ed.)",
+      "evidence_type": "C",
+      "relevance": "功绩社会“你可以”指令下的自我剥削与倦怠批判"
+    },
+    {
+      "authors": "Berlant, L.",
+      "year": 2011,
+      "title": "Cruel Optimism",
+      "venue": "Duke University Press",
+      "evidence_type": "C",
+      "relevance": "残酷的乐观主义：当对梦想的执着成为自身繁荣的障碍"
+    },
+    {
+      "authors": "Sandel, M. J.",
+      "year": 2020,
+      "title": "The Tyranny of Merit: What's Become of the Common Good?",
+      "venue": "Farrar, Straus and Giroux",
+      "evidence_type": "C",
+      "relevance": "优绩主义制造胜者傲慢与败者耻辱的道德批判"
+    },
+    {
+      "authors": "Berlin, I.",
+      "year": 1969,
+      "title": "Four Essays on Liberty (incl. Two Concepts of Liberty, 1958)",
+      "venue": "Oxford University Press",
+      "evidence_type": "C",
+      "relevance": "价值多元论与不可通约之善的哲学基石"
+    }
+  ]
+}

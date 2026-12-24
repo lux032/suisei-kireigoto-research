@@ -1,0 +1,1547 @@
+{
+  "project": "星街すいせい《綺麗事》跨学科深度研究计划",
+  "group": "Group X",
+  "agent": "Grok",
+  "task": "X/Twitter Historical Archaeology",
+  "coverage": "2018-01-01 to 2026-12-24",
+  "verified_at_utc": "2026-12-24",
+  "verification_rule": "Only tweets whose Status ID returned HTTP 200 from https://api.fxtwitter.com/status/{id} with matching author and original Japanese text are marked verified.",
+  "isolation": "Did not read reports/group_*.md or data/group_*.json of other groups.",
+  "counts": {
+    "verified_primary_or_related": 34,
+    "verified_naming_kireigoto": 27,
+    "related_or_counterexample": 7,
+    "rejected_ids": 7,
+    "unverified_leads": 17
+  },
+  "verified_tweets": [
+    {
+      "url": "https://x.com/suisei_hosimati/status/1866473888722681876",
+      "status_id": "1866473888722681876",
+      "author_handle": "suisei_hosimati",
+      "author_name": "星街すいせい☄️Studio STELLAR",
+      "author_role": "星街すいせい本人公开账号",
+      "date_jst": "2024-12-10 22:23:47 JST",
+      "created_at": "Tue Dec 10 13:23:47 +0000 2024",
+      "text_jp": "🌟 3rdアルバム『新星目録』 🌟\n\n／\n 1/22（水）発売！\n 収録楽曲情報を一挙公開💿\n 豪華コンポーザー揃いの革命的な一枚✨\n＼\n\n🔽予約はこちら🔽\nhttps://cover.lnk.to/SHINSEIMOKUROKU\n\n#星街すいせい",
+      "context": "2024-12-10 晚间，本人发布 3rd 专辑《新星目録》1/22 发售与曲目公开。正文未点名《綺麗事》，附图为曲目信息。",
+      "relevance": "首次作曲公开推文所引用的母帖；确立专辑发售节点。",
+      "fact_grade": "S",
+      "intent_grade": "A",
+      "theme": "music_team_and_album",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 11093,
+        "retweets": 2571,
+        "replies": 164,
+        "views": 1091457,
+        "quotes": 153,
+        "bookmarks": 263
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/GecMEfIbwAAJiMd.jpg?name=orig"
+        }
+      ],
+      "is_note_tweet": false,
+      "names_kireigoto": false
+    },
+    {
+      "url": "https://x.com/suisei_hosimati/status/1866479843711520800",
+      "status_id": "1866479843711520800",
+      "author_handle": "suisei_hosimati",
+      "author_name": "星街すいせい☄️Studio STELLAR",
+      "author_role": "星街すいせい本人公开账号",
+      "date_jst": "2024-12-10 22:47:26 JST",
+      "created_at": "Tue Dec 10 13:47:26 +0000 2024",
+      "text_jp": "そうなんです…………初の…………作曲をしました…………ド緊張🫨\n\nｲﾉﾀｯｸにたくさん助けられました！\nありがとうTAKU INOUE！😭",
+      "context": "引用同日专辑曲目公开帖。本人明确写出「初の作曲」，并感谢 TAKU INOUE（イノタック）的协助。附图。",
+      "relevance": "X 上可核验的首次作曲一手声明；点名编曲合作者。正文未写出曲名《綺麗事》，曲名由后续官方帖与制作表对应。",
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "theme": "music_team_and_album",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 23542,
+        "retweets": 4158,
+        "replies": 570,
+        "views": 714825,
+        "quotes": 106,
+        "bookmarks": 361
+      },
+      "quote_id": "1866473888722681876",
+      "quote_url": "https://x.com/suisei_hosimati/status/1866473888722681876",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/GecRhhZbUAAC9-5.jpg?name=orig"
+        }
+      ],
+      "is_note_tweet": false,
+      "names_kireigoto": false
+    },
+    {
+      "url": "https://x.com/hololivetv/status/1881718396087046439",
+      "status_id": "1881718396087046439",
+      "author_handle": "hololivetv",
+      "author_name": "ホロライブプロダクション【公式】",
+      "author_role": "ホロライブプロダクション公式",
+      "date_jst": "2025-01-22 00:00:00 JST",
+      "created_at": "Tue Jan 21 15:00:00 +0000 2025",
+      "text_jp": "🎧NEW RELEASE!!🎧 \n#星街すいせい @suisei_hosimati のNew Album『新星目録』がリリース☄️\n\n「それぞれの革命」をテーマに、\n『ビビデバ』や『AWAKE』、自身が書き下ろした『綺麗事』を含む11曲を収録！☄️\n\nぜひお聴きください🎶\n\n🔽配信リンク🔽 \nhttps://cover.lnk.to/SHINSEIMOKUROKU\n#かけめぐるほしまち",
+      "context": "2025-01-22 00:00 JST 专辑发售官方帖。写明收录「自身が書き下ろした『綺麗事』」。",
+      "relevance": "官方账号首次在已核验 X 原文中点名《綺麗事》，并确认作词作曲归属本人。",
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "theme": "music_team_and_album",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 15479,
+        "retweets": 4575,
+        "replies": 110,
+        "views": 917864,
+        "quotes": 174,
+        "bookmarks": 381
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Gh0ZRXOa8AA_bF4.jpg?name=orig"
+        }
+      ],
+      "is_note_tweet": false,
+      "names_kireigoto": true
+    },
+    {
+      "url": "https://x.com/hololivetv/status/1917414398379065377",
+      "status_id": "1917414398379065377",
+      "author_handle": "hololivetv",
+      "author_name": "ホロライブプロダクション【公式】",
+      "author_role": "ホロライブプロダクション公式",
+      "date_jst": "2025-04-30 12:03:11 JST",
+      "created_at": "Wed Apr 30 03:03:11 +0000 2025",
+      "text_jp": "⋰\n#星街すいせい と音楽の軌跡をたどる初の単独展覧会\n* `★:☄𝚂𝚄𝙸𝚂𝙴𝙸 𝙰𝚁𝙲𝙷𝙸𝚅𝙴𝚂☄°☆・°\n池袋PARCO、名古屋PARCOにて開催決定✨\n⋱\n\n初配信から約7年、\nその中で蓄積されてきた言葉、楽曲、映像をもとに\n彼女のこれまでの生き様を可視化します。\n\nさらに...自身が作詞作曲を手掛けた「綺麗事」のMV先行公開決定🎬\n制作は『CloverWorks』！\nYouTube公開に先駆け、展覧会にて大画面先行上映🙌\n\n🔽開催期間\n【PARCO FACTORY】2025年5月16日（金）～2025年6月9日（月）\n【PARCO GALLERY】2025年6月27日（金）～2025年7月13日（日）\n\n🔽詳細はコチラ\nhttps://prtimes.jp/main/html/rd/p/000001152.000030268.html\n\n#SUISEIARCHIVES #パルコと星街",
+      "context": "SUISEI ARCHIVES 开展决定。写明本人作词作曲的《綺麗事》MV 先行公开，制作 CloverWorks，会期含池袋与名古屋。",
+      "relevance": "展览与 MV 制作方的官方一手公告。",
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "theme": "mv_and_exhibition",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 17936,
+        "retweets": 5055,
+        "replies": 124,
+        "views": 1604532,
+        "quotes": 618,
+        "bookmarks": 1414
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/1917413261785587712/vid/avc1/720x1280/ViZ5m-Hz2pvWFMdl.mp4?tag=16"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/GpwFfsdaYAESg9G.jpg?name=orig"
+        }
+      ],
+      "is_note_tweet": true,
+      "names_kireigoto": true
+    },
+    {
+      "url": "https://x.com/suisei_hosimati/status/1917429902242111513",
+      "status_id": "1917429902242111513",
+      "author_handle": "suisei_hosimati",
+      "author_name": "星街すいせい☄️Studio STELLAR",
+      "author_role": "星街すいせい本人公开账号",
+      "date_jst": "2025-04-30 13:04:47 JST",
+      "created_at": "Wed Apr 30 04:04:47 +0000 2025",
+      "text_jp": "⋰\n#星街すいせい と音楽の軌跡をたどる初の単独展覧会\n`★:☄️𝚂𝚄𝙸𝚂𝙴𝙸 𝙰𝚁𝙲𝙷𝙸𝚅𝙴𝚂☄️°☆・°\n池袋PARCO、名古屋PARCOにて開催決定✨\n⋱\n\n会場では「綺麗事」のMVを先行公開します‼\n\n5月19日に私のチャンネルで公開するので、\nそちらもぜひ見てね☄\n\n#SUISEIARCHIVES #パルコと星街",
+      "context": "引用官方开展帖。本人确认会场先行公开《綺麗事》MV，并预告 5 月 19 日在本人频道公开。",
+      "relevance": "本人对展览先行上映与 YouTube 公开日的一手确认。",
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "theme": "mv_and_exhibition",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 13849,
+        "retweets": 3006,
+        "replies": 290,
+        "views": 458765,
+        "quotes": 96,
+        "bookmarks": 408
+      },
+      "quote_id": "1917414398379065377",
+      "quote_url": "https://x.com/hololivetv/status/1917414398379065377",
+      "media": [],
+      "is_note_tweet": false,
+      "names_kireigoto": true
+    },
+    {
+      "url": "https://x.com/suisei_hosimati/status/1917452388312703102",
+      "status_id": "1917452388312703102",
+      "author_handle": "suisei_hosimati",
+      "author_name": "星街すいせい☄️Studio STELLAR",
+      "author_role": "星街すいせい本人公开账号",
+      "date_jst": "2025-04-30 14:34:08 JST",
+      "created_at": "Wed Apr 30 05:34:08 +0000 2025",
+      "text_jp": "ということで、「綺麗事」MV出ます✨\n\n大好きなCloverWorksさんにMVを手掛けていただけるのがとても嬉しい❣️\n\nすいちゃんが休んでる間も色んな方たちが頑張ってくれてました！\n展覧会ぜひ遊びにきてください🙇‍♀️！\n\n#SUISEIARCHIVES",
+      "context": "本人宣布《綺麗事》MV 将出，并写「大好きなCloverWorksさん」。提到休假期间多方人员推进制作。",
+      "relevance": "本人对 CloverWorks 担当 MV 的公开表态。",
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "theme": "mv_and_exhibition",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 21517,
+        "retweets": 3322,
+        "replies": 471,
+        "views": 492406,
+        "quotes": 113,
+        "bookmarks": 243
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [],
+      "is_note_tweet": false,
+      "names_kireigoto": true
+    },
+    {
+      "url": "https://x.com/suisei_hosimati/status/1922957600427028815",
+      "status_id": "1922957600427028815",
+      "author_handle": "suisei_hosimati",
+      "author_name": "星街すいせい☄️Studio STELLAR",
+      "author_role": "星街すいせい本人公开账号",
+      "date_jst": "2025-05-15 19:09:53 JST",
+      "created_at": "Thu May 15 10:09:53 +0000 2025",
+      "text_jp": "☄️ 新MV「綺麗事」\n\n5月19日20:30\nSuisei Channelにてプレミア公開‼\n\n🔽待機所🔽\nhttps://youtu.be/VPhLXeU25KA\n\n作詞・作曲・歌：星街すいせい\n編曲：TAKU INOUE",
+      "context": "预告 5 月 19 日 20:30 于 Suisei Channel 首映。列出作词・作曲・歌：星街すいせい，编曲：TAKU INOUE。链接 VPhLXeU25KA。",
+      "relevance": "已核验的 MV 首映预告；时间写 20:30。",
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "theme": "mv_and_exhibition",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 36835,
+        "retweets": 9717,
+        "replies": 570,
+        "views": 4452531,
+        "quotes": 554,
+        "bookmarks": 1141
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Gq-3tx3b0AAc13J.jpg?name=orig"
+        }
+      ],
+      "is_note_tweet": false,
+      "names_kireigoto": true
+    },
+    {
+      "url": "https://x.com/suisei_hosimati/status/1923209905818960143",
+      "status_id": "1923209905818960143",
+      "author_handle": "suisei_hosimati",
+      "author_name": "星街すいせい☄️Studio STELLAR",
+      "author_role": "星街すいせい本人公开账号",
+      "date_jst": "2025-05-16 11:52:27 JST",
+      "created_at": "Fri May 16 02:52:27 +0000 2025",
+      "text_jp": "⋰\n　☄️𝚂𝚄𝙸𝚂𝙴𝙸 𝙰𝚁𝙲𝙷𝙸𝚅𝙴𝚂☄️\n　池袋パルコにて今日からスタート✨\n⋱\n\nCloverWorksさん制作の「綺麗事」のMV先行公開はもちろん、たくさん楽しんでもらえると嬉しいです‼️\n\n展覧会の感想は #SUISEIARCHIVES でたくさん呟いてね！✅\n\n🔽詳細はコチラ🔽\nhttps://art.parco.jp/parcomuseum/detail/?id=1689\n\n#パルコと星街",
+      "context": "池袋 PARCO 开展当日。本人写 CloverWorks 制作的《綺麗事》MV 先行公开，并引导 #SUISEIARCHIVES。",
+      "relevance": "展览开幕日的本人一手帖。",
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "theme": "mv_and_exhibition",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 13752,
+        "retweets": 2373,
+        "replies": 137,
+        "views": 285929,
+        "quotes": 38,
+        "bookmarks": 326
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/GrCc_7cbcAAjUE4.jpg?name=orig"
+        }
+      ],
+      "is_note_tweet": true,
+      "names_kireigoto": true
+    },
+    {
+      "url": "https://x.com/suisei_hosimati/status/1924118574698033483",
+      "status_id": "1924118574698033483",
+      "author_handle": "suisei_hosimati",
+      "author_name": "星街すいせい☄️Studio STELLAR",
+      "author_role": "星街すいせい本人公开账号",
+      "date_jst": "2025-05-19 00:03:11 JST",
+      "created_at": "Sun May 18 15:03:11 +0000 2025",
+      "text_jp": "今日で事務所加入して\n6周年になりました✅\nBIG 感謝 ！！！！！！！\n\n▼本日のスケジュール▼\n19:00新3D衣装お披露目👗\n20:00新MV「綺麗事」公開📽️\n\nよろしくお願いします‼️",
+      "context": "事务所加入 6 周年当日日程：19:00 新 3D 衣装披露，20:00 新 MV《綺麗事》公开。",
+      "relevance": "本人将 MV 公开与加入纪念日绑定。与 5/15 预告的 20:30 存在时刻差，见争议节。",
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "theme": "suisei_values_and_creation",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 43482,
+        "retweets": 6861,
+        "replies": 1641,
+        "views": 847675,
+        "quotes": 117,
+        "bookmarks": 489
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [],
+      "is_note_tweet": false,
+      "names_kireigoto": true
+    },
+    {
+      "url": "https://x.com/suisei_hosimati/status/1924123955230912737",
+      "status_id": "1924123955230912737",
+      "author_handle": "suisei_hosimati",
+      "author_name": "星街すいせい☄️Studio STELLAR",
+      "author_role": "星街すいせい本人公开账号",
+      "date_jst": "2025-05-19 00:24:34 JST",
+      "created_at": "Sun May 18 15:24:34 +0000 2025",
+      "text_jp": "🌟配信情報🌟\n\n5月19日 🕖 19時から！\n👗新3D衣装お披露目 in VRC👗\n\n二ヶ月の休暇から、、、\n新衣装引っ提げて舞い戻ります‼️\n告知もたくさんあるよ〜✨\n\n🔽待機所🔽\nhttps://www.youtube.com/live/K-O4Xi6ipnk?si=knj8Ott63eYLrWzC\n\n#ほしまちすたじお",
+      "context": "同日 19:00 VRC 新 3D 衣装披露配信告知。正文未点名《綺麗事》。",
+      "relevance": "MV 公开当日的关联日程帖，不作《綺麗事》内容证据。",
+      "fact_grade": "S",
+      "intent_grade": "B",
+      "theme": "suisei_values_and_creation",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 23703,
+        "retweets": 5553,
+        "replies": 479,
+        "views": 2665210,
+        "quotes": 158,
+        "bookmarks": 419
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/GrPciQCWcAACDay.jpg?name=orig"
+        }
+      ],
+      "is_note_tweet": false,
+      "names_kireigoto": false
+    },
+    {
+      "url": "https://x.com/suisei_hosimati/status/1924374465171042356",
+      "status_id": "1924374465171042356",
+      "author_handle": "suisei_hosimati",
+      "author_name": "星街すいせい☄️Studio STELLAR",
+      "author_role": "星街すいせい本人公开账号",
+      "date_jst": "2025-05-19 17:00:00 JST",
+      "created_at": "Mon May 19 08:00:00 +0000 2025",
+      "text_jp": "星街すいせい NEW MV\n「　綺麗事　」\n\nいよいよ本日！🌿",
+      "context": "2025-05-19 17:00 JST 引用 5/15 首映预告，写「いよいよ本日」。附图。",
+      "relevance": "MV 公开当日的本人提醒帖。",
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "theme": "mv_and_exhibition",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 22435,
+        "retweets": 3761,
+        "replies": 337,
+        "views": 613781,
+        "quotes": 66,
+        "bookmarks": 350
+      },
+      "quote_id": "1922957600427028815",
+      "quote_url": "https://x.com/suisei_hosimati/status/1922957600427028815",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/GrR4hdhW4AALj4l.jpg?name=orig"
+        }
+      ],
+      "is_note_tweet": false,
+      "names_kireigoto": true
+    },
+    {
+      "url": "https://x.com/takasemaru919/status/1928396140594020814",
+      "status_id": "1928396140594020814",
+      "author_handle": "takasemaru919",
+      "author_name": "高瀬丸",
+      "author_role": "ステージ衣装デザイン 高瀬丸",
+      "date_jst": "2025-05-30 19:20:42 JST",
+      "created_at": "Fri May 30 10:20:42 +0000 2025",
+      "text_jp": "許可をいただいたので #星街すいせい さんの「綺麗事」MVのステージ衣装デザインを掲載させていただきます！\n1枚目はラフ案で、その他は安野さんのキャラデザに衣装替えという形で描かせていただきました！\n\nぜひMVもご覧ください⭐️\nhttps://youtu.be/VPhLXeU25KA?si=o8KIJOIZvGXRTubX\n\n#ほしまちぎゃらりー \n#綺麗事",
+      "context": "获许可后公开《綺麗事》MV 舞台衣装设计。第 1 张为草稿，其余为在安野キャラデザ上换装。4 图。",
+      "relevance": "服装设计担当的一手声明，并点名安野将人的角色设计。",
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "theme": "mv_and_exhibition",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 4602,
+        "retweets": 1125,
+        "replies": 3,
+        "views": 121672,
+        "quotes": 16,
+        "bookmarks": 845
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/GsMKET8asAABuwj.jpg?name=orig"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/GsMKET8bQAAc8dM.jpg?name=orig"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/GsMKET8aEAAglqa.jpg?name=orig"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/GsMKET-awAADOAE.jpg?name=orig"
+        }
+      ],
+      "is_note_tweet": false,
+      "names_kireigoto": true
+    },
+    {
+      "url": "https://x.com/CLW_Sakuga/status/1926609320751358286",
+      "status_id": "1926609320751358286",
+      "author_handle": "CLW_Sakuga",
+      "author_name": "CloverWorks作画部",
+      "author_role": "CloverWorks作画部公式",
+      "date_jst": "2025-05-25 21:00:31 JST",
+      "created_at": "Sun May 25 12:00:31 +0000 2025",
+      "text_jp": "☄️#星街すいせい さん「綺麗事」MV\n\n「綺麗事」にて原画を担当した岡本敦紀さんからの\nファンアートをご紹介します！\n\n#ほしまちぎゃらりー\n\n#SUISEIARCHIVES\n#パルコと星街\n#CloverWorks\n#CloverWorksSakuga",
+      "context": "介绍原画担当岡本敦紀的粉丝向插画。",
+      "relevance": "作画部官方确认岡本敦紀参与《綺麗事》原画。",
+      "fact_grade": "S",
+      "intent_grade": "A",
+      "theme": "mv_and_exhibition",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 4296,
+        "retweets": 848,
+        "replies": 1,
+        "views": 110937,
+        "quotes": 6,
+        "bookmarks": 282
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/GrscfleWYAASVcm.jpg?name=orig"
+        }
+      ],
+      "is_note_tweet": false,
+      "names_kireigoto": true
+    },
+    {
+      "url": "https://x.com/CLW_Sakuga/status/1924801174500475042",
+      "status_id": "1924801174500475042",
+      "author_handle": "CLW_Sakuga",
+      "author_name": "CloverWorks作画部",
+      "author_role": "CloverWorks作画部公式",
+      "date_jst": "2025-05-20 21:15:35 JST",
+      "created_at": "Tue May 20 12:15:35 +0000 2025",
+      "text_jp": "☄️#星街すいせい さん「綺麗事」MV\n作画スタッフ紹介💡\n\n原画：後久桃子（2023年入社）\n担当シーン：すいせいさんが駅階段を登るところから、もう1人のすいせいさんが振り返るところまで\n\nコメント📝\nすいせいさんが振り返る時の、見えそうで見えない表情のニュアンスにこだわりました。\n\n監督の指示のおかげで、すいせいさんが振り返る寸前にタクシーが画面を遮るというカット繋ぎのタイミングが上手くいってよかったです！\n\n#SUISEIARCHIVES\n#パルコと星街\n#CloverWorks\n#CloverWorksSakuga",
+      "context": "作画介绍：後久桃子。车站阶梯至另一位すいせい回头。提到监督指示下出租车遮挡作为剪接点。",
+      "relevance": "官方作画幕后，含监督カットつなぎ信息。",
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "theme": "mv_and_exhibition",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 4282,
+        "retweets": 589,
+        "replies": 3,
+        "views": 135867,
+        "quotes": 4,
+        "bookmarks": 451
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/1924801156225925120/vid/avc1/872x620/PMLRe5VeujEKJuQA.mp4?tag=21"
+        }
+      ],
+      "is_note_tweet": true,
+      "names_kireigoto": true
+    },
+    {
+      "url": "https://x.com/CLW_Sakuga/status/1926246930037792955",
+      "status_id": "1926246930037792955",
+      "author_handle": "CLW_Sakuga",
+      "author_name": "CloverWorks作画部",
+      "author_role": "CloverWorks作画部公式",
+      "date_jst": "2025-05-24 21:00:30 JST",
+      "created_at": "Sat May 24 12:00:30 +0000 2025",
+      "text_jp": "☄️#星街すいせい さん「綺麗事」MV\n作画スタッフ紹介💡\n\n原画：岡本敦紀（2022年入社）\n担当シーン：部屋で落ち込むすいせいさん一連と、銀杏並木で対面する2人のすいせいさんのシーン\n\nコメント📝\n髪が自然にほどけていくよう、試行錯誤して作業しました。\n顔の表情が見えなくても、すいせいさんのやるせなさや心情が伝わるような演技に挑戦しました！\n\n#SUISEIARCHIVES\n#パルコと星街\n#CloverWorks\n#CloverWorksSakuga",
+      "context": "作画介绍：岡本敦紀。房间消沉与银杏并木上两位すいせい对面。评论头发自然散开与不见面部仍传达心情。",
+      "relevance": "官方作画幕后。",
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "theme": "mv_and_exhibition",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 3891,
+        "retweets": 652,
+        "replies": 4,
+        "views": 139968,
+        "quotes": 10,
+        "bookmarks": 817
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/1926164180249243648/vid/avc1/872x620/zjtuHupESkx0aqDT.mp4?tag=21"
+        }
+      ],
+      "is_note_tweet": true,
+      "names_kireigoto": true
+    },
+    {
+      "url": "https://x.com/CLW_Sakuga/status/1927333967285703092",
+      "status_id": "1927333967285703092",
+      "author_handle": "CLW_Sakuga",
+      "author_name": "CloverWorks作画部",
+      "author_role": "CloverWorks作画部公式",
+      "date_jst": "2025-05-27 21:00:00 JST",
+      "created_at": "Tue May 27 12:00:00 +0000 2025",
+      "text_jp": "☄️#星街すいせい さん「綺麗事」MV\n作画スタッフ紹介💡\n\n原画：庄司瑠香（2023年入社）\n担当シーン：陸橋下からもう1人のすいせいさんを追いかけていくシーン\n\nコメント📝\n色々試行錯誤したカットだったので特に印象に残っています。\n疾走感が出せるよう、シルエットの勢いを意識しました。\n\n#SUISEIARCHIVES\n#パルコと星街\n#CloverWorks\n#CloverWorksSakuga",
+      "context": "作画介绍：庄司瑠香。陆桥下追赶另一位すいせい。强调剪影冲刺感。",
+      "relevance": "官方作画幕后。",
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "theme": "mv_and_exhibition",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 2582,
+        "retweets": 395,
+        "replies": 1,
+        "views": 73428,
+        "quotes": 0,
+        "bookmarks": 299
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/1926165807496572929/vid/avc1/872x620/H4gDivVePzr7duP6.mp4?tag=21"
+        }
+      ],
+      "is_note_tweet": true,
+      "names_kireigoto": true
+    },
+    {
+      "url": "https://x.com/CLW_Sakuga/status/1928058754861531262",
+      "status_id": "1928058754861531262",
+      "author_handle": "CLW_Sakuga",
+      "author_name": "CloverWorks作画部",
+      "author_role": "CloverWorks作画部公式",
+      "date_jst": "2025-05-29 21:00:03 JST",
+      "created_at": "Thu May 29 12:00:03 +0000 2025",
+      "text_jp": "☄️#星街すいせい さん「綺麗事」MV\n作画スタッフ紹介💡\n\n原画：坂田陽斗（2024年入社）\n担当シーン：電話ボックスのイメージ空間からもう1人のすいせいさんが踊って回るところまでと、ペンライトが映る3カット\n\nコメント📝\n難しいアングルのカットだったのでいっぱい参考撮って頑張りました＾＾\nスカートって難しいですね…\n\n#SUISEIARCHIVES\n#パルコと星街\n#CloverWorks\n#CloverWorksSakuga",
+      "context": "作画介绍：坂田陽斗。电话亭意象空间至另一位すいせい回旋，以及出现荧光棒的 3 卡。提到困难角度与裙子。",
+      "relevance": "官方作画幕后。",
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "theme": "mv_and_exhibition",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 2851,
+        "retweets": 453,
+        "replies": 1,
+        "views": 82570,
+        "quotes": 3,
+        "bookmarks": 429
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/1926192279963795456/vid/avc1/872x620/jDzF8C0ue-7MJNnP.mp4?tag=21"
+        }
+      ],
+      "is_note_tweet": true,
+      "names_kireigoto": true
+    },
+    {
+      "url": "https://x.com/CLW_Sakuga/status/1929870684936917255",
+      "status_id": "1929870684936917255",
+      "author_handle": "CLW_Sakuga",
+      "author_name": "CloverWorks作画部",
+      "author_role": "CloverWorks作画部公式",
+      "date_jst": "2025-06-03 21:00:01 JST",
+      "created_at": "Tue Jun 03 12:00:01 +0000 2025",
+      "text_jp": "☄️#星街すいせい さん「綺麗事」MV\n作画スタッフ紹介💡\n\nLO：田村圭（2023年入社）\n第二原画：浦未希子（2020年入社）\n担当シーン：すいせいさんがスマホ越しに見た自分の姿から目をそらすシーン\n\nコメント📝\n顔アップのカットだったので、担当シーンの中でも力を入れて臨みました。\n作画監督さんの修正でよりディティールアップしていただけたので、つらそうな表情ではあるものの、リッチな画面に仕上がったと思います。（田村さんより）\n\n#SUISEIARCHIVES\n#パルコと星街\n#CloverWorks\n#CloverWorksSakuga",
+      "context": "LO 田村圭、第二原画 浦未希子。スマホ越しに自分の姿から目をそらす。田村评论作监修正提升细节。",
+      "relevance": "官方作画幕后，并提到作画监督修正。",
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "theme": "mv_and_exhibition",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 2423,
+        "retweets": 337,
+        "replies": 0,
+        "views": 63374,
+        "quotes": 5,
+        "bookmarks": 291
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/1928006630446354438/vid/avc1/872x620/EEACFP6_tFeUz5Mk.mp4?tag=21"
+        }
+      ],
+      "is_note_tweet": true,
+      "names_kireigoto": true
+    },
+    {
+      "url": "https://x.com/CLW_Sakuga/status/1930957845744280032",
+      "status_id": "1930957845744280032",
+      "author_handle": "CLW_Sakuga",
+      "author_name": "CloverWorks作画部",
+      "author_role": "CloverWorks作画部公式",
+      "date_jst": "2025-06-06 21:00:00 JST",
+      "created_at": "Fri Jun 06 12:00:00 +0000 2025",
+      "text_jp": "☄️#星街すいせい さん「綺麗事」MV\n作画スタッフ紹介💡\n\n原画：喜多一葉（2024年入社）\n担当シーン：すいせいさんが部屋で手紙を開くところから、天に向かって指をかざすところまで\n\nコメント📝\n真上から見た炎をどう描けば良いか全く想像できず試行錯誤を繰り返しましたが\n色々な炎を参考にしつつ、とにかく画面の面白さを重視して完成させました！\n\n#SUISEIARCHIVES\n#パルコと星街\n#CloverWorks\n#CloverWorksSakuga",
+      "context": "作画介绍：喜多一葉。房间拆信至向天指。评论俯视火焰的画法。",
+      "relevance": "官方作画幕后。",
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "theme": "mv_and_exhibition",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 1829,
+        "retweets": 282,
+        "replies": 1,
+        "views": 63292,
+        "quotes": 3,
+        "bookmarks": 305
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/1928006942766813184/vid/avc1/872x620/KClBnTiCXd8AvJX9.mp4?tag=21"
+        }
+      ],
+      "is_note_tweet": true,
+      "names_kireigoto": true
+    },
+    {
+      "url": "https://x.com/CLW_Sakuga/status/1932407397986836759",
+      "status_id": "1932407397986836759",
+      "author_handle": "CLW_Sakuga",
+      "author_name": "CloverWorks作画部",
+      "author_role": "CloverWorks作画部公式",
+      "date_jst": "2025-06-10 21:00:00 JST",
+      "created_at": "Tue Jun 10 12:00:00 +0000 2025",
+      "text_jp": "☄️#星街すいせい さん「綺麗事」MV\n作画スタッフ紹介💡\n\n原画：喜多一葉（2024年入社）\n担当シーン：すいせいさんが部屋で手紙を開くところから、天に向かって指をかざすところまで\n\nコメント📝\n演技、リップシンク、涙、揺れものそれぞれを成立させて原画を描くのが難しく、勉強することが多いカットでした。\n見せ場のひとつでもあるカットなので描けるか不安でしたが、やり切ることができてよかったです！\n\n#SUISEIARCHIVES\n#パルコと星街\n#CloverWorks\n#CloverWorksSakuga",
+      "context": "同一担当者喜多一葉的另一帖。评论演技、口型、泪与摇曳物同时成立的难度。",
+      "relevance": "官方作画幕后。",
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "theme": "mv_and_exhibition",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 4280,
+        "retweets": 578,
+        "replies": 1,
+        "views": 107833,
+        "quotes": 9,
+        "bookmarks": 824
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/1928007182643253249/vid/avc1/1038x742/UNzb-f_iBCB4KulZ.mp4?tag=21"
+        }
+      ],
+      "is_note_tweet": true,
+      "names_kireigoto": true
+    },
+    {
+      "url": "https://x.com/CLW_Sakuga/status/1934581724358254766",
+      "status_id": "1934581724358254766",
+      "author_handle": "CLW_Sakuga",
+      "author_name": "CloverWorks作画部",
+      "author_role": "CloverWorks作画部公式",
+      "date_jst": "2025-06-16 21:00:00 JST",
+      "created_at": "Mon Jun 16 12:00:00 +0000 2025",
+      "text_jp": "☄️#星街すいせい さん「綺麗事」MV\n作画スタッフ紹介💡\n\n原画：原輝陽人（2023年入社）\n担当シーン：公園内の点描ともう1人の自分を探して彷徨うすいせいさんのシーン、ダンスシーン一連\n\nコメント📝\nダンスシーン一連はとにかくかっこよく踊らせたかった思いの中で、特に振り付けと表情変化を同時に魅せるこのシーンはかなり時間をかけて動かしていた印象です。\n短いダンスシーンの中での一瞬ですが、かっこよく踊って見えてて欲しいです。\n\n#SUISEIARCHIVES\n#パルコと星街\n#CloverWorks\n#CloverWorksSakuga",
+      "context": "作画介绍：原輝陽人。公园点描、寻找另一个自己、舞蹈段落。强调舞步与表情变化同时呈现。",
+      "relevance": "官方作画幕后。",
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "theme": "mv_and_exhibition",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 10154,
+        "retweets": 1189,
+        "replies": 10,
+        "views": 310359,
+        "quotes": 16,
+        "bookmarks": 1212
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/1928007399887228931/vid/avc1/876x620/WHd5_3opR0sSZ2fh.mp4?tag=21"
+        }
+      ],
+      "is_note_tweet": true,
+      "names_kireigoto": true
+    },
+    {
+      "url": "https://x.com/CLW_Sakuga/status/1937118439677809024",
+      "status_id": "1937118439677809024",
+      "author_handle": "CLW_Sakuga",
+      "author_name": "CloverWorks作画部",
+      "author_role": "CloverWorks作画部公式",
+      "date_jst": "2025-06-23 21:00:00 JST",
+      "created_at": "Mon Jun 23 12:00:00 +0000 2025",
+      "text_jp": "☄️#星街すいせい さん「綺麗事」MV\n作画スタッフ紹介💡\n\n原画：助永理恵（2020年入社）\n担当シーン：陸橋の上ですいせいさんを待つもう1人のすいせいさんのシーンと、ライブシーン後から2人の涙がスマホに落ちていくシーンまで\n\nコメント📝\n終盤の重要なカットだったので、緊張して作業に臨みました。\n自身の担当範囲の中でも難易度の高いカットでとても印象に残っていますが、見ている方に響くシーンになっているとうれしいです。\n\n#SUISEIARCHIVES\n#パルコと星街\n#CloverWorks\n#CloverWorksSakuga",
+      "context": "作画介绍：助永理恵。陆桥上等待的另一位すいせい，以及ライブ后两人泪滴落到手机。",
+      "relevance": "官方作画幕后，对应终盘关键卡。",
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "theme": "mv_and_exhibition",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 5228,
+        "retweets": 743,
+        "replies": 7,
+        "views": 113845,
+        "quotes": 8,
+        "bookmarks": 594
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/1928007642770984961/vid/avc1/882x618/6pr-EKhVt2fsH6sx.mp4?tag=21"
+        }
+      ],
+      "is_note_tweet": true,
+      "names_kireigoto": true
+    },
+    {
+      "url": "https://x.com/CloverWorks/status/1938198056144671155",
+      "status_id": "1938198056144671155",
+      "author_handle": "CloverWorks",
+      "author_name": "CloverWorks",
+      "author_role": "CloverWorks公式",
+      "date_jst": "2025-06-26 20:30:01 JST",
+      "created_at": "Thu Jun 26 11:30:01 +0000 2025",
+      "text_jp": "／\n📢名古屋会場 明日から‼\n＼\n\nいよいよ明日6/27(金)から #SUISEIARCHIVES の名古屋会場が開催🎊\n会場物販では引き続き #CloverWorks による「綺麗事」MV公開記念グッズを先行販売します✨\n皆さまのご来場をお待ちしています☄☄\n\nhttps://art.parco.jp/parcogallery/detail/?id=1719\n\n#ホロライブ\n#パルコと星街",
+      "context": "名古屋会场开幕前夜。写明会场继续先行贩卖 CloverWorks《綺麗事》MV 公开纪念周边。",
+      "relevance": "CloverWorks 官方账号已核验的《綺麗事》相关帖。5/19 YouTube 公开帖仍未核验 Status ID。",
+      "fact_grade": "S",
+      "intent_grade": "A",
+      "theme": "mv_and_exhibition",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 352,
+        "retweets": 73,
+        "replies": 0,
+        "views": 17029,
+        "quotes": 2,
+        "bookmarks": 17
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/GuXboczaMAAPttx.jpg?name=orig"
+        }
+      ],
+      "is_note_tweet": false,
+      "names_kireigoto": true
+    },
+    {
+      "url": "https://x.com/CLW_Sakuga/status/1938567996248563764",
+      "status_id": "1938567996248563764",
+      "author_handle": "CLW_Sakuga",
+      "author_name": "CloverWorks作画部",
+      "author_role": "CloverWorks作画部公式",
+      "date_jst": "2025-06-27 21:00:01 JST",
+      "created_at": "Fri Jun 27 12:00:01 +0000 2025",
+      "text_jp": "☄️#星街すいせい さん「綺麗事」MV\n作画スタッフ紹介💡\n\n原画：東可楠子（2020年入社）\n担当シーン：電車内、ホーム一連のシーン。マス目上に展開される様々なシーンのすいせいさんは背景さん、電車や3D空間はカプセルさんにてご担当いただいています。\n\nコメント📝\n担当パートではしんどそうなすいせいさんの表情を描く事が多かったので、最後に凛々しい表情のすいせいさんを描く事ができて良かったです。\n\n#SUISEIARCHIVES\n#パルコと星街\n#CloverWorks\n#CloverWorksSakuga",
+      "context": "作画介绍：東可楠子。电车内与站台。注明背景与电车/3D 空间分别由背景与カプセル担当。评论从辛苦表情到最后凛然表情。",
+      "relevance": "官方作画幕后，并区分作画与背景/3D 分工。",
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "theme": "mv_and_exhibition",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 3415,
+        "retweets": 504,
+        "replies": 2,
+        "views": 62302,
+        "quotes": 6,
+        "bookmarks": 421
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/1928008394096660484/vid/avc1/842x594/WsUxv_UfpEFNEUui.mp4?tag=21"
+        }
+      ],
+      "is_note_tweet": true,
+      "names_kireigoto": true
+    },
+    {
+      "url": "https://x.com/CLW_Sakuga/status/1947627695388454933",
+      "status_id": "1947627695388454933",
+      "author_handle": "CLW_Sakuga",
+      "author_name": "CloverWorks作画部",
+      "author_role": "CloverWorks作画部公式",
+      "date_jst": "2025-07-22 21:00:02 JST",
+      "created_at": "Tue Jul 22 12:00:02 +0000 2025",
+      "text_jp": "☄️#星街すいせい さん「綺麗事」MV\n作画スタッフ紹介💡\n\n動画・動画検査：平賀媛陽（2023年入社）\n\nコメント📝\nキャラクターのディティールも動きも細かいので難易度の高い動画作業でした！！！！！\nしかし…どれも丁寧な原画ばかりだったので動画作業がとてもしやすかったです！！！大感謝！！\n\n#SUISEIARCHIVES\n#パルコと星街\n#CloverWorks\n#CloverWorksSakuga",
+      "context": "動画・動画検査：平賀媛陽。评论角色细节与动作密度高。",
+      "relevance": "官方動画工程幕后。",
+      "fact_grade": "S",
+      "intent_grade": "A",
+      "theme": "mv_and_exhibition",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 2414,
+        "retweets": 328,
+        "replies": 0,
+        "views": 46697,
+        "quotes": 2,
+        "bookmarks": 286
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/1947596849977954304/vid/avc1/1594x1080/NMJfwlWqshd6Jvb2.mp4?tag=21"
+        }
+      ],
+      "is_note_tweet": true,
+      "names_kireigoto": true
+    },
+    {
+      "url": "https://x.com/CLW_Sakuga/status/1948352469270155636",
+      "status_id": "1948352469270155636",
+      "author_handle": "CLW_Sakuga",
+      "author_name": "CloverWorks作画部",
+      "author_role": "CloverWorks作画部公式",
+      "date_jst": "2025-07-24 21:00:01 JST",
+      "created_at": "Thu Jul 24 12:00:01 +0000 2025",
+      "text_jp": "☄️#星街すいせい さん「綺麗事」MV\n作画スタッフ紹介💡\n\n動画・動画検査：中田帆南（2023年入社）\n\nコメント📝\n折角の綺麗な原画なので、最大限活かせるように動画作業に努めました！\nすいせいさんの足運びの部分は手前の家具で隠れてしまいますが、丁寧に作業するよう心掛けました。\n\n#SUISEIARCHIVES\n#パルコと星街\n#CloverWorks\n#CloverWorksSakuga",
+      "context": "動画・動画検査：中田帆南。评论尽量保留原画，并处理被家具遮住的步态。",
+      "relevance": "官方動画工程幕后。",
+      "fact_grade": "S",
+      "intent_grade": "A",
+      "theme": "mv_and_exhibition",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 1426,
+        "retweets": 237,
+        "replies": 0,
+        "views": 32475,
+        "quotes": 1,
+        "bookmarks": 153
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/1947597111949987842/vid/avc1/1754x1080/i0q_g6kSnr6Wj-_w.mp4?tag=21"
+        }
+      ],
+      "is_note_tweet": true,
+      "names_kireigoto": true
+    },
+    {
+      "url": "https://x.com/suisei_hosimati/status/1857042476239913102",
+      "status_id": "1857042476239913102",
+      "author_handle": "suisei_hosimati",
+      "author_name": "星街すいせい☄️Studio STELLAR",
+      "author_role": "星街すいせい本人公开账号",
+      "date_jst": "2024-11-14 21:46:43 JST",
+      "created_at": "Thu Nov 14 12:46:43 +0000 2024",
+      "text_jp": "◤￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n　「星街すいせい」初の日本武道館公演\n　　Hoshimachi Suisei 日本武道館 Live\n　　　　“SuperNova” 開催決定❗️\n＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿◢ \n\n夢だった武道館ライブが遂に.…‼🌟\n#かけめぐるほしまち でツイートしてね✨\n\n🔽公演サイト🔽\nhttps://supernova.hololivepro.com/\n\n🔽プレスリリース\nhttps://hololive.hololivepro.com/news/20241114-01-311/\n\n#ホロライブ",
+      "context": "武道馆公演 SuperNova 决定。「夢だった武道館ライブが遂に」。未点名《綺麗事》。",
+      "relevance": "关键词「夢」的一手帖；与创作价值观相关，但不构成《綺麗事》歌词或制作证据。",
+      "fact_grade": "S",
+      "intent_grade": "A",
+      "theme": "suisei_values_and_creation",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 54396,
+        "retweets": 17071,
+        "replies": 842,
+        "views": 4731106,
+        "quotes": 1300,
+        "bookmarks": 2166
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/GcWF5uCWgAA8L3T.jpg?name=orig"
+        }
+      ],
+      "is_note_tweet": true,
+      "names_kireigoto": false
+    },
+    {
+      "url": "https://x.com/suisei_hosimati/status/1885316095256740226",
+      "status_id": "1885316095256740226",
+      "author_handle": "suisei_hosimati",
+      "author_name": "星街すいせい☄️Studio STELLAR",
+      "author_role": "星街すいせい本人公开账号",
+      "date_jst": "2025-01-31 22:15:59 JST",
+      "created_at": "Fri Jan 31 13:15:59 +0000 2025",
+      "text_jp": "明日はついに日本武道館ライブだ！\n星街すいせい史に新しい歴史を刻めるように頑張ります✨\n\n#かけめぐるほしまち参戦 でライブ前夜のみんなの様子ツイートしてくれたら見ながら寝ます🛌",
+      "context": "武道馆前夜。引用公演决定帖。未点名《綺麗事》。",
+      "relevance": "武道馆时间线关联帖。",
+      "fact_grade": "S",
+      "intent_grade": "B",
+      "theme": "suisei_values_and_creation",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 29144,
+        "retweets": 5809,
+        "replies": 835,
+        "views": 1428621,
+        "quotes": 144,
+        "bookmarks": 391
+      },
+      "quote_id": "1857042476239913102",
+      "quote_url": "https://x.com/suisei_hosimati/status/1857042476239913102",
+      "media": [],
+      "is_note_tweet": false,
+      "names_kireigoto": false
+    },
+    {
+      "url": "https://x.com/suisei_hosimati/status/1885690333109084595",
+      "status_id": "1885690333109084595",
+      "author_handle": "suisei_hosimati",
+      "author_name": "星街すいせい☄️Studio STELLAR",
+      "author_role": "星街すいせい本人公开账号",
+      "date_jst": "2025-02-01 23:03:04 JST",
+      "created_at": "Sat Feb 01 14:03:04 +0000 2025",
+      "text_jp": "☄️#かけめぐるほしまち☄️\n\nここから先の道も、一緒に‼️",
+      "context": "武道馆翌日。「ここから先の道も、一緒に」。未点名《綺麗事》。",
+      "relevance": "公演后本人发言；价值观关联，非曲目证据。",
+      "fact_grade": "S",
+      "intent_grade": "B",
+      "theme": "suisei_values_and_creation",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 98755,
+        "retweets": 22928,
+        "replies": 2000,
+        "views": 2154925,
+        "quotes": 374,
+        "bookmarks": 5217
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/GitRWnNaIAArcCD.jpg?name=orig"
+        }
+      ],
+      "is_note_tweet": false,
+      "names_kireigoto": false
+    },
+    {
+      "url": "https://x.com/suisei_hosimati/status/1787393629193220235",
+      "status_id": "1787393629193220235",
+      "author_handle": "suisei_hosimati",
+      "author_name": "星街すいせい☄️Studio STELLAR",
+      "author_role": "星街すいせい本人公开账号",
+      "date_jst": "2024-05-06 17:07:04 JST",
+      "created_at": "Mon May 06 08:07:04 +0000 2024",
+      "text_jp": "本日の収録終わった‼️\nいいかんじになんとかなった✌️\nさんきゅーいのたっく。。。",
+      "context": "2024-05-06 收录结束后感谢イノタック。未点名曲名。",
+      "relevance": "证明本人与 TAKU INOUE 在《綺麗事》公开前已有收录协作；不能据此断定该次收录即《綺麗事》。",
+      "fact_grade": "A",
+      "intent_grade": "D",
+      "theme": "music_team_and_album",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 13300,
+        "retweets": 1286,
+        "replies": 579,
+        "views": 366844,
+        "quotes": 34,
+        "bookmarks": 56
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [],
+      "is_note_tweet": false,
+      "names_kireigoto": false
+    },
+    {
+      "url": "[已脱敏社区帖:anon_community_01]",
+      "status_id": "1924825439731908668",
+      "author_handle": "anon_community_01",
+      "author_name": "ノクト ☄🏴‍☠️🌫️",
+      "author_role": "公开听众账号（非主创）",
+      "date_jst": "2025-05-20 22:52:01 JST",
+      "created_at": "Tue May 20 13:52:01 +0000 2025",
+      "text_jp": "綺麗事のMV改めてこの辺の表情が癖すぎる…w\nすいちゃんが普段見せる表情ではないんやけど^^;\ncloverworksさんほんといい仕事するわ。\n\nあと、初見時はアイドル衣装のビジュ的にペンライトを勝手にShout in Crisisだと思っちゃっけど、どう見てもSpectra of Novaやね…",
+      "context": "MV 次日。评论表情与日常不同，称赞 CloverWorks；并将舞台衣装与荧光棒从 Shout in Crisis 修正为 Spectra of Nova。",
+      "relevance": "已核验的社区细读帖：表情表演与巡演视觉对应。",
+      "fact_grade": "A",
+      "intent_grade": "B",
+      "theme": "community",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 6,
+        "retweets": 0,
+        "replies": 0,
+        "views": 417,
+        "quotes": 0,
+        "bookmarks": 1
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/GrZaiI3bQAAhcve.jpg?name=orig"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/GrZaiInbAAUv46_.jpg?name=orig"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/GrZaiIqbIAAx9-j.jpg?name=orig"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/GrZaiI5aMAADcji.jpg?name=orig"
+        }
+      ],
+      "is_note_tweet": false,
+      "names_kireigoto": true
+    },
+    {
+      "url": "[已脱敏社区帖:anon_community_03]",
+      "status_id": "1924652969213231141",
+      "author_handle": "anon_community_03",
+      "author_name": "綾香🎨C109_西2あ25ab（２日目）",
+      "author_role": "公开听众/绘师账号",
+      "date_jst": "2025-05-20 11:26:40 JST",
+      "created_at": "Tue May 20 02:26:40 +0000 2025",
+      "text_jp": "綺麗事/星街すいせい　\n#ほしまちぎゃらりー",
+      "context": "MV 次日粉丝插画，标签 #ほしまちぎゃらりー。",
+      "relevance": "社区接受度样本，非深度考察。",
+      "fact_grade": "A",
+      "intent_grade": "C",
+      "theme": "community",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 5909,
+        "retweets": 1081,
+        "replies": 42,
+        "views": 121548,
+        "quotes": 4,
+        "bookmarks": 416
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/GrW9q9QbAAcDJPk.jpg?name=orig"
+        }
+      ],
+      "is_note_tweet": false,
+      "names_kireigoto": true
+    },
+    {
+      "url": "[已脱敏社区帖:anon_community_02]",
+      "status_id": "1924736857952420182",
+      "author_handle": "anon_community_02",
+      "author_name": "せいこ＠C109 2日目 西2く-04b",
+      "author_role": "公开听众/绘师账号",
+      "date_jst": "2025-05-20 17:00:01 JST",
+      "created_at": "Tue May 20 08:00:01 +0000 2025",
+      "text_jp": "『綺麗事』 ワタシ\n #ほしまちぎゃらりー",
+      "context": "粉丝插画，题为『綺麗事』ワタシ。",
+      "relevance": "社区接受度样本，非深度考察。",
+      "fact_grade": "A",
+      "intent_grade": "C",
+      "theme": "community",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 2514,
+        "retweets": 438,
+        "replies": 8,
+        "views": 39190,
+        "quotes": 2,
+        "bookmarks": 198
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/GrYH3q2bAAQIbuX.jpg?name=orig"
+        }
+      ],
+      "is_note_tweet": false,
+      "names_kireigoto": true
+    },
+    {
+      "url": "[已脱敏社区帖:anon_community_04]",
+      "status_id": "1927176271252873705",
+      "author_handle": "anon_community_04",
+      "author_name": "brat🍃C109(水)西2け35a",
+      "author_role": "公开听众/绘师账号",
+      "date_jst": "2025-05-27 10:33:22 JST",
+      "created_at": "Tue May 27 01:33:22 +0000 2025",
+      "text_jp": "綺麗事を吐くその口が",
+      "context": "粉丝插画，引用歌词首句「綺麗事を吐くその口が」。",
+      "relevance": "社区接受度样本；歌词引用不作全文转载依据。",
+      "fact_grade": "A",
+      "intent_grade": "C",
+      "theme": "community",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 18630,
+        "retweets": 1591,
+        "replies": 8,
+        "views": 279889,
+        "quotes": 6,
+        "bookmarks": 1553
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Gr60f0MWEAEG10B.jpg?name=orig"
+        }
+      ],
+      "is_note_tweet": false,
+      "names_kireigoto": true
+    }
+  ],
+  "related_verified_not_kireigoto_evidence": [
+    {
+      "url": "https://x.com/suisei_hosimati/status/1882038508132700631",
+      "status_id": "1882038508132700631",
+      "author_handle": "suisei_hosimati",
+      "author_name": "星街すいせい☄️Studio STELLAR",
+      "author_role": "星街すいせい本人公开账号",
+      "date_jst": "2025-01-22 21:12:01 JST",
+      "created_at": "Wed Jan 22 12:12:01 +0000 2025",
+      "text_jp": "今日MVが投稿されるんですが、アップロードに時間がかかってます。。。\nもう少々お待ちください。。。🥹",
+      "context": "2025-01-22 晚间称当日 MV 上传延迟。未点名曲名。",
+      "relevance": "专辑发售日关联帖；随后核验的公开 MV 为《ビーナスバグ》，不能当作《綺麗事》MV。",
+      "fact_grade": "S",
+      "intent_grade": "D",
+      "theme": "counterexample",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 14743,
+        "retweets": 1574,
+        "replies": 423,
+        "views": 395464,
+        "quotes": 15,
+        "bookmarks": 66
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [],
+      "is_note_tweet": false,
+      "names_kireigoto": false
+    },
+    {
+      "url": "https://x.com/suisei_hosimati/status/1882059369506107493",
+      "status_id": "1882059369506107493",
+      "author_handle": "suisei_hosimati",
+      "author_name": "星街すいせい☄️Studio STELLAR",
+      "author_role": "星街すいせい本人公开账号",
+      "date_jst": "2025-01-22 22:34:55 JST",
+      "created_at": "Wed Jan 22 13:34:55 +0000 2025",
+      "text_jp": "🌕️新MV「ビーナスバグ」\n\nSuisei Channelにてプレミア公開‼\n\n🔽待機所🔽\nhttps://youtu.be/JXvOlJOGU5Y\n\n作詞、作編曲：川谷絵音\n歌：星街すいせい",
+      "context": "同日公开新 MV《ビーナスバグ》。作词作编曲：川谷絵音。",
+      "relevance": "反例：专辑日 MV 不是《綺麗事》。",
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "theme": "counterexample",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 29682,
+        "retweets": 6613,
+        "replies": 158,
+        "views": 4584726,
+        "quotes": 670,
+        "bookmarks": 1257
+      },
+      "quote_id": null,
+      "quote_url": null,
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/1882059167982395392/vid/avc1/1280x720/xlB0cM6HM2Wd1_E9.mp4?tag=16"
+        }
+      ],
+      "is_note_tweet": false,
+      "names_kireigoto": false
+    },
+    {
+      "url": "https://x.com/suisei_hosimati/status/1882062129559371992",
+      "status_id": "1882062129559371992",
+      "author_handle": "suisei_hosimati",
+      "author_name": "星街すいせい☄️Studio STELLAR",
+      "author_role": "星街すいせい本人公开账号",
+      "date_jst": "2025-01-22 22:45:53 JST",
+      "created_at": "Wed Jan 22 13:45:53 +0000 2025",
+      "text_jp": "プレミア公開いかがでしたか？✨\n\n配信でもお話ししたんですが、今回はとっても概念的なMVになってます🙂‍↕️\nすいちゃん要素が極限まで薄いように見えて、すいちゃんはどこにでもいるのです🙂‍↕️\n\nたくさんリピートして見てください‼️",
+      "context": "引用《ビーナスバグ》MV 帖，评论该 MV 概念性强。",
+      "relevance": "反例：专辑日 MV 评论针对《ビーナスバグ》。",
+      "fact_grade": "S",
+      "intent_grade": "S",
+      "theme": "counterexample",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 11911,
+        "retweets": 1965,
+        "replies": 374,
+        "views": 441754,
+        "quotes": 31,
+        "bookmarks": 163
+      },
+      "quote_id": "1882059369506107493",
+      "quote_url": "https://x.com/suisei_hosimati/status/1882059369506107493",
+      "media": [],
+      "is_note_tweet": false,
+      "names_kireigoto": false
+    },
+    {
+      "url": "https://x.com/ino_tac/status/1937527243229872314",
+      "status_id": "1937527243229872314",
+      "author_handle": "ino_tac",
+      "author_name": "TAKU INOUE",
+      "author_role": "TAKU INOUE 公开账号",
+      "date_jst": "2025-06-25 00:04:26 JST",
+      "created_at": "Tue Jun 24 15:04:26 +0000 2025",
+      "text_jp": "リリースされました！！\nリミックス盤も配信あるので両方よろしくお願いします！！！！！！",
+      "context": "2025-06-25 JST。引用 VIA 相关发行帖，谈及 remix 盘配信。正文无《綺麗事》。",
+      "relevance": "反例：检索合成曾误指此帖为《綺麗事》remix 公告。",
+      "fact_grade": "S",
+      "intent_grade": "D",
+      "theme": "counterexample",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 752,
+        "retweets": 223,
+        "replies": 8,
+        "views": 143740,
+        "quotes": 14,
+        "bookmarks": 37
+      },
+      "quote_id": "1937480837995663831",
+      "quote_url": "https://x.com/via_label/status/1937480837995663831",
+      "media": [],
+      "is_note_tweet": false,
+      "names_kireigoto": false
+    },
+    {
+      "url": "https://x.com/ino_tac/status/2129943628714021334",
+      "status_id": "2129943628714021334",
+      "author_handle": "ino_tac",
+      "author_name": "TAKU INOUE",
+      "author_role": "TAKU INOUE 公开账号",
+      "date_jst": "2026-12-07 23:18:28 JST",
+      "created_at": "Mon Dec 07 14:18:28 +0000 2026",
+      "text_jp": "曲作ってる途中で、1stアルバムのリードトラックはタクイノウエです！！という告知がされ、本当にこの世の終わりみたいな顔して作った記憶が「Stellar Stellar」にはあり…\nいろんな人に愛してもらえる曲に育てていただき感謝感激です",
+      "context": "2026-12-07 回忆《Stellar Stellar》制作。未点名《綺麗事》。",
+      "relevance": "证明编曲者与星街的长期合作公开叙述；非《綺麗事》担当声明。",
+      "fact_grade": "S",
+      "intent_grade": "D",
+      "theme": "music_team_and_album",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 4042,
+        "retweets": 634,
+        "replies": 13,
+        "views": 99589,
+        "quotes": 7,
+        "bookmarks": 136
+      },
+      "quote_id": "2129887343838646353",
+      "quote_url": "https://x.com/suisei_hosimati/status/2129887343838646353",
+      "media": [],
+      "is_note_tweet": false,
+      "names_kireigoto": false
+    },
+    {
+      "url": "https://x.com/ino_tac/status/2130320553991086084",
+      "status_id": "2130320553991086084",
+      "author_handle": "ino_tac",
+      "author_name": "TAKU INOUE",
+      "author_role": "TAKU INOUE 公开账号",
+      "date_jst": "2026-12-09 00:16:14 JST",
+      "created_at": "Tue Dec 08 15:16:14 +0000 2026",
+      "text_jp": "星街メジャーデビューおめで㌧！！！！！！！！！！！",
+      "context": "2026-12-09 祝贺星街メジャーデビュー。未点名《綺麗事》。",
+      "relevance": "合作关系旁证。",
+      "fact_grade": "S",
+      "intent_grade": "D",
+      "theme": "music_team_and_album",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 7274,
+        "retweets": 1340,
+        "replies": 27,
+        "views": 92463,
+        "quotes": 7,
+        "bookmarks": 133
+      },
+      "quote_id": "2130316480164336072",
+      "quote_url": "https://x.com/suisei_hosimati/status/2130316480164336072",
+      "media": [],
+      "is_note_tweet": false,
+      "names_kireigoto": false
+    },
+    {
+      "url": "https://x.com/ino_tac/status/2130325684455428519",
+      "status_id": "2130325684455428519",
+      "author_handle": "ino_tac",
+      "author_name": "TAKU INOUE",
+      "author_role": "TAKU INOUE 公开账号",
+      "date_jst": "2026-12-09 00:36:37 JST",
+      "created_at": "Tue Dec 08 15:36:37 +0000 2026",
+      "text_jp": "思い出すなあ…ぎっくり腰でまったく仕事できないときにツイッター見てたら「すいちゃんがHotel Moonside歌ってる」って友人が書いてて、すいちゃんとは…？と思って当時配信観たのが最初だったんだよな…",
+      "context": "回忆最初因友人提及星街翻唱 Hotel Moonside 而观看配信。",
+      "relevance": "合作起源的公开回忆；非《綺麗事》制作帖。",
+      "fact_grade": "S",
+      "intent_grade": "C",
+      "theme": "music_team_and_album",
+      "verification": "fxtwitter_200",
+      "metrics": {
+        "likes": 5010,
+        "retweets": 1037,
+        "replies": 18,
+        "views": 175576,
+        "quotes": 42,
+        "bookmarks": 282
+      },
+      "quote_id": "1234093641460633601",
+      "quote_url": "https://x.com/ino_tac/status/1234093641460633601",
+      "media": [],
+      "is_note_tweet": false,
+      "names_kireigoto": false
+    }
+  ],
+  "rejected_or_unrelated_ids": [
+    {
+      "status_id": "1917466986668241267",
+      "result": "fxtwitter_404",
+      "note": "检索合成曾指向 SUISEI ARCHIVES 帖，无法核验。"
+    },
+    {
+      "status_id": "1928370045730541909",
+      "result": "fxtwitter_404",
+      "note": "检索合成曾指向安野将人三面図帖，无法核验。"
+    },
+    {
+      "status_id": "1934006722282328428",
+      "result": "fxtwitter_404",
+      "note": "twiman 页面给出此 ID，fxtwitter 404，不收录为已核验。"
+    },
+    {
+      "status_id": "1970479686431187029",
+      "result": "exists_but_unrelated",
+      "url": "https://x.com/suisei_hosimati/status/1970479686431187029",
+      "text_jp": "前までスマホを一日一回は手を滑らせて落としてたんだけど、\nカバーをつけてから滑らなくなって落とさなくなった📱\n\nカバーって大事なんだナ。。。",
+      "note": "检索合成曾误指为 5/19 MV 帖；实为 2025-09 手机壳日常帖。"
+    },
+    {
+      "status_id": "1970482703398322381",
+      "result": "exists_but_unrelated",
+      "url": "https://x.com/suisei_submati/status/1970482703398322381",
+      "text_jp": "まつりに会った時に「スマホ画面がバキバキな星街すいせい解釈不一致かもW」と言われてそんなッ‼️となったので、バキバキにしないようにしなきゃと思いながら過ごして今バキバキです",
+      "note": "@suisei_submati 手机屏幕玩笑，与《綺麗事》无关。"
+    },
+    {
+      "status_id": "1971847451461271968",
+      "result": "exists_but_unrelated",
+      "url": "https://x.com/johtokarta/status/1971847451461271968",
+      "text_jp": "O Pokke! (ˊ͈ ꒳ ˋ͈)",
+      "note": "检索合成曾误指为《綺麗事》分析帖。"
+    },
+    {
+      "status_id": "1881635684630618262",
+      "result": "exists_but_unrelated",
+      "url": "https://x.com/loveqiyu_/status/1881635684630618262",
+      "text_jp": "When rafayel said he could bring his aunt like YES PLS I WANNA MEET HER ALREADY",
+      "note": "检索合成曾误指为《綺麗事》分析帖。"
+    }
+  ],
+  "unverified_leads": [
+    {
+      "lead": "2025-05-19 本人 MV 公开帖「☄️新MV「綺麗事」 作曲/作詞/歌唱：星街すいせい 編曲：TAKU INOUE」",
+      "status": "未核验",
+      "evidence_seen": "collabo-cafe / koe-voice 引用正文与 pic.twitter.com/s8C5yHrTJd；xoutlier 记 7.1M views / 48k likes，无 Status ID",
+      "why": "未见可核验 Status ID"
+    },
+    {
+      "lead": "@atasom 2025-05-19 キャラデザ・作監担当声明",
+      "status": "未核验",
+      "evidence_seen": "collabo-cafe 引用正文与 pic.twitter.com/8mwHtKGuZ1",
+      "why": "未见 Status ID；twiman 用户页未列出该帖"
+    },
+    {
+      "lead": "@atasom 2025-05-30 私服/学生服三面図",
+      "status": "未核验",
+      "evidence_seen": "非公式 wiki 引用正文与 pic.twitter.com/LHt34cu59Z",
+      "why": "未见 Status ID"
+    },
+    {
+      "lead": "@CloverWorks 2025-05-19 YouTube 公开与会场寄せ書き",
+      "status": "未核验",
+      "evidence_seen": "collabo-cafe / 電撃オンライン引用，pic.twitter.com/ONb2ra6oOL",
+      "why": "未见 Status ID"
+    },
+    {
+      "lead": "@CLW_Sakuga 2025-05-19 新卒作画スタッフのみで原画",
+      "status": "未核验",
+      "evidence_seen": "livedoor 博客引用，pic.twitter.com/rqmdCnxVWJ",
+      "why": "未见 Status ID"
+    },
+    {
+      "lead": "@hololivetv 2025-05-19 会场大画面公开中",
+      "status": "未核验",
+      "evidence_seen": "電撃オンライン引用，pic.twitter.com/6GxIBTb8m1",
+      "why": "未见 Status ID"
+    },
+    {
+      "lead": "@suisei_hosimati 2025-01-21/22 专辑本日発売帖",
+      "status": "未核验",
+      "evidence_seen": "電撃オンライン引用正文与 pic.twitter.com/DlARRfGt86",
+      "why": "未见 Status ID"
+    },
+    {
+      "lead": "福冈 2024-12-28 初歌唱相关本人帖",
+      "status": "未核验",
+      "evidence_seen": "holoplayer 记「ライブツアーでアルバム収録曲を初歌唱（X）」；PASH 报道存在，但本组未把报道当作 X 原文",
+      "why": "未见点名《綺麗事》且可核验的 Status ID"
+    },
+    {
+      "lead": "福冈前夜「福岡の皆しゃん、明日はよろしゅうお願いします」",
+      "status": "未核验",
+      "evidence_seen": "vstats 评论转贴正文，无 URL",
+      "why": "未见 Status ID，且正文未点名《綺麗事》"
+    },
+    {
+      "lead": "@ino_tac / @m_c_t_c 「半径1m」编曲笔记",
+      "status": "未核验",
+      "evidence_seen": "vstats 评论转贴，无 Status ID",
+      "why": "未见原文 Status ID"
+    },
+    {
+      "lead": "Apple Music 内页所称 TAKU INOUE 命名「キレイゴト（仮）」",
+      "status": "非X来源，未作为推文核验",
+      "evidence_seen": "Apple Music 专辑页文字",
+      "why": "本组任务为 X 考古；该叙述不是已核验推文"
+    },
+    {
+      "lead": "鼻歌 Demo / 30% 完成度",
+      "status": "未核验",
+      "evidence_seen": "Billboard 专访等非 X 文献（本组仅作检索背景，不把访谈当作推文）",
+      "why": "未找到对应 X 原文"
+    },
+    {
+      "lead": "後藤貴徳 / 永山ひろなお / 西浦謙助 / 吉井雅之 / 柴晃宏 担当推文",
+      "status": "未核验",
+      "evidence_seen": "制作表有姓名",
+      "why": "未找到可核验担当帖"
+    },
+    {
+      "lead": "加藤誠 / 林書揚 / 中島和子 / 福島祐一 个人担当推文",
+      "status": "未核验",
+      "evidence_seen": "制作表有姓名",
+      "why": "未找到可核验个人帖"
+    },
+    {
+      "lead": "@parco_art / @ngparco_gallery / @parco_factory 展览帖",
+      "status": "未核验",
+      "evidence_seen": "vstats 评论转贴 @parco_factory 商品情报，无 Status ID",
+      "why": "未见可核验 Status ID"
+    },
+    {
+      "lead": "2018–2023 キーワード 諦める/童心/上京/インターネット/遊園地 等本人帖",
+      "status": "未核验",
+      "evidence_seen": "检索未返回可核验 Status ID",
+      "why": "X 原生检索不可用，镜像受限"
+    },
+    {
+      "lead": "hololive.wiki Kireigoto 条目将作词作曲误写为 Enon Kawatani",
+      "status": "二次文献错误，非推文",
+      "evidence_seen": "检索摘要显示该 wiki 条目职员表与官方 MV 元数据冲突",
+      "why": "记录为反例风险，不作为一手推文"
+    }
+  ],
+  "tool_limits": [
+    "X native search unavailable or login-walled in this environment",
+    "nitter/xcancel search returned 451",
+    "collabo-cafe.com returned 403 to both WebFetch and curl",
+    "Wayback Machine had no stored copy of x.com/suisei_hosimati at time of check",
+    "twiman.net search for 綺麗事 mainly returns fan art; official accounts often missing",
+    "Search-engine synthesis repeatedly invented Status IDs; those IDs were discarded unless fxtwitter confirmed",
+    "WebFetch of api.fxtwitter.com sometimes 404s a live ID; curl of the same URL returned 200 (seen for 1938198056144671155)",
+    "Media shortcodes such as pic.twitter.com/* cannot be converted to Status IDs without guessing"
+  ]
+}

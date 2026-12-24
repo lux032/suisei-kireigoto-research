@@ -1,0 +1,977 @@
+{
+  "metadata": {
+    "project": "星街すいせい《綺麗事》跨学科深度研究计划",
+    "group_id": "group_A",
+    "group_name": "创作起源与文献考古（Creation Origin & Documentary Archaeology）",
+    "target_work": {
+      "title_ja": "綺麗事",
+      "title_romaji": "Kireigoto",
+      "artist": "星街すいせい (Hoshimachi Suisei)",
+      "album": "新星目録 (SHINSEI MOKUROKU)",
+      "track_number": 11,
+      "album_release_date": "2025-01-22",
+      "studio_duration_sec": 226,
+      "mv_release_date": "2025-05-19",
+      "mv_duration_sec": 296,
+      "label": "cover corp."
+    },
+    "compiled_at_utc": "2026-12-24",
+    "epistemic_isolation_verified": true,
+    "copyright_compliance": "No full copyrighted lyrics reproduced; short-phrase citations and line anchors (L01-L31) only."
+  },
+  "evidence_rubric": {
+    "factual_levels": {
+      "S": "Multiple independent official primary sources or verifiable official metadata/press releases confirming the fact.",
+      "A": "Single authoritative primary source (signed artist interview, official press release, official site/archive snapshot).",
+      "B": "Professional media field report or cross-corroborated third-party journalistic documentation.",
+      "C": "Secondary fan reports, personal blogs (note.com/FC2), or indirect summaries of unarchived/untranscribed livestreams.",
+      "D": "Contextual inference, unverified hypothesis, or confirmed public documentary gap."
+    },
+    "intent_levels": {
+      "S": "Convergent contemporaneous and retrospective first-person artist testimony across multiple primary venues.",
+      "A": "Explicit first-person statement by Hoshimachi Suisei in a primary interview or recorded live MC.",
+      "B": "Indirectly reported intent via professional press or inferred from explicit collaborative deliverables.",
+      "C": "Structural or contextual inference from career trajectory or staging without explicit artist avowal.",
+      "D": "Speculative psychological attribution lacking direct first-person testimony."
+    }
+  },
+  "primary_sources": [
+    {
+      "id": "PS-01",
+      "title": "＜インタビュー＞目指すは新時代――ホロライブ所属のバーチャルアイドル、星街すいせいが高らかに歌う“革命”の音楽",
+      "publisher": "Billboard JAPAN",
+      "author_or_interviewer": "Takuto Ueda",
+      "date": "2025-01-24",
+      "date_note": "Published 2025-01-24/25 (text states Times Square ad running from Jan 24 local time; earliest Wayback CDX capture 2025-01-25T03:19:20Z).",
+      "url": "https://www.billboard-japan.com/special/detail/4717/",
+      "local_path": "sources/parsed/billboard_4717.txt",
+      "source_tier": "primary_interview",
+      "factual_level": "S",
+      "key_facts": [
+        "Wanted to compose during 2nd album Specter era but missed timing and could not take the first step (重い腰を上げられなかった).",
+        "Stating desire to compose for 3rd album led staff to lock in deadlines (外堀が埋められていった); heavily missed deadlines.",
+        "Original composition ideas included dance music and rock like 'Tenkyuu, Suisei wa Yoru o Mataide'.",
+        "Initially attempted DAW MIDI programming (打ち込み) by deciding chords first, found it too difficult.",
+        "Abandoned theme deliberation; chorus opening phrase L10 emerged simultaneously with its melody and lyrics.",
+        "Personal origin: rural upbringing, moving to Tokyo, inviting an older online friend who declined saying they were no longer young and got tired easily.",
+        "Double meaning of Kireigoto: others' resignation excuses and her own 'don't give up' slogan.",
+        "Handed one-phrase humming demo to TAKU INOUE, who built a track, followed by catch-ball iteration; TAKU reportedly wondered what to do when only one phrase arrived.",
+        "Rated her own achievement at about 30% (今回は30%くらいの出来) and expressed desire to try composing again."
+      ]
+    },
+    {
+      "id": "PS-02",
+      "title": "Interview 星街すいせい｜展覧会「SUISEI ARCHIVES」",
+      "publisher": "池袋PARCO",
+      "author_or_interviewer": "Jin Sugiyama (Text), Sachiko Saito (Photo), RIDE Inc. (Edit)",
+      "date": "2025-06-19",
+      "date_note": "Verified via Wayback Machine snapshot 20260514165021.",
+      "url": "https://ikebukuro.parco.jp/feature/detail/?id=51078",
+      "local_path": "sources/parsed/parco_51078.txt",
+      "source_tier": "primary_interview",
+      "factual_level": "S",
+      "key_facts": [
+        "Described composing 'Kireigoto' as working two-legged race (二人三脚) with arranger TAKU INOUE.",
+        "Confessed having zero confidence even after completion (完成してからも全然自信がなくて) and feeling 'maybe this is my current maximum' (今の最大値はこれかな) against the album deadline.",
+        "Explicitly stated lack of knowledge of composition workflow and chord progressions (やり方も分からないし、コード進行も分からない).",
+        "Confirmed being prodded ('まだですか？？') before squeezing out the one-phrase chorus L10.",
+        "Attitudinal shift after CloverWorks MV and SUISEI ARCHIVES acclaim: 'また違う色を入れられたのかな。よかったな' and renewed resolve 'またやってみたい / 頑張りたい！'.",
+        "Confirmed opening MV scene is a fictional station paying homage to the Toei Oedo Line, linking exhibition key visual and train motif.",
+        "Confirmed handing over a written prose document (後日、文章をお渡ししたりもしました) answering the MV director's questions about song meaning, career background, and feelings.",
+        "Confirmed exhibition originated from her 2024 PARCO 'SPECIAL IN YOU.' comment wishing to hold an exhibition."
+      ]
+    },
+    {
+      "id": "PS-03",
+      "title": "綺麗事 (YouTube Official Topic Audio Metadata)",
+      "publisher": "Suisei Channel (Auto-generated by YouTube / cover corp.)",
+      "author_or_interviewer": "cover corp.",
+      "date": "2025-01-22",
+      "date_note": "Uploaded 2025-01-21; official release date 2025-01-22; 7,727,273 views as of 2026-12-24.",
+      "url": "https://www.youtube.com/watch?v=1dNw1KeKJxU",
+      "local_path": "sources/parsed/topic_1dNw1KeKJxU_meta.json",
+      "source_tier": "official_metadata",
+      "factual_level": "S",
+      "key_facts": [
+        "Duration 226 seconds (3:46).",
+        "Credits Hoshimachi Suisei (Vocal/Lyrics/Composed) and TAKU INOUE (Arranged)."
+      ]
+    },
+    {
+      "id": "PS-04",
+      "title": "綺麗事 / 星街すいせい(official) (MV Metadata & Full Credits)",
+      "publisher": "Suisei Channel",
+      "author_or_interviewer": "cover corp. / CloverWorks",
+      "date": "2025-05-19",
+      "date_note": "Released on 6th anniversary of joining INNK Music; 10,102,272 views as of 2026-12-24.",
+      "url": "https://www.youtube.com/watch?v=VPhLXeU25KA",
+      "local_path": "sources/parsed/mv_VPhLXeU25KA_meta.json",
+      "source_tier": "official_metadata",
+      "factual_level": "S",
+      "key_facts": [
+        "Duration 296 seconds (4:56), 1920x1080 24fps.",
+        "Full music credits: Vocal/Lyrics/Composed: 星街すいせい; Arranged/Guitar & Bass: TAKU INOUE; Mixed: 吉井雅之 (Aobadai Studio); Guitar Solo: 後藤貴徳; Piano: 永山ひろなお; Drums: 西浦謙助; Mastered: 柴晃宏 (TEMAS).",
+        "Full MV staff credits including Director/Storyboard: 加藤誠, Character Design/Animation Director: 安野将人, Stage Costume Design: 高瀬丸, Animation Producer: 福島祐一, Animation: CloverWorks, and Hand-lettering (書き文字): 星街すいせい."
+      ]
+    },
+    {
+      "id": "PS-05",
+      "title": "星街すいせい「綺麗事」MV | WORKS",
+      "publisher": "CloverWorks Official site",
+      "author_or_interviewer": "CloverWorks Inc.",
+      "date": "2025-05-19",
+      "url": "https://cloverworks.co.jp/works/hs_kireigoto/",
+      "local_path": null,
+      "source_tier": "official_site",
+      "factual_level": "S",
+      "key_facts": [
+        "Corroborates all core music and animation staff credits verbatim including kanji spelling 柴 晃宏 (TEMAS).",
+        "Lists MV commemorative goods including CloverWorks animation key-frame (原画) goods."
+      ]
+    },
+    {
+      "id": "PS-06",
+      "title": "「星街すいせい」2025年1月22日に3rdフルアルバムリリース決定！2月1日に念願の日本武道館ライブ開催も！",
+      "publisher": "PR TIMES (COVER Corp.)",
+      "author_or_interviewer": "カバー株式会社",
+      "date": "2024-11-14",
+      "url": "https://prtimes.jp/main/html/rd/p/000001117.000030268.html",
+      "local_path": null,
+      "source_tier": "official_press_release",
+      "factual_level": "S",
+      "key_facts": [
+        "Announced 3rd album 'Shinsei Mokuroku' (HLP-10009/HLP-10010) and Nippon Budokan live 'SuperNova' on SSA Tour Day 1.",
+        "Initial tracklist listed only 'ビビデバ、ムーンライト、AWAKE... and more!' without disclosing '綺麗事'."
+      ]
+    },
+    {
+      "id": "PS-07",
+      "title": "Album | Hoshimachi Suisei Live “SuperNova” / “SuperNova: REBOOT”",
+      "publisher": "hololive production",
+      "author_or_interviewer": "COVER Corp.",
+      "date": "2024-12-10",
+      "date_note": "Full 11-track listing verified on site by 2024-12-10.",
+      "url": "https://supernova.hololivepro.com/album/",
+      "local_path": null,
+      "source_tier": "official_site",
+      "factual_level": "S",
+      "key_facts": [
+        "Confirms Track 11 '綺麗事' with Composed/Lyrics: 星街すいせい, Arranged: TAKU INOUE."
+      ]
+    },
+    {
+      "id": "PS-08",
+      "title": "【ホロライブ】星街すいせいライブツアー千秋楽！福岡サンパレスに煌めいた彗星、そして超新星を目指す「Spectra of Nova」ライブレポート",
+      "publisher": "PASH! PLUS",
+      "author_or_interviewer": "たまごまご",
+      "date": "2024-12-30",
+      "url": "https://www.pashplus.jp/report/382898/",
+      "local_path": "sources/parsed/pashplus_382898.txt",
+      "source_tier": "press_report",
+      "factual_level": "B",
+      "key_facts": [
+        "Documents world live premiere of '綺麗事' on 2024-12-28 at Fukuoka Sunpalace (M15, between '放送室' and 'GHOST').",
+        "Quotes Suisei's onstage MC explaining the double paradox of Kireigoto."
+      ]
+    },
+    {
+      "id": "PS-09",
+      "title": "Hoshimachi Suisei 日本武道館 Live “SuperNova”のオフィシャルレポート公開！",
+      "publisher": "PR TIMES (COVER Corp.)",
+      "author_or_interviewer": "杉山仁 (Text), Takashi Konuma (Photo)",
+      "date": "2025-02-05",
+      "url": "https://prtimes.jp/main/html/rd/p/000001137.000030268.html",
+      "local_path": "sources/parsed/prtimes_budokan.txt",
+      "source_tier": "official_press_release",
+      "factual_level": "S",
+      "key_facts": [
+        "Documents 2025-02-01 Nippon Budokan live performance of '綺麗事' at M4.",
+        "Records MC introduction: '私の思いを込めて、初めて作曲した曲です'.",
+        "Describes Budokan-specific brass arrangement and guitar-riff-synced urban-neon laser lighting."
+      ]
+    },
+    {
+      "id": "PS-10",
+      "title": "SUISEI ARCHIVES Official Exhibition Information (PARCO ART & hololive Official Release)",
+      "publisher": "PARCO / COVER Corp.",
+      "author_or_interviewer": "PARCO / COVER",
+      "date": "2025-04-30",
+      "url": "https://hololivepro.com/news/20250430-01-230/",
+      "archive_url": "https://web.archive.org/web/20250518061602/https://art.parco.jp/parcomuseum/detail/?id=1689",
+      "local_path": null,
+      "source_tier": "official_press_release",
+      "factual_level": "S",
+      "key_facts": [
+        "Confirms Ikebukuro PARCO FACTORY (2025-05-16 to 06-09) and Nagoya PARCO GALLERY (2025-06-27 to 07-13).",
+        "Confirms 5 core blocks (ENTRANCE, WAYBACK TRAIN, WORDS OF SUISEI, ENCOUNTER WITH MUSIC, KIREIGOTO THEATER), May 16-19 exclusive MV preview, and full merch lineup."
+      ]
+    },
+    {
+      "id": "PS-11",
+      "title": "SUISEI ARCHIVES Press Photo Reports (GAME Watch / Famitsu / PASH! PLUS / Music Natalie / Ciao Plus)",
+      "publisher": "Impress GAME Watch, Famitsu.com, PASH! PLUS, Music Natalie, Shogakukan Ciao Plus",
+      "author_or_interviewer": "仲橋大悟 / 猫塚きてぃ / PASH! PLUS / 音楽ナタリー編集部",
+      "date": "2025-05-17",
+      "url": "https://game.watch.impress.co.jp/docs/kikaku/2014963.html",
+      "related_urls": [
+        "https://www.famitsu.com/article/202505/42248",
+        "https://www.pashplus.jp/report/410123/",
+        "https://natalie.mu/music/news/624401",
+        "https://ciao.shogakukan.co.jp/topics/186589/"
+      ],
+      "local_path": null,
+      "source_tier": "press_report",
+      "factual_level": "S",
+      "key_facts": [
+        "Cross-corroborate exact physical layout of all 5 zones + EXIT + SUISEI KIOSK.",
+        "Confirm KIREIGOTO THEATER and EXIT were photography-prohibited.",
+        "Confirm EXIT contained both visitor white-marker messages and messages/comments from collaborating music creators/songwriters.",
+        "None report any handwritten 'Kireigoto' lyrics, composition drafts, DAW screenshots, or voice guides."
+      ]
+    },
+    {
+      "id": "PS-12",
+      "title": "SUISEI ARCHIVES Independent Visitor Field Reports (Tokyo & Nagoya)",
+      "publisher": "nuigonsolo.com / note.com",
+      "author_or_interviewer": "ぬいごん (2025-05-17) / タケマル (2025-06-28) / レオナール・フグ田 (2025-07-11)",
+      "date": "2025-05-17",
+      "url": "https://nuigonsolo.com/blog/2025/05/17/sui-archives/",
+      "related_urls": [
+        "https://note.com/takemaru_write/n/nc2b75a3c0b03",
+        "https://note.com/leonardfouguta/n/n62cdf5741c52"
+      ],
+      "local_path": null,
+      "source_tier": "secondary_eyewitness",
+      "factual_level": "C",
+      "key_facts": [
+        "WAYBACK TRAIN featured train running and wind-cutting ambient sound effects.",
+        "WORDS OF SUISEI displayed quotes on suspended transparent panels plus changing wall projections.",
+        "ENCOUNTER WITH MUSIC hanging headphones were strictly non-functional decorative art objects ('お手を触れないでください')."
+      ]
+    },
+    {
+      "id": "PS-13",
+      "title": "Hoshimachi Suisei Live “SuperNova: REBOOT” のオフィシャルレポート公開！@Kアリーナ横浜",
+      "publisher": "PR TIMES (COVER Corp.)",
+      "author_or_interviewer": "ヒガキユウカ (Text), Takashi Konuma (Photo)",
+      "date": "2026-02-24",
+      "url": "https://prtimes.com/main/html/rd/p/000001224.000030268.html",
+      "local_path": null,
+      "source_tier": "official_press_release",
+      "factual_level": "S",
+      "key_facts": [
+        "Documents 2026-02-21 K-Arena Yokohama performance of '綺麗事' at M5.",
+        "Confirms mid-song costume transformation at final chorus into 'REBOOT衣装' replicating the CloverWorks animated MV dance costume."
+      ]
+    },
+    {
+      "id": "PS-14",
+      "title": "【JAPAN最新号】星街すいせい初登場！ & ROCK IN JAPAN FESTIVAL 2026 セットリスト",
+      "publisher": "rockinon.com (ROCKIN'ON JAPAN)",
+      "author_or_interviewer": "古河晋",
+      "date": "2026-08-31",
+      "url": "https://rockinon.com/news/detail/215745",
+      "related_urls": [
+        "https://rockinon.com/quick/rijf2026/detail/215876"
+      ],
+      "local_path": null,
+      "source_tier": "primary_magazine_preview",
+      "factual_level": "S",
+      "key_facts": [
+        "ROCKIN'ON JAPAN Oct 2026 issue (10-page debut feature) places '綺麗事' FIRST among 6 essential tracks demonstrating rock-like urgency.",
+        "Confirms establishment of personal agency Studio STELLAR in March 2026.",
+        "RIJF 2026 quick report (2026-09-19 HILLSIDE STAGE) confirms '綺麗事' was NOT included in the 6-song festival setlist."
+      ]
+    },
+    {
+      "id": "PS-15",
+      "title": "Longitudinal Career Interviews (2021-2026 Baseline Set)",
+      "publisher": "Music Natalie / Real Sound / Billboard JAPAN / Mikiki / THE FIRST TIMES",
+      "author_or_interviewer": "もりひでゆき / Takuto Ueda / 森朋之 / 阿部美香",
+      "date": "2021-09-29",
+      "date_note": "Spans 2021-09-29 through 2026-12-23.",
+      "url": "https://realsound.jp/2023/01/post-1244353_3.html",
+      "related_urls": [
+        "https://natalie.mu/music/pp/hoshimachisuisei/page/2",
+        "https://realsound.jp/2023/01/post-1244353.html",
+        "https://www.billboard-japan.com/special/detail/3828",
+        "https://mikiki.tokyo.jp/articles/-/38722",
+        "https://realsound.jp/2025/01/post-1888622_3.html",
+        "https://realsound.jp/2026/01/post-2260772_2.html",
+        "https://www.thefirsttimes.jp/interview/0000935157/"
+      ],
+      "local_path": null,
+      "source_tier": "primary_interview",
+      "factual_level": "A",
+      "key_facts": [
+        "2021 Natalie: creator temperament; lyric writing serves to digest inner feelings.",
+        "2023 Real Sound: gained analytical ear to distinguish chord progression vs. arrangement vs. melody issues; confirms Hironao Nagayama as pianist alongside TAKU INOUE on Stellar Stellar TFT.",
+        "2024 Mikiki: emphasizes extreme difficulty of 0-to-1 creation; perfectionism shown by re-recording a phrase in Bibbidiba after initial mix.",
+        "2025/2026 Real Sound: tracks Japan conquest self-rating (20% -> 39% -> 42%) and post-Shinsei Mokuroku transition from 'fighting' to 'coexisting / fighting without fighting'."
+      ]
+    },
+    {
+      "id": "PS-16",
+      "title": "Official Suisei Channel Livestreams & Crossfade Videos (oEmbed Verified)",
+      "publisher": "Suisei Channel (YouTube)",
+      "author_or_interviewer": "星街すいせい",
+      "date": "2025-01-08",
+      "url": "https://www.youtube.com/watch?v=SdBz_WuB50w",
+      "related_urls": [
+        "https://www.youtube.com/watch?v=fqb2j_RFTP0",
+        "https://www.youtube.com/watch?v=5rd1fl-oGl0",
+        "https://www.youtube.com/watch?v=Jz2xEfAjC8Y"
+      ],
+      "local_path": null,
+      "source_tier": "official_stream_metadata",
+      "factual_level": "S",
+      "key_facts": [
+        "SdBz_WuB50w (2025-01-08): 【1/8192】新年一発目運試し‼🎍（年末の話しながら）— cited by multiple note.com writers (~1:16:46) for detailed Kireigoto double-meaning talk (verbatim transcript unverified = C).",
+        "fqb2j_RFTP0 (2025-01-18): 星街すいせい 3rd Album『新星目録』クロスフェード.",
+        "5rd1fl-oGl0 (2025-02-02): 【アフタートーク】日本武道館のステージに立ったぞ‼‼‼‼.",
+        "Jz2xEfAjC8Y (2026-03-22): 【8周年アコースティックLIVE】#星街すいせい重大発表LIVE (acoustic M4 '綺麗事' per holo3d-live.com)."
+      ]
+    },
+    {
+      "id": "PS-17",
+      "title": "Staff Lineage, Critical Reviews & 2026 Tour Reports",
+      "publisher": "Aobadai Studio / TAKU INOUE Official / OTOTOY / Music Natalie / KAI-YOU / TSUTAYA / FC2 & note.com",
+      "author_or_interviewer": "Various (都築陵佑, 寺本秀雄, ソノダマン, Pora@☆)",
+      "date": "2025-01-23",
+      "url": "https://kai-you.net/article/91524",
+      "related_urls": [
+        "https://www.aobadaistudio.co.jp/masayuki-yoshii",
+        "https://taku-inoue.com/works/3%E6%99%8212%E5%88%86-taku-inoue-%E6%98%9F%E8%A1%97%E3%81%99%E3%81%84%E3%81%9B%E3%81%84",
+        "https://ototoy.jp/feature/2021122204",
+        "https://natalie.mu/music/news/490695",
+        "https://tsutaya.tsite.jp/articles/store-4119",
+        "https://holo3d-live.com/hoshimachi-suisei/",
+        "https://rocknrollisnotdead.blog.fc2.com/blog-entry-1936.html",
+        "https://note.com/porafa_964/n/n78d5dbe67dfa"
+      ],
+      "local_path": null,
+      "source_tier": "mixed_lineage_and_reports",
+      "factual_level": "B",
+      "key_facts": [
+        "Establishes prior collaborations of 後藤貴徳 (3:12), 永山ひろなお (MGO & TFT), 西浦謙助 (TAKU INOUE / ano / iron), 吉井雅之 (Aobadai Studio / MGO), and 柴晃宏 (TEMAS).",
+        "Documents 2025-08-06 TSUTAYA pop-up animation key-frame (原画) merch.",
+        "Documents 2026-09-08 K-Arena Day 1 'Once Upon a Stellar' M11 performance of '綺麗事'."
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2018-03-22",
+      "phase": "prehistory",
+      "event": "星街すいせい以个人势 VTuber 出道，亲手包办形象设计与视频剪辑，在首个自我介绍视频中立下“登上日本武道馆”梦想。",
+      "factual_level": "S",
+      "intent_level": "S",
+      "sources": ["PS-01", "PS-02", "PS-09"],
+      "competing_interpretations": "当时“武道馆”带有一定的宏大愿景/虚张声势色彩（本人 2025 Real Sound 称“ある種のビッグマウスだった”），并非严谨职业规划。",
+      "falsifying_evidence": "若 2018 年未公开私下企划文档显示当时已有明确商业路线图。"
+    },
+    {
+      "date": "2019-03-22",
+      "phase": "prehistory",
+      "event": "发布个人势代表作《天球、彗星は夜を跨いで》（キタニタツヤ词曲编）；后成为她构想自作曲时明确列举的摇滚参照系。",
+      "factual_level": "S",
+      "intent_level": "A",
+      "sources": ["PS-01", "PS-15"],
+      "competing_interpretations": "提及《天球》既反映曲风偏好，也代表她在自作曲上对情感浓度标杆的自我对标。",
+      "falsifying_evidence": "未发现矛盾史料。"
+    },
+    {
+      "date": "2019-05-19",
+      "phase": "prehistory",
+      "event": "加入 Cover 旗下イノナカミュージック，在 AZKi 1st Live 惊喜担任开场嘉宾；该日期 6 年后被选定为《綺麗事》MV YouTube 公开日。",
+      "factual_level": "S",
+      "intent_level": "A",
+      "sources": ["PS-02", "PS-10", "PS-11"],
+      "competing_interpretations": "2025-05-19 首播既纪念加入日，也恰好服务于 05-16～05-19 SUISEI ARCHIVES 四天先行上映商业窗口。",
+      "falsifying_evidence": "官方企划书若说明 5 月 19 日仅由 CloverWorks 交片档期偶然决定。"
+    },
+    {
+      "date": "2021-07 ～ 2022-08",
+      "phase": "prehistory_network",
+      "event": "与 TAKU INOUE 合作《3時12分》（吉他独奏：後藤貴徳）与《Stellar Stellar》，2022 年组建 Midnight Grand Orchestra（2022-08 首演键盘：永山ひろなお），形成日后托举《綺麗事》的核心音乐生态圈。",
+      "factual_level": "S",
+      "intent_level": "B",
+      "sources": ["PS-15", "PS-17"],
+      "competing_interpretations": "该生态圈建立本为 MGO 与个人代表作服务，尚未以星街自作曲为目标。",
+      "falsifying_evidence": "无。"
+    },
+    {
+      "date": "2022-06 ～ 2023-01",
+      "phase": "conception_stalled",
+      "event": "2nd 专辑《Specter》（2023-01-25 发行）制作期间首次明确萌生自己作曲的念头，但因时间不及与心理门槛（重い腰を上げられなかった）未能成行；2023-01-28 专访称已具备分辨“和弦进行/编曲/旋律”违和感的能力。",
+      "factual_level": "A",
+      "intent_level": "A",
+      "sources": ["PS-01", "PS-15"],
+      "competing_interpretations": "2022 年 9 月声带手术与休养客观上进一步压缩了《Specter》期尝试作曲的可行性。",
+      "falsifying_evidence": "若 2018-2021 直播或广播录音出现更早的作曲实作记录或明确立项声明。"
+    },
+    {
+      "date": "2023-12-08",
+      "phase": "exhibition_baseline",
+      "event": "Midnight Grand Orchestra 在池袋 PARCO 举办《MIDNIGHT MISSION》展覧并配有星街语音导览，为 2025 年《SUISEI ARCHIVES》（无语音导览）提供重要历史对照。",
+      "factual_level": "A",
+      "intent_level": "B",
+      "sources": ["PS-02", "PS-17"],
+      "competing_interpretations": "两次 PARCO 展由不同项目团队策展（VIA/TOY'S FACTORY vs. COVER/PARCO），展陈手法存在自然差异。",
+      "falsifying_evidence": "无。"
+    },
+    {
+      "date": "2024-01 ～ 2024-11",
+      "phase": "composition_and_production",
+      "event": "立志在 3rd 专辑加入自作曲后被团队层层设定截稿期（外堀が埋められていった）。原计划以 DAW 打ち込み先定和弦写舞曲或摇滚却因不懂方法与和弦进行彻底卡壳并大幅超期；被催稿逼至极限时抛开主题预设，词曲同时诞出副歌首句 L10 哼唱 Demo，交由 TAKU INOUE 建轨后经二人三脚往返完稿并由核心班底实录混音。",
+      "factual_level": "S",
+      "intent_level": "S",
+      "sources": ["PS-01", "PS-02", "PS-04"],
+      "competing_interpretations": "实际制作排期可能跨越 2024 年中至秋末，确切起止月份与往返轮次尚属公开资料缺口。",
+      "falsifying_evidence": "原始工程时间戳、录音室预约单或 A&R 访谈披露截然不同的创作顺序。"
+    },
+    {
+      "date": "2024-11-14",
+      "phase": "announcement_partial",
+      "event": "全国巡演《Spectra of Nova》埼玉 SSA 首日公布 3rd 专辑《新星目録》与武道馆公演；当日 PR TIMES 官方通稿未披露 Track 11《綺麗事》。",
+      "factual_level": "S",
+      "intent_level": "B",
+      "sources": ["PS-06"],
+      "competing_interpretations": "未披露既可能因《綺麗事》处于最后收尾阶段，也可能纯属分阶段释出曲目的宣发策略。",
+      "falsifying_evidence": "Cover 宣发排期文件证明曲目早已完稿仅刻意雪藏至 12 月公布。"
+    },
+    {
+      "date": "2024-12-10",
+      "phase": "tracklist_confirmed",
+      "event": "特设官网《SuperNova》专辑页确认全 11 曲名单，Track 11《綺麗事》（星街すいせい词曲／TAKU INOUE 编曲）正式公开。",
+      "factual_level": "S",
+      "intent_level": "B",
+      "sources": ["PS-07"],
+      "competing_interpretations": "具体上线时刻可能在 12 月上旬而非恰好 12 月 10 日（12-10 为已归档查阅基准日）。",
+      "falsifying_evidence": "早于 2024-12-10 的官方曲目全揭晓公告。"
+    },
+    {
+      "date": "2024-12-28",
+      "phase": "live_premiere",
+      "event": "全国巡演千秋乐·福冈 Sunpalace 公演 M15 首次公开演唱《綺麗事》，星街在现场 MC 中点明“綺麗事”的双重悖论。",
+      "factual_level": "S",
+      "intent_level": "A",
+      "sources": ["PS-08"],
+      "competing_interpretations": "选在千秋乐福冈而非 SSA/大阪首演，既增强巡演终场惊喜，亦与曲目排练准备周期吻合。",
+      "falsifying_evidence": "无。"
+    },
+    {
+      "date": "2025-01-08",
+      "phase": "artist_commentary",
+      "event": "新年杂谈直播《【1/8192】新年一発目運試し‼》（SdBz_WuB50w）中详谈《綺麗事》主题（多份独立观众笔记定位约 1:16:46 起，阐述童心、随年龄放弃的綺麗事与双重含义）。",
+      "factual_level": "C",
+      "intent_level": "B",
+      "sources": ["PS-16"],
+      "competing_interpretations": "视频存在与日期为 S 级事实，但未直接听写原始音轨前，具体逐字表述仍依赖次级笔记互证。",
+      "falsifying_evidence": "直接核对 SdBz_WuB50w 原始音频逐字稿若发现观众摘要存在偏差。"
+    },
+    {
+      "date": "2025-01-18",
+      "phase": "preview_release",
+      "event": "Suisei Channel 发布《新星目録》クロスフェード试听视频（fqb2j_RFTP0），《綺麗事》录音室音源片段首次公开。",
+      "factual_level": "B",
+      "intent_level": "B",
+      "sources": ["PS-16", "PS-17"],
+      "competing_interpretations": "无显著争议。",
+      "falsifying_evidence": "YouTube 精确发布时间戳若偏差一至二日。"
+    },
+    {
+      "date": "2025-01-22",
+      "phase": "official_release",
+      "event": "3rd 专辑《新星目録》全球发行，《綺麗事》作为 Track 11 压轴公开；首周夺 Billboard JAPAN Download Albums（3,104 DL）与 Oricon 周数字专辑榜第 1 名。",
+      "factual_level": "S",
+      "intent_level": "A",
+      "sources": ["PS-03", "PS-07"],
+      "competing_interpretations": "压轴位置凸显其情感与创作里程碑地位，而非主打商业爆款。",
+      "falsifying_evidence": "无。"
+    },
+    {
+      "date": "2025-01-24",
+      "phase": "self_evaluation_trough",
+      "event": "Billboard JAPAN 专访（#4717，约 01-24/25 上线）公开详述创作困境、上京友人插曲与 TAKU 接力过程，星街自评“今回は30%くらいの出来”。",
+      "factual_level": "S",
+      "intent_level": "S",
+      "sources": ["PS-01"],
+      "competing_interpretations": "“30%”既反映真实未尽兴感，也包含面对豪华提供曲阵容时的谦辞与预期管理。",
+      "falsifying_evidence": "未发现矛盾史料。"
+    },
+    {
+      "date": "2025-02-01",
+      "phase": "budokan_performance",
+      "event": "日本武道馆《SuperNova》M4 演唱《綺麗事》（管乐编制＋都市霓虹激光），介绍为“私の思いを込めて、初めて作曲した曲です”；次日（02-02）直播武道馆后谈（5rd1fl-oGl0）。",
+      "factual_level": "S",
+      "intent_level": "A",
+      "sources": ["PS-09", "PS-16"],
+      "competing_interpretations": "安排在 M4 序盘（而非革命核心段或安可段）使其承接“都市/现实”主题板块，同时避免分散终盘武道馆圆梦叙事。",
+      "falsifying_evidence": "5rd1fl-oGl0 原始音轨若给出完全不同的曲序动机。"
+    },
+    {
+      "date": "2025-05-16",
+      "phase": "exhibition_and_mv_preview",
+      "event": "首个个人展覧《SUISEI ARCHIVES》于池袋 PARCO 开幕（至 06-09），KIREIGOTO THEATER 于 05-16～05-19 独家先行大银幕上映 CloverWorks《綺麗事》MV。",
+      "factual_level": "S",
+      "intent_level": "S",
+      "sources": ["PS-02", "PS-10", "PS-11"],
+      "competing_interpretations": "整场展覧以《綺麗事》MV 的地铁站与内面审视为空间叙事终点，实质将这首自作曲升格为星街 7 年生涯的视觉总括。",
+      "falsifying_evidence": "无。"
+    },
+    {
+      "date": "2025-05-19",
+      "phase": "mv_official_release",
+      "event": "YouTube 正式公开 CloverWorks 制作《綺麗事》动画 MV（导演：加藤诚，角色设计/作画监督：安野将人，書き文字：星街すいせい）；截至 2026-12-24 播放量逾 1,010 万次。",
+      "factual_level": "S",
+      "intent_level": "S",
+      "sources": ["PS-04", "PS-05"],
+      "competing_interpretations": "MV 大幅拓宽了歌曲的自传体阐释空间，对听众与星街本人的再评价均产生强放大效应。",
+      "falsifying_evidence": "无。"
+    },
+    {
+      "date": "2025-06-19",
+      "phase": "self_evaluation_reconciliation",
+      "event": "池袋 PARCO 专访（#51078）发表：星街坦承曾“完成之后也完全没有自信”，披露向导演递交书面说明，并在 MV 与展覧反响后转向释怀（“また違う色を入れられたのかな。よかったな”）。",
+      "factual_level": "S",
+      "intent_level": "S",
+      "sources": ["PS-02"],
+      "competing_interpretations": "展覧宣传专访语境天然偏向积极肯定，但与其 1 月访谈的尖锐自批形成真实可检验的情感弧线。",
+      "falsifying_evidence": "后续访谈若出现重新否定《綺麗事》的表态。"
+    },
+    {
+      "date": "2025-06-27 ～ 2025-08-24",
+      "phase": "exhibition_tour_and_merch",
+      "event": "《SUISEI ARCHIVES》巡展名古屋 PARCO GALLERY（06-27～07-13）；TSUTAYA 10 店铺于 08-06～08-24 发售《綺麗事》MV 动画原画纪念周边。",
+      "factual_level": "S",
+      "intent_level": "B",
+      "sources": ["PS-10", "PS-12", "PS-17"],
+      "competing_interpretations": "无。",
+      "falsifying_evidence": "无。"
+    },
+    {
+      "date": "2026-02-21",
+      "phase": "reboot_elevation",
+      "event": "K-Arena 横滨《SuperNova: REBOOT》M5 演唱《綺麗事》，于最后副歌现场换装复刻 CloverWorks MV 舞蹈服的“REBOOT 衣装”；同场宣布《新星目録》黑胶唱片于 2026-03-18 发售。",
+      "factual_level": "S",
+      "intent_level": "A",
+      "sources": ["PS-13", "PS-17"],
+      "competing_interpretations": "这是武道馆因历史场馆限制及 MV 尚未面世而未能实现的视觉闭环升级。",
+      "falsifying_evidence": "无。"
+    },
+    {
+      "date": "2026-03-22",
+      "phase": "independence_milestone",
+      "event": "【8 周年不插电 LIVE】（Jz2xEfAjC8Y，同场宣布设立个人事务所 Studio STELLAR）M4 演唱不插电版《綺麗事》。",
+      "factual_level": "B",
+      "intent_level": "B",
+      "sources": ["PS-16", "PS-17"],
+      "competing_interpretations": "在仅 8 首的不插电精选歌单中纳入《綺麗事》，显示其已稳居星街个人曲库核心代表作序列。",
+      "falsifying_evidence": "官方蓝光/文字歌单若与 holo3d-live 记录有异。"
+    },
+    {
+      "date": "2026-08-31",
+      "phase": "critical_canonization",
+      "event": "《ROCKIN'ON JAPAN》2026 年 10 月号首次 10 页严肃专访星街，古河晋将《綺麗事》列为 6 首必听代表作第 1 位，高度评价其摇滚式切实感。",
+      "factual_level": "S",
+      "intent_level": "B",
+      "sources": ["PS-14"],
+      "competing_interpretations": "该排序体现主流摇滚媒体对“自作曲＋摩擦感”的评价偏好，未必等同于星街本人对全曲目的唯一排名。",
+      "falsifying_evidence": "纸本 10 页全文若显示星街在受访中淡化《綺麗事》地位。"
+    },
+    {
+      "date": "2026-09-08 ～ 2026-11",
+      "phase": "arena_tour_and_festival_contrast",
+      "event": "独立后首个全国体育馆巡演《Once Upon a Stellar》于 M11 演唱《綺麗事》作为暗色转折枢轴曲；而 2026-09-19 ROCK IN JAPAN FESTIVAL 2026（6 曲快演歌单）未选入《綺麗事》。",
+      "factual_level": "S",
+      "intent_level": "C",
+      "sources": ["PS-14", "PS-17"],
+      "competing_interpretations": "说明《綺麗事》已成为大型专场叙事的必备枢轴曲，但在短时长外部摇滚音乐节中仍让位于高瞬时传播力单曲。",
+      "falsifying_evidence": "2026 巡演其他场次（神户/名古屋/福冈）若替换掉 M11《綺麗事》。"
+    }
+  ],
+  "staff_credits": [
+    {
+      "name": "星街すいせい",
+      "role": "Vocal / Lyrics / Composed by / MV 書き文字",
+      "affiliation": "ホロライブ（2026-03 设立个人事务所 Studio STELLAR）",
+      "prior_lineage": "此前独立作词《NEXT COLOR PLANET》(2020)、《GHOST》(2021)、《Stellar Stellar》(2021)、《デビュタントボール》(2023)、《ザイオン》(2023)；《綺麗事》为其首次正式署名作曲。",
+      "public_statements_on_kireigoto": "丰富（福冈 MC 2024-12-28、新年直播 2025-01-08、Billboard JAPAN 2025-01-24/25、武道馆 MC 2025-02-01、池袋 PARCO 2025-06-19）。",
+      "factual_level": "S",
+      "sources": ["PS-01", "PS-02", "PS-04", "PS-08", "PS-09"]
+    },
+    {
+      "name": "TAKU INOUE",
+      "role": "Arranged by / Guitar & Bass",
+      "affiliation": "VIA / TOY'S FACTORY（前万代南梦宫音效师）",
+      "prior_lineage": "《3時12分》(2021-07)、《Stellar Stellar》(2021-09)、Midnight Grand Orchestra 共同成员 (2022–)、《comet -TAKU INOUE Remix-》(2025-02)、《だって僕は》(2026-12)。",
+      "public_statements_on_kireigoto": "无公开独立直访；仅经星街专访间接转述两句反应（「最初にワンフレーズだけ届いたときはどうしようかと思いました」「頑張ってみます」）。",
+      "factual_level": "S",
+      "sources": ["PS-01", "PS-02", "PS-04", "PS-15", "PS-17"]
+    },
+    {
+      "name": "後藤貴徳",
+      "role": "Guitar Solo",
+      "affiliation": "Freelance Guitarist",
+      "prior_lineage": "曾担任 TAKU INOUE & 星街すいせい合作原点《3時12分》(2021-07) 标志性吉他独奏。",
+      "public_statements_on_kireigoto": "未检索到公开媒体访谈或专题评论（公开资料缺口）。",
+      "factual_level": "S",
+      "sources": ["PS-04", "PS-05", "PS-17"]
+    },
+    {
+      "name": "永山ひろなお",
+      "role": "Piano",
+      "affiliation": "Arranger / Keyboardist",
+      "prior_lineage": "Midnight Grand Orchestra 核心弦乐/钢琴编曲与现场键盘手（《SOS》《Highway》《Midnight Mission》《Starpeggio》、1st Live Overture 2022-08）；并曾与 TAKU INOUE 共同伴奏星街《Stellar Stellar / THE FIRST TAKE》(2023-01-20)。",
+      "public_statements_on_kireigoto": "未检索到公开媒体访谈或专题评论（公开资料缺口）。",
+      "factual_level": "S",
+      "sources": ["PS-04", "PS-05", "PS-15", "PS-17"]
+    },
+    {
+      "name": "西浦謙助",
+      "role": "Drums",
+      "affiliation": "Drummer / Producer（前 相対性理論、集団行動、iron）",
+      "prior_lineage": "与 TAKU INOUE、真部脩一共组实验乐队 iron，并于歌手 ano 的现场与录音乐队中长期与 TAKU INOUE 搭档节奏组。",
+      "public_statements_on_kireigoto": "未检索到公开媒体访谈或专题评论（公开资料缺口）。",
+      "factual_level": "A",
+      "sources": ["PS-04", "PS-05", "PS-17"]
+    },
+    {
+      "name": "吉井雅之",
+      "role": "Mixed by",
+      "affiliation": "Aobadai Studio (青葉台スタジオ) — Engineer / Manipulator",
+      "prior_lineage": "青葉台スタジオ所属工程师/Manipulator（1993-11-06 生），长期参与 Midnight Grand Orchestra 等项目录音与音频工程。",
+      "public_statements_on_kireigoto": "未检索到公开媒体访谈或专题评论（公开资料缺口）。",
+      "factual_level": "S",
+      "sources": ["PS-04", "PS-05", "PS-17"]
+    },
+    {
+      "name": "柴晃宏",
+      "role": "Mastered by",
+      "affiliation": "TEMAS (Temas Mastering Studio)",
+      "prior_lineage": "日本资深母带工程师（官方职员表汉字为“柴晃宏”，非“柴晃弘”），负责《新星目録》及 MGO 相关母带处理。",
+      "public_statements_on_kireigoto": "未检索到公开媒体访谈或专题评论（公开资料缺口）。",
+      "factual_level": "S",
+      "sources": ["PS-04", "PS-05"]
+    },
+    {
+      "name": "加藤誠",
+      "role": "MV 監督・絵コンテ・演出",
+      "affiliation": "Director (CloverWorks MV)",
+      "prior_lineage": "接收星街口头沟通与后续书面创作说明（後日、文章をお渡ししたりもしました），主导《綺麗事》动画 MV 叙事与分镜。",
+      "public_statements_on_kireigoto": "未检索到公开媒体长访或评论（公开资料缺口）。",
+      "factual_level": "S",
+      "sources": ["PS-02", "PS-04", "PS-05"]
+    },
+    {
+      "name": "安野将人 / 高瀬丸 / 福島祐一 / 太田規介",
+      "role": "MV 核心视觉与制片（角色设计・作画监督：安野将人；舞台衣装设计：高瀬丸；动画制片人：福島祐一；标题设计协力：太田規介）",
+      "affiliation": "CloverWorks 及协力班底",
+      "prior_lineage": "高瀬丸设计的 MV 舞台服于 2026-02-21《SuperNova: REBOOT》被实装为 3D 现场“REBOOT 衣装”；太田規介与星街「書き文字」并列于标题/文字视觉组。",
+      "public_statements_on_kireigoto": "未检索到公开媒体长访或评论（公开资料缺口）。",
+      "factual_level": "S",
+      "sources": ["PS-04", "PS-05", "PS-13"]
+    }
+  ],
+  "creation_workflow_stages": [
+    {
+      "stage": 1,
+      "name": "2nd 专辑时期搁浅与 3rd 专辑立志",
+      "timeframe": "2022 ～ 2023",
+      "actor": "星街すいせい",
+      "mechanism": "在《Specter》期萌生作曲意愿但未动笔；面向 3rd 专辑表态“一定要加入自作曲”，团队随即设定硬性截稿期（外堀が埋められていった）。",
+      "technical_or_psychological_state": "构想舞曲或《天球》式摇滚，因“首次作曲该交出什么作品”陷入过度思虑。",
+      "factual_level": "S",
+      "intent_level": "S",
+      "sources": ["PS-01", "PS-02"]
+    },
+    {
+      "stage": 2,
+      "name": "DAW 打ち込み路径受阻与大幅超期",
+      "timeframe": "2024（确切月份未公开）",
+      "actor": "星街すいせい",
+      "mechanism": "尝试先决定和弦进行、用 DAW 打ち込み播放伴奏再编旋律，但因不懂操作与和弦进行完全卡壳，严重超过预定截稿期，被反复催稿（まだですか？？）。",
+      "technical_or_psychological_state": "高想象力与低制作输出技能形成剧烈落差，陷入焦虑。",
+      "factual_level": "S",
+      "intent_level": "S",
+      "sources": ["PS-01", "PS-02"]
+    },
+    {
+      "stage": 3,
+      "name": "L10 单句词曲同时诞生（哼唱 Demo）",
+      "timeframe": "2024（截稿倒逼临界点）",
+      "actor": "星街すいせい",
+      "mechanism": "放弃主题先行与和弦先行，直接由直觉浮现副歌首句 L10（旋律与歌词同步涌现），录成仅有一句的鼻歌（哼唱）Demo。",
+      "technical_or_psychological_state": "潜伏已久的“上京旧友婉拒／厌恶放弃之綺麗事”记忆在高压下凝结。",
+      "factual_level": "S",
+      "intent_level": "S",
+      "sources": ["PS-01", "PS-02"]
+    },
+    {
+      "stage": 4,
+      "name": "TAKU INOUE 介入与基础音轨建构",
+      "timeframe": "2024",
+      "actor": "TAKU INOUE",
+      "mechanism": "星街致歉递交单句哼唱（すみません！ここまでしか作れませんでした）；TAKU 接手后据此建立整首曲子的和声、律动与编曲音轨骨架。",
+      "technical_or_psychological_state": "TAKU 坦言初见仅有一句时不知所措，仍表示“頑張ってみます”。",
+      "factual_level": "S",
+      "intent_level": "A",
+      "sources": ["PS-01", "PS-02"]
+    },
+    {
+      "stage": 5,
+      "name": "キャッチボール / 二人三脚 迭代完稿",
+      "timeframe": "2024",
+      "actor": "星街すいせい × TAKU INOUE",
+      "mechanism": "星街在 TAKU 搭建的音轨上反向续写其余段落旋律与全 31 行歌词，经多轮接球式往返完成整曲；法定署名保留为星街单独作词作曲、TAKU 编曲。",
+      "technical_or_psychological_state": "星街仍感“还能做得更好，但受限于专辑截稿，或许这就是眼下的最大值”，完成时毫无自信（自评约 30%）。",
+      "factual_level": "S",
+      "intent_level": "S",
+      "sources": ["PS-01", "PS-02", "PS-03"]
+    },
+    {
+      "stage": 6,
+      "name": "MGO 核心班底实录、混音与母带",
+      "timeframe": "2024 秋末（最迟 12 月初前）",
+      "actor": "TAKU INOUE / 後藤貴徳 / 永山ひろなお / 西浦謙助 / 吉井雅之 / 柴晃宏",
+      "mechanism": "以真乐器（吉他、贝斯、吉他独奏、钢琴、鼓）完成录音室实录，Aobadai Studio 混音、TEMAS 母带定版。",
+      "technical_or_psychological_state": "顶级商业制作规格兜底，将 1 句哼唱升华为极具张力的放克摇滚成品。",
+      "factual_level": "S",
+      "intent_level": "B",
+      "sources": ["PS-04", "PS-05", "PS-07"]
+    },
+    {
+      "stage": 7,
+      "name": "跨媒介影像与展陈转译（MV & SUISEI ARCHIVES）",
+      "timeframe": "2025-01 ～ 2025-06",
+      "actor": "星街すいせい × 加藤誠 / CloverWorks × PARCO",
+      "mechanism": "星街先口头沟通再向导演递交书面说明文稿，并亲笔提供 MV「書き文字」；CloverWorks 制成 4:56 动画 MV，与 PARCO 五展区沉浸式空间打通，最终促成星街心理和解。",
+      "technical_or_psychological_state": "由“全然自信がない”转为“また違う色を入れられたのかな。よかったな”。",
+      "factual_level": "S",
+      "intent_level": "S",
+      "sources": ["PS-02", "PS-04", "PS-10", "PS-11"]
+    }
+  ],
+  "exhibits_verified": [
+    {
+      "zone_name": "ENTRANCE",
+      "venues": ["池袋PARCO FACTORY (2025-05-16～06-09)", "名古屋PARCO GALLERY (2025-06-27～07-13)"],
+      "verified_status": "confirmed_exhibited",
+      "photography_allowed": true,
+      "description": "模仿视网膜认证的入口人脸识别屏幕，访客靠近后眼中映出星芒，切换入口幕布。",
+      "kireigoto_manuscript_or_audio_present": false,
+      "factual_level": "S",
+      "sources": ["PS-02", "PS-10", "PS-11"]
+    },
+    {
+      "zone_name": "WAYBACK TRAIN",
+      "venues": ["池袋PARCO", "名古屋PARCO"],
+      "verified_status": "confirmed_exhibited",
+      "photography_allowed": true,
+      "description": "复原都营大江户线风格地下铁车厢与长椅，墙面含涂鸦贴纸，沉睡的星街背后车窗屏幕播放历年 MV 与初配信影像，配列车行驶及风切环境音效。",
+      "kireigoto_manuscript_or_audio_present": false,
+      "factual_level": "S",
+      "sources": ["PS-02", "PS-11", "PS-12"]
+    },
+    {
+      "zone_name": "WORDS OF SUISEI",
+      "venues": ["池袋PARCO", "名古屋PARCO"],
+      "verified_status": "confirmed_exhibited",
+      "photography_allowed": true,
+      "description": "纯白空间内以悬吊透明展板与墙面投影呈现星街 7 年间的公开采访语录（如 2021 音楽ナタリー）、直播发言、X 推文（如 2022-09-17 手术推文）及既有歌词选摘。",
+      "kireigoto_manuscript_or_audio_present": false,
+      "factual_level": "S",
+      "sources": ["PS-02", "PS-11", "PS-12"]
+    },
+    {
+      "zone_name": "ENCOUNTER WITH MUSIC",
+      "venues": ["池袋PARCO", "名古屋PARCO"],
+      "verified_status": "confirmed_exhibited",
+      "photography_allowed": true,
+      "description": "蓝色光照装置空间，堆叠复古 CRT 电视、音箱、发光蓝管与悬挂耳机；电视播放历年 MV 与直播。独立观众实证：悬挂耳机禁止触碰，仅为不可试听的视觉道具，非语音访谈/导览点。",
+      "kireigoto_manuscript_or_audio_present": false,
+      "factual_level": "S",
+      "sources": ["PS-11", "PS-12"]
+    },
+    {
+      "zone_name": "KIREIGOTO THEATER",
+      "venues": ["池袋PARCO", "名古屋PARCO"],
+      "verified_status": "confirmed_exhibited",
+      "photography_allowed": false,
+      "description": "大银幕剧场空间，循环放映 CloverWorks 动画 MV《綺麗事》（2025-05-16～05-19 为 YouTube 公开前独家先行上映）。",
+      "kireigoto_manuscript_or_audio_present": false,
+      "factual_level": "S",
+      "sources": ["PS-02", "PS-10", "PS-11", "PS-12"]
+    },
+    {
+      "zone_name": "EXIT",
+      "venues": ["池袋PARCO", "名古屋PARCO"],
+      "verified_status": "confirmed_exhibited_partial_content_gap",
+      "photography_allowed": false,
+      "description": "深蓝色出口通道墙面，包含观众白笔手写留言墙，以及曾与星街合作的音乐人/作家阵寄语（因禁拍，具体作家名单与全文未公开）。",
+      "kireigoto_manuscript_or_audio_present": false,
+      "factual_level": "S",
+      "sources": ["PS-02", "PS-11", "PS-12"]
+    },
+    {
+      "zone_name": "SUISEI KIOSK",
+      "venues": ["池袋PARCO", "名古屋PARCO"],
+      "verified_status": "confirmed_exhibited",
+      "photography_allowed": false,
+      "description": "车站小卖部风格物贩区，发售 CloverWorks 新绘《綺麗事》MV 纪念周边（后于 2025-08 TSUTAYA 追加动画原画周边）。",
+      "kireigoto_manuscript_or_audio_present": false,
+      "factual_level": "S",
+      "sources": ["PS-10", "PS-11", "PS-17"]
+    },
+    {
+      "zone_name": "《綺麗事》手写歌词/作曲草稿/创作笔记/语音访谈（负向核查项）",
+      "venues": ["池袋PARCO", "名古屋PARCO"],
+      "verified_status": "not_exhibited_verified_absence",
+      "photography_allowed": null,
+      "description": "经 11 份官方、媒体与观展实录交叉核验，SUISEI ARCHIVES 未展出《綺麗事》手写歌词纸、作曲笔记、DAW 工程或语音导览（须与 2023-12 池袋 PARCO 举办的 MGO《MIDNIGHT MISSION》展曾配备语音导览严格区分）。",
+      "kireigoto_manuscript_or_audio_present": false,
+      "factual_level": "S",
+      "sources": ["PS-10", "PS-11", "PS-12", "PS-17"]
+    }
+  ],
+  "self_evaluation_trajectory": [
+    {
+      "date": "2024-12-28",
+      "venue": "福冈 Sunpalace（Spectra of Nova 千秋乐）",
+      "stance_summary": "正面解释“綺麗事”的双重悖论，作为首作曲首度亮相舞台。",
+      "representative_phrase": "綺麗事を吐くその口が嫌いだから、歌を歌います",
+      "factual_level": "B",
+      "intent_level": "A",
+      "sources": ["PS-08"]
+    },
+    {
+      "date": "2025-01-24",
+      "venue": "Billboard JAPAN 专访 #4717",
+      "stance_summary": "坦承制作艰辛与大幅超期，对个人完成度给出极低自评，但表达继续挑战作曲的愿望。",
+      "representative_phrase": "今回は30%くらいの出来だと思っていて",
+      "factual_level": "S",
+      "intent_level": "S",
+      "sources": ["PS-01"]
+    },
+    {
+      "date": "2025-02-01",
+      "venue": "日本武道馆 SuperNova（M4）",
+      "stance_summary": "郑重介绍为“倾注心意首次作曲之歌”，但审慎安排于 M4 序盘而非安可核心段。",
+      "representative_phrase": "私の思いを込めて、初めて作曲した曲です",
+      "factual_level": "S",
+      "intent_level": "A",
+      "sources": ["PS-09"]
+    },
+    {
+      "date": "2025-06-19",
+      "venue": "池袋 PARCO 专访 #51078",
+      "stance_summary": "追述发行前后曾“完全没有自信”“今の最大値はこれかな”，但在见证 CloverWorks MV 与展覧广泛好评后达成心理和解。",
+      "representative_phrase": "完成してからも全然自信がなくて……また違う色を入れられたのかな。よかったな",
+      "factual_level": "S",
+      "intent_level": "S",
+      "sources": ["PS-02"]
+    },
+    {
+      "date": "2026-02-21 ～ 2026-09",
+      "venue": "SuperNova: REBOOT / 8 周年不插电 LIVE / ROCKIN'ON JAPAN / Once Upon a Stellar",
+      "stance_summary": "升格为独立期与主流摇滚话语的核心代表曲（MV 衣装舞台复刻、不插电重构、ROJ 6 首必听第 1 位、体育馆巡演暗色转折枢轴）。",
+      "representative_phrase": "（舞台行为与 ROJ 正典定位印证；2026 本人关于该曲的详尽新专访全文仍待纸本核验）",
+      "factual_level": "S",
+      "intent_level": "B",
+      "sources": ["PS-13", "PS-14", "PS-16", "PS-17"]
+    }
+  ],
+  "core_contradiction_matrix": [
+    {
+      "dimension": "1. 商业排期与外堀锁定机制",
+      "claim": "绑定武道馆档期的专辑截稿期与 TAKU INOUE 班底沉没成本，使项目在结构上不可逆。",
+      "factual_level": "S",
+      "intent_level": "A",
+      "competing_interpretation": "发行方可能本就视“首次自作曲”为核心卖点，只要编曲兜底达标即必然发行。",
+      "falsifying_evidence": "内部 A&R 证词披露星街曾正式请求撤曲却被强制否决。"
+    },
+    {
+      "dimension": "2. 自我突破与“今の最大値”实用主义",
+      "claim": "星街以“承认当前极限并跨出 0→1 第一步”克服《Specter》期因完美主义导致的行动瘫痪。",
+      "factual_level": "A",
+      "intent_level": "S",
+      "competing_interpretation": "“30%”也可能是面对顶尖外部提供曲时的谦逊修辞，而非真正的自我否定。",
+      "falsifying_evidence": "未公开幕后采访若表明她自认曲子本身毫无价值仅凑数。"
+    },
+    {
+      "dimension": "3. 发表行为与歌词主题的元同构",
+      "claim": "顶着“全然无自信”发表自评 30% 的作品，在行为层面兑现了 L07/L30-L31“拒绝洁癖、正因不完美才歌颂”的主题。",
+      "factual_level": "B",
+      "intent_level": "C",
+      "competing_interpretation": "高规格工业编曲（TAKU 班底）与“不完美处女作”叙事之间存在包装张力。",
+      "falsifying_evidence": "星街明确否认自身创作处境与歌词存在任何心理对应。"
+    },
+    {
+      "dimension": "4. 历史偶然性与事后意义追认",
+      "claim": "元同构并非预先设计的概念艺术，而是截稿恐慌下的偶然涌现，后经 CloverWorks MV 与 PARCO 展覧完成历史性回溯赋能。",
+      "factual_level": "S",
+      "intent_level": "A",
+      "competing_interpretation": "星街潜意识中早已酝酿“童心与不放弃”母题，故 L10 涌现兼具必然性与偶然性。",
+      "falsifying_evidence": "早期企划书若显示“刻意以未完成感作为后设艺术装置”早在 2024 年初即被写入方案。"
+    }
+  ],
+  "open_gaps": [
+    {
+      "gap_id": "GAP-01",
+      "topic": "2018–2023 早期直播与广播（含 NHK《ぶいあーる！》）作曲意愿原文",
+      "status": "unverified_public_gap",
+      "why_missing": "早期长时长直播及电台节目缺乏全量可检索文字逐字稿，公开最早证据仍为 2025 年追述 2022《Specter》时期。",
+      "impact_on_conclusions": "可能将作曲意愿萌芽时间从 2022 年进一步前推。"
+    },
+    {
+      "gap_id": "GAP-02",
+      "topic": "2025-01-08 新年杂谈（SdBz_WuB50w）与 2025-02-02 武道馆后谈（5rd1fl-oGl0）原始逐字稿",
+      "status": "secondary_corroborated_primary_transcript_missing",
+      "why_missing": "官方 YouTube 视频 ID 与标题已核实，但未能合法自动提取原始日语语音逐字稿；目前 01-08 口述细节依赖两篇独立 note.com 笔记互证。",
+      "impact_on_conclusions": "补齐后可将新年直播双重含义细则与武道馆 M4 曲序自述从 C 级提升至 S 级。"
+    },
+    {
+      "gap_id": "GAP-03",
+      "topic": "递交给 CloverWorks 导演加藤诚的书面创作说明原稿",
+      "status": "unpublished_private_document",
+      "why_missing": "仅在 2025-06-19 池袋 PARCO 专访中被证实存在，从未公开发表或展出。",
+      "impact_on_conclusions": "直接关系到歌曲自传意图与 MV 剧本改写之间的精确边界。"
+    },
+    {
+      "gap_id": "GAP-04",
+      "topic": "SUISEI ARCHIVES EXIT 禁拍区合作音乐人/作家寄语全文",
+      "status": "exhibited_but_unarchived_publicly",
+      "why_missing": "展区严禁拍摄，官方与四家媒体仅证实其存在而未公开逐字内容或完整署名名单。",
+      "impact_on_conclusions": "可能藏有 TAKU INOUE、加藤诚等对《綺麗事》的唯一一手书面评价。"
+    },
+    {
+      "gap_id": "GAP-05",
+      "topic": "TAKU INOUE、後藤貴徳、永山ひろなお、西浦謙助、吉井雅之、柴晃宏及 CloverWorks 主创关于《綺麗事》的直接专访",
+      "status": "unverified_public_gap",
+      "why_missing": "多轮日文全网检索未发现上述人员针对《綺麗事》的公开直接长访或详细创作手记。",
+      "impact_on_conclusions": "限制了对和声重构程度、录音棚细节与导演改编思路的另一视角核验。"
+    },
+    {
+      "gap_id": "GAP-06",
+      "topic": "确切创作月份、尝试使用的 DAW 软件、往返修改轮次与录混音日志",
+      "status": "unpublished_production_detail",
+      "why_missing": "专访未披露具体 DAW 名称、哼唱 Demo 提交确切月份及录混日期。",
+      "impact_on_conclusions": "使 2024 年内攻坚阶段的时间颗粒度停留在季度/阶段级而非具体日期级。"
+    },
+    {
+      "gap_id": "GAP-07",
+      "topic": "《CUT》2024 年 12 月号与《ROCKIN'ON JAPAN》2026 年 10 月号纸本完整专访全文",
+      "status": "print_paywall_gap",
+      "why_missing": "仅网端导读公开（确认 ROJ 将《綺麗事》列为 6 首重点曲之首），纸本全文未在开放网络发布。",
+      "impact_on_conclusions": "可能补充 2024 年末及 2026 年秋星街本人对《綺麗事》的一手深度新语录。"
+    },
+    {
+      "gap_id": "GAP-08",
+      "topic": "MV 职员表「書き文字：星街すいせい」与具体镜头的逐一对应",
+      "status": "requires_visual_cross_check",
+      "why_missing": "公开文本未具体列明 MV 中哪些手写元素出自星街本人手笔。",
+      "impact_on_conclusions": "需交由视觉分析组结合 MV 帧画面实证，本组保持边界不越位推测。"
+    }
+  ]
+}

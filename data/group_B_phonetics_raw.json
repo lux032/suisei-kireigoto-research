@@ -1,0 +1,2377 @@
+{
+  "meta": {
+    "source_text": "local_media/utanet_366918_verified.txt (Uta-Net 366918)",
+    "source_audio": "local_media/topic_studio_48k_24bit.wav",
+    "line_count": 31,
+    "stanza_count": 11,
+    "copyright_safe": true
+  },
+  "global_orthography": {
+    "total_chars": 431,
+    "lexical_chars": 421,
+    "kanji": 143,
+    "hiragana": 270,
+    "katakana": 8,
+    "punct_space": 10,
+    "kanji_pct_of_lexical": 33.97,
+    "hiragana_pct_of_lexical": 64.13,
+    "katakana_pct_of_lexical": 1.9,
+    "punct_audit": {
+      "fullwidth_space_lines": [
+        "L01",
+        "L03",
+        "L19",
+        "L20",
+        "L21"
+      ],
+      "comma_lines": [
+        "L06"
+      ],
+      "kagikakko_lines": [
+        "L18",
+        "L21"
+      ],
+      "period_count": 0,
+      "excl_quest_count": 0
+    }
+  },
+  "global_phonetics": {
+    "total_morae": 520,
+    "mean_morae_per_line": 16.77,
+    "min_mora_line": "L14",
+    "min_mora_count": 8,
+    "max_mora_line": "L18",
+    "max_mora_count": 31,
+    "vowel_counts": {
+      "i": 92,
+      "e": 65,
+      "o": 112,
+      "a": 139,
+      "u": 78,
+      "R": 2,
+      "Q": 14,
+      "N": 18
+    },
+    "pure_vowel_pct": {
+      "a": 28.6,
+      "i": 18.93,
+      "u": 16.05,
+      "e": 13.37,
+      "o": 23.05
+    },
+    "all_morae_pct": {
+      "a": 26.73,
+      "i": 17.69,
+      "u": 15.0,
+      "e": 12.5,
+      "o": 21.54,
+      "N": 3.46,
+      "Q": 2.69,
+      "R": 0.38
+    },
+    "consonant_class_counts": {
+      "plosive_vl": 149,
+      "flap": 47,
+      "zero": 86,
+      "plosive_vd": 51,
+      "fricative_vl": 42,
+      "nasal": 75,
+      "affricate_vl": 16,
+      "fricative_vd": 10,
+      "approximant": 10,
+      "choon": 2,
+      "sokuon": 14,
+      "hatsuon": 18
+    },
+    "consonant_ipa_counts": {
+      "k": 85,
+      "ɾ": 47,
+      "g": 20,
+      "t": 59,
+      "h": 8,
+      "s": 19,
+      "n": 36,
+      "tɕ": 10,
+      "m": 32,
+      "ɕ": 10,
+      "ʑ": 3,
+      "b": 14,
+      "ç": 2,
+      "ɲ": 7,
+      "j": 4,
+      "R": 2,
+      "ɸ": 3,
+      "d": 17,
+      "w": 6,
+      "Q": 14,
+      "N": 18,
+      "z": 7,
+      "ts": 6,
+      "p": 3,
+      "kj": 2
+    },
+    "bilabial_p_exclusive_lines": [
+      {
+        "line_id": "L07",
+        "p_count": 1
+      },
+      {
+        "line_id": "L13",
+        "p_count": 1
+      },
+      {
+        "line_id": "L27",
+        "p_count": 1
+      }
+    ],
+    "sokuon_lines": [
+      {
+        "line_id": "L04",
+        "sokuon_count": 1,
+        "density": 0.0455
+      },
+      {
+        "line_id": "L07",
+        "sokuon_count": 1,
+        "density": 0.0588
+      },
+      {
+        "line_id": "L09",
+        "sokuon_count": 1,
+        "density": 0.0667
+      },
+      {
+        "line_id": "L12",
+        "sokuon_count": 1,
+        "density": 0.0667
+      },
+      {
+        "line_id": "L13",
+        "sokuon_count": 1,
+        "density": 0.0556
+      },
+      {
+        "line_id": "L14",
+        "sokuon_count": 2,
+        "density": 0.25
+      },
+      {
+        "line_id": "L15",
+        "sokuon_count": 1,
+        "density": 0.125
+      },
+      {
+        "line_id": "L21",
+        "sokuon_count": 1,
+        "density": 0.0357
+      },
+      {
+        "line_id": "L26",
+        "sokuon_count": 1,
+        "density": 0.0667
+      },
+      {
+        "line_id": "L27",
+        "sokuon_count": 1,
+        "density": 0.0556
+      },
+      {
+        "line_id": "L28",
+        "sokuon_count": 2,
+        "density": 0.25
+      },
+      {
+        "line_id": "L29",
+        "sokuon_count": 1,
+        "density": 0.125
+      }
+    ],
+    "hatsuon_lines": [
+      {
+        "line_id": "L05",
+        "hatsuon_count": 3,
+        "density": 0.2143
+      },
+      {
+        "line_id": "L06",
+        "hatsuon_count": 1,
+        "density": 0.0667
+      },
+      {
+        "line_id": "L10",
+        "hatsuon_count": 1,
+        "density": 0.037
+      },
+      {
+        "line_id": "L12",
+        "hatsuon_count": 1,
+        "density": 0.0667
+      },
+      {
+        "line_id": "L13",
+        "hatsuon_count": 1,
+        "density": 0.0556
+      },
+      {
+        "line_id": "L17",
+        "hatsuon_count": 2,
+        "density": 0.25
+      },
+      {
+        "line_id": "L18",
+        "hatsuon_count": 2,
+        "density": 0.0645
+      },
+      {
+        "line_id": "L21",
+        "hatsuon_count": 2,
+        "density": 0.0714
+      },
+      {
+        "line_id": "L24",
+        "hatsuon_count": 1,
+        "density": 0.037
+      },
+      {
+        "line_id": "L26",
+        "hatsuon_count": 1,
+        "density": 0.0667
+      },
+      {
+        "line_id": "L27",
+        "hatsuon_count": 1,
+        "density": 0.0556
+      },
+      {
+        "line_id": "L31",
+        "hatsuon_count": 2,
+        "density": 0.25
+      }
+    ],
+    "rhyme_verifications": {
+      "L17_vs_L31_exact_vowel_skeleton_match": true,
+      "L17_L31_vowel_skeleton": "u-a-N-e-N-a-a-a",
+      "L01_bilateral_mora_symmetry": [
+        13,
+        13
+      ],
+      "L11_vs_L25_equal_mora_count": true,
+      "L14_to_L17_mora_pattern": [
+        8,
+        8,
+        9,
+        8
+      ],
+      "L28_to_L31_mora_pattern": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "velar_plosive_k_kj_g_total": 107,
+      "velar_plosive_pct_of_morae": 20.58,
+      "voiceless_plosive_k_t_p_pct_of_morae": 28.65,
+      "all_plosive_pct_of_morae": 38.46
+    }
+  },
+  "pronoun_distribution": {
+    "君": 2,
+    "自分": 1,
+    "僕": 1
+  },
+  "grammar_markers": {
+    "particle_ga_nominative": [
+      "L01",
+      "L05",
+      "L10",
+      "L11",
+      "L21",
+      "L22",
+      "L23",
+      "L24",
+      "L25"
+    ],
+    "particle_wa_topic": [
+      "L18"
+    ],
+    "particle_o_accusative_count": 17,
+    "explanatory_nda": [
+      "L10",
+      "L21",
+      "L24"
+    ],
+    "causal_kara_non_dakara": [
+      "L01"
+    ],
+    "causal_dakara": [
+      "L10",
+      "L24",
+      "L31"
+    ],
+    "adversative_nanoni": [
+      "L06"
+    ],
+    "reproach_kuseni": [
+      "L08"
+    ],
+    "concessive_datte": [
+      "L12",
+      "L26"
+    ],
+    "repetitive_bakari": [
+      "L02",
+      "L09"
+    ],
+    "interrogative_noka": [
+      "L20"
+    ],
+    "volitional_utaou": [
+      "L30"
+    ],
+    "taigendome_nominal_ending": [
+      "L17",
+      "L18",
+      "L19"
+    ]
+  },
+  "stanza_summary": [
+    {
+      "stanza": 1,
+      "lines": [
+        "L01"
+      ],
+      "line_count": 1,
+      "mora_counts": [
+        26
+      ],
+      "total_morae": 26,
+      "kanji_pct": 40.0,
+      "sokuon_count": 0,
+      "sokuon_density_pct": 0.0,
+      "hatsuon_count": 0,
+      "hatsuon_density_pct": 0.0,
+      "plosive_pct": 42.31
+    },
+    {
+      "stanza": 2,
+      "lines": [
+        "L02",
+        "L03",
+        "L04",
+        "L05",
+        "L06",
+        "L07"
+      ],
+      "line_count": 6,
+      "mora_counts": [
+        12,
+        16,
+        22,
+        14,
+        15,
+        17
+      ],
+      "total_morae": 96,
+      "kanji_pct": 33.33,
+      "sokuon_count": 2,
+      "sokuon_density_pct": 2.08,
+      "hatsuon_count": 4,
+      "hatsuon_density_pct": 4.17,
+      "plosive_pct": 29.17
+    },
+    {
+      "stanza": 3,
+      "lines": [
+        "L08",
+        "L09"
+      ],
+      "line_count": 2,
+      "mora_counts": [
+        14,
+        15
+      ],
+      "total_morae": 29,
+      "kanji_pct": 24.0,
+      "sokuon_count": 1,
+      "sokuon_density_pct": 3.45,
+      "hatsuon_count": 0,
+      "hatsuon_density_pct": 0.0,
+      "plosive_pct": 37.93
+    },
+    {
+      "stanza": 4,
+      "lines": [
+        "L10",
+        "L11"
+      ],
+      "line_count": 2,
+      "mora_counts": [
+        27,
+        23
+      ],
+      "total_morae": 50,
+      "kanji_pct": 34.21,
+      "sokuon_count": 0,
+      "sokuon_density_pct": 0.0,
+      "hatsuon_count": 1,
+      "hatsuon_density_pct": 2.0,
+      "plosive_pct": 42.0
+    },
+    {
+      "stanza": 5,
+      "lines": [
+        "L12",
+        "L13",
+        "L14",
+        "L15",
+        "L16",
+        "L17"
+      ],
+      "line_count": 6,
+      "mora_counts": [
+        15,
+        18,
+        8,
+        8,
+        9,
+        8
+      ],
+      "total_morae": 66,
+      "kanji_pct": 35.19,
+      "sokuon_count": 5,
+      "sokuon_density_pct": 7.58,
+      "hatsuon_count": 4,
+      "hatsuon_density_pct": 6.06,
+      "plosive_pct": 45.45
+    },
+    {
+      "stanza": 6,
+      "lines": [
+        "L18",
+        "L19"
+      ],
+      "line_count": 2,
+      "mora_counts": [
+        31,
+        24
+      ],
+      "total_morae": 55,
+      "kanji_pct": 38.64,
+      "sokuon_count": 0,
+      "sokuon_density_pct": 0.0,
+      "hatsuon_count": 2,
+      "hatsuon_density_pct": 3.64,
+      "plosive_pct": 29.09
+    },
+    {
+      "stanza": 7,
+      "lines": [
+        "L20",
+        "L21"
+      ],
+      "line_count": 2,
+      "mora_counts": [
+        29,
+        28
+      ],
+      "total_morae": 57,
+      "kanji_pct": 31.91,
+      "sokuon_count": 1,
+      "sokuon_density_pct": 1.75,
+      "hatsuon_count": 2,
+      "hatsuon_density_pct": 3.51,
+      "plosive_pct": 35.09
+    },
+    {
+      "stanza": 8,
+      "lines": [
+        "L22",
+        "L23"
+      ],
+      "line_count": 2,
+      "mora_counts": [
+        13,
+        13
+      ],
+      "total_morae": 26,
+      "kanji_pct": 50.0,
+      "sokuon_count": 0,
+      "sokuon_density_pct": 0.0,
+      "hatsuon_count": 0,
+      "hatsuon_density_pct": 0.0,
+      "plosive_pct": 46.15
+    },
+    {
+      "stanza": 9,
+      "lines": [
+        "L24",
+        "L25"
+      ],
+      "line_count": 2,
+      "mora_counts": [
+        27,
+        23
+      ],
+      "total_morae": 50,
+      "kanji_pct": 34.21,
+      "sokuon_count": 0,
+      "sokuon_density_pct": 0.0,
+      "hatsuon_count": 1,
+      "hatsuon_density_pct": 2.0,
+      "plosive_pct": 40.0
+    },
+    {
+      "stanza": 10,
+      "lines": [
+        "L26",
+        "L27"
+      ],
+      "line_count": 2,
+      "mora_counts": [
+        15,
+        18
+      ],
+      "total_morae": 33,
+      "kanji_pct": 25.93,
+      "sokuon_count": 2,
+      "sokuon_density_pct": 6.06,
+      "hatsuon_count": 2,
+      "hatsuon_density_pct": 6.06,
+      "plosive_pct": 54.55
+    },
+    {
+      "stanza": 11,
+      "lines": [
+        "L28",
+        "L29",
+        "L30",
+        "L31"
+      ],
+      "line_count": 4,
+      "mora_counts": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "total_morae": 32,
+      "kanji_pct": 29.63,
+      "sokuon_count": 3,
+      "sokuon_density_pct": 9.38,
+      "hatsuon_count": 2,
+      "hatsuon_density_pct": 6.25,
+      "plosive_pct": 40.62
+    }
+  ],
+  "content_lexicon_strata_types": {
+    "counts": {
+      "konshugo": 3,
+      "wago": 46,
+      "kango": 15,
+      "gairaigo": 1
+    },
+    "total_types": 65,
+    "pct": {
+      "konshugo": 4.62,
+      "wago": 70.77,
+      "kango": 23.08,
+      "gairaigo": 1.54
+    },
+    "by_stratum": {
+      "konshugo": [
+        "綺麗事",
+        "欲張る",
+        "本音"
+      ],
+      "wago": [
+        "吐く",
+        "口",
+        "君",
+        "事",
+        "苦しめる",
+        "同じ",
+        "日々",
+        "求める",
+        "寄り添い合う",
+        "ひしめき合う",
+        "奥",
+        "笑う",
+        "恨む",
+        "今",
+        "生き方",
+        "縛る",
+        "強がる",
+        "唇",
+        "噛む",
+        "分かる",
+        "素振り",
+        "嫌い",
+        "歌",
+        "歌う",
+        "諦める",
+        "顔",
+        "曇らせる",
+        "声",
+        "伝わる",
+        "言葉",
+        "紡ぐ",
+        "間違える",
+        "今日",
+        "転げ落ちる",
+        "朝",
+        "言う",
+        "嘲け笑う",
+        "言い返す",
+        "選ぶ",
+        "増す",
+        "痛み",
+        "張る",
+        "隠す",
+        "生きる",
+        "塗り重ねる",
+        "見える"
+      ],
+      "kango": [
+        "意味",
+        "散々",
+        "狡猾",
+        "自分",
+        "潔癖",
+        "思考",
+        "僕",
+        "完璧",
+        "不完全",
+        "日常",
+        "理想",
+        "虚勢",
+        "衝動",
+        "綺麗",
+        "本当"
+      ],
+      "gairaigo": [
+        "カラーフィルター"
+      ]
+    }
+  },
+  "audio_phrasing_metrics": {
+    "sample_rate": 48000,
+    "duration_sec": 226.46,
+    "estimated_bpm_autocorr_peak": 120,
+    "bpm_autocorr_grid": {
+      "116": {
+        "ac1": 0.6481,
+        "ac2": 0.5795
+      },
+      "117": {
+        "ac1": 0.7172,
+        "ac2": 0.6511
+      },
+      "118": {
+        "ac1": 0.7172,
+        "ac2": 0.6511
+      },
+      "119": {
+        "ac1": 0.7446,
+        "ac2": 0.7188
+      },
+      "120": {
+        "ac1": 0.7446,
+        "ac2": 0.7433
+      },
+      "121": {
+        "ac1": 0.7446,
+        "ac2": 0.7047
+      },
+      "122": {
+        "ac1": 0.7123,
+        "ac2": 0.7047
+      },
+      "123": {
+        "ac1": 0.7123,
+        "ac2": 0.6299
+      },
+      "124": {
+        "ac1": 0.7123,
+        "ac2": 0.5609
+      }
+    },
+    "intro_L01_voiced_segments": [
+      {
+        "start": 0.871,
+        "end": 1.683,
+        "dur": 0.813
+      },
+      {
+        "start": 1.707,
+        "end": 1.811,
+        "dur": 0.104
+      },
+      {
+        "start": 1.846,
+        "end": 2.694,
+        "dur": 0.848
+      },
+      {
+        "start": 2.717,
+        "end": 2.868,
+        "dur": 0.151
+      },
+      {
+        "start": 2.961,
+        "end": 3.181,
+        "dur": 0.221
+      },
+      {
+        "start": 3.204,
+        "end": 3.286,
+        "dur": 0.081
+      },
+      {
+        "start": 3.344,
+        "end": 3.622,
+        "dur": 0.279
+      },
+      {
+        "start": 3.704,
+        "end": 4.18,
+        "dur": 0.476
+      },
+      {
+        "start": 4.493,
+        "end": 4.911,
+        "dur": 0.418
+      },
+      {
+        "start": 4.992,
+        "end": 5.19,
+        "dur": 0.197
+      }
+    ],
+    "intro_L01_internal_gaps_ge_80ms": [
+      {
+        "from": 2.868,
+        "to": 2.961,
+        "gap_sec": 0.093
+      },
+      {
+        "from": 3.622,
+        "to": 3.704,
+        "gap_sec": 0.082
+      },
+      {
+        "from": 4.18,
+        "to": 4.493,
+        "gap_sec": 0.313
+      },
+      {
+        "from": 4.911,
+        "to": 4.992,
+        "gap_sec": 0.081
+      }
+    ],
+    "speech_rate_estimates_morae_per_sec": {
+      "L01_intro_26m_in_4.04s": 6.44,
+      "L22_drop_13m_in_3.20s": 4.06,
+      "L23_drop_13m_in_3.20s": 4.06,
+      "L31_outro_8m_in_2.05s": 3.9
+    },
+    "sections": [
+      {
+        "section": "Intro_breath_intake",
+        "t0": 0.3,
+        "t1": 0.7,
+        "mid_v_db": -38.74,
+        "mid_hi_db": -43.14,
+        "ms_ratio": 42.85
+      },
+      {
+        "section": "Intro_L01_solo_vocal",
+        "t0": 0.85,
+        "t1": 4.91,
+        "mid_v_db": -14.99,
+        "mid_hi_db": -29.57,
+        "ms_ratio": 12.07
+      },
+      {
+        "section": "Instrumental_intro",
+        "t0": 5.0,
+        "t1": 18.0,
+        "mid_v_db": -15.08,
+        "mid_hi_db": -22.7,
+        "ms_ratio": 2.18
+      },
+      {
+        "section": "Verse1_S02",
+        "t0": 18.0,
+        "t1": 48.0,
+        "mid_v_db": -15.84,
+        "mid_hi_db": -25.87,
+        "ms_ratio": 4.58
+      },
+      {
+        "section": "PreChorus_S03",
+        "t0": 49.0,
+        "t1": 65.0,
+        "mid_v_db": -15.96,
+        "mid_hi_db": -26.07,
+        "ms_ratio": 3.5
+      },
+      {
+        "section": "Chorus1_PostChorus1_S04_S05",
+        "t0": 65.0,
+        "t1": 99.0,
+        "mid_v_db": -13.38,
+        "mid_hi_db": -22.77,
+        "ms_ratio": 2.0
+      },
+      {
+        "section": "Interlude",
+        "t0": 99.0,
+        "t1": 107.0,
+        "mid_v_db": -16.04,
+        "mid_hi_db": -23.08,
+        "ms_ratio": 1.82
+      },
+      {
+        "section": "Verse2_Bridge_S06_S07",
+        "t0": 108.0,
+        "t1": 140.0,
+        "mid_v_db": -14.13,
+        "mid_hi_db": -23.44,
+        "ms_ratio": 2.26
+      },
+      {
+        "section": "Guitar_Solo",
+        "t0": 140.0,
+        "t1": 159.75,
+        "mid_v_db": -16.3,
+        "mid_hi_db": -22.53,
+        "ms_ratio": 2.13
+      },
+      {
+        "section": "DropRefrain_L22_vocal",
+        "t0": 160.0,
+        "t1": 163.2,
+        "mid_v_db": -16.38,
+        "mid_hi_db": -30.14,
+        "ms_ratio": 9.08
+      },
+      {
+        "section": "DropRefrain_syntactic_vacuum_L22_to_L23",
+        "t0": 163.25,
+        "t1": 167.75,
+        "mid_v_db": -26.97,
+        "mid_hi_db": -39.73,
+        "ms_ratio": 3.8
+      },
+      {
+        "section": "DropRefrain_L23_vocal",
+        "t0": 168.0,
+        "t1": 171.2,
+        "mid_v_db": -15.84,
+        "mid_hi_db": -27.86,
+        "ms_ratio": 7.73
+      },
+      {
+        "section": "DropRefrain_tension_bridge",
+        "t0": 171.25,
+        "t1": 176.0,
+        "mid_v_db": -18.07,
+        "mid_hi_db": -25.39,
+        "ms_ratio": 1.84
+      },
+      {
+        "section": "FinalChorus_S09_S10_S11_pre_break",
+        "t0": 176.0,
+        "t1": 207.0,
+        "mid_v_db": -13.42,
+        "mid_hi_db": -22.53,
+        "ms_ratio": 1.95
+      },
+      {
+        "section": "Outro_L30_to_L31_dramatic_break",
+        "t0": 207.15,
+        "t1": 207.65,
+        "mid_v_db": -28.26,
+        "mid_hi_db": -40.38,
+        "ms_ratio": 1.04
+      },
+      {
+        "section": "Outro_L31_fukanzen_part",
+        "t0": 207.9,
+        "t1": 208.48,
+        "mid_v_db": -13.71,
+        "mid_hi_db": -30.01,
+        "ms_ratio": 4.38
+      },
+      {
+        "section": "Outro_L31_internal_hiatus",
+        "t0": 208.5,
+        "t1": 208.69,
+        "mid_v_db": -21.5,
+        "mid_hi_db": -25.15,
+        "ms_ratio": 2.38
+      },
+      {
+        "section": "Outro_L31_dakara_part",
+        "t0": 208.7,
+        "t1": 209.95,
+        "mid_v_db": -12.72,
+        "mid_hi_db": -23.41,
+        "ms_ratio": 4.21
+      },
+      {
+        "section": "Instrumental_outro",
+        "t0": 210.0,
+        "t1": 222.5,
+        "mid_v_db": -16.2,
+        "mid_hi_db": -23.01,
+        "ms_ratio": 1.72
+      }
+    ]
+  },
+  "lines": [
+    {
+      "line_id": "L01",
+      "stanza": 1,
+      "orthography": {
+        "total_chars": 21,
+        "lexical_chars": 20,
+        "kanji": 8,
+        "hiragana": 12,
+        "katakana": 0,
+        "punct_space": 1,
+        "kanji_ratio": 0.4,
+        "hiragana_ratio": 0.6,
+        "katakana_ratio": 0.0,
+        "special_marks": [
+          "　"
+        ]
+      },
+      "mora_count": 26,
+      "split_mora_parts": [
+        13,
+        13
+      ],
+      "vowel_skeleton": "i-e-i-o-o-o-a-u-o-o-u-i-a-i-i-o-o-o-o-u-u-i-e-u-a-a",
+      "vowels": {
+        "i": 6,
+        "e": 2,
+        "o": 9,
+        "a": 4,
+        "u": 5
+      },
+      "consonant_classes": {
+        "plosive_vl": 9,
+        "flap": 4,
+        "zero": 3,
+        "plosive_vd": 2,
+        "fricative_vl": 3,
+        "nasal": 4,
+        "affricate_vl": 1
+      },
+      "plosive_count": 11,
+      "fricative_count": 3,
+      "affricate_count": 1,
+      "obstruent_ratio": 0.5769,
+      "sokuon_count": 0,
+      "sokuon_density": 0.0,
+      "hatsuon_count": 0,
+      "hatsuon_density": 0.0,
+      "choon_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L02",
+      "stanza": 2,
+      "orthography": {
+        "total_chars": 11,
+        "lexical_chars": 11,
+        "kanji": 3,
+        "hiragana": 8,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.2727,
+        "hiragana_ratio": 0.7273,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "mora_count": 12,
+      "split_mora_parts": null,
+      "vowel_skeleton": "o-a-i-o-o-a-a-i-o-i-i-i",
+      "vowels": {
+        "o": 4,
+        "a": 3,
+        "i": 5
+      },
+      "consonant_classes": {
+        "zero": 1,
+        "nasal": 3,
+        "fricative_vd": 1,
+        "plosive_vl": 3,
+        "plosive_vd": 2,
+        "flap": 1,
+        "fricative_vl": 1
+      },
+      "plosive_count": 5,
+      "fricative_count": 2,
+      "affricate_count": 0,
+      "obstruent_ratio": 0.5833,
+      "sokuon_count": 0,
+      "sokuon_density": 0.0,
+      "hatsuon_count": 0,
+      "hatsuon_density": 0.0,
+      "choon_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L03",
+      "stanza": 2,
+      "orthography": {
+        "total_chars": 16,
+        "lexical_chars": 15,
+        "kanji": 6,
+        "hiragana": 9,
+        "katakana": 0,
+        "punct_space": 1,
+        "kanji_ratio": 0.4,
+        "hiragana_ratio": 0.6,
+        "katakana_ratio": 0.0,
+        "special_marks": [
+          "　"
+        ]
+      },
+      "mora_count": 16,
+      "split_mora_parts": [
+        2,
+        14
+      ],
+      "vowel_skeleton": "a-a-i-i-o-o-o-e-e-o-i-o-i-a-u-o",
+      "vowels": {
+        "a": 3,
+        "i": 4,
+        "o": 6,
+        "e": 2,
+        "u": 1
+      },
+      "consonant_classes": {
+        "zero": 7,
+        "nasal": 4,
+        "plosive_vl": 2,
+        "approximant": 1,
+        "flap": 1,
+        "fricative_vl": 1
+      },
+      "plosive_count": 2,
+      "fricative_count": 1,
+      "affricate_count": 0,
+      "obstruent_ratio": 0.1875,
+      "sokuon_count": 0,
+      "sokuon_density": 0.0,
+      "hatsuon_count": 0,
+      "hatsuon_density": 0.0,
+      "choon_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L04",
+      "stanza": 2,
+      "orthography": {
+        "total_chars": 21,
+        "lexical_chars": 21,
+        "kanji": 3,
+        "hiragana": 10,
+        "katakana": 8,
+        "punct_space": 0,
+        "kanji_ratio": 0.1429,
+        "hiragana_ratio": 0.4762,
+        "katakana_ratio": 0.381,
+        "special_marks": [
+          "ー",
+          "ー"
+        ]
+      },
+      "mora_count": 22,
+      "split_mora_parts": null,
+      "vowel_skeleton": "i-i-e-i-a-u-a-a-R(a)-i-u-a-R(a)-o-o-u-e-a-a-Q-e-u",
+      "vowels": {
+        "i": 4,
+        "e": 3,
+        "a": 6,
+        "u": 4,
+        "R": 2,
+        "o": 2,
+        "Q": 1
+      },
+      "consonant_classes": {
+        "fricative_vl": 3,
+        "nasal": 2,
+        "plosive_vl": 5,
+        "zero": 3,
+        "flap": 4,
+        "choon": 2,
+        "plosive_vd": 1,
+        "approximant": 1,
+        "sokuon": 1
+      },
+      "plosive_count": 6,
+      "fricative_count": 3,
+      "affricate_count": 0,
+      "obstruent_ratio": 0.4091,
+      "sokuon_count": 1,
+      "sokuon_density": 0.0455,
+      "hatsuon_count": 0,
+      "hatsuon_density": 0.0,
+      "choon_count": 2,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L05",
+      "stanza": 2,
+      "orthography": {
+        "total_chars": 9,
+        "lexical_chars": 9,
+        "kanji": 5,
+        "hiragana": 4,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.5556,
+        "hiragana_ratio": 0.4444,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "mora_count": 14,
+      "split_mora_parts": null,
+      "vowel_skeleton": "a-N-a-N-u-a-N-a-o-u-a-u-a-a",
+      "vowels": {
+        "a": 7,
+        "N": 3,
+        "u": 3,
+        "o": 1
+      },
+      "consonant_classes": {
+        "fricative_vl": 2,
+        "hatsuon": 3,
+        "fricative_vd": 1,
+        "zero": 2,
+        "flap": 1,
+        "plosive_vd": 2,
+        "plosive_vl": 2,
+        "affricate_vl": 1
+      },
+      "plosive_count": 4,
+      "fricative_count": 3,
+      "affricate_count": 1,
+      "obstruent_ratio": 0.5714,
+      "sokuon_count": 0,
+      "sokuon_density": 0.0,
+      "hatsuon_count": 3,
+      "hatsuon_density": 0.2143,
+      "choon_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L06",
+      "stanza": 2,
+      "orthography": {
+        "total_chars": 13,
+        "lexical_chars": 12,
+        "kanji": 5,
+        "hiragana": 7,
+        "katakana": 0,
+        "punct_space": 1,
+        "kanji_ratio": 0.4167,
+        "hiragana_ratio": 0.5833,
+        "katakana_ratio": 0.0,
+        "special_marks": [
+          "、"
+        ]
+      },
+      "mora_count": 15,
+      "split_mora_parts": [
+        2,
+        13
+      ],
+      "vowel_skeleton": "i-a-i-u-N-a-i-o-i-i-a-a-a-o-i",
+      "vowels": {
+        "i": 6,
+        "a": 5,
+        "u": 1,
+        "N": 1,
+        "o": 2
+      },
+      "consonant_classes": {
+        "zero": 2,
+        "nasal": 6,
+        "fricative_vd": 1,
+        "plosive_vd": 1,
+        "hatsuon": 1,
+        "flap": 1,
+        "plosive_vl": 3
+      },
+      "plosive_count": 4,
+      "fricative_count": 1,
+      "affricate_count": 0,
+      "obstruent_ratio": 0.3333,
+      "sokuon_count": 0,
+      "sokuon_density": 0.0,
+      "hatsuon_count": 1,
+      "hatsuon_density": 0.0667,
+      "choon_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L07",
+      "stanza": 2,
+      "orthography": {
+        "total_chars": 13,
+        "lexical_chars": 13,
+        "kanji": 5,
+        "hiragana": 8,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.3846,
+        "hiragana_ratio": 0.6154,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "mora_count": 17,
+      "split_mora_parts": null,
+      "vowel_skeleton": "e-Q-e-i-a-i-o-u-i-i-a-a-e-a-a-a-e",
+      "vowels": {
+        "e": 4,
+        "Q": 1,
+        "i": 4,
+        "a": 6,
+        "o": 1,
+        "u": 1
+      },
+      "consonant_classes": {
+        "plosive_vl": 5,
+        "sokuon": 1,
+        "nasal": 4,
+        "fricative_vl": 2,
+        "zero": 1,
+        "plosive_vd": 2,
+        "flap": 2
+      },
+      "plosive_count": 7,
+      "fricative_count": 2,
+      "affricate_count": 0,
+      "obstruent_ratio": 0.5294,
+      "sokuon_count": 1,
+      "sokuon_density": 0.0588,
+      "hatsuon_count": 0,
+      "hatsuon_density": 0.0,
+      "choon_count": 0,
+      "bilabial_p_count": 1
+    },
+    {
+      "line_id": "L08",
+      "stanza": 3,
+      "orthography": {
+        "total_chars": 10,
+        "lexical_chars": 10,
+        "kanji": 3,
+        "hiragana": 7,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.3,
+        "hiragana_ratio": 0.7,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "mora_count": 14,
+      "split_mora_parts": null,
+      "vowel_skeleton": "u-o-a-u-u-e-i-u-i-i-u-o-a-u",
+      "vowels": {
+        "u": 6,
+        "o": 2,
+        "a": 2,
+        "e": 1,
+        "i": 3
+      },
+      "consonant_classes": {
+        "affricate_vl": 2,
+        "approximant": 1,
+        "plosive_vd": 2,
+        "flap": 2,
+        "plosive_vl": 3,
+        "fricative_vl": 1,
+        "nasal": 2,
+        "zero": 1
+      },
+      "plosive_count": 5,
+      "fricative_count": 1,
+      "affricate_count": 2,
+      "obstruent_ratio": 0.5714,
+      "sokuon_count": 0,
+      "sokuon_density": 0.0,
+      "hatsuon_count": 0,
+      "hatsuon_density": 0.0,
+      "choon_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L09",
+      "stanza": 3,
+      "orthography": {
+        "total_chars": 15,
+        "lexical_chars": 15,
+        "kanji": 3,
+        "hiragana": 12,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.2,
+        "hiragana_ratio": 0.8,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "mora_count": 15,
+      "split_mora_parts": null,
+      "vowel_skeleton": "a-a-Q-e-a-i-o-u-i-o-i-e-a-a-i",
+      "vowels": {
+        "a": 5,
+        "Q": 1,
+        "e": 2,
+        "i": 4,
+        "o": 2,
+        "u": 1
+      },
+      "consonant_classes": {
+        "approximant": 1,
+        "plosive_vl": 4,
+        "sokuon": 1,
+        "nasal": 1,
+        "zero": 2,
+        "fricative_vl": 2,
+        "plosive_vd": 2,
+        "flap": 2
+      },
+      "plosive_count": 6,
+      "fricative_count": 2,
+      "affricate_count": 0,
+      "obstruent_ratio": 0.5333,
+      "sokuon_count": 1,
+      "sokuon_density": 0.0667,
+      "hatsuon_count": 0,
+      "hatsuon_density": 0.0,
+      "choon_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L10",
+      "stanza": 4,
+      "orthography": {
+        "total_chars": 21,
+        "lexical_chars": 21,
+        "kanji": 8,
+        "hiragana": 13,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.381,
+        "hiragana_ratio": 0.619,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "mora_count": 27,
+      "split_mora_parts": null,
+      "vowel_skeleton": "i-e-i-o-o-o-a-u-o-o-u-i-a-i-a-i-a-a-a-u-a-o-u-a-u-N-a",
+      "vowels": {
+        "i": 5,
+        "e": 1,
+        "o": 6,
+        "a": 9,
+        "u": 5,
+        "N": 1
+      },
+      "consonant_classes": {
+        "plosive_vl": 8,
+        "flap": 3,
+        "zero": 7,
+        "plosive_vd": 4,
+        "fricative_vl": 2,
+        "nasal": 1,
+        "affricate_vl": 1,
+        "hatsuon": 1
+      },
+      "plosive_count": 12,
+      "fricative_count": 2,
+      "affricate_count": 1,
+      "obstruent_ratio": 0.5556,
+      "sokuon_count": 0,
+      "sokuon_density": 0.0,
+      "hatsuon_count": 1,
+      "hatsuon_density": 0.037,
+      "choon_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L11",
+      "stanza": 4,
+      "orthography": {
+        "total_chars": 17,
+        "lexical_chars": 17,
+        "kanji": 5,
+        "hiragana": 12,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.2941,
+        "hiragana_ratio": 0.7059,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "mora_count": 23,
+      "split_mora_parts": null,
+      "vowel_skeleton": "a-i-a-e-e-i-u-o-o-a-o-a-o-u-o-o-o-o-u-o-a-e-u",
+      "vowels": {
+        "a": 5,
+        "i": 2,
+        "e": 3,
+        "u": 4,
+        "o": 9
+      },
+      "consonant_classes": {
+        "zero": 4,
+        "plosive_vl": 7,
+        "flap": 4,
+        "nasal": 4,
+        "fricative_vl": 2,
+        "plosive_vd": 2
+      },
+      "plosive_count": 9,
+      "fricative_count": 2,
+      "affricate_count": 0,
+      "obstruent_ratio": 0.4783,
+      "sokuon_count": 0,
+      "sokuon_density": 0.0,
+      "hatsuon_count": 0,
+      "hatsuon_density": 0.0,
+      "choon_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L12",
+      "stanza": 5,
+      "orthography": {
+        "total_chars": 13,
+        "lexical_chars": 13,
+        "kanji": 2,
+        "hiragana": 11,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.1538,
+        "hiragana_ratio": 0.8462,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "mora_count": 15,
+      "split_mora_parts": null,
+      "vowel_skeleton": "o-N-a-o-e-a-Q-e-u-a-a-a-a-u-e",
+      "vowels": {
+        "o": 2,
+        "N": 1,
+        "a": 6,
+        "e": 3,
+        "Q": 1,
+        "u": 2
+      },
+      "consonant_classes": {
+        "plosive_vl": 6,
+        "hatsuon": 1,
+        "nasal": 2,
+        "zero": 1,
+        "plosive_vd": 1,
+        "sokuon": 1,
+        "affricate_vl": 1,
+        "approximant": 1,
+        "flap": 1
+      },
+      "plosive_count": 7,
+      "fricative_count": 0,
+      "affricate_count": 1,
+      "obstruent_ratio": 0.5333,
+      "sokuon_count": 1,
+      "sokuon_density": 0.0667,
+      "hatsuon_count": 1,
+      "hatsuon_density": 0.0667,
+      "choon_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L13",
+      "stanza": 5,
+      "orthography": {
+        "total_chars": 14,
+        "lexical_chars": 14,
+        "kanji": 5,
+        "hiragana": 9,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.3571,
+        "hiragana_ratio": 0.6429,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "mora_count": 18,
+      "split_mora_parts": null,
+      "vowel_skeleton": "o-Q-o-a-N-e-i-a-o-o-a-o-u-u-i-a-u-e",
+      "vowels": {
+        "o": 5,
+        "Q": 1,
+        "a": 4,
+        "N": 1,
+        "e": 2,
+        "i": 2,
+        "u": 3
+      },
+      "consonant_classes": {
+        "nasal": 3,
+        "sokuon": 1,
+        "plosive_vl": 9,
+        "hatsuon": 1,
+        "plosive_vd": 2,
+        "zero": 1,
+        "affricate_vl": 1
+      },
+      "plosive_count": 11,
+      "fricative_count": 0,
+      "affricate_count": 1,
+      "obstruent_ratio": 0.6667,
+      "sokuon_count": 1,
+      "sokuon_density": 0.0556,
+      "hatsuon_count": 1,
+      "hatsuon_density": 0.0556,
+      "choon_count": 0,
+      "bilabial_p_count": 1
+    },
+    {
+      "line_id": "L14",
+      "stanza": 5,
+      "orthography": {
+        "total_chars": 7,
+        "lexical_chars": 7,
+        "kanji": 2,
+        "hiragana": 5,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.2857,
+        "hiragana_ratio": 0.7143,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "mora_count": 8,
+      "split_mora_parts": null,
+      "vowel_skeleton": "u-Q-o-o-u-a-Q-e",
+      "vowels": {
+        "u": 2,
+        "Q": 2,
+        "o": 2,
+        "a": 1,
+        "e": 1
+      },
+      "consonant_classes": {
+        "fricative_vd": 1,
+        "sokuon": 2,
+        "plosive_vl": 3,
+        "approximant": 1,
+        "plosive_vd": 1
+      },
+      "plosive_count": 4,
+      "fricative_count": 1,
+      "affricate_count": 0,
+      "obstruent_ratio": 0.625,
+      "sokuon_count": 2,
+      "sokuon_density": 0.25,
+      "hatsuon_count": 0,
+      "hatsuon_density": 0.0,
+      "choon_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L15",
+      "stanza": 5,
+      "orthography": {
+        "total_chars": 7,
+        "lexical_chars": 7,
+        "kanji": 2,
+        "hiragana": 5,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.2857,
+        "hiragana_ratio": 0.7143,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "mora_count": 8,
+      "split_mora_parts": null,
+      "vowel_skeleton": "i-Q-o-a-i-a-e-e",
+      "vowels": {
+        "i": 2,
+        "Q": 1,
+        "o": 1,
+        "a": 2,
+        "e": 2
+      },
+      "consonant_classes": {
+        "plosive_vl": 3,
+        "sokuon": 1,
+        "nasal": 1,
+        "affricate_vl": 1,
+        "plosive_vd": 1,
+        "zero": 1
+      },
+      "plosive_count": 4,
+      "fricative_count": 0,
+      "affricate_count": 1,
+      "obstruent_ratio": 0.625,
+      "sokuon_count": 1,
+      "sokuon_density": 0.125,
+      "hatsuon_count": 0,
+      "hatsuon_density": 0.0,
+      "choon_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L16",
+      "stanza": 5,
+      "orthography": {
+        "total_chars": 8,
+        "lexical_chars": 8,
+        "kanji": 4,
+        "hiragana": 4,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.5,
+        "hiragana_ratio": 0.5,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "mora_count": 9,
+      "split_mora_parts": null,
+      "vowel_skeleton": "o-u-o-o-o-e-o-i-u",
+      "vowels": {
+        "o": 5,
+        "u": 2,
+        "e": 1,
+        "i": 1
+      },
+      "consonant_classes": {
+        "plosive_vl": 2,
+        "zero": 2,
+        "nasal": 1,
+        "flap": 2,
+        "plosive_vd": 1,
+        "affricate_vl": 1
+      },
+      "plosive_count": 3,
+      "fricative_count": 0,
+      "affricate_count": 1,
+      "obstruent_ratio": 0.4444,
+      "sokuon_count": 0,
+      "sokuon_density": 0.0,
+      "hatsuon_count": 0,
+      "hatsuon_density": 0.0,
+      "choon_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L17",
+      "stanza": 5,
+      "orthography": {
+        "total_chars": 5,
+        "lexical_chars": 5,
+        "kanji": 4,
+        "hiragana": 1,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.8,
+        "hiragana_ratio": 0.2,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "mora_count": 8,
+      "split_mora_parts": null,
+      "vowel_skeleton": "u-a-N-e-N-a-a-a",
+      "vowels": {
+        "u": 1,
+        "a": 4,
+        "N": 2,
+        "e": 1
+      },
+      "consonant_classes": {
+        "fricative_vl": 2,
+        "plosive_vl": 1,
+        "hatsuon": 2,
+        "fricative_vd": 1,
+        "nasal": 1,
+        "zero": 1
+      },
+      "plosive_count": 1,
+      "fricative_count": 3,
+      "affricate_count": 0,
+      "obstruent_ratio": 0.5,
+      "sokuon_count": 0,
+      "sokuon_density": 0.0,
+      "hatsuon_count": 2,
+      "hatsuon_density": 0.25,
+      "choon_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L18",
+      "stanza": 6,
+      "orthography": {
+        "total_chars": 26,
+        "lexical_chars": 24,
+        "kanji": 10,
+        "hiragana": 14,
+        "katakana": 0,
+        "punct_space": 2,
+        "kanji_ratio": 0.4167,
+        "hiragana_ratio": 0.5833,
+        "katakana_ratio": 0.0,
+        "special_marks": [
+          "「",
+          "」"
+        ]
+      },
+      "mora_count": 31,
+      "split_mora_parts": null,
+      "vowel_skeleton": "o-N-e-o-i-e-a-i-i-i-o-u-i-a-a-a-i-o-u-a-N-e-o-a-a-e-a-a-u-o-e",
+      "vowels": {
+        "o": 6,
+        "N": 2,
+        "e": 5,
+        "i": 6,
+        "a": 9,
+        "u": 3
+      },
+      "consonant_classes": {
+        "fricative_vl": 2,
+        "hatsuon": 2,
+        "nasal": 6,
+        "zero": 8,
+        "affricate_vl": 1,
+        "fricative_vd": 2,
+        "approximant": 2,
+        "plosive_vl": 5,
+        "plosive_vd": 1,
+        "flap": 2
+      },
+      "plosive_count": 6,
+      "fricative_count": 4,
+      "affricate_count": 1,
+      "obstruent_ratio": 0.3548,
+      "sokuon_count": 0,
+      "sokuon_density": 0.0,
+      "hatsuon_count": 2,
+      "hatsuon_density": 0.0645,
+      "choon_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L19",
+      "stanza": 6,
+      "orthography": {
+        "total_chars": 21,
+        "lexical_chars": 20,
+        "kanji": 7,
+        "hiragana": 13,
+        "katakana": 0,
+        "punct_space": 1,
+        "kanji_ratio": 0.35,
+        "hiragana_ratio": 0.65,
+        "katakana_ratio": 0.0,
+        "special_marks": [
+          "　"
+        ]
+      },
+      "mora_count": 24,
+      "split_mora_parts": [
+        14,
+        10
+      ],
+      "vowel_skeleton": "i-i-a-e-u-o-o-a-o-e-a-e-u-i-a-a-a-i-e-i-u-i-a-i",
+      "vowels": {
+        "i": 7,
+        "a": 7,
+        "e": 4,
+        "u": 3,
+        "o": 3
+      },
+      "consonant_classes": {
+        "zero": 6,
+        "plosive_vl": 7,
+        "fricative_vl": 2,
+        "plosive_vd": 3,
+        "nasal": 4,
+        "flap": 1,
+        "fricative_vd": 1
+      },
+      "plosive_count": 10,
+      "fricative_count": 3,
+      "affricate_count": 0,
+      "obstruent_ratio": 0.5417,
+      "sokuon_count": 0,
+      "sokuon_density": 0.0,
+      "hatsuon_count": 0,
+      "hatsuon_density": 0.0,
+      "choon_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L20",
+      "stanza": 7,
+      "orthography": {
+        "total_chars": 25,
+        "lexical_chars": 24,
+        "kanji": 9,
+        "hiragana": 15,
+        "katakana": 0,
+        "punct_space": 1,
+        "kanji_ratio": 0.375,
+        "hiragana_ratio": 0.625,
+        "katakana_ratio": 0.0,
+        "special_marks": [
+          "　"
+        ]
+      },
+      "mora_count": 29,
+      "split_mora_parts": [
+        15,
+        14
+      ],
+      "vowel_skeleton": "o-e-i-o-a-u-o-u-o-u-e-a-u-i-e-i-e-i-a-a-a-e-i-i-e-a-i-o-a",
+      "vowels": {
+        "o": 5,
+        "e": 6,
+        "i": 7,
+        "a": 7,
+        "u": 4
+      },
+      "consonant_classes": {
+        "plosive_vl": 9,
+        "fricative_vl": 4,
+        "zero": 7,
+        "flap": 2,
+        "plosive_vd": 3,
+        "nasal": 4
+      },
+      "plosive_count": 12,
+      "fricative_count": 4,
+      "affricate_count": 0,
+      "obstruent_ratio": 0.5517,
+      "sokuon_count": 0,
+      "sokuon_density": 0.0,
+      "hatsuon_count": 0,
+      "hatsuon_density": 0.0,
+      "choon_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L21",
+      "stanza": 7,
+      "orthography": {
+        "total_chars": 26,
+        "lexical_chars": 23,
+        "kanji": 6,
+        "hiragana": 17,
+        "katakana": 0,
+        "punct_space": 3,
+        "kanji_ratio": 0.2609,
+        "hiragana_ratio": 0.7391,
+        "katakana_ratio": 0.0,
+        "special_marks": [
+          "　",
+          "「",
+          "」"
+        ]
+      },
+      "mora_count": 28,
+      "split_mora_parts": [
+        11,
+        17
+      ],
+      "vowel_skeleton": "a-i-a-e-o-u-i-a-a-e-e-o-N-o-u-a-i-e-a-u-a-Q-e-i-a-u-N-a",
+      "vowels": {
+        "a": 9,
+        "i": 4,
+        "e": 5,
+        "o": 3,
+        "u": 4,
+        "N": 2,
+        "Q": 1
+      },
+      "consonant_classes": {
+        "zero": 5,
+        "plosive_vl": 6,
+        "flap": 2,
+        "nasal": 7,
+        "fricative_vl": 3,
+        "hatsuon": 2,
+        "plosive_vd": 2,
+        "sokuon": 1
+      },
+      "plosive_count": 8,
+      "fricative_count": 3,
+      "affricate_count": 0,
+      "obstruent_ratio": 0.3929,
+      "sokuon_count": 1,
+      "sokuon_density": 0.0357,
+      "hatsuon_count": 2,
+      "hatsuon_density": 0.0714,
+      "choon_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L22",
+      "stanza": 8,
+      "orthography": {
+        "total_chars": 10,
+        "lexical_chars": 10,
+        "kanji": 5,
+        "hiragana": 5,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.5,
+        "hiragana_ratio": 0.5,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "mora_count": 13,
+      "split_mora_parts": null,
+      "vowel_skeleton": "i-e-i-o-o-o-a-u-o-o-u-i-a",
+      "vowels": {
+        "i": 3,
+        "e": 1,
+        "o": 5,
+        "a": 2,
+        "u": 2
+      },
+      "consonant_classes": {
+        "plosive_vl": 4,
+        "flap": 1,
+        "zero": 2,
+        "plosive_vd": 2,
+        "fricative_vl": 2,
+        "nasal": 1,
+        "affricate_vl": 1
+      },
+      "plosive_count": 6,
+      "fricative_count": 2,
+      "affricate_count": 1,
+      "obstruent_ratio": 0.6923,
+      "sokuon_count": 0,
+      "sokuon_density": 0.0,
+      "hatsuon_count": 0,
+      "hatsuon_density": 0.0,
+      "choon_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L23",
+      "stanza": 8,
+      "orthography": {
+        "total_chars": 10,
+        "lexical_chars": 10,
+        "kanji": 5,
+        "hiragana": 5,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.5,
+        "hiragana_ratio": 0.5,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "mora_count": 13,
+      "split_mora_parts": null,
+      "vowel_skeleton": "i-e-i-o-o-o-a-u-o-o-u-i-a",
+      "vowels": {
+        "i": 3,
+        "e": 1,
+        "o": 5,
+        "a": 2,
+        "u": 2
+      },
+      "consonant_classes": {
+        "plosive_vl": 4,
+        "flap": 1,
+        "zero": 2,
+        "plosive_vd": 2,
+        "fricative_vl": 2,
+        "nasal": 1,
+        "affricate_vl": 1
+      },
+      "plosive_count": 6,
+      "fricative_count": 2,
+      "affricate_count": 1,
+      "obstruent_ratio": 0.6923,
+      "sokuon_count": 0,
+      "sokuon_density": 0.0,
+      "hatsuon_count": 0,
+      "hatsuon_density": 0.0,
+      "choon_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L24",
+      "stanza": 9,
+      "orthography": {
+        "total_chars": 21,
+        "lexical_chars": 21,
+        "kanji": 8,
+        "hiragana": 13,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.381,
+        "hiragana_ratio": 0.619,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "mora_count": 27,
+      "split_mora_parts": null,
+      "vowel_skeleton": "i-e-i-o-o-o-a-u-o-o-u-i-a-i-a-i-a-a-a-u-a-o-u-a-u-N-a",
+      "vowels": {
+        "i": 5,
+        "e": 1,
+        "o": 6,
+        "a": 9,
+        "u": 5,
+        "N": 1
+      },
+      "consonant_classes": {
+        "plosive_vl": 8,
+        "flap": 3,
+        "zero": 7,
+        "plosive_vd": 4,
+        "fricative_vl": 2,
+        "nasal": 1,
+        "affricate_vl": 1,
+        "hatsuon": 1
+      },
+      "plosive_count": 12,
+      "fricative_count": 2,
+      "affricate_count": 1,
+      "obstruent_ratio": 0.5556,
+      "sokuon_count": 0,
+      "sokuon_density": 0.0,
+      "hatsuon_count": 1,
+      "hatsuon_density": 0.037,
+      "choon_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L25",
+      "stanza": 9,
+      "orthography": {
+        "total_chars": 17,
+        "lexical_chars": 17,
+        "kanji": 5,
+        "hiragana": 12,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.2941,
+        "hiragana_ratio": 0.7059,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "mora_count": 23,
+      "split_mora_parts": null,
+      "vowel_skeleton": "a-i-a-e-e-i-u-o-o-a-o-a-i-i-o-o-o-o-u-u-i-e-u",
+      "vowels": {
+        "a": 4,
+        "i": 5,
+        "e": 3,
+        "u": 4,
+        "o": 7
+      },
+      "consonant_classes": {
+        "zero": 4,
+        "plosive_vl": 7,
+        "flap": 4,
+        "nasal": 5,
+        "fricative_vl": 2,
+        "plosive_vd": 1
+      },
+      "plosive_count": 8,
+      "fricative_count": 2,
+      "affricate_count": 0,
+      "obstruent_ratio": 0.4348,
+      "sokuon_count": 0,
+      "sokuon_density": 0.0,
+      "hatsuon_count": 0,
+      "hatsuon_density": 0.0,
+      "choon_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L26",
+      "stanza": 10,
+      "orthography": {
+        "total_chars": 13,
+        "lexical_chars": 13,
+        "kanji": 2,
+        "hiragana": 11,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.1538,
+        "hiragana_ratio": 0.8462,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "mora_count": 15,
+      "split_mora_parts": null,
+      "vowel_skeleton": "o-N-a-o-e-a-Q-e-u-a-a-a-a-u-e",
+      "vowels": {
+        "o": 2,
+        "N": 1,
+        "a": 6,
+        "e": 3,
+        "Q": 1,
+        "u": 2
+      },
+      "consonant_classes": {
+        "plosive_vl": 6,
+        "hatsuon": 1,
+        "nasal": 2,
+        "zero": 1,
+        "plosive_vd": 1,
+        "sokuon": 1,
+        "affricate_vl": 1,
+        "approximant": 1,
+        "flap": 1
+      },
+      "plosive_count": 7,
+      "fricative_count": 0,
+      "affricate_count": 1,
+      "obstruent_ratio": 0.5333,
+      "sokuon_count": 1,
+      "sokuon_density": 0.0667,
+      "hatsuon_count": 1,
+      "hatsuon_density": 0.0667,
+      "choon_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L27",
+      "stanza": 10,
+      "orthography": {
+        "total_chars": 14,
+        "lexical_chars": 14,
+        "kanji": 5,
+        "hiragana": 9,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.3571,
+        "hiragana_ratio": 0.6429,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "mora_count": 18,
+      "split_mora_parts": null,
+      "vowel_skeleton": "o-Q-o-a-N-e-i-a-o-o-a-o-u-u-i-a-u-e",
+      "vowels": {
+        "o": 5,
+        "Q": 1,
+        "a": 4,
+        "N": 1,
+        "e": 2,
+        "i": 2,
+        "u": 3
+      },
+      "consonant_classes": {
+        "nasal": 3,
+        "sokuon": 1,
+        "plosive_vl": 9,
+        "hatsuon": 1,
+        "plosive_vd": 2,
+        "zero": 1,
+        "affricate_vl": 1
+      },
+      "plosive_count": 11,
+      "fricative_count": 0,
+      "affricate_count": 1,
+      "obstruent_ratio": 0.6667,
+      "sokuon_count": 1,
+      "sokuon_density": 0.0556,
+      "hatsuon_count": 1,
+      "hatsuon_density": 0.0556,
+      "choon_count": 0,
+      "bilabial_p_count": 1
+    },
+    {
+      "line_id": "L28",
+      "stanza": 11,
+      "orthography": {
+        "total_chars": 7,
+        "lexical_chars": 7,
+        "kanji": 2,
+        "hiragana": 5,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.2857,
+        "hiragana_ratio": 0.7143,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "mora_count": 8,
+      "split_mora_parts": null,
+      "vowel_skeleton": "u-Q-o-o-u-a-Q-e",
+      "vowels": {
+        "u": 2,
+        "Q": 2,
+        "o": 2,
+        "a": 1,
+        "e": 1
+      },
+      "consonant_classes": {
+        "fricative_vd": 1,
+        "sokuon": 2,
+        "plosive_vl": 3,
+        "approximant": 1,
+        "plosive_vd": 1
+      },
+      "plosive_count": 4,
+      "fricative_count": 1,
+      "affricate_count": 0,
+      "obstruent_ratio": 0.625,
+      "sokuon_count": 2,
+      "sokuon_density": 0.25,
+      "hatsuon_count": 0,
+      "hatsuon_density": 0.0,
+      "choon_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L29",
+      "stanza": 11,
+      "orthography": {
+        "total_chars": 7,
+        "lexical_chars": 7,
+        "kanji": 2,
+        "hiragana": 5,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.2857,
+        "hiragana_ratio": 0.7143,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "mora_count": 8,
+      "split_mora_parts": null,
+      "vowel_skeleton": "i-Q-o-a-i-a-e-e",
+      "vowels": {
+        "i": 2,
+        "Q": 1,
+        "o": 1,
+        "a": 2,
+        "e": 2
+      },
+      "consonant_classes": {
+        "plosive_vl": 3,
+        "sokuon": 1,
+        "nasal": 1,
+        "affricate_vl": 1,
+        "plosive_vd": 1,
+        "zero": 1
+      },
+      "plosive_count": 4,
+      "fricative_count": 0,
+      "affricate_count": 1,
+      "obstruent_ratio": 0.625,
+      "sokuon_count": 1,
+      "sokuon_density": 0.125,
+      "hatsuon_count": 0,
+      "hatsuon_density": 0.0,
+      "choon_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L30",
+      "stanza": 11,
+      "orthography": {
+        "total_chars": 7,
+        "lexical_chars": 7,
+        "kanji": 1,
+        "hiragana": 6,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.1429,
+        "hiragana_ratio": 0.8571,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "mora_count": 8,
+      "split_mora_parts": null,
+      "vowel_skeleton": "o-e-e-o-u-a-o-u",
+      "vowels": {
+        "o": 3,
+        "e": 2,
+        "u": 2,
+        "a": 1
+      },
+      "consonant_classes": {
+        "fricative_vl": 1,
+        "flap": 1,
+        "plosive_vd": 1,
+        "nasal": 1,
+        "zero": 3,
+        "plosive_vl": 1
+      },
+      "plosive_count": 2,
+      "fricative_count": 1,
+      "affricate_count": 0,
+      "obstruent_ratio": 0.375,
+      "sokuon_count": 0,
+      "sokuon_density": 0.0,
+      "hatsuon_count": 0,
+      "hatsuon_density": 0.0,
+      "choon_count": 0,
+      "bilabial_p_count": 0
+    },
+    {
+      "line_id": "L31",
+      "stanza": 11,
+      "orthography": {
+        "total_chars": 6,
+        "lexical_chars": 6,
+        "kanji": 3,
+        "hiragana": 3,
+        "katakana": 0,
+        "punct_space": 0,
+        "kanji_ratio": 0.5,
+        "hiragana_ratio": 0.5,
+        "katakana_ratio": 0.0,
+        "special_marks": []
+      },
+      "mora_count": 8,
+      "split_mora_parts": null,
+      "vowel_skeleton": "u-a-N-e-N-a-a-a",
+      "vowels": {
+        "u": 1,
+        "a": 4,
+        "N": 2,
+        "e": 1
+      },
+      "consonant_classes": {
+        "fricative_vl": 1,
+        "plosive_vl": 2,
+        "hatsuon": 2,
+        "fricative_vd": 1,
+        "plosive_vd": 1,
+        "flap": 1
+      },
+      "plosive_count": 3,
+      "fricative_count": 2,
+      "affricate_count": 0,
+      "obstruent_ratio": 0.625,
+      "sokuon_count": 0,
+      "sokuon_density": 0.0,
+      "hatsuon_count": 2,
+      "hatsuon_density": 0.25,
+      "choon_count": 0,
+      "bilabial_p_count": 0
+    }
+  ]
+}

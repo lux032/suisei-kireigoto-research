@@ -2133,6 +2133,16 @@
   }
 
   /* ---------- Finale Literary Reading Room ---------- */
+  function renderFinaleParagraph(p) {
+    if (p === "---") return "<hr>";
+    if (p.startsWith("*") && p.endsWith("*")) {
+      const line = p.slice(1, -1);
+      const kind = line.startsWith("P.S.") ? "postscript" : "signature";
+      return `<p class="finale-${kind}"><em>${esc(line)}</em></p>`;
+    }
+    return `<p>${esc(p)}</p>`;
+  }
+
   function initFinale() {
     const f = DATA.finale_essay;
     if (!f) return;
@@ -2161,7 +2171,7 @@
           (s, idx) => `
         <section id="finale-sec-${idx + 1}">
           <h3>${esc(s.heading)}</h3>
-          ${(s.paragraphs || []).map((p) => `<p>${esc(p)}</p>`).join("")}
+          ${(s.paragraphs || []).map(renderFinaleParagraph).join("")}
         </section>`
         )
         .join("");

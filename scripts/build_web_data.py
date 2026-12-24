@@ -386,7 +386,8 @@ def parse_finale_essay():
     cur = None
     for line in raw.splitlines():
         s = line.strip()
-        if not s or s == "---":
+        # Keep the separator inside the afterword, but skip inter-chapter rules.
+        if not s or (s == "---" and not (cur and cur["heading"].startswith("后记｜"))):
             continue
         if s.startswith("# ") and not title:
             title = s[2:].strip()

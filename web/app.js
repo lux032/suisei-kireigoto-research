@@ -2146,7 +2146,7 @@
       head.innerHTML = `
         <h2>${esc(f.title)}</h2>
         <p class="finale-subtitle">${esc(f.subtitle)}</p>
-        <div class="finale-colophon">终章文学长文 · 约 ${fmtNum(f.cjk_char_count)} 字 · 经独立文学审阅与全案事实精校定稿</div>`;
+        <div class="finale-colophon">终章与后记 · 约 ${fmtNum(f.cjk_char_count)} 字 · 正文经独立文学审阅与全案事实精校定稿</div>`;
     }
 
     if (toc) {

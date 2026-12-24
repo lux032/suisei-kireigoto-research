@@ -1879,6 +1879,23 @@ a {
 }
 .finale-toc a:hover { color: var(--accent-oedo); border-bottom-color: var(--accent-oedo); }
 
+.finale-body hr {
+  width: 4rem;
+  margin: 2.6rem auto;
+  border: 0;
+  border-top: 1px solid var(--rule-strong);
+}
+.finale-body .finale-signature {
+  margin-top: 2rem;
+  text-align: left;
+}
+.finale-body .finale-postscript {
+  margin-top: 2.2rem;
+  color: var(--ink-muted);
+  font-size: 0.92rem;
+  line-height: 1.8;
+  text-align: left;
+}
 .finale-body section {
   margin-bottom: 3.4rem;
 }

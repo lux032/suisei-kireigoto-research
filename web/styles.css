@@ -56,6 +56,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
 
 /* Iron Law: No global smooth scrolling so room transitions stay <100ms instant */
 html {
@@ -1623,7 +1624,12 @@ body[data-active-hall="finale-reading"][data-finale-paper="night"] .progress-bar
   display: block;
   width: 100%;
   height: 100%;
+  max-width: 100%;
+  max-height: 100%;
   object-fit: contain;
+}
+.mv-ms-stage img[hidden] {
+  display: none;
 }
 .mv-ms-stage.is-compare {
   display: grid;
@@ -1635,6 +1641,8 @@ body[data-active-hall="finale-reading"][data-finale-paper="night"] .progress-bar
   background: #0a0e10;
   width: 100%;
   height: 100%;
+  min-width: 0;
+  min-height: 0;
   object-fit: contain;
 }
 .mv-ms-caption {
@@ -3237,6 +3245,8 @@ body[data-theme="dark"] .back-to-top {
   max-width: 100%;
   max-height: 100%;
   width: 100%;
+  min-width: 0;
+  min-height: 0;
 }
 .lb-canvas img[hidden] { display: none; }
 
